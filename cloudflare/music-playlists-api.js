@@ -23,20 +23,20 @@ export const PLAYLIST_ID_RE = /^pl_[A-Za-z0-9_-]{8,32}$/;
 export const ITEM_ID_RE = /^pli_[A-Za-z0-9_-]{8,32}$/;
 const SONG_ID_RE = /^[A-Za-z0-9_:-]{1,64}$/;
 
-const MAX_PLAYLISTS_PER_USER = 50;
-const MAX_ITEMS_PER_PLAYLIST = 3000;
-const MAX_ITEMS_JSON_BYTES = 950000;
+export const MAX_PLAYLISTS_PER_USER = 50;
+export const MAX_ITEMS_PER_PLAYLIST = 3000;
+export const MAX_ITEMS_JSON_BYTES = 950000;
 const D1_BATCH_CHUNK_SIZE = 100;
 export const MAX_VIDEO_SECONDS = 86400 * 2; // 48 hours upper bound
 const PUBLIC_PLAYLISTS_CACHE_KEY = "https://holodocchi-playlists-cache.internal/public-list";
 const PLAYLIST_DETAIL_CACHE_PREFIX = "https://holodocchi-playlists-cache.internal/detail/";
 const PLAYLIST_EDGE_CACHE_TTL_SEC = 60;
-const PLAYLIST_META_COLS =
+export const PLAYLIST_META_COLS =
   "id, owner_user_id, title, description, visibility, cover_video_id, item_count, total_duration_seconds, voice_source, voice_config_json, created_at, updated_at";
 const PLAYLIST_META_COLS_P =
   "p.id, p.owner_user_id, p.title, p.description, p.visibility, p.cover_video_id, p.item_count, p.total_duration_seconds, p.voice_source, p.voice_config_json, p.created_at, p.updated_at";
 
-async function purgePlaylistEdgeCache(playlistId) {
+export async function purgePlaylistEdgeCache(playlistId) {
   if (typeof caches === "undefined" || !caches?.default) return;
   try {
     const tasks = [caches.default.delete(new Request(PUBLIC_PLAYLISTS_CACHE_KEY))];
@@ -81,7 +81,7 @@ function expandStoredItem(raw, playlistId, idx) {
   };
 }
 
-function compactItemForStorage(r) {
+export function compactItemForStorage(r) {
   let singers = [];
   if (Array.isArray(r.singers)) singers = r.singers;
   else if (typeof r.singers_json === "string") {
@@ -137,7 +137,7 @@ export async function loadPlaylistItemRows(env, plRow) {
   return itemsRes.results || [];
 }
 
-function computeSummaryFromItems(items) {
+export function computeSummaryFromItems(items) {
   const rows = Array.isArray(items) ? items : [];
   const itemCount = rows.length;
   const coverVideoId = itemCount > 0 ? String(rows[0].video_id || "") : "";
@@ -205,7 +205,7 @@ export const CALIBRATION_MAX_DELTA_SEC = 15;
 export const CALIBRATION_MIN_DURATION_SEC = 15;
 export const CALIBRATION_MAX_DURATION_SEC = 1200;
 
-const VALID_VISIBILITIES = new Set(["private", "unlisted", "public"]);
+export const VALID_VISIBILITIES = new Set(["private", "unlisted", "public"]);
 const VALID_VOICE_SOURCES = new Set(["none", "discord", "native_webrtc"]);
 
 export function isDiscordAuthConfigured(env) {
@@ -218,14 +218,14 @@ export function isDiscordAuthConfigured(env) {
   );
 }
 
-function cleanLine(val, maxLen) {
+export function cleanLine(val, maxLen) {
   return String(val || "")
     .replace(/[\r\n\t]+/g, " ")
     .trim()
     .slice(0, maxLen);
 }
 
-function cleanMultiline(val, maxLen) {
+export function cleanMultiline(val, maxLen) {
   return String(val || "")
     .replace(/\r\n/g, "\n")
     .replace(/\r/g, "\n")
@@ -233,7 +233,15 @@ function cleanMultiline(val, maxLen) {
     .slice(0, maxLen);
 }
 
-function makePrefixedId(prefix, randomTokenFn) {
+function defaultRandomToken(byteLen = 12) {
+  const bytes = new Uint8Array(byteLen);
+  crypto.getRandomValues(bytes);
+  let binary = "";
+  for (let i = 0; i < bytes.length; i++) binary += String.fromCharCode(bytes[i]);
+  return btoa(binary).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/g, "");
+}
+
+export function makePrefixedId(prefix, randomTokenFn = defaultRandomToken) {
   return `${prefix}_${randomTokenFn(12)}`;
 }
 
@@ -374,7 +382,7 @@ function resolvePlaylistPublicHandle(settingsJson, dcName) {
   return String(dcName || "").replace(/\s+/g, " ").trim().slice(0, 40);
 }
 
-function serializePlaylistRow(row, currentUserId, ownerName = "") {
+export function serializePlaylistRow(row, currentUserId, ownerName = "") {
   let voiceConfig = {};
   try {
     voiceConfig = JSON.parse(row.voice_config_json || "{}");
@@ -406,7 +414,7 @@ function serializePlaylistRow(row, currentUserId, ownerName = "") {
   };
 }
 
-function serializePlaylistItemRow(row) {
+export function serializePlaylistItemRow(row) {
   const win = computeEffectiveItemWindow(row);
   let singers = [];
   try {
@@ -442,7 +450,7 @@ function serializePlaylistItemRow(row) {
   };
 }
 
-function sanitizeIncomingItem(raw) {
+export function sanitizeIncomingItem(raw) {
   if (!raw || typeof raw !== "object") return { error: "invalid_item_payload" };
   const videoId = String(raw.video_id || "").trim();
   if (!VIDEO_ID_RE.test(videoId)) return { error: "invalid_video_id" };

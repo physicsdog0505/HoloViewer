@@ -228,3 +228,31 @@
 - **點卡片沒有直接開始看？** 首頁與歷史直播頁是「單擊選取、雙擊直接觀看」的設計；單擊後從底部操作列按「觀看選取影片」或「開始多視角觀看」。
 - **同時視聽對不齊？** 在播放器用「對齊目前位置」重新對齊，再用時間差微調以秒為單位修正；外部平台片源請確認該分頁已正常登入並播放中。
 - **歌回跳過雜談跳錯位置？** 曲目時間由 AI 辨識，可能有誤差；可用播放器內的雜談章節跳轉手動修正，並到 /discuss/ 回報曲名。
+
+---
+
+## 14. AI 操作 API 完整參考（`/ai/v1/*`）
+
+> 外部 AI Agent（帶 `Authorization: Bearer hdat_...` 或 `X-HoloDocchi-Token: hdat_...`）或已登入同源瀏覽器代理（`credentials: 'same-origin'`）可直接呼叫以下端點，取代多輪點擊 UI。
+
+### 14.1 個人歌單管理 CRUD（`/ai/v1/playlists`）
+- `GET /ai/v1/playlists?visibility=&limit=100`：列出自己擁有的歌單（上限 50 張），固定附帶 `share_url`（`https://holodocchi.com/m/?playlist={id}`）。
+- `POST /ai/v1/playlists`：建立歌單（`title` 必填、`description`、`visibility`: `private|unlisted|public`、選填初始 `tracks`），回傳 `201 Created` 與 `id`、`share_url`。
+- `GET /ai/v1/playlists/{id}`：查詢單一歌單（`public` / `unlisted` 免登入；`private` 限擁有者）。
+- `PATCH /ai/v1/playlists/{id}`：修改 `title`、`description`、`visibility`（限擁有者）。
+- `DELETE /ai/v1/playlists/{id}`：刪除歌單（限擁有者）。
+- `POST /ai/v1/playlists/{id}/tracks`：單筆或批次 `{ tracks: [...] }` 加入曲目（支援 0.1 秒小數與 `allow_duplicates`），回傳 `added_ids`、`item_count`、`share_url`。
+- `DELETE /ai/v1/playlists/{id}/tracks`：批次移除 `{ item_ids: [...] }`。
+- `PUT /ai/v1/playlists/{id}/order`：重排曲目 `{ item_ids: [...] }`（未列出之既有曲目自動保留排於尾端）。
+- `GET /ai/v1/playlists/{id}/tracks` & `PATCH /ai/v1/playlists/{id}/tracks`：批次讀取切點與逐字稿邊界提示（`boundary_hints`）、批次微調最多 200 首切點。
+
+### 14.2 結構化歷史直播與專區搜尋（`GET /ai/v1/find-stream.json`）
+- 免登入唯讀，`Cache-Control: public, max-age=300`，0 次 D1 查詢。
+- 參數：`q`（關鍵字）、`member`（成員 slug／別名／`UC...`）、`category`（`game`／`zatsudan`／`singing`／`event`／`music_original`／`music_cover`／`non_live_special`／`shorts`／`collab`）、`year`（4 位年份）、`has_chapters`（`1`）、`has_subtitles`（`1`）、`limit`（預設 10，上限 50）、`offset`。
+- 每筆回傳 `video_id`、`title`、`member`、`date`、`category`、`duration_sec`、`viewer_url`（`/viewer/?v={video_id}`，可直接傳給 `POST /ai/v1/navigate` 開播）、`has_chapters`、`chapter_count`、`has_subtitles`、`summary`。
+
+### 14.3 個人收藏與主推管理（`/ai/v1/favorites`）
+- 需授權（AI Token 或同源 Session Cookie；跨站 Cookie 寫入回 `403 forbidden_origin`）。
+- `GET /ai/v1/favorites?type=video|channel`：回傳 `primary_channel_id`、`counts` 與 `favorites` 清單。
+- `POST /ai/v1/favorites`：UPSERT 收藏（`target_type`: `video` 11 碼 ID 或 `channel` `UC` 開頭 24 碼 ID；設 `is_primary: true` 時僅限 `channel` 且自動切換唯一主推）。
+- `DELETE /ai/v1/favorites`：傳入 `{ target_type, target_id }` 移除收藏。

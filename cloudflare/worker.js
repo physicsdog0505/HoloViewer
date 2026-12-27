@@ -12,6 +12,7 @@ import { handleUserApiRoute } from "./user-auth-api.js";
 import { fetchPublicPlaylistOgMeta } from "./music-playlists-api.js";
 import { handleAiPlaylistsApiRoute } from "./ai-playlists-api.js";
 import { handleAiPlayerApiRoute } from "./ai-player-api.js";
+import { handleAiSearchOpsApi } from "./ai-search-ops-api.js";
 import { fetchPublicRadioOgMeta, MusicRadioRoomDO } from "./music-radio-api.js";
 
 export { MusicRadioRoomDO };
@@ -1236,10 +1237,18 @@ export default {
       if (apiRes) return apiRes;
     }
 
-    // -3.5 AI Operational APIs (/ai/v1/playlists/{id}/tracks & /ai/v1/player/*)
-    if (url.pathname.startsWith("/ai/v1/playlists/")) {
+    // -3.5 AI Operational APIs (/ai/v1/playlists*, /ai/v1/player/*, /ai/v1/viewer/*, /ai/v1/site/*, /ai/v1/navigate, /ai/v1/find-stream.json, /ai/v1/favorites*)
+    if (url.pathname === "/ai/v1/playlists" || url.pathname.startsWith("/ai/v1/playlists/")) {
       const aiPlRes = await handleAiPlaylistsApiRoute(request, env, url);
       if (aiPlRes) return aiPlRes;
+    }
+    if (
+      url.pathname === "/ai/v1/find-stream.json" ||
+      url.pathname === "/ai/v1/favorites" ||
+      url.pathname.startsWith("/ai/v1/favorites/")
+    ) {
+      const aiSearchOpsRes = await handleAiSearchOpsApi(request, env, url, ctx);
+      if (aiSearchOpsRes) return aiSearchOpsRes;
     }
     if (
       url.pathname.startsWith("/ai/v1/player/") ||

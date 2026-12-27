@@ -11,9 +11,20 @@
 - [歷史影片輕量查詢（?member=&q=&year=）](https://holodocchi.com/ai/v1/find-video.json): 支援成員別名（如 大小姐、486、兔子）與複合關鍵字別名（如 96貓 APEX），回傳精簡歷史影片清單與直接帶入 PTT／中文字幕的 /viewer/ 觀看網址，0 D1 查詢、邊緣快取 10 分鐘。
 - [歷史多人連動整組查詢（?member=&q=&month=&day=）](https://holodocchi.com/ai/v1/find-collab.json): 直接搜尋 /collab 整理好的多人連動卡片（預設掃描近 3 個月，附 next_month_url 往前查），一次回傳該場連動全部成員的 video_ids 與整組多視角 /viewer/ 網址，0 D1 查詢、邊緣快取 10 分鐘。
 - [歌回與歌曲輕量查詢（?q=&member=）](https://holodocchi.com/ai/v1/find-song.json): 支援歌名、原唱與成員別名查詢，直接回傳可從開唱秒數自動跳雜談播放的 /m/{videoId}/{startSeconds} 連結，0 D1 查詢、邊緣快取 10 分鐘。
+- [結構化歷史直播與專區檢索（?q=&member=&category=&year=&limit=10）](https://holodocchi.com/ai/v1/find-stream.json): 融合已上線成員專區典藏（百鬼綾目、蘿蔔子、兔田佩克拉、大空昴等）與近期全員 Docchi News 日報索引，支援分類（`game`／`zatsudan`／`singing`／`event`／`collab` 等）與年份篩選，回傳含 `duration_sec`、`has_chapters`、一句話摘要與可直接丟給 `POST /ai/v1/navigate` 開播的 `viewer_url`（`/viewer/?v={video_id}`），0 D1 查詢、邊緣快取 5 分鐘。
 
 ## AI 操作 API（代理可直接呼叫，取代多輪 UI 點擊）
 > 執行歌單切點微調等批次操作時，**優先呼叫下列操作 API，勿逐筆點擊瀏覽器 UI**。
+
+### 0. 個人歌單管理 CRUD（列出、建立、改名／改公開狀態、刪除、增刪曲目與重排）
+- **列出自己的歌單**：`GET https://holodocchi.com/ai/v1/playlists`（選填 `?visibility=private|unlisted|public&limit=100`）
+- **查詢單一歌單資訊**：`GET https://holodocchi.com/ai/v1/playlists/{playlistId}`（`public`／`unlisted` 免授權；`private` 需擁有者）
+- **建立新歌單**：`POST https://holodocchi.com/ai/v1/playlists`（`title` 必填、`description`、`visibility` 預設 `private`、選填初始 `tracks` 陣列；回傳 `id`、`item_count` 與 `share_url`: `https://holodocchi.com/m/?playlist={id}`）
+- **修改歌單資訊／公開狀態**：`PATCH https://holodocchi.com/ai/v1/playlists/{playlistId}`（`title`、`description`、`visibility`）
+- **刪除歌單**：`DELETE https://holodocchi.com/ai/v1/playlists/{playlistId}`
+- **加入曲目（單筆或批次）**：`POST https://holodocchi.com/ai/v1/playlists/{playlistId}/tracks`（單筆 `{ video_id, title, artist, start_seconds, end_seconds }` 或批次 `{ tracks: [...], allow_duplicates?: false }`，支援 0.1 秒小數）
+- **批次移除曲目**：`DELETE https://holodocchi.com/ai/v1/playlists/{playlistId}/tracks`（`{ item_ids: ["pli_..."] }`）
+- **重新排序曲目**：`PUT https://holodocchi.com/ai/v1/playlists/{playlistId}/order`（`{ item_ids: ["pli_..."] }`）
 
 ### 1. 批次讀取歌單曲目與逐字稿邊界提示
 - **Endpoint**：`GET https://holodocchi.com/ai/v1/playlists/{playlistId}/tracks`
@@ -74,7 +85,14 @@
   - **自動重連**：跳轉至目標頁面後會自動重新連線對應通道（`viewer` / `player` / `site`），請稍候 1–2 秒呼叫對應 `state` 端點確認 `connected_clients >= 1` 後即可繼續下指令（全程不需開新分頁、不需手動重整）。
   - **無連線分頁**：若目前沒有任何已連線分頁，會回傳 HTTP `409` 與 `error: "no_connected_client"`，請提示使用者先在已登入瀏覽器開啟 `https://holodocchi.com/`。
 
-### 6. 授權方式（寫入、播放控制、多視角控制、導航與讀取私人歌單必備，必須為擁有者）
+### 6. 個人收藏與主推管理（讀取、新增收藏／設定主推、取消收藏）
+- **列出個人收藏**：`GET https://holodocchi.com/ai/v1/favorites`（選填 `?type=video` 或 `?type=channel`）
+- **新增／更新收藏（UPSERT）**：`POST https://holodocchi.com/ai/v1/favorites`
+  - 影片收藏：`{ "target_type": "video", "target_id": "<11碼video_id>", "meta": { "video_title": "...", "channel_id": "UC...", "channel_name": "..." } }`
+  - 頻道收藏／設主推：`{ "target_type": "channel", "target_id": "<UC開頭24碼channel_id>", "is_primary": true, "meta": { "channel_name": "..." } }`（設 `is_primary: true` 會自動將舊主推切換為一般收藏）
+- **移除收藏**：`DELETE https://holodocchi.com/ai/v1/favorites`（`{ "target_type": "video"|"channel", "target_id": "..." }`）
+
+### 7. 授權方式（寫入、收藏、播放控制、多視角控制、導航與讀取私人歌單必備，必須為擁有者）
 - **方式 A（外部 AI / 腳本推薦）**：請使用者登入後前往 https://holodocchi.com/me/ →「隱私與設定」→「AI 代理存取權杖（AI Token）」產生個人權杖（`hdat_...`，有效 90 天，可隨時重發或撤銷），呼叫時帶入 Header：`Authorization: Bearer hdat_...`（或 `X-HoloDocchi-Token: hdat_...`）。
 - **方式 B（瀏覽器同源代理，如 Muse）**：在使用者已登入 HoloDocchi 的瀏覽器分頁中，直接以同源 `fetch('/ai/v1/playlists/{id}/tracks', { method: 'PATCH', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: ... })` 呼叫即可，無需另貼權杖。
 - 公開（`public`）與不公開連結（`unlisted`）歌單可免授權執行 `GET`，但 `PATCH` 寫入一律驗證歌單擁有者身分。

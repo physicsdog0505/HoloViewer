@@ -1,25 +1,26 @@
-/* HoloDocchi AI Operational API — Playlist Tracks Batch Read (with Transcript Boundary Hints) & Batch Patch
- *
- * Endpoints:
- *   GET   /ai/v1/playlists/{id}/tracks?offset=0&limit=50&include_boundaries=1&video_id=...
- *   PATCH /ai/v1/playlists/{id}/tracks
- *
- * Auth:
- *   - Read: public/unlisted playlists are readable without auth; private playlists require owner auth.
- *   - Write (PATCH): requires owner auth via either:
- *       1) `Authorization: Bearer hdat_...` (or `X-HoloDocchi-Token: hdat_...`) issued at /me/
- *       2) Browser `hv_session` cookie with same-origin CSRF check
- */
-
 import {
   PLAYLIST_ID_RE,
   ITEM_ID_RE,
   MAX_VIDEO_SECONDS,
+  MAX_PLAYLISTS_PER_USER,
+  MAX_ITEMS_PER_PLAYLIST,
+  MAX_ITEMS_JSON_BYTES,
+  PLAYLIST_META_COLS,
+  VALID_VISIBILITIES,
+  purgePlaylistEdgeCache,
+  compactItemForStorage,
+  computeSummaryFromItems,
   loadPlaylistItemRows,
-  computeEffectiveItemWindow,
-  clampSec,
-  evaluateTimestampCalibration,
   savePlaylistItemsSingleRow,
+  cleanLine,
+  cleanMultiline,
+  makePrefixedId,
+  clampSec,
+  computeEffectiveItemWindow,
+  evaluateTimestampCalibration,
+  serializePlaylistRow,
+  serializePlaylistItemRow,
+  sanitizeIncomingItem,
 } from "./music-playlists-api.js";
 import {
   resolveAiOrSessionAuth,
@@ -30,6 +31,7 @@ import {
 
 const VOD_SUBTITLE_BASE = "https://holoviewer-vod-subtitles-static-assets.singlebagel.workers.dev";
 const RAW_TRANSCRIPT_BASE = "https://holoviewer-raw-transcripts-static-assets.singlebagel.workers.dev";
+const SHARE_URL_BASE = "https://holodocchi.com/m/?playlist=";
 const VIDEO_ID_RE = /^[A-Za-z0-9_-]{11}$/;
 const MAX_BATCH_UPDATES = 200;
 const MAX_SUBTITLE_FETCHES_PER_REQ = 30;
@@ -40,6 +42,29 @@ const MAX_LIMIT_WITHOUT_BOUNDARIES = 500;
 const MUSIC_MARKER_RE = /^[\s\[\(（【]*(?:音樂|音楽|唱歌|歌聲|歌声|演奏|bgm|music|singing|♪|♫|🎵|🎶)+[\s\]\)）】]*$/i;
 const MUSIC_NOTE_RE = /[♪♫🎵🎶]/;
 const NON_TALK_MARKER_RE = /^[\s\[\(（【]*(?:音樂|音楽|唱歌|歌聲|歌声|演奏|bgm|music|singing|掌聲|拍手|歡呼|笑聲|applause|laughter|♪|♫|🎵|🎶)+[\s\]\)）】]*$/i;
+
+function aiJsonResponse(data, status = 200, extraHeaders = {}) {
+  return jsonResponse(data, status, {
+    "access-control-allow-origin": "*",
+    ...extraHeaders,
+  });
+}
+
+function corsPreflightResponse(methods) {
+  return new Response(null, {
+    status: 204,
+    headers: {
+      "access-control-allow-origin": "*",
+      "access-control-allow-methods": methods,
+      "access-control-allow-headers": "Authorization, Content-Type, X-HoloDocchi-Token",
+      "access-control-max-age": "86400",
+    },
+  });
+}
+
+function buildPlaylistShareUrl(playlistId) {
+  return `${SHARE_URL_BASE}${playlistId}`;
+}
 
 function round1(n) {
   return Math.round(Number(n) * 10) / 10;
@@ -100,15 +125,9 @@ function sliceCuesInRange(cues, fromSec, toSec, maxCount = 12) {
   return out;
 }
 
-/**
- * Compute transcript boundary hints around a track's effective start & end timestamps.
- * Returns four structured boundary anchors plus compact surrounding cues so an AI agent
- * can pick precise cut points without scraping any transcript page.
- */
 function computeTrackBoundaryHints(cues, effectiveStart, effectiveEnd) {
   if (!Array.isArray(cues) || cues.length === 0) return null;
 
-  // --- Start boundary analysis ---
   const beforeStartRaw = sliceCuesInRange(cues, effectiveStart - 35, effectiveStart + 2, 24);
   const aroundStartRaw = sliceCuesInRange(cues, effectiveStart - 5, effectiveStart + 45, 24);
 
@@ -124,7 +143,6 @@ function computeTrackBoundaryHints(cues, effectiveStart, effectiveEnd) {
     }
   }
 
-  // First lyric or [音樂] cue at/after effectiveStart (preferring cues after lastTalkBeforeStart)
   const minLyricStartMs = lastTalkBeforeStart
     ? Math.max((effectiveStart - 3) * 1000, lastTalkBeforeStart.start_sec * 1000 + 100)
     : (effectiveStart - 3) * 1000;
@@ -149,7 +167,6 @@ function computeTrackBoundaryHints(cues, effectiveStart, effectiveEnd) {
     }
   }
 
-  // --- End boundary analysis ---
   let lastLyricCue = null;
   let firstTalkAfterEnd = null;
   let endWindowCues = [];
@@ -158,7 +175,6 @@ function computeTrackBoundaryHints(cues, effectiveStart, effectiveEnd) {
     const aroundEndRaw = sliceCuesInRange(cues, effectiveEnd - 45, effectiveEnd + 5, 24);
     const afterEndRaw = sliceCuesInRange(cues, effectiveEnd - 2, effectiveEnd + 35, 24);
 
-    // Prefer last [音樂] or lyric cue ending near/before effectiveEnd + 3s
     for (let i = aroundEndRaw.length - 1; i >= 0; i--) {
       const c = aroundEndRaw[i];
       if (c.start_ms > (effectiveEnd + 3) * 1000) continue;
@@ -221,9 +237,7 @@ async function fetchVideoSubtitleCues(videoId) {
         return { cues: data.cues, source: "zh_tw", url: zhUrl };
       }
     }
-  } catch {
-    // Fallback to raw transcript
-  }
+  } catch {}
   const rawUrl = `${RAW_TRANSCRIPT_BASE}/data/raw-transcripts/${videoId}.json`;
   try {
     const res = await fetch(rawUrl, {
@@ -236,19 +250,526 @@ async function fetchVideoSubtitleCues(videoId) {
         return { cues: data.cues, source: "raw_transcript", url: rawUrl };
       }
     }
-  } catch {
-    // No transcript available
-  }
+  } catch {}
   return { cues: null, source: "none", url: null };
 }
 
-async function handleGetAiPlaylistTracks(request, env, url, playlistId) {
-  if (!env?.USER_DB) return jsonResponse({ error: "db_not_configured" }, 503);
-  if (!PLAYLIST_ID_RE.test(playlistId)) return jsonResponse({ error: "invalid_playlist_id" }, 400);
+async function requireAiUserAuth(request, env, url, isMutation) {
+  const auth = await resolveAiOrSessionAuth(request, env);
+  if (auth.invalidToken) {
+    return {
+      errorResponse: aiJsonResponse(
+        { error: "invalid_ai_token", hint: "AI Token 無效、已過期或已撤銷，請至 https://holodocchi.com/me/ 重新產生。" },
+        401
+      ),
+    };
+  }
+  if (!auth.userId) {
+    return {
+      errorResponse: aiJsonResponse(
+        {
+          error: "unauthorized",
+          hint: "請帶入 Authorization: Bearer <AI Token>（可於 https://holodocchi.com/me/ 產生），或於已登入的同源瀏覽器分頁呼叫。",
+        },
+        401
+      ),
+    };
+  }
+  if (isMutation && auth.authMethod === "session" && !isSameOriginMutation(request, url)) {
+    return {
+      errorResponse: aiJsonResponse({ error: "forbidden_origin" }, 403),
+    };
+  }
+  return { auth };
+}
+
+function serializeAiPlaylist(row, currentUserId, url, ownerName = "") {
+  const base = serializePlaylistRow(row, currentUserId, ownerName);
+  return {
+    ...base,
+    share_url: buildPlaylistShareUrl(row.id),
+    tracks_endpoint: `${url.origin}/ai/v1/playlists/${row.id}/tracks`,
+  };
+}
+
+function serializeAiTrackItem(row, index) {
+  const base = serializePlaylistItemRow(row);
+  return {
+    ...base,
+    track_id: row.id,
+    index,
+    artist: base.original_artist || "",
+    effective_start_seconds: round1(base.effective_start_seconds),
+    effective_end_seconds: base.effective_end_seconds !== null ? round1(base.effective_end_seconds) : null,
+    duration_seconds: round1(base.duration_seconds),
+    youtube_url: `https://www.youtube.com/watch?v=${row.video_id}&t=${Math.floor(base.effective_start_seconds)}s`,
+  };
+}
+
+function extractVideoIdFromInput(raw) {
+  const direct = String(raw?.video_id || "").trim();
+  if (direct) return direct;
+  const ytUrl = String(raw?.youtube_url || raw?.url || "").trim();
+  if (!ytUrl) return "";
+  try {
+    const u = new URL(ytUrl);
+    if (u.hostname === "youtu.be") {
+      return u.pathname.replace(/^\/+/, "").split("/")[0] || "";
+    }
+    const v = u.searchParams.get("v");
+    if (v) return v.trim();
+  } catch {}
+  return "";
+}
+
+function prepareAiIncomingTrack(raw) {
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) {
+    return { error: "invalid_item_payload" };
+  }
+  const videoId = extractVideoIdFromInput(raw);
+  if (!VIDEO_ID_RE.test(videoId)) {
+    return { error: "invalid_video_id" };
+  }
+
+  const hasBaseStart =
+    raw.base_start_seconds !== undefined && raw.base_start_seconds !== null && raw.base_start_seconds !== "";
+  const hasStart =
+    raw.start_seconds !== undefined && raw.start_seconds !== null && raw.start_seconds !== "";
+  const hasCustomStart =
+    raw.custom_start_seconds !== undefined && raw.custom_start_seconds !== null && raw.custom_start_seconds !== "";
+
+  let baseStart = 0;
+  let customStart = null;
+
+  if (hasBaseStart) {
+    const parsedBase = clampSec(raw.base_start_seconds, 0, MAX_VIDEO_SECONDS);
+    if (parsedBase === null) return { error: "invalid_base_start_seconds" };
+    baseStart = Math.floor(parsedBase);
+    if (!hasCustomStart && parsedBase !== baseStart) {
+      customStart = parsedBase;
+    }
+  } else if (hasStart) {
+    const parsedStart = clampSec(raw.start_seconds, 0, MAX_VIDEO_SECONDS);
+    if (parsedStart === null) return { error: "invalid_start_seconds" };
+    baseStart = Math.floor(parsedStart);
+    if (!hasCustomStart && parsedStart !== baseStart) {
+      customStart = parsedStart;
+    }
+  }
+
+  if (hasCustomStart) {
+    const parsedCustomStart = clampSec(raw.custom_start_seconds, 0, MAX_VIDEO_SECONDS);
+    if (parsedCustomStart === null) return { error: "invalid_custom_start_seconds" };
+    customStart = parsedCustomStart === baseStart ? null : parsedCustomStart;
+  } else if (hasBaseStart && hasStart) {
+    const parsedStart = clampSec(raw.start_seconds, 0, MAX_VIDEO_SECONDS);
+    if (parsedStart === null) return { error: "invalid_start_seconds" };
+    if (parsedStart !== baseStart) customStart = parsedStart;
+  }
+
+  const effStart = customStart !== null ? customStart : baseStart;
+
+  const hasBaseEnd =
+    raw.base_end_seconds !== undefined && raw.base_end_seconds !== null && raw.base_end_seconds !== "";
+  const hasEnd =
+    raw.end_seconds !== undefined && raw.end_seconds !== null && raw.end_seconds !== "";
+  const hasCustomEnd =
+    raw.custom_end_seconds !== undefined && raw.custom_end_seconds !== null && raw.custom_end_seconds !== "";
+
+  let baseEnd = null;
+  let customEnd = null;
+
+  if (hasBaseEnd) {
+    const parsedBaseEnd = clampSec(raw.base_end_seconds, 0.1, MAX_VIDEO_SECONDS);
+    if (parsedBaseEnd === null) return { error: "invalid_base_end_seconds" };
+    if (!hasCustomEnd && !hasEnd && parsedBaseEnd <= effStart) {
+      return { error: "end_must_exceed_start" };
+    }
+    const ceilBaseEnd = Math.ceil(parsedBaseEnd);
+    if (ceilBaseEnd > baseStart) baseEnd = ceilBaseEnd;
+    if (!hasCustomEnd && parsedBaseEnd !== baseEnd) {
+      if (parsedBaseEnd <= effStart) return { error: "end_must_exceed_start" };
+      customEnd = parsedBaseEnd;
+    }
+  } else if (hasEnd) {
+    const parsedEnd = clampSec(raw.end_seconds, 0.1, MAX_VIDEO_SECONDS);
+    if (parsedEnd === null) return { error: "invalid_end_seconds" };
+    if (parsedEnd <= effStart) return { error: "end_must_exceed_start" };
+    const ceilEnd = Math.ceil(parsedEnd);
+    if (ceilEnd > baseStart) baseEnd = ceilEnd;
+    if (!hasCustomEnd && parsedEnd !== baseEnd) {
+      customEnd = parsedEnd;
+    }
+  }
+
+  if (hasCustomEnd) {
+    const parsedCustomEnd = clampSec(raw.custom_end_seconds, 0.1, MAX_VIDEO_SECONDS);
+    if (parsedCustomEnd === null) return { error: "invalid_custom_end_seconds" };
+    if (parsedCustomEnd <= effStart) return { error: "end_must_exceed_start" };
+    customEnd = baseEnd !== null && parsedCustomEnd === baseEnd ? null : parsedCustomEnd;
+  } else if (hasBaseEnd && hasEnd) {
+    const parsedEnd = clampSec(raw.end_seconds, 0.1, MAX_VIDEO_SECONDS);
+    if (parsedEnd === null) return { error: "invalid_end_seconds" };
+    if (parsedEnd <= effStart) return { error: "end_must_exceed_start" };
+    if (parsedEnd !== baseEnd) customEnd = parsedEnd;
+  }
+
+  return sanitizeIncomingItem({
+    ...raw,
+    video_id: videoId,
+    base_start_seconds: baseStart,
+    base_end_seconds: baseEnd,
+    custom_start_seconds: customStart,
+    custom_end_seconds: customEnd,
+    channel_name: raw.channel_name || raw.member || "",
+  });
+}
+
+function trackDedupeKeyFromSanitized(it) {
+  const effStart = it.customStart !== null && it.customStart !== undefined ? round1(it.customStart) : it.baseStart;
+  return `${it.videoId}:${effStart}`;
+}
+
+function trackDedupeKeyFromRow(row) {
+  const win = computeEffectiveItemWindow(row);
+  return `${row.video_id}:${round1(win.effectiveStart)}`;
+}
+
+async function handleListAiPlaylists(request, env, url) {
+  if (!env?.USER_DB) return aiJsonResponse({ error: "db_not_configured" }, 503);
+  const { auth, errorResponse } = await requireAiUserAuth(request, env, url, false);
+  if (errorResponse) return errorResponse;
+
+  const visFilter = String(url.searchParams.get("visibility") || "").trim();
+  if (visFilter && !VALID_VISIBILITIES.has(visFilter)) {
+    return aiJsonResponse(
+      { error: "invalid_visibility", hint: "visibility 僅支援 private、unlisted 或 public。" },
+      400
+    );
+  }
+
+  const rawLimit = Number(url.searchParams.get("limit") ?? 100);
+  const limit = Number.isFinite(rawLimit) && rawLimit >= 1 ? Math.min(100, Math.floor(rawLimit)) : 100;
+
+  const res = visFilter
+    ? await env.USER_DB.prepare(
+        `SELECT ${PLAYLIST_META_COLS} FROM playlists WHERE owner_user_id = ? AND visibility = ? ORDER BY updated_at DESC LIMIT ?`
+      )
+        .bind(auth.userId, visFilter, limit)
+        .all()
+    : await env.USER_DB.prepare(
+        `SELECT ${PLAYLIST_META_COLS} FROM playlists WHERE owner_user_id = ? ORDER BY updated_at DESC LIMIT ?`
+      )
+        .bind(auth.userId, limit)
+        .all();
+
+  const playlists = (res.results || []).map((r) => serializeAiPlaylist(r, auth.userId, url));
+  return aiJsonResponse({
+    ok: true,
+    auth_method: auth.authMethod,
+    total: playlists.length,
+    max_playlists: MAX_PLAYLISTS_PER_USER,
+    playlists,
+  });
+}
+
+async function handleCreateAiPlaylist(request, env, url) {
+  if (!env?.USER_DB) return aiJsonResponse({ error: "db_not_configured" }, 503);
+  const { auth, errorResponse } = await requireAiUserAuth(request, env, url, true);
+  if (errorResponse) return errorResponse;
+
+  const body = await parseJsonBody(request);
+  if (!body || typeof body !== "object" || Array.isArray(body)) {
+    return aiJsonResponse({ error: "invalid_json" }, 400);
+  }
+
+  const title = cleanLine(body.title || "", 80);
+  if (!title) {
+    return aiJsonResponse({ error: "title_required", hint: "請提供歌單名稱 title（最長 80 字）。" }, 400);
+  }
+  const description = cleanMultiline(body.description || "", 400);
+
+  let visibility = "private";
+  if (body.visibility !== undefined && body.visibility !== null && body.visibility !== "") {
+    if (!VALID_VISIBILITIES.has(body.visibility)) {
+      return aiJsonResponse(
+        { error: "invalid_visibility", hint: "visibility 僅支援 private、unlisted 或 public。" },
+        400
+      );
+    }
+    visibility = body.visibility;
+  }
+
+  const countRow = await env.USER_DB.prepare("SELECT COUNT(*) AS cnt FROM playlists WHERE owner_user_id = ?")
+    .bind(auth.userId)
+    .first();
+  if (Number(countRow?.cnt || 0) >= MAX_PLAYLISTS_PER_USER) {
+    return aiJsonResponse({ error: "playlist_limit_reached", max: MAX_PLAYLISTS_PER_USER }, 409);
+  }
+
+  const rawInitialList = Array.isArray(body.tracks)
+    ? body.tracks
+    : Array.isArray(body.initial_items)
+      ? body.initial_items
+      : body.initial_item && typeof body.initial_item === "object"
+        ? [body.initial_item]
+        : [];
+
+  const initialItems = [];
+  const seenKeys = new Set();
+  for (let i = 0; i < Math.min(rawInitialList.length, MAX_ITEMS_PER_PLAYLIST); i++) {
+    const parsedItem = prepareAiIncomingTrack(rawInitialList[i]);
+    if (parsedItem.error) {
+      return aiJsonResponse({ error: parsedItem.error, failed_index: i }, 400);
+    }
+    const dedupeKey = trackDedupeKeyFromSanitized(parsedItem.value);
+    if (seenKeys.has(dedupeKey)) continue;
+    seenKeys.add(dedupeKey);
+    initialItems.push(parsedItem.value);
+  }
+
+  const now = Math.floor(Date.now() / 1000);
+  const playlistId = makePrefixedId("pl");
+  const createdItemRows = initialItems.map((it, idx) => ({
+    id: makePrefixedId("pli"),
+    playlist_id: playlistId,
+    video_id: it.videoId,
+    track_index: it.trackIndex,
+    song_id: it.songId,
+    base_start_seconds: it.baseStart,
+    base_end_seconds: it.baseEnd,
+    custom_start_seconds: it.customStart,
+    custom_end_seconds: it.customEnd,
+    title_snapshot: it.title,
+    artist_snapshot: it.artist,
+    channel_id_snapshot: it.channelId,
+    channel_name_snapshot: it.channelName,
+    singers_json: it.singersJson,
+    sort_order: idx,
+    created_at: now,
+    updated_at: now,
+  }));
+
+  const itemsJsonStr = JSON.stringify(createdItemRows.map(compactItemForStorage));
+  if (itemsJsonStr.length > MAX_ITEMS_JSON_BYTES) {
+    return aiJsonResponse({ error: "playlist_storage_limit_reached" }, 409);
+  }
+  const summary = computeSummaryFromItems(createdItemRows);
+
+  await env.USER_DB.prepare(
+    `INSERT INTO playlists
+       (id, owner_user_id, title, description, visibility, cover_video_id, item_count, total_duration_seconds, voice_source, voice_config_json, items_json, created_at, updated_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'none', '{}', ?, ?, ?)`
+  )
+    .bind(
+      playlistId,
+      auth.userId,
+      title,
+      description,
+      visibility,
+      summary.coverVideoId,
+      summary.itemCount,
+      summary.totalDuration,
+      itemsJsonStr,
+      now,
+      now
+    )
+    .run();
+
+  if (visibility === "public") {
+    await purgePlaylistEdgeCache(playlistId);
+  }
+
+  const shareUrl = buildPlaylistShareUrl(playlistId);
+  const playlistObj = serializeAiPlaylist(
+    {
+      id: playlistId,
+      owner_user_id: auth.userId,
+      title,
+      description,
+      visibility,
+      cover_video_id: summary.coverVideoId,
+      item_count: summary.itemCount,
+      total_duration_seconds: summary.totalDuration,
+      voice_source: "none",
+      voice_config_json: "{}",
+      created_at: now,
+      updated_at: now,
+    },
+    auth.userId,
+    url
+  );
+
+  return aiJsonResponse(
+    {
+      ok: true,
+      id: playlistId,
+      playlist_id: playlistId,
+      share_url: shareUrl,
+      item_count: summary.itemCount,
+      added_count: createdItemRows.length,
+      added_ids: createdItemRows.map((r) => r.id),
+      playlist: playlistObj,
+      tracks: createdItemRows.map((r, idx) => serializeAiTrackItem(r, idx)),
+      items: createdItemRows.map(serializePlaylistItemRow),
+    },
+    201
+  );
+}
+
+async function handleGetAiPlaylistDetail(request, env, url, playlistId) {
+  if (!env?.USER_DB) return aiJsonResponse({ error: "db_not_configured" }, 503);
+  if (!PLAYLIST_ID_RE.test(playlistId)) return aiJsonResponse({ error: "invalid_playlist_id" }, 400);
 
   const auth = await resolveAiOrSessionAuth(request, env);
   if (auth.invalidToken) {
-    return jsonResponse(
+    return aiJsonResponse(
+      { error: "invalid_ai_token", hint: "AI Token 無效、已過期或已撤銷，請至 https://holodocchi.com/me/ 重新產生。" },
+      401
+    );
+  }
+
+  const plRow = await env.USER_DB.prepare(`SELECT ${PLAYLIST_META_COLS} FROM playlists WHERE id = ?`)
+    .bind(playlistId)
+    .first();
+  if (!plRow) return aiJsonResponse({ error: "playlist_not_found" }, 404);
+
+  const isOwner = Boolean(auth.userId && auth.userId === plRow.owner_user_id);
+  if (plRow.visibility === "private" && !isOwner) {
+    return aiJsonResponse(
+      {
+        error: auth.userId ? "forbidden" : "unauthorized",
+        hint: "此歌單為私人歌單，請以擁有者 Session 或 Authorization: Bearer <AI Token> 呼叫。",
+      },
+      auth.userId ? 403 : 401
+    );
+  }
+
+  const shareUrl = buildPlaylistShareUrl(plRow.id);
+  return aiJsonResponse({
+    ok: true,
+    share_url: shareUrl,
+    playlist: {
+      ...serializeAiPlaylist(plRow, auth.userId, url),
+      can_edit: isOwner,
+      auth_method: auth.authMethod,
+    },
+  });
+}
+
+async function handlePatchAiPlaylist(request, env, url, playlistId) {
+  if (!env?.USER_DB) return aiJsonResponse({ error: "db_not_configured" }, 503);
+  if (!PLAYLIST_ID_RE.test(playlistId)) return aiJsonResponse({ error: "invalid_playlist_id" }, 400);
+
+  const { auth, errorResponse } = await requireAiUserAuth(request, env, url, true);
+  if (errorResponse) return errorResponse;
+
+  const plRow = await env.USER_DB.prepare(`SELECT ${PLAYLIST_META_COLS} FROM playlists WHERE id = ?`)
+    .bind(playlistId)
+    .first();
+  if (!plRow) return aiJsonResponse({ error: "playlist_not_found" }, 404);
+  if (plRow.owner_user_id !== auth.userId) {
+    return aiJsonResponse({ error: "forbidden", hint: "只有歌單擁有者可以修改歌單資訊。" }, 403);
+  }
+
+  const body = await parseJsonBody(request);
+  if (!body || typeof body !== "object" || Array.isArray(body)) {
+    return aiJsonResponse({ error: "invalid_json" }, 400);
+  }
+
+  const hasUpdatableField =
+    body.title !== undefined || body.description !== undefined || body.visibility !== undefined;
+  if (!hasUpdatableField) {
+    return aiJsonResponse(
+      { error: "no_fields_to_update", hint: "請至少提供 title、description 或 visibility 其中一項。" },
+      400
+    );
+  }
+
+  const nextTitle = body.title !== undefined ? cleanLine(body.title, 80) : plRow.title;
+  if (!nextTitle) {
+    return aiJsonResponse({ error: "title_required", hint: "歌單名稱 title 不可為空。" }, 400);
+  }
+
+  const nextDesc =
+    body.description !== undefined ? cleanMultiline(body.description, 400) : plRow.description || "";
+
+  let nextVis = plRow.visibility || "private";
+  if (body.visibility !== undefined) {
+    if (!VALID_VISIBILITIES.has(body.visibility)) {
+      return aiJsonResponse(
+        { error: "invalid_visibility", hint: "visibility 僅支援 private、unlisted 或 public。" },
+        400
+      );
+    }
+    nextVis = body.visibility;
+  }
+
+  const now = Math.floor(Date.now() / 1000);
+  await env.USER_DB.prepare(
+    `UPDATE playlists
+     SET title = ?, description = ?, visibility = ?, updated_at = ?
+     WHERE id = ?`
+  )
+    .bind(nextTitle, nextDesc, nextVis, now, playlistId)
+    .run();
+
+  await purgePlaylistEdgeCache(playlistId);
+
+  const shareUrl = buildPlaylistShareUrl(playlistId);
+  return aiJsonResponse({
+    ok: true,
+    playlist_id: playlistId,
+    share_url: shareUrl,
+    playlist: serializeAiPlaylist(
+      {
+        ...plRow,
+        title: nextTitle,
+        description: nextDesc,
+        visibility: nextVis,
+        updated_at: now,
+      },
+      auth.userId,
+      url
+    ),
+  });
+}
+
+async function handleDeleteAiPlaylist(request, env, url, playlistId) {
+  if (!env?.USER_DB) return aiJsonResponse({ error: "db_not_configured" }, 503);
+  if (!PLAYLIST_ID_RE.test(playlistId)) return aiJsonResponse({ error: "invalid_playlist_id" }, 400);
+
+  const { auth, errorResponse } = await requireAiUserAuth(request, env, url, true);
+  if (errorResponse) return errorResponse;
+
+  const plRow = await env.USER_DB.prepare("SELECT id, owner_user_id FROM playlists WHERE id = ?")
+    .bind(playlistId)
+    .first();
+  if (!plRow) return aiJsonResponse({ error: "playlist_not_found" }, 404);
+  if (plRow.owner_user_id !== auth.userId) {
+    return aiJsonResponse({ error: "forbidden", hint: "只有歌單擁有者可以刪除歌單。" }, 403);
+  }
+
+  await env.USER_DB.batch([
+    env.USER_DB.prepare("DELETE FROM playlist_items WHERE playlist_id = ?").bind(playlistId),
+    env.USER_DB.prepare("DELETE FROM playlists WHERE id = ?").bind(playlistId),
+  ]);
+  await purgePlaylistEdgeCache(playlistId);
+
+  return aiJsonResponse({
+    ok: true,
+    deleted: playlistId,
+    playlist_id: playlistId,
+  });
+}
+
+async function handleGetAiPlaylistTracks(request, env, url, playlistId) {
+  if (!env?.USER_DB) return aiJsonResponse({ error: "db_not_configured" }, 503);
+  if (!PLAYLIST_ID_RE.test(playlistId)) return aiJsonResponse({ error: "invalid_playlist_id" }, 400);
+
+  const auth = await resolveAiOrSessionAuth(request, env);
+  if (auth.invalidToken) {
+    return aiJsonResponse(
       { error: "invalid_ai_token", hint: "AI Token 無效、已過期或已撤銷，請至 https://holodocchi.com/me/ 重新產生。" },
       401
     );
@@ -260,11 +781,11 @@ async function handleGetAiPlaylistTracks(request, env, url, playlistId) {
     .bind(playlistId)
     .first();
 
-  if (!plRow) return jsonResponse({ error: "playlist_not_found" }, 404);
+  if (!plRow) return aiJsonResponse({ error: "playlist_not_found" }, 404);
 
   const isOwner = Boolean(auth.userId && auth.userId === plRow.owner_user_id);
   if (plRow.visibility === "private" && !isOwner) {
-    return jsonResponse(
+    return aiJsonResponse(
       {
         error: auth.userId ? "forbidden" : "unauthorized",
         hint: "此歌單為私人歌單，請以擁有者 Session 或 Authorization: Bearer <AI Token> 呼叫。",
@@ -291,7 +812,6 @@ async function handleGetAiPlaylistTracks(request, env, url, playlistId) {
   const totalTracks = allItems.length;
   const pageItems = allItems.slice(offset, offset + limit);
 
-  // Deduplicated subtitle fetches for the current page (bounded to protect Worker subrequest quota)
   const cuesByVideo = new Map();
   let subtitleFetchTruncated = false;
   if (includeBoundaries && pageItems.length > 0) {
@@ -381,13 +901,18 @@ async function handleGetAiPlaylistTracks(request, env, url, playlistId) {
         }${videoFilter ? `&video_id=${encodeURIComponent(videoFilter)}` : ""}`
       : null;
 
-  return jsonResponse({
+  const shareUrl = buildPlaylistShareUrl(plRow.id);
+
+  return aiJsonResponse({
     ok: true,
+    share_url: shareUrl,
     playlist: {
       id: plRow.id,
       title: plRow.title,
       visibility: plRow.visibility,
       total_tracks: totalTracks,
+      item_count: Number(plRow.item_count ?? totalTracks),
+      share_url: shareUrl,
       can_edit: isOwner,
       auth_method: auth.authMethod,
       updated_at: Number(plRow.updated_at || 0),
@@ -413,19 +938,176 @@ async function handleGetAiPlaylistTracks(request, env, url, playlistId) {
   });
 }
 
+async function handleAddAiPlaylistTracks(request, env, url, playlistId) {
+  if (!env?.USER_DB) return aiJsonResponse({ error: "db_not_configured" }, 503);
+  if (!PLAYLIST_ID_RE.test(playlistId)) return aiJsonResponse({ error: "invalid_playlist_id" }, 400);
+
+  const { auth, errorResponse } = await requireAiUserAuth(request, env, url, true);
+  if (errorResponse) return errorResponse;
+
+  const plRow = await env.USER_DB.prepare(
+    "SELECT id, owner_user_id, item_count, items_json FROM playlists WHERE id = ?"
+  )
+    .bind(playlistId)
+    .first();
+  if (!plRow) return aiJsonResponse({ error: "playlist_not_found" }, 404);
+  if (plRow.owner_user_id !== auth.userId) {
+    return aiJsonResponse({ error: "forbidden", hint: "只有歌單擁有者可以新增曲目。" }, 403);
+  }
+
+  const body = await parseJsonBody(request);
+  if (!body || typeof body !== "object") {
+    return aiJsonResponse({ error: "invalid_json" }, 400);
+  }
+
+  let isBatch = false;
+  let rawList = [];
+  if (Array.isArray(body)) {
+    isBatch = true;
+    rawList = body;
+  } else if ("tracks" in body) {
+    if (!Array.isArray(body.tracks)) {
+      return aiJsonResponse(
+        {
+          error: "tracks_required",
+          hint: 'tracks 必須為非空陣列，例如：{ "tracks": [{ "video_id": "...", "start_seconds": 120, "title": "..." }] }',
+        },
+        400
+      );
+    }
+    isBatch = true;
+    rawList = body.tracks;
+  } else if ("items" in body) {
+    if (!Array.isArray(body.items)) {
+      return aiJsonResponse({ error: "tracks_required", hint: "items 必須為非空陣列。" }, 400);
+    }
+    isBatch = true;
+    rawList = body.items;
+  } else if (body.track && typeof body.track === "object" && !Array.isArray(body.track)) {
+    rawList = [body.track];
+  } else if (body.item && typeof body.item === "object" && !Array.isArray(body.item)) {
+    rawList = [body.item];
+  } else {
+    rawList = [body];
+  }
+
+  if (rawList.length === 0) {
+    return aiJsonResponse({ error: "tracks_required", hint: "請提供至少一首曲目。" }, 400);
+  }
+
+  const existingRows = await loadPlaylistItemRows(env, plRow);
+  const remainingSlots = Math.max(0, MAX_ITEMS_PER_PLAYLIST - existingRows.length);
+  if (remainingSlots === 0) {
+    return aiJsonResponse({ error: "playlist_item_limit_reached", max: MAX_ITEMS_PER_PLAYLIST }, 409);
+  }
+
+  const parsedItems = [];
+  for (let i = 0; i < rawList.length; i++) {
+    const parsed = prepareAiIncomingTrack(rawList[i]);
+    if (parsed.error) {
+      return aiJsonResponse(
+        isBatch ? { error: parsed.error, failed_index: i } : { error: parsed.error },
+        400
+      );
+    }
+    parsedItems.push(parsed.value);
+  }
+
+  const shouldDedupe = isBatch ? body.allow_duplicates !== true : body.dedupe === true;
+  const existingKeys = shouldDedupe ? new Set(existingRows.map(trackDedupeKeyFromRow)) : null;
+
+  const now = Math.floor(Date.now() / 1000);
+  const createdRows = [];
+  let skippedCount = 0;
+  let truncatedCount = 0;
+
+  for (const it of parsedItems) {
+    if (shouldDedupe) {
+      const key = trackDedupeKeyFromSanitized(it);
+      if (existingKeys.has(key)) {
+        skippedCount += 1;
+        continue;
+      }
+      if (createdRows.length >= remainingSlots) {
+        truncatedCount += 1;
+        continue;
+      }
+      existingKeys.add(key);
+    } else if (createdRows.length >= remainingSlots) {
+      truncatedCount += 1;
+      continue;
+    }
+
+    createdRows.push({
+      id: makePrefixedId("pli"),
+      playlist_id: playlistId,
+      video_id: it.videoId,
+      track_index: it.trackIndex,
+      song_id: it.songId,
+      base_start_seconds: it.baseStart,
+      base_end_seconds: it.baseEnd,
+      custom_start_seconds: it.customStart,
+      custom_end_seconds: it.customEnd,
+      title_snapshot: it.title,
+      artist_snapshot: it.artist,
+      channel_id_snapshot: it.channelId,
+      channel_name_snapshot: it.channelName,
+      singers_json: it.singersJson,
+      sort_order: existingRows.length + createdRows.length,
+      created_at: now,
+      updated_at: now,
+    });
+  }
+
+  let summary = null;
+  if (createdRows.length > 0) {
+    const nextItems = [...existingRows, ...createdRows];
+    const saved = await savePlaylistItemsSingleRow(env, playlistId, nextItems, now);
+    if (saved.error) return aiJsonResponse({ error: saved.error }, 409);
+    summary = saved.summary;
+  } else {
+    summary = computeSummaryFromItems(existingRows);
+  }
+
+  const baseIdx = existingRows.length;
+  const serializedTracks = createdRows.map((r, i) => serializeAiTrackItem(r, baseIdx + i));
+  const serializedItems = createdRows.map(serializePlaylistItemRow);
+  const shareUrl = buildPlaylistShareUrl(playlistId);
+
+  return aiJsonResponse(
+    {
+      ok: true,
+      playlist_id: playlistId,
+      share_url: shareUrl,
+      id: createdRows.length === 1 ? createdRows[0].id : null,
+      added_ids: createdRows.map((r) => r.id),
+      added_count: createdRows.length,
+      skipped_count: skippedCount,
+      truncated_count: truncatedCount,
+      item_count: summary.itemCount,
+      total_duration_seconds: summary.totalDuration,
+      ...(createdRows.length === 1 ? { track: serializedTracks[0], item: serializedItems[0] } : {}),
+      tracks: serializedTracks,
+      items: serializedItems,
+      playlist_summary: summary,
+    },
+    createdRows.length > 0 ? 201 : 200
+  );
+}
+
 async function handlePatchAiPlaylistTracks(request, env, url, playlistId) {
-  if (!env?.USER_DB) return jsonResponse({ error: "db_not_configured" }, 503);
-  if (!PLAYLIST_ID_RE.test(playlistId)) return jsonResponse({ error: "invalid_playlist_id" }, 400);
+  if (!env?.USER_DB) return aiJsonResponse({ error: "db_not_configured" }, 503);
+  if (!PLAYLIST_ID_RE.test(playlistId)) return aiJsonResponse({ error: "invalid_playlist_id" }, 400);
 
   const auth = await resolveAiOrSessionAuth(request, env);
   if (auth.invalidToken) {
-    return jsonResponse(
+    return aiJsonResponse(
       { error: "invalid_ai_token", hint: "AI Token 無效、已過期或已撤銷，請至 https://holodocchi.com/me/ 重新產生。" },
       401
     );
   }
   if (!auth.userId) {
-    return jsonResponse(
+    return aiJsonResponse(
       {
         error: "unauthorized",
         hint: "請帶入 Authorization: Bearer <AI Token>（可於 https://holodocchi.com/me/ 產生），或於已登入的同源瀏覽器分頁呼叫。",
@@ -433,17 +1115,16 @@ async function handlePatchAiPlaylistTracks(request, env, url, playlistId) {
       401
     );
   }
-  // Session cookie auth requires same-origin CSRF check; Bearer AI Token is CSRF-safe by design.
   if (auth.authMethod === "session" && !isSameOriginMutation(request, url)) {
-    return jsonResponse({ error: "forbidden_origin" }, 403);
+    return aiJsonResponse({ error: "forbidden_origin" }, 403);
   }
 
   const plRow = await env.USER_DB.prepare("SELECT id, owner_user_id, items_json FROM playlists WHERE id = ?")
     .bind(playlistId)
     .first();
-  if (!plRow) return jsonResponse({ error: "playlist_not_found" }, 404);
+  if (!plRow) return aiJsonResponse({ error: "playlist_not_found" }, 404);
   if (plRow.owner_user_id !== auth.userId) {
-    return jsonResponse({ error: "forbidden", hint: "只有歌單擁有者可以修改切點。" }, 403);
+    return aiJsonResponse({ error: "forbidden", hint: "只有歌單擁有者可以修改切點。" }, 403);
   }
 
   const body = await parseJsonBody(request);
@@ -454,7 +1135,7 @@ async function handlePatchAiPlaylistTracks(request, env, url, playlistId) {
       : null;
 
   if (!rawUpdates || rawUpdates.length === 0) {
-    return jsonResponse(
+    return aiJsonResponse(
       {
         error: "invalid_updates",
         hint: '請提供非空的 updates 陣列，例如：{ "updates": [{ "track_id": "pli_xxx", "start_seconds": 162.5, "end_seconds": 348.9 }] }',
@@ -463,7 +1144,7 @@ async function handlePatchAiPlaylistTracks(request, env, url, playlistId) {
     );
   }
   if (rawUpdates.length > MAX_BATCH_UPDATES) {
-    return jsonResponse(
+    return aiJsonResponse(
       {
         error: "too_many_updates",
         max_batch_size: MAX_BATCH_UPDATES,
@@ -562,7 +1243,6 @@ async function handlePatchAiPlaylistTracks(request, env, url, playlistId) {
       continue;
     }
 
-    // Crowdsourced calibration signal (same rule as single-item PATCH)
     const cal = evaluateTimestampCalibration({
       baseStartSeconds: baseStart,
       baseEndSeconds: baseEnd,
@@ -627,43 +1307,235 @@ async function handlePatchAiPlaylistTracks(request, env, url, playlistId) {
   if (updatedCount > 0) {
     const saved = await savePlaylistItemsSingleRow(env, playlistId, nextItems, now, extraStmts);
     if (saved.error) {
-      return jsonResponse({ error: saved.error }, 409);
+      return aiJsonResponse({ error: saved.error }, 409);
     }
     playlistSummary = saved.summary;
   }
 
-  return jsonResponse({
+  return aiJsonResponse({
     ok: failedCount === 0,
     partial: updatedCount > 0 && failedCount > 0,
     playlist_id: playlistId,
+    share_url: buildPlaylistShareUrl(playlistId),
     updated_count: updatedCount,
     failed_count: failedCount,
+    item_count: playlistSummary ? playlistSummary.itemCount : allItems.length,
     results,
     playlist_summary: playlistSummary,
   });
 }
 
-export async function handleAiPlaylistsApiRoute(request, env, url) {
-  const match = url.pathname.match(/^\/ai\/v1\/playlists\/(pl_[A-Za-z0-9_-]{8,32})\/tracks\/?$/);
-  if (!match) return null;
-  const playlistId = match[1];
+async function handleDeleteAiPlaylistTracks(request, env, url, playlistId) {
+  if (!env?.USER_DB) return aiJsonResponse({ error: "db_not_configured" }, 503);
+  if (!PLAYLIST_ID_RE.test(playlistId)) return aiJsonResponse({ error: "invalid_playlist_id" }, 400);
 
-  if (request.method === "OPTIONS") {
-    return new Response(null, {
-      status: 204,
-      headers: {
-        "access-control-allow-origin": "*",
-        "access-control-allow-methods": "GET, PATCH, OPTIONS",
-        "access-control-allow-headers": "Authorization, Content-Type, X-HoloDocchi-Token",
-        "access-control-max-age": "86400",
+  const { auth, errorResponse } = await requireAiUserAuth(request, env, url, true);
+  if (errorResponse) return errorResponse;
+
+  const plRow = await env.USER_DB.prepare("SELECT id, owner_user_id, items_json FROM playlists WHERE id = ?")
+    .bind(playlistId)
+    .first();
+  if (!plRow) return aiJsonResponse({ error: "playlist_not_found" }, 404);
+  if (plRow.owner_user_id !== auth.userId) {
+    return aiJsonResponse({ error: "forbidden", hint: "只有歌單擁有者可以移除曲目。" }, 403);
+  }
+
+  const body = await parseJsonBody(request);
+  let rawIds = Array.isArray(body?.item_ids)
+    ? body.item_ids
+    : Array.isArray(body?.track_ids)
+      ? body.track_ids
+      : null;
+
+  if (!rawIds) {
+    const queryIds = String(url.searchParams.get("item_ids") || "").trim();
+    if (queryIds) rawIds = queryIds.split(",");
+  }
+
+  if (!Array.isArray(rawIds) || rawIds.length === 0) {
+    return aiJsonResponse(
+      {
+        error: "invalid_item_ids",
+        hint: '請提供非空的 item_ids 陣列，例如：{ "item_ids": ["pli_xxx"] }',
       },
+      400
+    );
+  }
+
+  const requestedIds = [];
+  const seenRequested = new Set();
+  let validFormatCount = 0;
+  for (const x of rawIds) {
+    const id = String(x || "").trim();
+    if (!id || seenRequested.has(id)) continue;
+    seenRequested.add(id);
+    requestedIds.push(id);
+    if (ITEM_ID_RE.test(id)) validFormatCount += 1;
+  }
+
+  if (validFormatCount === 0) {
+    return aiJsonResponse(
+      {
+        error: "invalid_item_ids",
+        hint: 'item_ids 內必須包含有效的曲目 ID（格式 pli_...）。',
+      },
+      400
+    );
+  }
+
+  const existingRows = await loadPlaylistItemRows(env, plRow);
+  const existingIdSet = new Set(existingRows.map((r) => r.id));
+
+  const deletedIds = [];
+  const notFoundIds = [];
+  const removeSet = new Set();
+  for (const id of requestedIds) {
+    if (ITEM_ID_RE.test(id) && existingIdSet.has(id)) {
+      removeSet.add(id);
+      deletedIds.push(id);
+    } else {
+      notFoundIds.push(id);
+    }
+  }
+
+  let summary = null;
+  if (deletedIds.length > 0) {
+    const nextItems = existingRows.filter((r) => !removeSet.has(r.id));
+    const now = Math.floor(Date.now() / 1000);
+    const saved = await savePlaylistItemsSingleRow(env, playlistId, nextItems, now);
+    if (saved.error) return aiJsonResponse({ error: saved.error }, 409);
+    summary = saved.summary;
+  } else {
+    summary = computeSummaryFromItems(existingRows);
+  }
+
+  return aiJsonResponse({
+    ok: true,
+    playlist_id: playlistId,
+    share_url: buildPlaylistShareUrl(playlistId),
+    deleted_count: deletedIds.length,
+    deleted_ids: deletedIds,
+    not_found_ids: notFoundIds,
+    item_count: summary.itemCount,
+    total_duration_seconds: summary.totalDuration,
+    playlist_summary: summary,
+  });
+}
+
+async function handleReorderAiPlaylistTracks(request, env, url, playlistId) {
+  if (!env?.USER_DB) return aiJsonResponse({ error: "db_not_configured" }, 503);
+  if (!PLAYLIST_ID_RE.test(playlistId)) return aiJsonResponse({ error: "invalid_playlist_id" }, 400);
+
+  const { auth, errorResponse } = await requireAiUserAuth(request, env, url, true);
+  if (errorResponse) return errorResponse;
+
+  const plRow = await env.USER_DB.prepare("SELECT id, owner_user_id, items_json FROM playlists WHERE id = ?")
+    .bind(playlistId)
+    .first();
+  if (!plRow) return aiJsonResponse({ error: "playlist_not_found" }, 404);
+  if (plRow.owner_user_id !== auth.userId) {
+    return aiJsonResponse({ error: "forbidden", hint: "只有歌單擁有者可以調整曲目順序。" }, 403);
+  }
+
+  const body = await parseJsonBody(request);
+  const rawIds = Array.isArray(body?.item_ids)
+    ? body.item_ids
+    : Array.isArray(body?.track_ids)
+      ? body.track_ids
+      : [];
+  const orderedIds = rawIds.map((x) => String(x || "").trim()).filter((x) => ITEM_ID_RE.test(x));
+  if (orderedIds.length === 0) {
+    return aiJsonResponse(
+      {
+        error: "invalid_item_ids",
+        hint: '請提供非空的 item_ids 陣列，例如：{ "item_ids": ["pli_xxx", "pli_yyy"] }',
+      },
+      400
+    );
+  }
+
+  const existingRows = await loadPlaylistItemRows(env, plRow);
+  const byId = new Map(existingRows.map((r) => [r.id, r]));
+
+  const reordered = [];
+  const seen = new Set();
+  for (const id of orderedIds) {
+    if (byId.has(id) && !seen.has(id)) {
+      seen.add(id);
+      reordered.push(byId.get(id));
+    }
+  }
+  if (existingRows.length > 0 && seen.size === 0) {
+    return aiJsonResponse(
+      { error: "no_matching_item_ids", hint: "提供的 item_ids 皆不在目前歌單中。" },
+      400
+    );
+  }
+  for (const row of existingRows) {
+    if (!seen.has(row.id)) reordered.push(row);
+  }
+
+  const now = Math.floor(Date.now() / 1000);
+  const saved = await savePlaylistItemsSingleRow(env, playlistId, reordered, now);
+  if (saved.error) return aiJsonResponse({ error: saved.error }, 409);
+
+  return aiJsonResponse({
+    ok: true,
+    playlist_id: playlistId,
+    share_url: buildPlaylistShareUrl(playlistId),
+    item_count: saved.summary.itemCount,
+    total_duration_seconds: saved.summary.totalDuration,
+    item_ids: reordered.map((r) => r.id),
+    playlist_summary: saved.summary,
+  });
+}
+
+export async function handleAiPlaylistsApiRoute(request, env, url) {
+  const { pathname } = url;
+  const method = request.method;
+
+  if (pathname === "/ai/v1/playlists" || pathname === "/ai/v1/playlists/") {
+    if (method === "OPTIONS") return corsPreflightResponse("GET, POST, OPTIONS");
+    if (method === "GET") return handleListAiPlaylists(request, env, url);
+    if (method === "POST") return handleCreateAiPlaylist(request, env, url);
+    return aiJsonResponse({ error: "method_not_allowed" }, 405, { allow: "GET, POST, OPTIONS" });
+  }
+
+  const tracksMatch = pathname.match(/^\/ai\/v1\/playlists\/([^/]+)\/tracks\/?$/);
+  if (tracksMatch) {
+    const playlistId = tracksMatch[1];
+    if (method === "OPTIONS") return corsPreflightResponse("GET, POST, PATCH, DELETE, OPTIONS");
+    if (!PLAYLIST_ID_RE.test(playlistId)) return aiJsonResponse({ error: "invalid_playlist_id" }, 400);
+    if (method === "GET") return handleGetAiPlaylistTracks(request, env, url, playlistId);
+    if (method === "POST") return handleAddAiPlaylistTracks(request, env, url, playlistId);
+    if (method === "PATCH") return handlePatchAiPlaylistTracks(request, env, url, playlistId);
+    if (method === "DELETE") return handleDeleteAiPlaylistTracks(request, env, url, playlistId);
+    return aiJsonResponse({ error: "method_not_allowed" }, 405, {
+      allow: "GET, POST, PATCH, DELETE, OPTIONS",
     });
   }
-  if (request.method === "GET") {
-    return handleGetAiPlaylistTracks(request, env, url, playlistId);
+
+  const orderMatch = pathname.match(/^\/ai\/v1\/playlists\/([^/]+)\/order\/?$/);
+  if (orderMatch) {
+    const playlistId = orderMatch[1];
+    if (method === "OPTIONS") return corsPreflightResponse("PUT, OPTIONS");
+    if (!PLAYLIST_ID_RE.test(playlistId)) return aiJsonResponse({ error: "invalid_playlist_id" }, 400);
+    if (method === "PUT") return handleReorderAiPlaylistTracks(request, env, url, playlistId);
+    return aiJsonResponse({ error: "method_not_allowed" }, 405, { allow: "PUT, OPTIONS" });
   }
-  if (request.method === "PATCH") {
-    return handlePatchAiPlaylistTracks(request, env, url, playlistId);
+
+  const singleMatch = pathname.match(/^\/ai\/v1\/playlists\/([^/]+)\/?$/);
+  if (singleMatch) {
+    const playlistId = singleMatch[1];
+    if (method === "OPTIONS") return corsPreflightResponse("GET, PATCH, DELETE, OPTIONS");
+    if (!PLAYLIST_ID_RE.test(playlistId)) return aiJsonResponse({ error: "invalid_playlist_id" }, 400);
+    if (method === "GET") return handleGetAiPlaylistDetail(request, env, url, playlistId);
+    if (method === "PATCH") return handlePatchAiPlaylist(request, env, url, playlistId);
+    if (method === "DELETE") return handleDeleteAiPlaylist(request, env, url, playlistId);
+    return aiJsonResponse({ error: "method_not_allowed" }, 405, {
+      allow: "GET, PATCH, DELETE, OPTIONS",
+    });
   }
-  return jsonResponse({ error: "method_not_allowed" }, 405, { allow: "GET, PATCH, OPTIONS" });
+
+  return null;
 }
