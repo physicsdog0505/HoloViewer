@@ -3470,6 +3470,68 @@ html[data-theme="dark"] .tz-tl-zh-pill {
   }
 }
 
+/* Generic Editorial Theme for all 68-member Oshi UI Kit no-fanart Talent Zones */
+main.tz-shell[data-oshi-scope]:not([data-talent="ayame"]):not([data-talent="roboco"]) {
+  --tz-accent: var(--oshi-primary, #2b88c9);
+  --tz-accent-soft: color-mix(in srgb, var(--oshi-primary, #2b88c9) 12%, #ffffff);
+  --tz-accent-deep: color-mix(in srgb, var(--oshi-primary, #2b88c9) 78%, #000000);
+  --tz-gold: var(--oshi-secondary, #eb7418);
+  --tz-gold-soft: color-mix(in srgb, var(--oshi-secondary, #eb7418) 12%, #ffffff);
+}
+
+html[data-theme="dark"] main.tz-shell[data-oshi-scope]:not([data-talent="ayame"]):not([data-talent="roboco"]) {
+  --tz-accent: var(--oshi-primary, #5cb4f2);
+  --tz-accent-soft: color-mix(in srgb, var(--oshi-primary, #5cb4f2) 18%, transparent);
+  --tz-accent-deep: color-mix(in srgb, var(--oshi-primary, #5cb4f2) 70%, #ffffff);
+  --tz-gold: var(--oshi-secondary, #f59442);
+  --tz-gold-soft: color-mix(in srgb, var(--oshi-secondary, #f59442) 18%, transparent);
+}
+
+main.tz-shell[data-oshi-scope]:not([data-talent="ayame"]):not([data-talent="roboco"]) .tz-hero--no-art {
+  min-height: 0;
+  border-color: color-mix(in srgb, var(--oshi-primary, #2b88c9) 34%, transparent);
+  box-shadow: 0 14px 36px color-mix(in srgb, var(--oshi-primary, #2b88c9) 12%, transparent), inset 0 0 0 5px color-mix(in srgb, var(--tz-card-bg) 65%, transparent), inset 0 0 0 6px color-mix(in srgb, var(--oshi-primary, #2b88c9) 24%, transparent);
+}
+
+main.tz-shell[data-oshi-scope]:not([data-talent="ayame"]):not([data-talent="roboco"]) .tz-hero--no-art::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: var(--oshi-topbar-trim, linear-gradient(90deg, var(--oshi-primary, #2b88c9), var(--oshi-secondary, #eb7418)));
+  z-index: 3;
+}
+
+main.tz-shell[data-oshi-scope]:not([data-talent="ayame"]):not([data-talent="roboco"]) .tz-hero-pattern {
+  background-image: var(--oshi-pattern-image);
+  background-size: var(--oshi-pattern-size, 88px 88px);
+  opacity: var(--oshi-pattern-opacity, 0.085);
+}
+
+main.tz-shell[data-oshi-scope]:not([data-talent="ayame"]):not([data-talent="roboco"]) .tz-title-main {
+  background: linear-gradient(110deg, var(--tz-accent-deep) 0%, var(--oshi-primary, #2b88c9) 58%, var(--oshi-secondary, #eb7418) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+html[data-theme="dark"] main.tz-shell[data-oshi-scope]:not([data-talent="ayame"]):not([data-talent="roboco"]) .tz-title-main {
+  background: linear-gradient(110deg, #ffffff 0%, var(--oshi-primary, #8ed3fc) 58%, var(--oshi-secondary, #f59442) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+main.tz-shell[data-oshi-scope]:not([data-talent="ayame"]):not([data-talent="roboco"]) .tz-hero--no-art .tz-hero-inner {
+  max-width: 100%;
+}
+
+main.tz-shell[data-oshi-scope]:not([data-talent="ayame"]):not([data-talent="roboco"]) .tz-hero--no-art .tz-hero-text {
+  max-width: 820px;
+}
+
 /* Pekora Editorial Theme (Oshi UI Kit 16_usada_pekora + Upper-Right Nousagi Avatar) */
 main[data-talent="pekora"] {
   --tz-accent: var(--oshi-primary, #2b88c9);

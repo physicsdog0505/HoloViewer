@@ -935,6 +935,28 @@ def load_curated_overrides(curated_dir: Path | None) -> dict[str, dict[str, Any]
     return overrides
 
 
+def resolve_talent_config(talent_key: str, curated_dir: Path | None = None) -> dict[str, Any]:
+    if talent_key in TALENT_CONFIGS:
+        return TALENT_CONFIGS[talent_key]
+    # Dynamic resolution from curated/<slug>/talent_config.json or oshi-registry-all-68.json + ZONE_BLUEPRINT.json
+    search_dirs: list[Path] = []
+    if curated_dir is not None:
+        search_dirs.append(curated_dir)
+    search_dirs.append(DEFAULT_TALENT_STATIC_DIR / "curated" / talent_key)
+    for d in search_dirs:
+        cfg_file = d / "talent_config.json"
+        if cfg_file.is_file():
+            cfg = json.loads(cfg_file.read_text(encoding="utf-8"))
+            cfg.setdefault("non_live_ids", {"original": [], "cover": [], "special": [], "shorts": []})
+            cfg.setdefault("hero_slides", [])
+            cfg.setdefault("announcements", [])
+            cfg.setdefault("voice_packs", [])
+            return cfg
+    raise KeyError(
+        f"Unknown talent {talent_key!r}: not in TALENT_CONFIGS and no talent_config.json found in {search_dirs}"
+    )
+
+
 def build_talent_index(
     talent_key: str,
     sqlite_path: Path,
@@ -944,7 +966,7 @@ def build_talent_index(
     curated_dir: Path | None = None,
     only_subtitled_vods: bool = True,
 ) -> dict[str, Any]:
-    cfg = TALENT_CONFIGS[talent_key]
+    cfg = resolve_talent_config(talent_key, curated_dir)
     channel_id = cfg["channel_id"]
     curated_map = load_curated_overrides(curated_dir)
     if curated_map:
@@ -1307,7 +1329,7 @@ def _enforce_no_shrink_guard(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Build Talent Zone static JSON index.")
-    parser.add_argument("--talent", default="ayame", choices=sorted(TALENT_CONFIGS.keys()))
+    parser.add_argument("--talent", default="ayame", help="Talent slug (built-in or curated/<slug>/talent_config.json)")
     parser.add_argument("--sqlite", type=Path, default=DEFAULT_SQLITE)
     parser.add_argument("--staged-subs", type=Path, default=DEFAULT_STAGED_SUBS)
     parser.add_argument("--music-streams", type=Path, default=DEFAULT_MUSIC_STREAMS)
