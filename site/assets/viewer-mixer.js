@@ -278,7 +278,7 @@
       return getOutputForIndex(index) > 0;
     }
 
-    function applyToPlayerAt(index) {
+    function applyToPlayerAt(index, { volumeOnly = false, preservePlayerMute = volumeOnly } = {}) {
       const players = getPlayers();
       const streams = getActiveStreams();
       const player = players[index];
@@ -302,7 +302,7 @@
       try {
         if (output > 0) {
           player.setVolume?.(output);
-          if (player.isMuted?.() !== false) player.unMute?.();
+          if (!preservePlayerMute && player.isMuted?.() !== false) player.unMute?.();
         } else {
           const track = ensureTrack(stream.videoId);
           // Keep underlying fader volume synced while muted
@@ -313,7 +313,7 @@
         // ignore player not ready
       }
 
-      applyPlaybackRateToPlayerAt(index);
+      if (!volumeOnly) applyPlaybackRateToPlayerAt(index);
     }
 
     function isLiveStreamAt(index) {
@@ -385,9 +385,20 @@
     }
 
     // Track mutations from Mixer UI
-    function setTrackBase(videoId, nextBase) {
+    function setTrackBase(videoId, nextBase, { preserveMix = false } = {}) {
       const track = ensureTrack(videoId);
+      const previousBase = track.base;
       track.base = clampInt(nextBase, 0, 100, 100);
+      if (preserveMix) {
+        // Change only the selected fader. Leave routing, Solo and Mute untouched.
+        persist();
+        const index = getActiveStreams().findIndex(s => s.videoId === videoId);
+        const raiseFromZero = !track.muted && previousBase === 0 && track.base > 0;
+        if (index >= 0) applyToPlayerAt(index, { volumeOnly: true, preservePlayerMute: !raiseFromZero });
+        updateDomValues();
+        deps.onAudioStateChanged?.();
+        return;
+      }
       // Spec 4.2: Dragging fader while muted un-mutes and applies new scale
       if (track.muted && track.base > 0) {
         track.muted = false;
@@ -405,6 +416,38 @@
       }
       persist();
       applyAllOutputs();
+    }
+
+    // Unlike the original toggle, do not promote a single source to a full mix.
+    function setIsolatedMute(videoId, muted) {
+      const streams = getActiveStreams();
+      const index = streams.findIndex(s => s.videoId === videoId);
+      if (index < 0) return;
+      ensureTrack(videoId).muted = muted;
+      const mutedIds = new Set(streams.filter(s => ensureTrack(s.videoId).muted).map(s => s.videoId));
+      deps.syncLegacyFlags?.({ mutedIds });
+      persist();
+      applyToPlayerAt(index, { volumeOnly: true, preservePlayerMute: false });
+      updateDomValues();
+      deps.onAudioStateChanged?.();
+    }
+
+    function listenOnly(videoId) {
+      const streams = getActiveStreams();
+      const index = streams.findIndex(s => s.videoId === videoId);
+      if (index < 0) return;
+      streams.forEach(s => { ensureTrack(s.videoId).solo = s.videoId === videoId; });
+      ensureTrack(videoId).muted = false;
+      duckMainVideoId = videoId;
+      syncHostAudioFlagsFromMixer();
+      persist();
+      // Silence the previous source before opening the selected channel.
+      streams.forEach((_, i) => {
+        if (i !== index) applyToPlayerAt(i, { volumeOnly: true });
+      });
+      applyToPlayerAt(index, { volumeOnly: true, preservePlayerMute: false });
+      updateDomValues();
+      deps.onAudioStateChanged?.();
     }
 
     function toggleTrackMute(videoId, forceValue = undefined) {
@@ -999,6 +1042,15 @@
         else setOpen(false);
       });
 
+      if (deps.openControls && global.createHoloViewerControls && global.crypto?.randomUUID) {
+        head.style.flexWrap = "wrap";
+        rightActions.style.flexWrap = "wrap";
+        rightActions.style.maxWidth = "100%";
+        const independent = el("button", resetBtn.className, "分開調整");
+        independent.type = "button";
+        independent.addEventListener("click", () => deps.openControls(independent.ownerDocument));
+        rightActions.append(independent);
+      }
       rightActions.append(rateLabel, resetBtn, closeBtn);
       head.append(titleWrap, rightActions);
       panelEl.appendChild(head);
@@ -1244,6 +1296,13 @@
       setPlaybackRate,
       getTrackState: (vid) => ({ ...ensureTrack(vid) }),
       setTrackBase,
+      prepareQuietTrack(videoId) {
+        const track = ensureTrack(videoId);
+        track.solo = false;
+        track.muted = true;
+      },
+      setIsolatedMute,
+      listenOnly,
       toggleTrackMute,
       toggleTrackSolo,
       getDuckingState: () => ({

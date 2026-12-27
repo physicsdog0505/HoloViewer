@@ -718,6 +718,12 @@
 
   function computeTrackWindow(tracks, trackIndex, durationSeconds, customOverride) {
     const ov = customOverride && typeof customOverride === "object" ? customOverride : null;
+    if (ov?.precise && Number.isFinite(ov.effectiveStartSeconds)) {
+      const effectiveStart = Math.max(0, ov.effectiveStartSeconds);
+      const max = Number(durationSeconds) > 0 ? Number(durationSeconds) : Infinity;
+      const end = ov.effectiveEndSeconds;
+      return {effectiveStart, fadeStart:null, hardEnd:Number.isFinite(end) ? Math.min(max,end) : null};
+    }
     const hasCustomStart =
       ov && ov.customStartSeconds !== null && ov.customStartSeconds !== undefined && Number.isFinite(Number(ov.customStartSeconds));
     const hasCustomEnd =
@@ -1012,6 +1018,7 @@
   }
 
   function savePlayMode(mode) {
+    orderOwner = null;
     if (!VALID_PLAY_MODES.has(mode)) return;
     state.playMode = mode;
     invalidatePrefetch();
@@ -1158,6 +1165,7 @@
     state.songMap = buildSongMap(state.songs);
     state.members = sortMembersByGeneration(membersIdx.members || []);
     state.memberIndex = buildMemberSearchIndex(state.members);
+    installSongLab();
 
     const statsEl = $("mzDatasetStats");
     if (statsEl) {
@@ -2472,6 +2480,7 @@
       });
     }
 
+    if (labPreview) stopLabPreview();
     await ensureYouTubeApi();
 
     if (!state.ytPlayer) {
@@ -2581,6 +2590,12 @@
 
   function onYtError(ev) {
     if (!state.currentStream) return;
+    if (state.previewStopAtSec !== null) {
+      state.previewStopAtSec = null;
+      restoreFadeVolume();
+      showToast("試聽失敗，已停止自動切歌");
+      return;
+    }
     const failedVid = state.currentStream.video_id;
     state.failedVideoIds.add(failedVid);
     state.consecutiveErrors += 1;
@@ -2702,6 +2717,9 @@
       }
       return;
     }
+
+    // A calibration preview must be able to cross the original end marker.
+    if (state.previewStopAtSec !== null) return;
 
     // Warm up upcoming track queue + prefetch next stream JSON in background
     ensurePrefetchedNext();
@@ -2828,6 +2846,7 @@
   }
 
   function ensurePrefetchedNext() {
+    if (orderOwner && localQueue()?.order !== "normal") return;
     const key = currentPrefetchKey();
     if (!key) return;
     if (
@@ -2871,7 +2890,85 @@
     return { action: "play", videoId: chosen.videoId, trackIndex: chosen.trackIndex, startSeconds: chosen.startSeconds, sameStream: false };
   }
 
+  // Session-only order. Bind it to the current queue, never the synchronized radio.
+  let orderOwner = null, orderMode = "normal";
+  function localQueue() {
+    const playlist = state.playMode === "custom_playlist" ? state.playbackDriver : null;
+    const owner = playlist || state.currentStream;
+    if (!owner || state.playMode === "sync_radio") return null;
+    const rows = playlist ? playlist.getItems() : owner.tracks || [];
+    const cursor = playlist ? playlist.getCursor() : rows.findIndex(t => t.track_index === state.currentTrackIndex);
+    return {owner, playlist, rows, cursor, order: orderOwner === owner ? orderMode : "normal"};
+  }
+  function localNext(queue, automatic) {
+    const {rows, cursor, order} = queue;
+    if (!rows.length || cursor < 0) return -1;
+    if (order === "one" && automatic) return cursor;
+    if (order === "shuffle" && rows.length > 1)
+      return (cursor + 1 + Math.floor(Math.random() * (rows.length - 1))) % rows.length;
+    if (cursor + 1 < rows.length) return cursor + 1;
+    return order === "all" || order === "shuffle" ? 0 : -1;
+  }
+  async function localSelect(queue, index) {
+    const item = queue.rows[index];
+    restoreFadeVolume();
+    state.previewStopAtSec = null;
+    state.autoSkipLockUntil = Date.now() + 1800;
+    invalidatePrefetch();
+    if (!queue.playlist) return selectTrackInCurrentStream(item);
+    queue.playlist.selectIndex(index);
+    state.activePlaylistCursor = index;
+    await openPlayerRoute(item.video_id, item.base_start_seconds, false, {
+      keepMini: state.miniPlayerActive, customOverride: queue.playlist.getCurrentOverride()
+    });
+  }
+  const queueIds = new WeakMap();
+  let queueNumber = 0;
+  function transportSnapshot() {
+    const q = localQueue(), player = state.ytPlayer;
+    if (!q) return {code:state.playMode === "sync_radio" ? "radio_active" : "no_queue"};
+    const videoId = player?.getVideoData?.()?.video_id;
+    if (!queueIds.has(q.owner)) queueIds.set(q.owner, ++queueNumber);
+    const items = q.rows.map((t,i)=>({position:i+1,videoId:t.video_id || state.currentStream.video_id,
+      title:t.title || t.title_canonical, start:t.base_start_seconds ?? t.start_seconds,
+      track:t.track_index, customStart:t.custom_start_seconds ?? null, customEnd:t.custom_end_seconds ?? null,
+      precise:t.precise ?? null}));
+    const current = items[q.cursor];
+    const ready = !!current && videoId === current.videoId && state.currentStream?.video_id === videoId &&
+      current.track === state.currentTrackIndex;
+    const win = ready ? computeTrackWindow(state.currentStream.tracks, current.track,
+      state.currentStream.duration_seconds, q.playlist?.getCurrentOverride()) : null;
+    return {code:ready ? "ok" : "not_ready", queueId:queueIds.get(q.owner),
+      targetStart:win?.effectiveStart, targetEnd:win?.hardEnd, items, position:q.cursor+1, videoId, mode:state.playMode,
+      order:q.order, playerState:player?.getPlayerState?.() ?? null, seconds:player?.getCurrentTime?.() ?? null,
+      preview:state.previewStopAtSec !== null, pending:!!state.pendingTarget && !state.pendingTarget.armed};
+  }
+  async function transportRun(action, value) {
+    const q = localQueue();
+    if (!q || !["order","pause","resume","select"].includes(action)) throw new Error("unavailable");
+    if (action === "select" && (!Number.isInteger(value) || !q.rows[value-1])) throw new Error("invalid");
+    if (action === "order" && !["one","normal","shuffle","all"].includes(value)) throw new Error("invalid");
+    if (action !== "order" && labPreview) stopLabPreview();
+    if (action === "order") {
+      orderOwner = q.owner;
+      orderMode = value;
+      invalidatePrefetch();
+    } else if (action === "pause") state.ytPlayer.pauseVideo();
+    else if (action === "resume") state.ytPlayer.playVideo();
+    else await localSelect(q, value - 1);
+  }
+
   async function advanceToNext(reason) {
+    if (state.previewStopAtSec !== null && (reason === "video_ended" || reason === "player_error")) {
+      state.previewStopAtSec = null;
+      restoreFadeVolume();
+      return;
+    }
+    const q = localQueue();
+    if (q && q.order !== "normal" && reason !== "player_error") {
+      const idx = localNext(q, reason !== "manual_next");
+      if (idx >= 0) return localSelect(q, idx);
+    }
     if (state.playMode === "sync_radio" && root.HoloMusicRadio && root.HoloMusicRadio.isActive()) {
       if (reason === "manual_next") {
         await root.HoloMusicRadio.handleTransportStep(1);
@@ -4193,6 +4290,7 @@
   }
 
   const MUSIC_APP_BRIDGE = Object.freeze({
+    transportSnapshot, transportRun,
     getState: () => state,
     showToast,
     copyText,
@@ -4223,6 +4321,111 @@
     }),
   });
   root.__HOLODOCCHI_MUSIC_APP__ = MUSIC_APP_BRIDGE;
+  // An isolated player avoids changing the main queue, URL, cursor or overrides.
+  let labPreview = null, previewEpoch = 0;
+  function stopLabPreview() {
+    previewEpoch++;
+    const old = labPreview;
+    labPreview = null;
+    if (old) {
+      clearInterval(old.timer);
+      try { old.player?.destroy(); } catch {}
+    }
+    const box = $("labPreview");
+    box.replaceChildren();
+    box.hidden = $("labStop").hidden = true;
+  }
+  function previewClock() {
+    if (!labPreview?.ready) return null;
+    const {player, trackIndex, videoId} = labPreview;
+    if (player?.getVideoData?.()?.video_id !== videoId) return null;
+    const seconds = player.getCurrentTime();
+    if (!Number.isFinite(seconds)) return null;
+    return {videoId,trackIndex,seconds,playing:player.getPlayerState()===1,preview:true};
+  }
+  async function previewSong(videoId,start,end,trackIndex) {
+    if (!$("songLab").open) throw Error("open_studio");
+    stopLabPreview();
+    const epoch = previewEpoch;
+    let timeout;
+    try {
+      await Promise.race([ensureYouTubeApi(), new Promise((_,reject)=>{
+        timeout=setTimeout(()=>reject(Error("timeout")),10000);
+      })]);
+    } finally { clearTimeout(timeout); }
+    if (epoch !== previewEpoch || state.playMode === "sync_radio") throw Error("cancelled");
+    const box = $("labPreview"), slot = document.createElement("div");
+    slot.id="labPreviewPlayer";
+    box.append(slot);
+    box.hidden = $("labStop").hidden = false;
+    $("labStop").onclick = stopLabPreview;
+    state.ytPlayer?.pauseVideo?.();
+    const active = labPreview = {trackIndex,videoId};
+    try {
+      active.player = window.HoloViewerYoutubeEmbed.mount(window.YT,slot.id,{
+        noSync:true,videoId,playerVars:{playsinline:1,autoplay:0,origin:location.origin,rel:0},
+        events:{
+          onReady(e){
+            if (labPreview !== active) return;
+            active.ready=true;
+            e.target.loadVideoById({videoId,startSeconds:start,endSeconds:end});
+            active.timer=setInterval(()=>{
+              if (labPreview !== active) return;
+              const clock = previewClock();
+              if (clock && clock.seconds >= end && clock.playing) active.player.pauseVideo();
+            }, AUTO_SKIP_POLL_MS);
+          },
+          onStateChange(e){
+            if (labPreview !== active) return;
+            if (e.data===1) state.ytPlayer?.pauseVideo?.();
+            if (e.data===0) {
+              try { active.player?.pauseVideo?.(); } catch {}
+            }
+          },
+          onError(){
+            if (labPreview !== active) return;
+            stopLabPreview();
+            $("labStatus").textContent="試聽失敗，原歌單位置已保留";
+          }
+        }
+      });
+    } catch(e){stopLabPreview();throw e}
+  }
+  function installSongLab() {
+    if (!root.mountSongLab || !root.HoloMusicPlaylists) return;
+    const library = root.HoloMusicPlaylists;
+    root.mountSongLab({
+      catalog: () => state,
+      owned: () => library.ownedDraftSource(),
+      auth: () => Boolean(root.HoloUser?.getState()?.authenticated),
+      radio: () => state.playMode === "sync_radio",
+      preview: previewSong, stopPreview:stopLabPreview,
+      previewClock,previewActive:()=>!!labPreview,
+      onAccountChange:fn=>root.HoloUser?.subscribe?.(fn),
+      scope:()=>{
+        const user=root.HoloUser?.getState();
+        return user?.authenticated ? (user.user?.id ? "account."+user.user.id : null) : "guest";
+      },
+      play: playCustomPlaylist,
+      save: library.createPrivateCopy,
+      clock() {
+        try {
+          const info = MUSIC_APP_BRIDGE.getCurrentPlaybackInfo();
+          const actual = state.ytPlayer?.getVideoData?.()?.video_id;
+          if (!actual || info.videoId !== actual || !Number.isFinite(info.currentTime)) return null;
+          const active = getActivePlaylistItem();
+          const track = getCurrentTrack();
+          const item = active?.video_id === actual && active.track_index === track?.track_index ? active : null;
+          return { videoId: actual, seconds: info.currentTime, playing: info.isPlaying,
+            buffering: info.isBuffering, title: item?.title || track?.title_canonical || null,
+            pending:!!state.pendingTarget && !state.pendingTarget.armed,
+            trackIndex: track?.track_index ?? null, mode: state.playMode,
+            playlistPosition: item ? state.activePlaylistCursor + 1 : null,
+            volume: state.ytPlayer.getVolume?.() ?? null, muted: state.ytPlayer.isMuted?.() ?? null };
+        } catch { return null; }
+      }
+    });
+  }
 
   async function boot() {
     I18N.applyDomI18n();

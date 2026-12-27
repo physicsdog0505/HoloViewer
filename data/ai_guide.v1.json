@@ -48,7 +48,7 @@
       "summary": "支援歌名、原唱與成員別名查詢，直接回傳可從開唱秒數自動跳雜談播放的 /m/{videoId}/{startSeconds} 連結，0 D1 查詢、邊緣快取 10 分鐘。"
     }
   ],
-  "excluded_subpage_dirs": ["roboco"],
+  "excluded_subpage_dirs": ["roboco", "terms"],
   "features": [
     {
       "id": "home",
@@ -191,7 +191,7 @@
       "title": "推し專區 / Oshi Archive",
       "route": "/oshi/",
       "extra_routes": ["/ayame/", "/robocosan/"],
-      "subpage_dirs": ["oshi", "ayame", "robocosan"],
+      "subpage_dirs": ["oshi", "ayame", "robocosan", "pekora"],
       "llms_label": "推し專區 / Oshi Archive",
       "llms_summary": "成員專屬典藏館，現已完整開放百鬼あやめ「百鬼組集散地」（/ayame/）與ロボ子さん「電池君充電站」（/robocosan/）。",
       "jsonld_summary": "推し專區 Oshi Archive（/oshi/、/ayame/、/robocosan/）：成員專屬典藏館，已開放百鬼組集散地與ロボ子さん電池君充電站",

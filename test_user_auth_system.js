@@ -168,7 +168,8 @@ function createMockD1() {
       }
       return { results: [] };
     }
-    if (s.startsWith("SELECT channel_id, MAX(channel_name) AS channel_name, SUM(watch_seconds) AS watch_seconds, COUNT(")) {
+    if (s.startsWith("SELECT channel_id, MAX(channel_name) AS channel_name, SUM(watch_seconds) AS watch_seconds, COUNT(") ||
+        s.startsWith("SELECT channel_id, MAX(channel_name) AS channel_name, SUM(watch_seconds) AS watch_seconds, SUM(watch_count)")) {
       const byCh = new Map();
       const vidsByCh = new Map();
       for (const r of watchHistory.values()) {
@@ -177,10 +178,12 @@ function createMockD1() {
           channel_id: r.channel_id,
           channel_name: r.channel_name,
           watch_seconds: 0,
+          watch_count: 0,
           video_count: 0,
           last_watched_at: 0,
         };
         cur.watch_seconds += r.watch_seconds;
+        cur.watch_count += r.watch_count || 1;
         const seen = vidsByCh.get(r.channel_id) || new Set();
         seen.add(r.video_id);
         vidsByCh.set(r.channel_id, seen);

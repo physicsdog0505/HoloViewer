@@ -3406,3 +3406,41 @@ watchForm.addEventListener('submit',event=>{
  const legacyPtt=urls.length?params.get('ptt'):saved?.ptt;
  openStandaloneViewer(recovered,{pttMode:legacyPtt==='live'?'live':'video'});
 })();
+
+// #416: reuse the public catalog, aliases, event evidence, and archive windows.
+if(window.createHoloDiscovery){
+ const discovery=window.createHoloDiscovery({
+  today:taipeiDay,
+  normalize:normalizeHistorySearchText,
+  async aliases(){
+   const registry=await loadHistoryMemberAliases();
+   return registry?historyAliasIndex(registry,'strong'):null;
+  },
+  async rows(month){
+   return month?(await loadYoutubeHistorySearchMonth(month+'-01')).items:requestHomeCatalogRows();
+  },
+  async events(month,rowPromise){
+   if(month){
+    const api=window.HOLOVIEWER_DAILY_DIGEST;
+    if(!api?.fetchMonthArtifact||!window.HOLOVIEWER_DIGEST_COLLAB?.deriveDigestCollabEvents)return null;
+    const data=await api.fetchMonthArtifact(month);
+    if(!data?.days)return null;
+    const metadata=new Map((await rowPromise).map(row=>[row.video_id,row]));
+    return Object.entries(data.days).filter(([day])=>day.startsWith(month+'-')&&day<=taipeiDay())
+     .flatMap(([,artifact])=>window.HOLOVIEWER_DIGEST_COLLAB.deriveDigestCollabEvents(artifact,metadata));
+   }
+   const data=await api('/v1/collab/live');
+   return data?.schema_version==='public-experience-v1'&&data.kind==='collab'?data.events:null;
+  },
+  eventStreams:collabEventStreams,
+  lifecycle:homeTodayLifecycleBucket,
+  currentState:id=>homeTodayLifecycleBucket(homeCatalogRows.find(r=>r.video_id===id)),
+  subtitles:()=>loadVodSubtitleAvailabilityIndex(),
+  url(ids,rows,archive,synchronize){
+   const windows=new Map(ids.map(id=>[id,trustedArchiveWindow(rows.find(r=>r.video_id===id))]));
+   return standaloneViewerUrl(ids,{vodWindows:archive&&(synchronize||ids.length===1)?windows:null,pttMode:archive?'video':'live'});
+  }
+ });
+ window.HoloDocchiDiscovery=Object.freeze(discovery);
+ window.mountHoloDiscovery?.(discovery,document.getElementById('discoveryStart'));
+}

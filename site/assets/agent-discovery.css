@@ -1,0 +1,42 @@
+/* HoloDocchi discovery dialog. External CSS for CSP style-src 'self'. */
+.hd-find {
+  width: min(620px, 94vw);
+  max-height: 90dvh;
+  padding: 20px;
+  box-sizing: border-box;
+  color-scheme: light dark;
+  color: CanvasText;
+  background: Canvas;
+  border: 1px solid #8886;
+  border-radius: 16px;
+  font: 15px/1.6 system-ui;
+  overflow: auto;
+}
+.hd-find::backdrop { background: #08112588; }
+.hd-find label { display: block; min-width: 0; }
+.hd-find button,
+.hd-find select,
+.hd-find input {
+  font: inherit;
+  padding: 6px;
+  border: 1px solid #8888;
+  border-radius: 8px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.hd-find .fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+  margin: 10px 0;
+}
+.hd-find .fields input,
+.hd-find select { width: 100%; }
+.hd-find strong { font-size: 19px; }
+.hd-find button,
+.hd-find a { cursor: pointer; padding: 7px 12px; }
+.hd-find .accent { background: #166d64; color: white; border-radius: 8px; }
+.hd-find [data-list] { max-height: 30vh; overflow: auto; overflow-wrap: anywhere; }
+.hd-find article { padding: 9px 0; border-top: 1px solid #8886; }
+.hd-find [role=status] { margin: 8px 0; }
+.hd-find [data-close] { float: right; }

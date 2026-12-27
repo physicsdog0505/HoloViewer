@@ -23,8 +23,8 @@ class PublicFrontendReleaseGateTests(unittest.TestCase):
             encoding="utf-8"
         )
         self.assertIn(
-            "position:fixed;left:2px;top:428px;z-index:65;width:64px;"
-            "max-height:calc(100vh - 440px);",
+            "position:fixed;left:0;top:478px;z-index:65;width:var(--rail-collapsed);"
+            "max-height:calc(100vh - 486px);",
             css,
         )
 
