@@ -170,13 +170,14 @@ button,input,select{font:inherit}
   .mobile-nav-button,.mobile-nav{display:none!important}
   .mobile-bottom-dock{
     position:fixed;
-    left:20px;
-    right:20px;
+    left:16px;
+    right:16px;
     bottom:calc(18px + env(safe-area-inset-bottom));
     z-index:90;
     display:grid;
     grid-template-columns:repeat(5,minmax(0,1fr));
     align-items:center;
+    box-sizing:border-box;
     width:auto;
     max-width:368px;
     height:54px;

@@ -1,0 +1,130 @@
+.nf-wrap {
+  max-width: 620px;
+  margin: 48px auto 72px;
+  padding: 0 20px;
+}
+
+.nf-card {
+  background: var(--surface, #fff);
+  border: 1px solid var(--line, rgba(0, 0, 0, 0.08));
+  border-radius: 20px;
+  padding: 36px 28px 32px;
+  text-align: center;
+  box-shadow: 0 12px 32px rgba(52, 44, 36, 0.06);
+}
+
+.nf-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(166, 87, 136, 0.12);
+  color: var(--brand-main, #a65788);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin-bottom: 14px;
+}
+
+.nf-code {
+  font-size: clamp(54px, 12vw, 84px);
+  font-weight: 900;
+  line-height: 1;
+  margin: 0 0 10px;
+  letter-spacing: -0.04em;
+  background: linear-gradient(135deg, #a65788 0%, #5b8fd9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.nf-title {
+  font-size: 20px;
+  font-weight: 800;
+  margin: 0 0 10px;
+  color: var(--text, #1f1c19);
+}
+
+.nf-desc {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--muted, #666);
+  margin: 0 auto 24px;
+  max-width: 440px;
+}
+
+.nf-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.nf-btn-primary,
+.nf-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.14s ease, opacity 0.14s ease, background 0.14s ease;
+}
+
+.nf-btn-primary {
+  background: var(--brand-main, #a65788);
+  color: #fff;
+}
+
+.nf-btn-primary:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.nf-btn-secondary {
+  background: var(--surface-2, #f3f0ec);
+  color: var(--text, #1f1c19);
+  border: 1px solid var(--line, rgba(0, 0, 0, 0.08));
+}
+
+.nf-btn-secondary:hover {
+  transform: translateY(-1px);
+}
+
+.nf-quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 14px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line, rgba(0, 0, 0, 0.08));
+  font-size: 13px;
+}
+
+.nf-quick-links a {
+  color: var(--muted, #666);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nf-quick-links a:hover {
+  color: var(--brand-main, #a65788);
+  text-decoration: underline;
+}
+
+html[data-theme="dark"] .nf-card {
+  background: #1a1b22;
+  border-color: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme="dark"] .nf-btn-secondary {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.14);
+  color: #edf1f7;
+}

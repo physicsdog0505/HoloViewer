@@ -51,10 +51,10 @@ body.custom-session-watching .feedback-fab{
 }
 @media(max-width:760px){
   .feedback-fab{
-    right:12px;
-    bottom:calc(68px + env(safe-area-inset-bottom));
-    padding:6px 11px;
-    font-size:12px;
-    opacity:.9;
+    right:10px;
+    bottom:calc(80px + env(safe-area-inset-bottom));
+    padding:5px 10px;
+    font-size:11.5px;
+    opacity:.78;
   }
 }

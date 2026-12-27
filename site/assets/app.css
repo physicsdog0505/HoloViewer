@@ -980,13 +980,14 @@ html.home-preboot:not(.home-hydrated) #homeDynamic{visibility:hidden}
   .mobile-nav-button,.mobile-nav{display:none!important}
   .mobile-bottom-dock{
     position:fixed;
-    left:20px;
-    right:20px;
+    left:16px;
+    right:16px;
     bottom:calc(18px + env(safe-area-inset-bottom));
     z-index:90;
     display:grid;
     grid-template-columns:repeat(5,minmax(0,1fr));
     align-items:center;
+    box-sizing:border-box;
     width:auto;
     max-width:368px;
     height:54px;
@@ -1442,3 +1443,8 @@ body.relay-builder-active #home .stream-card.is-relay-picked{
  background:var(--brand-main,#a65788);color:#fff;font-size:11.5px;font-weight:800;
  box-shadow:0 2px 8px rgba(0,0,0,.32)
 }
+.site-legal-footer{max-width:var(--content);margin:28px auto 0;padding:16px 24px 36px calc(24px + var(--rail-collapsed));display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 10px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line)}
+.site-legal-footer a{color:var(--muted);text-decoration:none;font-weight:600}
+.site-legal-footer a:hover{color:var(--brand-main,#a65788);text-decoration:underline}
+.site-legal-sep{opacity:.5}
+@media(max-width:760px){.site-legal-footer{padding:14px 16px calc(88px + env(safe-area-inset-bottom))}}
