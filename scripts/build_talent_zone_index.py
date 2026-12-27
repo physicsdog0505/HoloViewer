@@ -1108,6 +1108,8 @@ def build_talent_index(
         compact_w = encode_compact_window(vid, r["actual_start"], r["actual_end"])
         if compact_w:
             vod_entry["w"] = compact_w
+        if (r["availability"] or "") == "embed_blocked":
+            vod_entry["embed_blocked"] = True
 
         if len(recent_streams) < 4 and (dur_sec > 0 or r["actual_start"] or has_sub):
             recent_streams.append(vod_entry)

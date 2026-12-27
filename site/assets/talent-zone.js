@@ -466,9 +466,16 @@
       `;
     }
 
+    const isExtYt = Boolean(v.embed_blocked);
+    const cardHref = isExtYt ? ytUrl(v.id) : viewerUrl(v.id);
+    const extAttr = isExtYt ? ' target="_blank" rel="noopener noreferrer"' : "";
+    if (isExtYt) {
+      tags.push(`<span class="tz-tag">YouTube ↗</span>`);
+    }
+
     return `
       <article class="tz-card">
-        <a class="tz-card-media" href="${viewerUrl(v.id)}">
+        <a class="tz-card-media" href="${cardHref}"${extAttr}>
           <img src="${thumbUrl(v.id)}" alt="${esc(v.title)}" loading="lazy">
           ${dur ? `<span class="tz-badge-br">${dur}</span>` : ""}
         </a>
@@ -477,7 +484,7 @@
             <span>${esc(v.date)}</span>
             <span>${esc(categoryLabel(v.category))}</span>
           </div>
-          <a href="${viewerUrl(v.id)}"><h3 class="tz-card-title">${esc(v.title)}</h3></a>
+          <a href="${cardHref}"${extAttr}><h3 class="tz-card-title">${esc(v.title)}</h3></a>
           ${isZh() ? `<p class="tz-card-summary">${esc(v.summary_zh || "")}</p>` : ""}
           <div class="tz-card-tags">${tags.join("")}</div>
           ${trackHtml}
