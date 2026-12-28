@@ -2080,22 +2080,23 @@ html[data-theme="dark"] .tz-art-switcher {
 
 .tz-short-card {
   position: relative;
-  border-radius: 14px;
+  border-radius: 12px;
   overflow: hidden;
-  border: 1px solid var(--tz-card-border);
+  border: none;
+  outline: none;
   background: #141316;
   cursor: pointer;
   text-align: left;
   padding: 0;
   display: block;
   aspect-ratio: 9 / 15;
-  transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
 }
 
 .tz-short-card:hover {
   transform: translateY(-2px);
-  border-color: var(--tz-accent);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
 }
 
 .tz-short-media {
@@ -2112,11 +2113,12 @@ html[data-theme="dark"] .tz-art-switcher {
   height: 100%;
   object-fit: cover;
   display: block;
+  transform: scale(1.015);
   transition: transform 0.25s ease;
 }
 
 .tz-short-card:hover .tz-short-media img {
-  transform: scale(1.03);
+  transform: scale(1.05);
 }
 
 .tz-short-media .tz-badge-br {
@@ -2135,11 +2137,11 @@ html[data-theme="dark"] .tz-art-switcher {
   pointer-events: none;
 }
 
-.tz-short-date {
+.tz-short-body .tz-short-date {
   font-size: 11px;
   font-weight: 600;
-  color: rgba(255, 255, 255, 0.78);
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
+  color: rgba(255, 255, 255, 0.85);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.75);
 }
 
 .tz-short-body h3 {
