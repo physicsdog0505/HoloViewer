@@ -331,8 +331,53 @@
     let settleTimer = null;
     let rafId = null;
     let mountedIdx = -1;
+    let preloadedIdx = -1;
+    let preloadTimer = null;
     let renderedCenterIdx = -999;
     const cardMap = new Map(); // idx -> DOM element
+
+    function createShortIframe(item, autoplay) {
+      const originParam = `&enablejsapi=1&origin=${encodeURIComponent(window.location.origin)}`;
+      const src = `${embedOrigin}/embed/${encodeURIComponent(item.id)}?autoplay=${autoplay ? 1 : 0}&rel=0&playsinline=1${originParam}`;
+      const iframe = document.createElement("iframe");
+      iframe.src = src;
+      iframe.title = item.title || "YouTube Short";
+      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+      iframe.allowFullscreen = true;
+      iframe.addEventListener("load", () => {
+        try {
+          iframe.contentWindow.postMessage(JSON.stringify({ event: "listening", id: 1, channel: "widget" }), "*");
+          iframe.contentWindow.postMessage(JSON.stringify({ event: "command", func: "addEventListener", args: ["onStateChange"] }), "*");
+          if (iframe.dataset.playOnReady === "1") {
+            iframe.contentWindow.postMessage(JSON.stringify({ event: "command", func: "playVideo", args: [] }), "*");
+            delete iframe.dataset.playOnReady;
+          }
+        } catch (_e) {}
+      });
+      return iframe;
+    }
+
+    function sendIframeCmd(idx, func) {
+      const node = cardMap.get(idx);
+      const iframe = node && node.querySelector("iframe");
+      if (!iframe) return false;
+      try {
+        iframe.contentWindow.postMessage(JSON.stringify({ event: "command", func, args: [] }), "*");
+        return true;
+      } catch (_e) {
+        return false;
+      }
+    }
+
+    function clearSlotAt(idx) {
+      if (idx < 0) return;
+      const node = cardMap.get(idx);
+      if (node) {
+        const slot = node.querySelector(".tz-sdeck-iframe-slot");
+        if (slot) slot.innerHTML = "";
+        node.classList.remove("has-iframe", "is-preloaded");
+      }
+    }
 
     function ensureVisibleCards(centerIdx) {
       if (renderedCenterIdx === centerIdx) return;
@@ -348,6 +393,7 @@
           node.remove();
           cardMap.delete(idx);
           if (mountedIdx === idx) mountedIdx = -1;
+          if (preloadedIdx === idx) preloadedIdx = -1;
         }
       }
       // Create missing cards
@@ -374,29 +420,71 @@
     }
 
     function unmountIframe() {
-      if (mountedIdx < 0) return;
-      const node = cardMap.get(mountedIdx);
-      if (node) {
-        const slot = node.querySelector(".tz-sdeck-iframe-slot");
-        if (slot) slot.innerHTML = "";
-        node.classList.remove("has-iframe");
+      clearTimeout(preloadTimer);
+      if (mountedIdx >= 0) {
+        clearSlotAt(mountedIdx);
+        mountedIdx = -1;
       }
-      mountedIdx = -1;
+    }
+
+    function schedulePreloadNext(activeIdx) {
+      clearTimeout(preloadTimer);
+      const nextIdx = activeIdx + 1 < allShorts.length ? activeIdx + 1 : -1;
+      if (preloadedIdx >= 0 && preloadedIdx !== nextIdx && preloadedIdx !== activeIdx) {
+        clearSlotAt(preloadedIdx);
+        preloadedIdx = -1;
+      }
+      if (nextIdx < 0 || preloadedIdx === nextIdx) return;
+      preloadTimer = setTimeout(() => {
+        if (!els.modal.open || isScrubbing || isAnimating || mountedIdx !== activeIdx) return;
+        const node = cardMap.get(nextIdx);
+        const item = allShorts[nextIdx];
+        if (!node || !item) return;
+        const slot = node.querySelector(".tz-sdeck-iframe-slot");
+        if (!slot || slot.querySelector("iframe")) return;
+        slot.appendChild(createShortIframe(item, false));
+        node.classList.add("is-preloaded");
+        preloadedIdx = nextIdx;
+      }, 450);
     }
 
     function mountIframeAt(idx) {
       if (idx < 0 || idx >= allShorts.length) return;
       if (mountedIdx === idx) return;
-      unmountIframe();
+
+      // Pause & clear previous active iframe (unless it happens to be our target)
+      if (mountedIdx >= 0 && mountedIdx !== idx) {
+        clearSlotAt(mountedIdx);
+        mountedIdx = -1;
+      }
+
       const node = cardMap.get(idx);
       const item = allShorts[idx];
       if (!node || !item) return;
       const slot = node.querySelector(".tz-sdeck-iframe-slot");
       if (!slot) return;
-      const src = `${embedOrigin}/embed/${encodeURIComponent(item.id)}?autoplay=1&rel=0&loop=1&playlist=${encodeURIComponent(item.id)}`;
-      slot.innerHTML = `<iframe src="${src}" title="${esc(item.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+
+      // Fast path: promote already-preloaded iframe with zero reload stutter!
+      const existingIframe = preloadedIdx === idx ? slot.querySelector("iframe") : null;
+      if (existingIframe) {
+        preloadedIdx = -1;
+        node.classList.remove("is-preloaded");
+        node.classList.add("has-iframe");
+        mountedIdx = idx;
+        existingIframe.dataset.playOnReady = "1";
+        sendIframeCmd(idx, "playVideo");
+        setTimeout(() => { if (mountedIdx === idx) sendIframeCmd(idx, "playVideo"); }, 120);
+        schedulePreloadNext(idx);
+        return;
+      }
+
+      // Fresh mount fallback
+      slot.innerHTML = "";
+      slot.appendChild(createShortIframe(item, true));
+      node.classList.remove("is-preloaded");
       node.classList.add("has-iframe");
       mountedIdx = idx;
+      schedulePreloadNext(idx);
     }
 
     function updateChrome(idx) {
@@ -578,6 +666,30 @@
 
     const onResize = () => layoutCards();
 
+    // Auto-advance to the next Short when the current YouTube iframe ends (playerState === 0)
+    const onYtMessage = (ev) => {
+      if (!els.modal.open || !els.modal.classList.contains("is-shorts-deck")) return;
+      if (isScrubbing || isAnimating || mountedIdx < 0) return;
+      if (!ev.origin || !/^https:\/\/www\.youtube(?:-nocookie)?\.com$/i.test(ev.origin)) return;
+      let msg = ev.data;
+      if (typeof msg === "string") {
+        if (!msg.includes("infoDelivery") && !msg.includes("onStateChange")) return;
+        try { msg = JSON.parse(msg); } catch { return; }
+      }
+      if (!msg || typeof msg !== "object") return;
+      const ended =
+        (msg.event === "onStateChange" && msg.info === 0) ||
+        (msg.event === "infoDelivery" && msg.info && msg.info.playerState === 0);
+      if (!ended) return;
+      const activeNode = cardMap.get(mountedIdx);
+      const activeIframe = activeNode && activeNode.querySelector("iframe");
+      if (activeIframe && ev.source && activeIframe.contentWindow !== ev.source) return;
+      const nextIdx = curIdx + 1 < allShorts.length ? curIdx + 1 : 0;
+      if (nextIdx !== curIdx) {
+        snapTo(nextIdx);
+      }
+    };
+
     prevBtn.addEventListener("click", (e) => { e.stopPropagation(); snapTo(curIdx - 1); });
     nextBtn.addEventListener("click", (e) => { e.stopPropagation(); snapTo(curIdx + 1); });
     closeBtn.addEventListener("click", closeMediaModal);
@@ -588,11 +700,17 @@
     els.modal.addEventListener("touchend", onTouchEnd, { passive: true });
     window.addEventListener("keydown", onKeyDown);
     window.addEventListener("resize", onResize);
+    window.addEventListener("message", onYtMessage);
 
     shortsDeckCleanup = () => {
       clearTimeout(settleTimer);
+      clearTimeout(preloadTimer);
       cancelAnimationFrame(rafId);
       unmountIframe();
+      if (preloadedIdx >= 0) {
+        clearSlotAt(preloadedIdx);
+        preloadedIdx = -1;
+      }
       cardMap.clear();
       els.modal.removeEventListener("wheel", onWheel);
       els.modal.removeEventListener("touchstart", onTouchStart);
@@ -600,6 +718,7 @@
       els.modal.removeEventListener("touchend", onTouchEnd);
       window.removeEventListener("keydown", onKeyDown);
       window.removeEventListener("resize", onResize);
+      window.removeEventListener("message", onYtMessage);
       document.documentElement.classList.remove("tz-shorts-deck-open");
       els.modal.classList.remove("is-shorts-deck");
     };

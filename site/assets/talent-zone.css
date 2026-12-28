@@ -2581,6 +2581,12 @@ html.tz-shorts-deck-open body {
   position: absolute;
   inset: 0;
   z-index: 2;
+  transition: opacity 0.15s ease;
+}
+
+.tz-sdeck-card.is-preloaded .tz-sdeck-iframe-slot {
+  opacity: 0;
+  pointer-events: none;
 }
 
 .tz-sdeck-iframe-slot iframe {
