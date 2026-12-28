@@ -2674,7 +2674,6 @@
       state.ytLoadedVideoId = videoId;
       state.ytNativePlaylistIndex = plSpec.index;
       state.nativePlaylistSeekPending = { videoId, startSeconds: startSec };
-      if (startSec >= 3) muteForNativeSeek(state.ytPlayer);
       try {
         if (plSpec.index === prevIdx + 1 && typeof state.ytPlayer.nextVideo === "function") {
           state.ytPlayer.nextVideo();
@@ -2684,7 +2683,6 @@
           state.ytPlayer.playVideoAt(plSpec.index);
         } else if (typeof state.ytPlayer.loadVideoById === "function") {
           state.nativePlaylistSeekPending = null;
-          unmuteAfterNativeSeek();
           state.ytPlayer.loadVideoById({ videoId, startSeconds: startSec });
         }
       } catch {}
@@ -2693,7 +2691,6 @@
       state.ytNativePlaylistKey = plSpec.key;
       state.ytNativePlaylistIndex = plSpec.index;
       state.nativePlaylistSeekPending = { videoId, startSeconds: startSec };
-      if (startSec >= 3) muteForNativeSeek(state.ytPlayer);
       try {
         state.ytPlayer.loadPlaylist({
           playlist: plSpec.ids,
