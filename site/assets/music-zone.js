@@ -2494,10 +2494,11 @@
     if (!state.ytPlayer) {
       state.ytLoadedVideoId = videoId;
       state.ytPlayerReady = false;
+      const isSyncRadio = state.playMode === "sync_radio";
       state.ytPlayer = window.HoloViewerYoutubeEmbed.mount(window.YT,"mzYtPlayerHost", {
         videoId,
         playerVars: {
-          autoplay: 0,
+          autoplay: isSyncRadio ? 1 : 0,
           playsinline: 1,
           rel: 0,
           modestbranding: 1,
@@ -2512,9 +2513,14 @@
             try {
               if (target && target.videoId !== state.ytLoadedVideoId) {
                 state.ytLoadedVideoId = target.videoId;
-                if (typeof e.target.cueVideoById === "function") {
+                if (state.playMode === "sync_radio") {
+                  e.target.loadVideoById({ videoId: target.videoId, startSeconds: target.startSeconds });
+                } else if (typeof e.target.cueVideoById === "function") {
                   e.target.cueVideoById({ videoId: target.videoId, startSeconds: target.startSeconds });
                 }
+              } else if (state.playMode === "sync_radio") {
+                e.target.seekTo(startSec, true);
+                e.target.playVideo();
               }
             } catch {}
             startPlaybackPolling();
