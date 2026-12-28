@@ -336,19 +336,24 @@
     let renderedCenterIdx = -999;
     const cardMap = new Map(); // idx -> DOM element
 
-    function createShortIframe(item, autoplay) {
+    function createShortIframe(item, autoplay, isPreload = false) {
       const originParam = `&enablejsapi=1&origin=${encodeURIComponent(window.location.origin)}`;
-      const src = `${embedOrigin}/embed/${encodeURIComponent(item.id)}?autoplay=${autoplay ? 1 : 0}&rel=0&playsinline=1${originParam}`;
+      const muteParam = isPreload ? "&mute=1" : "";
+      const src = `${embedOrigin}/embed/${encodeURIComponent(item.id)}?autoplay=${autoplay ? 1 : 0}${muteParam}&rel=0&playsinline=1${originParam}`;
       const iframe = document.createElement("iframe");
       iframe.src = src;
       iframe.title = item.title || "YouTube Short";
       iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
       iframe.allowFullscreen = true;
+      if (isPreload) {
+        iframe.dataset.preloadWarming = "1";
+      }
       iframe.addEventListener("load", () => {
         try {
           iframe.contentWindow.postMessage(JSON.stringify({ event: "listening", id: 1, channel: "widget" }), "*");
           iframe.contentWindow.postMessage(JSON.stringify({ event: "command", func: "addEventListener", args: ["onStateChange"] }), "*");
           if (iframe.dataset.playOnReady === "1") {
+            iframe.contentWindow.postMessage(JSON.stringify({ event: "command", func: "unMute", args: [] }), "*");
             iframe.contentWindow.postMessage(JSON.stringify({ event: "command", func: "playVideo", args: [] }), "*");
             delete iframe.dataset.playOnReady;
           }
@@ -357,12 +362,12 @@
       return iframe;
     }
 
-    function sendIframeCmd(idx, func) {
+    function sendIframeCmd(idx, func, args = []) {
       const node = cardMap.get(idx);
       const iframe = node && node.querySelector("iframe");
       if (!iframe) return false;
       try {
-        iframe.contentWindow.postMessage(JSON.stringify({ event: "command", func, args: [] }), "*");
+        iframe.contentWindow.postMessage(JSON.stringify({ event: "command", func, args }), "*");
         return true;
       } catch (_e) {
         return false;
@@ -442,10 +447,12 @@
         if (!node || !item) return;
         const slot = node.querySelector(".tz-sdeck-iframe-slot");
         if (!slot || slot.querySelector("iframe")) return;
-        slot.appendChild(createShortIframe(item, false));
+        // Warm up with autoplay=1&mute=1 so YouTube actually buffers video frames,
+        // then onYtMessage immediately pauses & seeks to 0 on first PLAYING event.
+        slot.appendChild(createShortIframe(item, true, true));
         node.classList.add("is-preloaded");
         preloadedIdx = nextIdx;
-      }, 450);
+      }, 300);
     }
 
     function mountIframeAt(idx) {
@@ -464,23 +471,30 @@
       const slot = node.querySelector(".tz-sdeck-iframe-slot");
       if (!slot) return;
 
-      // Fast path: promote already-preloaded iframe with zero reload stutter!
+      // Fast path: promote already-buffered preloaded iframe with ZERO reload stutter!
       const existingIframe = preloadedIdx === idx ? slot.querySelector("iframe") : null;
       if (existingIframe) {
         preloadedIdx = -1;
+        delete existingIframe.dataset.preloadWarming;
         node.classList.remove("is-preloaded");
         node.classList.add("has-iframe");
         mountedIdx = idx;
         existingIframe.dataset.playOnReady = "1";
+        sendIframeCmd(idx, "unMute");
         sendIframeCmd(idx, "playVideo");
-        setTimeout(() => { if (mountedIdx === idx) sendIframeCmd(idx, "playVideo"); }, 120);
+        setTimeout(() => {
+          if (mountedIdx === idx) {
+            sendIframeCmd(idx, "unMute");
+            sendIframeCmd(idx, "playVideo");
+          }
+        }, 90);
         schedulePreloadNext(idx);
         return;
       }
 
       // Fresh mount fallback
       slot.innerHTML = "";
-      slot.appendChild(createShortIframe(item, true));
+      slot.appendChild(createShortIframe(item, true, false));
       node.classList.remove("is-preloaded");
       node.classList.add("has-iframe");
       mountedIdx = idx;
@@ -557,6 +571,10 @@
       if (clamped !== mountedIdx) unmountIframe();
       targetPos = clamped;
       curIdx = clamped;
+      // If target is already preloaded & buffered, promote & play IMMEDIATELY while gliding in!
+      if (preloadedIdx === clamped) {
+        mountIframeAt(clamped);
+      }
       animateToTarget();
     }
 
@@ -666,10 +684,11 @@
 
     const onResize = () => layoutCards();
 
-    // Auto-advance to the next Short when the current YouTube iframe ends (playerState === 0)
+    // Handle YouTube iframe state events:
+    // 1) Preloaded iframe hits PLAYING (1) while warming -> immediately pause & rewind to 0 so it's buffered & ready!
+    // 2) Active iframe hits ENDED (0) -> auto-advance to the next Short seamlessly.
     const onYtMessage = (ev) => {
       if (!els.modal.open || !els.modal.classList.contains("is-shorts-deck")) return;
-      if (isScrubbing || isAnimating || mountedIdx < 0) return;
       if (!ev.origin || !/^https:\/\/www\.youtube(?:-nocookie)?\.com$/i.test(ev.origin)) return;
       let msg = ev.data;
       if (typeof msg === "string") {
@@ -677,10 +696,25 @@
         try { msg = JSON.parse(msg); } catch { return; }
       }
       if (!msg || typeof msg !== "object") return;
-      const ended =
-        (msg.event === "onStateChange" && msg.info === 0) ||
-        (msg.event === "infoDelivery" && msg.info && msg.info.playerState === 0);
-      if (!ended) return;
+      const pState =
+        msg.event === "onStateChange"
+          ? msg.info
+          : (msg.event === "infoDelivery" && msg.info ? msg.info.playerState : undefined);
+      if (typeof pState !== "number") return;
+
+      // Check if this event came from the preloaded warming iframe
+      if (preloadedIdx >= 0 && pState === 1) {
+        const preNode = cardMap.get(preloadedIdx);
+        const preIframe = preNode && preNode.querySelector("iframe");
+        if (preIframe && preIframe.dataset.preloadWarming === "1" && (!ev.source || preIframe.contentWindow === ev.source)) {
+          delete preIframe.dataset.preloadWarming;
+          sendIframeCmd(preloadedIdx, "pauseVideo");
+          sendIframeCmd(preloadedIdx, "seekTo", [0, true]);
+          return;
+        }
+      }
+
+      if (pState !== 0 || isScrubbing || isAnimating || mountedIdx < 0) return;
       const activeNode = cardMap.get(mountedIdx);
       const activeIframe = activeNode && activeNode.querySelector("iframe");
       if (activeIframe && ev.source && activeIframe.contentWindow !== ev.source) return;
