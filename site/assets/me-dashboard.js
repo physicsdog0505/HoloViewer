@@ -947,6 +947,10 @@
         if (saToggle && global.HoloUser && typeof global.HoloUser.getShortsAutoplay === "function") {
           saToggle.checked = Boolean(global.HoloUser.getShortsAutoplay());
         }
+        const maToggle = $("meMusicAutoNextToggle");
+        if (maToggle && global.HoloUser && typeof global.HoloUser.getMusicAutoNextStream === "function") {
+          maToggle.checked = Boolean(global.HoloUser.getMusicAutoNextStream());
+        }
       }
 
       if (actions) {
@@ -969,6 +973,16 @@
       syncToggle.checked = false;
       pauseToggle.disabled = false;
       pauseToggle.checked = Boolean(global.HoloUser && typeof global.HoloUser.getAnonPauseHistory === "function" && global.HoloUser.getAnonPauseHistory());
+      {
+        const saToggle = $("meShortsAutoplayToggle");
+        if (saToggle && global.HoloUser && typeof global.HoloUser.getShortsAutoplay === "function") {
+          saToggle.checked = Boolean(global.HoloUser.getShortsAutoplay());
+        }
+        const maToggle = $("meMusicAutoNextToggle");
+        if (maToggle && global.HoloUser && typeof global.HoloUser.getMusicAutoNextStream === "function") {
+          maToggle.checked = Boolean(global.HoloUser.getMusicAutoNextStream());
+        }
+      }
 
       if (state.configured) {
         if (banner) banner.textContent = "目前為本機匿名紀錄模式。登入 Google 帳號後即可跨裝置同步紀錄，並解鎖「同步觀看紀錄到 YouTube」開關。";
@@ -2274,6 +2288,19 @@
         const res = await global.HoloUser.setShortsAutoplay(checked);
         $("meSettingStatus").textContent = res && res.ok
           ? (checked ? "已開啟 Shorts 自動連播（可能不計入 YouTube 推播與觀看數）" : "已關閉 Shorts 自動連播（手動點擊可回饋至創作者觀看數與推播）")
+          : "儲存失敗，請稍後再試";
+      });
+    }
+
+    const maToggle = $("meMusicAutoNextToggle");
+    if (maToggle && global.HoloUser && typeof global.HoloUser.setMusicAutoNextStream === "function") {
+      maToggle.checked = Boolean(global.HoloUser.getMusicAutoNextStream());
+      maToggle.addEventListener("change", async (e) => {
+        const checked = e.target.checked;
+        $("meSettingStatus").textContent = "儲存中…";
+        const res = await global.HoloUser.setMusicAutoNextStream(checked);
+        $("meSettingStatus").textContent = res && res.ok
+          ? (checked ? "已開啟歌回跨場自動連播（後續場次可能不計入 YouTube 觀看數與紀錄）" : "已關閉歌回跨場自動連播（換場時手動點擊，每場皆可回饋創作者觀看數）")
           : "儲存失敗，請稍後再試";
       });
     }

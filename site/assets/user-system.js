@@ -10,6 +10,7 @@
   const YT_ORIGINS = new Set([NOCOOKIE_ORIGIN, STANDARD_ORIGIN]);
   const SYNC_CACHE_KEY = "hv_sync_yt_embed_v1";
   const SHORTS_AUTOPLAY_KEY = "hv_shorts_autoplay_v1";
+  const MUSIC_AUTO_NEXT_KEY = "hv_music_auto_next_stream_v1";
   const ME_CACHE_KEY = "hv_user_me_cache_v1";
   const FAV_STATUS_CACHE_KEY = "hv_fav_sub_status_v1";
   const FAV_STATUS_TTL_MS = 2 * 60 * 1000; // 2 minutes
@@ -220,6 +221,28 @@
     } catch {}
     if (userState.authenticated) {
       return updateSettings({ settings: { shorts_autoplay: val } });
+    }
+    return { ok: true, localOnly: true };
+  }
+
+  function getMusicAutoNextStream() {
+    if (userState.loaded && userState.authenticated && userState.user && userState.user.settings && typeof userState.user.settings.music_auto_next_stream === "boolean") {
+      return userState.user.settings.music_auto_next_stream;
+    }
+    try {
+      return global.localStorage.getItem(MUSIC_AUTO_NEXT_KEY) === "1";
+    } catch {
+      return false;
+    }
+  }
+
+  async function setMusicAutoNextStream(enabled) {
+    const val = Boolean(enabled);
+    try {
+      global.localStorage.setItem(MUSIC_AUTO_NEXT_KEY, val ? "1" : "0");
+    } catch {}
+    if (userState.authenticated) {
+      return updateSettings({ settings: { music_auto_next_stream: val } });
     }
     return { ok: true, localOnly: true };
   }
@@ -470,6 +493,9 @@
           global.localStorage.setItem(SYNC_CACHE_KEY, userState.user.sync_yt_embed ? "1" : "0");
           if (userState.user.settings && typeof userState.user.settings.shorts_autoplay === "boolean") {
             global.localStorage.setItem(SHORTS_AUTOPLAY_KEY, userState.user.settings.shorts_autoplay ? "1" : "0");
+          }
+          if (userState.user.settings && typeof userState.user.settings.music_auto_next_stream === "boolean") {
+            global.localStorage.setItem(MUSIC_AUTO_NEXT_KEY, userState.user.settings.music_auto_next_stream ? "1" : "0");
           }
         } catch {
           // ignore
@@ -1307,6 +1333,8 @@
     getYtEmbedOrigin,
     getShortsAutoplay,
     setShortsAutoplay,
+    getMusicAutoNextStream,
+    setMusicAutoNextStream,
     recordMediaWatch,
     refresh: refreshUser,
     refreshUser,

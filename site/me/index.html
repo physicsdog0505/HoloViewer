@@ -340,6 +340,19 @@
 
         <div class="me-setting-row">
           <div class="me-setting-info">
+            <div class="me-setting-title">歌回跨場自動連播（Music Autoplay）</div>
+            <div class="me-setting-desc">
+              預設關閉（同一場歌回內仍會自動順播下一首；切換到不同場直播時會對齊時間軸並等待手動點擊播放，確保每場直播都能回饋至創作者的 YouTube 觀看數與觀看紀錄）。開啟後跨場切換也會自動連播；<strong>請注意：依 YouTube 嵌入式播放規範，自動切換的後續場次可能無法計入創作者的 YouTube 觀看數與觀看紀錄</strong>（免登入即可設定）。
+            </div>
+          </div>
+          <label class="me-switch">
+            <input id="meMusicAutoNextToggle" type="checkbox">
+            <span class="me-switch-slider" aria-hidden="true"></span>
+          </label>
+        </div>
+
+        <div class="me-setting-row">
+          <div class="me-setting-info">
             <div class="me-setting-title">暫停站內觀看紀錄</div>
             <div class="me-setting-desc">開啟後將不再累計新的站內觀看時長與影片紀錄。</div>
           </div>
@@ -419,9 +432,9 @@
 </dialog>
 
 <script src="/assets/config.js"></script>
-<script src="/assets/user-system.js?v=34ba56a3"></script>
+<script src="/assets/user-system.js?v=9740feb2"></script>
 <script src="/assets/me-recap-card.js?v=aa21b35a"></script>
-<script src="/assets/me-dashboard.js?v=05128910"></script>
+<script src="/assets/me-dashboard.js?v=59590ec9"></script>
 <script src="/assets/oshi-wall.js?v=dcfc2acb"></script>
 <script src="/assets/feedback-fab.js" defer></script>
 <script src="/assets/ai-help.js" defer></script>
