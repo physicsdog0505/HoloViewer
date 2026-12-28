@@ -19,7 +19,7 @@
   "track_count": 3,
   "playable_track_count": 3,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "博衣こより"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "DpZFzFNjD3U",
+          "title": "當早緊張度120%!靠星街這招忍哭 社恐也給我來~嗷嗚!【早安koyo#312混剪1stLive!】【博衣こより/博衣小夜璃】#朝こよ",
+          "channel_name": "紙喵抱烤肉",
+          "published_at": null,
+          "duration_seconds": 204,
+          "source_start_seconds": 2555,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
