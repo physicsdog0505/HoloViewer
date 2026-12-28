@@ -2858,6 +2858,8 @@ html[data-theme="dark"] .tz-hero .tz-stats {
   /* Keep floating feedback pill compact & unobtrusive at bottom-right above dock */
   body:has(#talentZoneRoot) .feedback-fab {
     top: auto !important;
+    left: auto !important;
+    width: auto !important;
     bottom: calc(74px + env(safe-area-inset-bottom, 0px)) !important;
     right: 10px !important;
     padding: 5px 9px !important;
