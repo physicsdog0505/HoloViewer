@@ -166,7 +166,9 @@
     const src = img.getAttribute("src") || "";
     if (!src.includes("i.ytimg.com/vi/")) return;
     if (src.endsWith("/hq720.jpg")) {
-      img.src = src.replace(/\/hq720\.jpg$/, "/hqdefault.jpg");
+      const isShortThumb = Boolean(img.closest && img.closest(".tz-short-media"));
+      img.src = src.replace(/\/hq720\.jpg$/, isShortThumb ? "/mqdefault.jpg" : "/hqdefault.jpg");
+      if (isShortThumb) img.dataset.thumbFallback = "mq";
     } else if (src.endsWith("/hqdefault.jpg") && img.dataset.thumbFallback !== "mq") {
       img.dataset.thumbFallback = "mq";
       img.src = src.replace(/\/hqdefault\.jpg$/, "/mqdefault.jpg");

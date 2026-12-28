@@ -2089,7 +2089,7 @@ html[data-theme="dark"] .tz-art-switcher {
   text-align: left;
   padding: 0;
   display: block;
-  aspect-ratio: 9 / 15;
+  aspect-ratio: 9 / 16;
   -webkit-mask-image: -webkit-radial-gradient(white, black);
   transition: transform 0.14s ease, box-shadow 0.14s ease;
 }
@@ -2113,12 +2113,12 @@ html[data-theme="dark"] .tz-art-switcher {
   height: 100%;
   object-fit: cover;
   display: block;
-  transform: scale(1.015);
+  transform: scale(1.04);
   transition: transform 0.25s ease;
 }
 
 .tz-short-card:hover .tz-short-media img {
-  transform: scale(1.05);
+  transform: scale(1.07);
 }
 
 .tz-short-media .tz-badge-br {
@@ -2165,7 +2165,7 @@ html[data-theme="dark"] .tz-art-switcher {
 
   .tz-short-card {
     border-radius: 12px;
-    aspect-ratio: 9 / 15.5;
+    aspect-ratio: 9 / 16;
   }
 
   .tz-short-body {
