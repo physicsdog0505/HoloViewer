@@ -27,7 +27,7 @@ CURATED_DIR = PUB_ROOT / "curated"
 WRANGLER_CONFIG = PUB_ROOT / "wrangler.json"
 OFFICIAL_YT_BIOS_PATH = PUB_ROOT / "official_yt_bios.json"
 
-_DIVIDER_RE = re.compile(r"^[\s\-_=─━┈┄・•*＊✼❀✿⋈~～]+$")
+_DIVIDER_RE = re.compile(r"(?:[\-_=─━┈┄]{4,}|^[\s\-_=─━┈┄・•*＊✼❀✿⋈~～🎀✨]+$)")
 _SKIP_BLOCK_RE = re.compile(r"^(?:🎀?\s*NEWS|📢|📣|【✨|ハッシュタグ|Twitter|X\s*[:：]|Member|メンバー|グッズ|ボイス|グッズ|お問い合わせ|お仕事|https?://)", re.I)
 
 
