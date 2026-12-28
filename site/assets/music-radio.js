@@ -433,9 +433,12 @@
     }
   }
 
+  let radioPanelRenderSeq = 0;
+
   async function renderRadioPanel() {
     const panel = $("mzRadioPanel");
     if (!panel) return;
+    const seq = ++radioPanelRenderSeq;
     panel.replaceChildren();
 
     const hero = el("div", "mz-radio-hero");
@@ -463,6 +466,7 @@
     panel.appendChild(hero);
 
     await loadRadioLobby(false);
+    if (seq !== radioPanelRenderSeq) return;
 
     // Merge user's unlisted/own rooms + public rooms without duplicates
     const seen = new Set();
