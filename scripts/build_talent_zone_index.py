@@ -980,7 +980,7 @@ def build_talent_index(
     conn.row_factory = sqlite3.Row
     rows = conn.execute(
         """
-        SELECT video_id, title, description, published_at, duration, actual_start, actual_end, availability
+        SELECT video_id, title, description, published_at, duration, actual_start, actual_end, availability, is_live
         FROM videos
         WHERE channel_id = ?
           AND COALESCE(availability, '') != 'unavailable'
@@ -1063,17 +1063,55 @@ def build_talent_index(
             continue
 
         # Route #shorts promos and ultra-short test clips (<= 65s) out of live VODs
-        if re.search(r"#shorts\b", title, re.I) or (0 < dur_sec <= 65):
+        if re.search(r"#shorts?\b", title, re.I) or (0 < dur_sec <= 65):
             non_live_videos.append({
                 "id": vid,
                 "title": title,
                 "date": pub,
                 "year": year,
                 "duration": dur_sec,
-                "kind": "shorts" if re.search(r"#shorts\b", title, re.I) else "special",
+                "kind": "shorts" if re.search(r"#shorts?\b", title, re.I) or (int(r["is_live"] or 0) == 0 and 0 < dur_sec <= 62) else "special",
                 "has_zh_sub": has_sub,
             })
             continue
+
+        # Auto-route newly uploaded uncurated non-live videos (MVs, Covers, PVs, Specials)
+        if not curated and int(r["is_live"] or 0) == 0 and not r["actual_start"] and dur_sec > 0:
+            if dur_sec <= 600 and re.search(r"歌ってみた|\bcover\b|カバー", title, re.I):
+                music_videos.append({
+                    "id": vid,
+                    "title": title,
+                    "date": pub,
+                    "year": year,
+                    "duration": dur_sec,
+                    "kind": "cover",
+                    "has_zh_sub": has_sub,
+                    "collabs": detect_collabs(title, desc),
+                })
+                continue
+            if dur_sec <= 600 and re.search(r"original\s*song|オリジナル曲|official\s*mv|\bmv\b|music\s*video|アニメmv|アニメーションmv", title, re.I):
+                music_videos.append({
+                    "id": vid,
+                    "title": title,
+                    "date": pub,
+                    "year": year,
+                    "duration": dur_sec,
+                    "kind": "original",
+                    "has_zh_sub": has_sub,
+                    "collabs": detect_collabs(title, desc),
+                })
+                continue
+            if dur_sec <= 900:
+                non_live_videos.append({
+                    "id": vid,
+                    "title": title,
+                    "date": pub,
+                    "year": year,
+                    "duration": dur_sec,
+                    "kind": "special",
+                    "has_zh_sub": has_sub,
+                })
+                continue
 
         # Skip unstarted/upcoming placeholder rows (no duration and no actual_start) from archived VODs
         if dur_sec == 0 and not r["actual_start"] and not has_sub:
