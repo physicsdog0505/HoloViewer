@@ -299,11 +299,15 @@
         const participantBlobs = (stream.participants || []).map((p) =>
           getMemberBlob(memberIndex, p, null)
         );
+        stream._streamMemberBlob = normalizeText(
+          [stream.channel_name, hostBlob, ...participantBlobs].filter(Boolean).join(" ")
+        );
         stream._streamBlob = normalizeText(
           [stream.title, stream.channel_name, hostBlob, ...participantBlobs, stream.category].join(" ")
         );
       }
       const streamBlob = stream._streamBlob;
+      const streamMemberBlob = stream._streamMemberBlob;
 
       let isHostMatch = false;
       const matchedGuestFilters = [];
@@ -365,8 +369,11 @@
       let onlyStreamTokens = false;
 
       if (tokens.length > 0) {
-        // Check which tokens match stream-level metadata vs track-level metadata
+        // Require non-member keyword tokens to co-occur inside the same track (or all inside stream metadata),
+        // so a phrase like "HOLY NIGHT" cannot split across stream title ("Acapella Night") and an unrelated
+        // track alias ("Holy Knight"). Member/channel tokens still cross-match with any track in the stream.
         const streamTokenHits = tokenMatchers.map((fn) => fn(streamBlob));
+        const streamMemberTokenHits = tokenMatchers.map((fn) => fn(streamMemberBlob));
         const nonStreamIndices = [];
         for (let ti = 0; ti < streamTokenHits.length; ti++) {
           if (!streamTokenHits[ti]) nonStreamIndices.push(ti);
@@ -392,10 +399,11 @@
           }
           const trackBlob = t._trackBlob;
 
-          // Every token must match either streamBlob or trackBlob
+          // Every token must match either trackBlob itself or streamMemberBlob (host/participants),
+          // preventing unrelated stream title words from combining with track aliases.
           let trackSatisfiesAll = true;
           for (let ti = 0; ti < tokenMatchers.length; ti++) {
-            if (!streamTokenHits[ti] && !tokenMatchers[ti](trackBlob)) {
+            if (!streamMemberTokenHits[ti] && !tokenMatchers[ti](trackBlob)) {
               trackSatisfiesAll = false;
               break;
             }
