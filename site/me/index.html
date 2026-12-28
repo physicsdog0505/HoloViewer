@@ -327,6 +327,19 @@
 
         <div class="me-setting-row">
           <div class="me-setting-info">
+            <div class="me-setting-title">Shorts 自動連播（Autoplay）</div>
+            <div class="me-setting-desc">
+              預設關閉（手動點擊畫面播放，確保每次觀看都能回饋至創作者的 YouTube 觀看數、觀看紀錄與推播演算法）。開啟後滑動與播畢時會自動連播下一支 Shorts；<strong>請注意：依 YouTube 嵌入式播放規範，自動播放可能無法回饋至創作者的 YouTube 觀看數與推播</strong>（站內 /me/ 的 Shorts 觀看紀錄不受影響）。
+            </div>
+          </div>
+          <label class="me-switch">
+            <input id="meShortsAutoplayToggle" type="checkbox">
+            <span class="me-switch-slider" aria-hidden="true"></span>
+          </label>
+        </div>
+
+        <div class="me-setting-row">
+          <div class="me-setting-info">
             <div class="me-setting-title">暫停站內觀看紀錄</div>
             <div class="me-setting-desc">開啟後將不再累計新的站內觀看時長與影片紀錄。</div>
           </div>
@@ -406,9 +419,9 @@
 </dialog>
 
 <script src="/assets/config.js"></script>
-<script src="/assets/user-system.js?v=7a7c35e8"></script>
+<script src="/assets/user-system.js?v=34ba56a3"></script>
 <script src="/assets/me-recap-card.js?v=aa21b35a"></script>
-<script src="/assets/me-dashboard.js?v=51354125"></script>
+<script src="/assets/me-dashboard.js?v=05128910"></script>
 <script src="/assets/oshi-wall.js?v=dcfc2acb"></script>
 <script src="/assets/feedback-fab.js" defer></script>
 <script src="/assets/ai-help.js" defer></script>

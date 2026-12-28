@@ -942,6 +942,12 @@
       syncToggle.checked = Boolean(state.user.sync_yt_embed);
       pauseToggle.disabled = false;
       pauseToggle.checked = Boolean(state.user.pause_history);
+      {
+        const saToggle = $("meShortsAutoplayToggle");
+        if (saToggle && global.HoloUser && typeof global.HoloUser.getShortsAutoplay === "function") {
+          saToggle.checked = Boolean(global.HoloUser.getShortsAutoplay());
+        }
+      }
 
       if (actions) {
         const logoutBtn = el("button", "me-secondary-btn", "登出帳號");
@@ -2258,6 +2264,19 @@
         ? (checked ? "已開啟：下次載入播放器將改用標準 YouTube 嵌入" : "已關閉：改回 youtube-nocookie 隱私模式")
         : "儲存失敗，請稍後再試";
     });
+
+    const saToggle = $("meShortsAutoplayToggle");
+    if (saToggle && global.HoloUser && typeof global.HoloUser.setShortsAutoplay === "function") {
+      saToggle.checked = Boolean(global.HoloUser.getShortsAutoplay());
+      saToggle.addEventListener("change", async (e) => {
+        const checked = e.target.checked;
+        $("meSettingStatus").textContent = "儲存中…";
+        const res = await global.HoloUser.setShortsAutoplay(checked);
+        $("meSettingStatus").textContent = res && res.ok
+          ? (checked ? "已開啟 Shorts 自動連播（可能不計入 YouTube 推播與觀看數）" : "已關閉 Shorts 自動連播（手動點擊可回饋至創作者觀看數與推播）")
+          : "儲存失敗，請稍後再試";
+      });
+    }
 
     $("mePauseToggle").addEventListener("change", async (e) => {
       const checked = e.target.checked;

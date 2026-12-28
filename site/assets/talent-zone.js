@@ -294,6 +294,9 @@
     const embedOrigin = (window.HoloUser && typeof window.HoloUser.getYtEmbedOrigin === "function")
       ? window.HoloUser.getYtEmbedOrigin()
       : "https://www.youtube-nocookie.com";
+    const autoPlayShorts = Boolean(
+      window.HoloUser && typeof window.HoloUser.getShortsAutoplay === "function" && window.HoloUser.getShortsAutoplay()
+    );
 
     els.modal.classList.add("is-video-mode", "is-shorts-deck");
     document.documentElement.classList.add("tz-shorts-deck-open");
@@ -357,19 +360,26 @@
       }
     }
 
-    function createShortIframe(item) {
+    function createShortIframe(item, autoplay = false, isPreload = false) {
       const originParam = `&enablejsapi=1&origin=${encodeURIComponent(window.location.origin)}`;
-      const src = `${embedOrigin}/embed/${encodeURIComponent(item.id)}?autoplay=0&rel=0&playsinline=1${originParam}`;
+      const muteParam = isPreload ? "&mute=1" : "";
+      const src = `${embedOrigin}/embed/${encodeURIComponent(item.id)}?autoplay=${autoplay ? 1 : 0}${muteParam}&rel=0&playsinline=1${originParam}`;
       const iframe = document.createElement("iframe");
       iframe.src = src;
       iframe.title = item.title || "YouTube Short";
       iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen";
       iframe.referrerPolicy = "strict-origin-when-cross-origin";
       iframe.allowFullscreen = true;
+      if (isPreload) iframe.dataset.preloadWarming = "1";
       iframe.addEventListener("load", () => {
         try {
           iframe.contentWindow.postMessage(JSON.stringify({ event: "listening", id: 1, channel: "widget" }), "*");
           iframe.contentWindow.postMessage(JSON.stringify({ event: "command", func: "addEventListener", args: ["onStateChange"] }), "*");
+          if (iframe.dataset.playOnReady === "1") {
+            iframe.contentWindow.postMessage(JSON.stringify({ event: "command", func: "unMute", args: [] }), "*");
+            iframe.contentWindow.postMessage(JSON.stringify({ event: "command", func: "playVideo", args: [] }), "*");
+            delete iframe.dataset.playOnReady;
+          }
         } catch (_e) {}
       });
       return iframe;
@@ -461,8 +471,7 @@
         if (!node || !item) return;
         const slot = node.querySelector(".tz-sdeck-iframe-slot");
         if (!slot || slot.querySelector("iframe")) return;
-        // Preload player shell with autoplay=0 so manual click starts immediately & counts for YT history/views
-        slot.appendChild(createShortIframe(item));
+        slot.appendChild(createShortIframe(item, autoPlayShorts, autoPlayShorts));
         node.classList.add("is-preloaded");
         preloadedIdx = nextIdx;
       }, 300);
@@ -485,21 +494,35 @@
       const slot = node.querySelector(".tz-sdeck-iframe-slot");
       if (!slot) return;
 
-      // Fast path: promote already-preloaded autoplay=0 iframe
+      // Fast path: promote already-preloaded iframe
       const existingIframe = preloadedIdx === idx ? slot.querySelector("iframe") : null;
       if (existingIframe) {
         preloadedIdx = -1;
-        node.classList.remove("is-preloaded");
-        node.classList.add("has-iframe");
+        delete existingIframe.dataset.preloadWarming;
         mountedIdx = idx;
         mountedSinceMs = Date.now();
+        if (autoPlayShorts) {
+          existingIframe.dataset.playOnReady = "1";
+          sendIframeCmd(idx, "unMute");
+          sendIframeCmd(idx, "seekTo", [0, true]);
+          setTimeout(() => {
+            if (mountedIdx !== idx) return;
+            sendIframeCmd(idx, "unMute");
+            sendIframeCmd(idx, "playVideo");
+            node.classList.remove("is-preloaded");
+            node.classList.add("has-iframe");
+          }, 80);
+        } else {
+          node.classList.remove("is-preloaded");
+          node.classList.add("has-iframe");
+        }
         schedulePreloadNext(idx);
         return;
       }
 
-      // Fresh mount with autoplay=0 (user clicks inside YouTube player to play)
+      // Fresh mount respecting user's Shorts autoplay preference
       slot.innerHTML = "";
-      slot.appendChild(createShortIframe(item));
+      slot.appendChild(createShortIframe(item, autoPlayShorts, false));
       node.classList.remove("is-preloaded");
       node.classList.add("has-iframe");
       mountedIdx = idx;
@@ -810,6 +833,9 @@
     const embedOrigin = (window.HoloUser && typeof window.HoloUser.getYtEmbedOrigin === "function")
       ? window.HoloUser.getYtEmbedOrigin()
       : "https://www.youtube-nocookie.com";
+    const autoPlayShorts = Boolean(
+      window.HoloUser && typeof window.HoloUser.getShortsAutoplay === "function" && window.HoloUser.getShortsAutoplay()
+    );
     const embedSrc = `${embedOrigin}/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0&playsinline=1${startParam}`;
     const extraBtn = vodLink
       ? `<div class="tz-modal-vod-cta">

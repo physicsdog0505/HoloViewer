@@ -9,6 +9,7 @@
   const STANDARD_ORIGIN = "https://www.youtube.com";
   const YT_ORIGINS = new Set([NOCOOKIE_ORIGIN, STANDARD_ORIGIN]);
   const SYNC_CACHE_KEY = "hv_sync_yt_embed_v1";
+  const SHORTS_AUTOPLAY_KEY = "hv_shorts_autoplay_v1";
   const ME_CACHE_KEY = "hv_user_me_cache_v1";
   const FAV_STATUS_CACHE_KEY = "hv_fav_sub_status_v1";
   const FAV_STATUS_TTL_MS = 2 * 60 * 1000; // 2 minutes
@@ -199,6 +200,28 @@
     } catch {
       return NOCOOKIE_ORIGIN;
     }
+  }
+
+  function getShortsAutoplay() {
+    if (userState.loaded && userState.authenticated && userState.user && userState.user.settings && typeof userState.user.settings.shorts_autoplay === "boolean") {
+      return userState.user.settings.shorts_autoplay;
+    }
+    try {
+      return global.localStorage.getItem(SHORTS_AUTOPLAY_KEY) === "1";
+    } catch {
+      return false;
+    }
+  }
+
+  async function setShortsAutoplay(enabled) {
+    const val = Boolean(enabled);
+    try {
+      global.localStorage.setItem(SHORTS_AUTOPLAY_KEY, val ? "1" : "0");
+    } catch {}
+    if (userState.authenticated) {
+      return updateSettings({ settings: { shorts_autoplay: val } });
+    }
+    return { ok: true, localOnly: true };
   }
 
   function loadAnonFavorites() {
@@ -445,6 +468,9 @@
       if (userState.authenticated) {
         try {
           global.localStorage.setItem(SYNC_CACHE_KEY, userState.user.sync_yt_embed ? "1" : "0");
+          if (userState.user.settings && typeof userState.user.settings.shorts_autoplay === "boolean") {
+            global.localStorage.setItem(SHORTS_AUTOPLAY_KEY, userState.user.settings.shorts_autoplay ? "1" : "0");
+          }
         } catch {
           // ignore
         }
@@ -1279,6 +1305,8 @@
   global.HoloUser = Object.freeze({
     getState: getPublicState,
     getYtEmbedOrigin,
+    getShortsAutoplay,
+    setShortsAutoplay,
     recordMediaWatch,
     refresh: refreshUser,
     refreshUser,
