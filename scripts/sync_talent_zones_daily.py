@@ -13,6 +13,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import subprocess
 import sys
 from datetime import datetime, timezone
@@ -24,6 +25,81 @@ PUB_ROOT = Path.home() / ".holoviewer" / "talent-static-publication"
 TALENT_JSON_DIR = PUB_ROOT / "public" / "data" / "talent"
 CURATED_DIR = PUB_ROOT / "curated"
 WRANGLER_CONFIG = PUB_ROOT / "wrangler.json"
+OFFICIAL_YT_BIOS_PATH = PUB_ROOT / "official_yt_bios.json"
+
+_DIVIDER_RE = re.compile(r"^[\s\-_=─━┈┄・•*＊✼❀✿⋈~～]+$")
+_SKIP_BLOCK_RE = re.compile(r"^(?:🎀?\s*NEWS|📢|📣|【✨|ハッシュタグ|Twitter|X\s*[:：]|Member|メンバー|グッズ|ボイス|グッズ|お問い合わせ|お仕事|https?://)", re.I)
+
+
+def extract_verbatim_yt_intro(desc: str) -> str:
+    """Extract the talent's verbatim self-introduction from YouTube channel description."""
+    if not desc:
+        return ""
+    blocks: list[list[str]] = [[]]
+    for raw_ln in desc.splitlines():
+        ln = raw_ln.strip()
+        if not ln:
+            continue
+        if _DIVIDER_RE.match(ln):
+            if blocks[-1]:
+                blocks.append([])
+            continue
+        blocks[-1].append(ln)
+
+    for block in blocks:
+        if not block:
+            continue
+        first = block[0]
+        if _SKIP_BLOCK_RE.search(first) or "http://" in first or "https://" in first:
+            continue
+        if len(block) >= 2 and len(first) <= 24:
+            second = block[1]
+            if not _SKIP_BLOCK_RE.search(second) and "http://" not in second and "https://" not in second and not second.startswith("#") and not second.startswith("【"):
+                return f"{first} {second}"
+        return first
+    return ""
+
+
+def refresh_official_yt_bios(talents: list[str]) -> None:
+    """Fetch verbatim official YouTube About descriptions for all talents and cache locally."""
+    cache: dict[str, dict[str, str]] = {}
+    if OFFICIAL_YT_BIOS_PATH.exists():
+        try:
+            cache = json.loads(OFFICIAL_YT_BIOS_PATH.read_text(encoding="utf-8"))
+        except Exception:
+            cache = {}
+
+    updated = False
+    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    for slug in talents:
+        jpath = TALENT_JSON_DIR / f"{slug}.json"
+        if not jpath.exists():
+            continue
+        try:
+            cid = str((json.loads(jpath.read_text(encoding="utf-8")).get("talent") or {}).get("channel_id") or "").strip()
+        except Exception:
+            continue
+        if not cid.startswith("UC"):
+            continue
+        try:
+            html = subprocess.check_output(
+                ["curl", "-fsSL", "--max-time", "15", "-H", "Accept-Language: ja,en;q=0.8", f"https://www.youtube.com/channel/{cid}/about"],
+                stderr=subprocess.DEVNULL,
+            ).decode("utf-8", errors="replace")
+            m = re.search(r'"channelMetadataRenderer":\{"title":".*?","description":"((?:[^"\\]|\\.)*)"', html)
+            if not m:
+                continue
+            desc = json.loads('"' + m.group(1) + '"')
+            intro = extract_verbatim_yt_intro(desc)
+            if intro and cache.get(slug, {}).get("text") != intro:
+                cache[slug] = {"source": "YouTube", "channel_id": cid, "text": intro, "fetched_at": now_iso}
+                updated = True
+                print(f"  [yt-bio] {slug}: {intro}")
+        except Exception as exc:
+            print(f"  [yt-bio WARN] {slug}: {exc}", file=sys.stderr)
+
+    if updated or not OFFICIAL_YT_BIOS_PATH.exists():
+        OFFICIAL_YT_BIOS_PATH.write_text(json.dumps(cache, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 def content_digest(json_path: Path) -> tuple[str, dict[str, int], bool]:
@@ -65,6 +141,8 @@ def main() -> int:
 
     ts = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     print(f"[talent-daily-sync] {ts} syncing {len(talents)} talents: {', '.join(talents)}")
+
+    refresh_official_yt_bios(talents)
 
     changed: list[str] = []
     failed: list[str] = []

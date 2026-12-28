@@ -344,13 +344,47 @@
     const officialUrl = talent.official_url || talent.youtube_url || "#";
     const subName = i18n.getLang() === "en" ? talent.name_en : i18n.getLang() === "ja" ? "" : talent.name_zh;
     els.title.innerHTML = `<a class="tz-title-link" href="${esc(officialUrl)}" target="_blank" rel="noopener noreferrer"><span class="tz-title-main">${esc(talent.name_jp)}</span>${subName ? `<span class="tz-title-sub">${esc(subName)}</span>` : ""}<span class="tz-title-ext" aria-hidden="true">↗</span></a>`;
-    const rawBio =
-      (talent.bio_i18n && (talent.bio_i18n[lang] || talent.bio_i18n.zh)) ||
-      (talent.slug === "roboco" ? t("robocoBio") : (talent.bio || talent.tagline || ""));
-    els.tagline.innerHTML = esc(rawBio).replace(
-      /@([A-Za-z0-9_]{1,20})/g,
-      '<a class="tz-bio-link" href="https://x.com/$1" target="_blank" rel="noopener noreferrer">@$1</a>'
-    );
+    // Always display verbatim official bio(s) as written by the talent — never translate via i18n.
+    const officialBios = Array.isArray(talent.official_bios) && talent.official_bios.length > 0
+      ? talent.official_bios.filter((b) => b && b.text)
+      : [{ source: "YouTube", text: talent.bio || talent.tagline || "" }].filter((b) => b.text);
+
+    const renderBioHtml = (entry) => {
+      const body = esc(entry.text).replace(
+        /@([A-Za-z0-9_]{1,20})/g,
+        '<a class="tz-bio-link" href="https://x.com/$1" target="_blank" rel="noopener noreferrer">@$1</a>'
+      );
+      const badge = entry.source
+        ? `<span class="tz-bio-source">${esc(entry.source)}</span>`
+        : "";
+      return `${badge}<span class="tz-bio-text">${body}</span>`;
+    };
+
+    if (els.tagline._bioTimer) {
+      clearInterval(els.tagline._bioTimer);
+      els.tagline._bioTimer = null;
+    }
+    if (officialBios.length > 0) {
+      let bioIdx = 0;
+      els.tagline.classList.remove("is-fading");
+      els.tagline.innerHTML = renderBioHtml(officialBios[0]);
+      if (officialBios.length > 1 && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        let hovered = false;
+        els.tagline.onmouseenter = () => { hovered = true; };
+        els.tagline.onmouseleave = () => { hovered = false; };
+        els.tagline._bioTimer = setInterval(() => {
+          if (hovered || document.hidden) return;
+          els.tagline.classList.add("is-fading");
+          setTimeout(() => {
+            bioIdx = (bioIdx + 1) % officialBios.length;
+            els.tagline.innerHTML = renderBioHtml(officialBios[bioIdx]);
+            els.tagline.classList.remove("is-fading");
+          }, 260);
+        }, 7000);
+      }
+    } else {
+      els.tagline.textContent = "";
+    }
 
     if (els.socialLinks && Array.isArray(talent.links)) {
       const accountLinks = talent.links.filter((lk) => lk.avatar);

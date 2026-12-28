@@ -1369,14 +1369,42 @@ def build_talent_index(
         else:
             program_tabs.append({"id": rule["id"], "kind": kind, "label": rule["label"]})
 
+    talent_meta = {
+        k: v
+        for k, v in cfg.items()
+        if k not in ("non_live_ids", "featured_vod_ids", "voice_packs", "voice_packs_credit", "program_tab_rules", "bio_i18n", "tagline_i18n")
+    }
+
+    # Apply verbatim official YouTube bio (and optional official X bio) without translation or AI rewrite.
+    official_bios_cache_path = Path.home() / ".holoviewer" / "talent-static-publication" / "official_yt_bios.json"
+    official_bios: list[dict[str, str]] = []
+    if official_bios_cache_path.exists():
+        try:
+            yt_cache = json.loads(official_bios_cache_path.read_text(encoding="utf-8"))
+            yt_entry = yt_cache.get(talent_key) or yt_cache.get(channel_id)
+            if isinstance(yt_entry, dict) and str(yt_entry.get("text") or "").strip():
+                yt_text = str(yt_entry["text"]).strip()
+                talent_meta["bio"] = yt_text
+                talent_meta["tagline"] = yt_text
+                official_bios.append({"source": "YouTube", "text": yt_text})
+        except Exception:
+            pass
+
+    x_bio = str(cfg.get("official_x_bio") or "").strip()
+    if x_bio and all(b["text"] != x_bio for b in official_bios):
+        official_bios.append({"source": "X", "text": x_bio})
+
+    if not official_bios:
+        fallback_text = str(talent_meta.get("bio") or talent_meta.get("tagline") or "").strip()
+        if fallback_text:
+            official_bios.append({"source": "YouTube", "text": fallback_text})
+
+    talent_meta["official_bios"] = official_bios
+
     payload = {
         "schema_version": 1,
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "talent": {
-            k: v
-            for k, v in cfg.items()
-            if k not in ("non_live_ids", "featured_vod_ids", "voice_packs", "voice_packs_credit", "program_tab_rules")
-        },
+        "talent": talent_meta,
         "stats": stats,
         "featured_vod_ids": featured_vod_ids,
         "program_tabs": program_tabs,
