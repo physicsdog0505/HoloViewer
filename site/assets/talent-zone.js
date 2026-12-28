@@ -471,23 +471,23 @@
       const slot = node.querySelector(".tz-sdeck-iframe-slot");
       if (!slot) return;
 
-      // Fast path: promote already-buffered preloaded iframe with ZERO reload stutter!
+      // Fast path: promote already-buffered preloaded iframe (already paused & unmuted at 0:00)
       const existingIframe = preloadedIdx === idx ? slot.querySelector("iframe") : null;
       if (existingIframe) {
         preloadedIdx = -1;
         delete existingIframe.dataset.preloadWarming;
-        node.classList.remove("is-preloaded");
-        node.classList.add("has-iframe");
         mountedIdx = idx;
         existingIframe.dataset.playOnReady = "1";
+        // Ensure unMute is applied BEFORE playVideo so video never starts silently
         sendIframeCmd(idx, "unMute");
-        sendIframeCmd(idx, "playVideo");
+        sendIframeCmd(idx, "seekTo", [0, true]);
         setTimeout(() => {
-          if (mountedIdx === idx) {
-            sendIframeCmd(idx, "unMute");
-            sendIframeCmd(idx, "playVideo");
-          }
-        }, 90);
+          if (mountedIdx !== idx) return;
+          sendIframeCmd(idx, "unMute");
+          sendIframeCmd(idx, "playVideo");
+          node.classList.remove("is-preloaded");
+          node.classList.add("has-iframe");
+        }, 80);
         schedulePreloadNext(idx);
         return;
       }
@@ -710,6 +710,10 @@
           delete preIframe.dataset.preloadWarming;
           sendIframeCmd(preloadedIdx, "pauseVideo");
           sendIframeCmd(preloadedIdx, "seekTo", [0, true]);
+          // Pre-unmute while paused so when promoted later, audio and video start simultaneously
+          setTimeout(() => {
+            if (preloadedIdx >= 0) sendIframeCmd(preloadedIdx, "unMute");
+          }, 120);
           return;
         }
       }
