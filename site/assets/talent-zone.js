@@ -357,28 +357,19 @@
       }
     }
 
-    function createShortIframe(item, autoplay, isPreload = false) {
+    function createShortIframe(item) {
       const originParam = `&enablejsapi=1&origin=${encodeURIComponent(window.location.origin)}`;
-      const muteParam = isPreload ? "&mute=1" : "";
-      const src = `${embedOrigin}/embed/${encodeURIComponent(item.id)}?autoplay=${autoplay ? 1 : 0}${muteParam}&rel=0&playsinline=1${originParam}`;
+      const src = `${embedOrigin}/embed/${encodeURIComponent(item.id)}?autoplay=0&rel=0&playsinline=1${originParam}`;
       const iframe = document.createElement("iframe");
       iframe.src = src;
       iframe.title = item.title || "YouTube Short";
       iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen";
       iframe.referrerPolicy = "strict-origin-when-cross-origin";
       iframe.allowFullscreen = true;
-      if (isPreload) {
-        iframe.dataset.preloadWarming = "1";
-      }
       iframe.addEventListener("load", () => {
         try {
           iframe.contentWindow.postMessage(JSON.stringify({ event: "listening", id: 1, channel: "widget" }), "*");
           iframe.contentWindow.postMessage(JSON.stringify({ event: "command", func: "addEventListener", args: ["onStateChange"] }), "*");
-          if (iframe.dataset.playOnReady === "1") {
-            iframe.contentWindow.postMessage(JSON.stringify({ event: "command", func: "unMute", args: [] }), "*");
-            iframe.contentWindow.postMessage(JSON.stringify({ event: "command", func: "playVideo", args: [] }), "*");
-            delete iframe.dataset.playOnReady;
-          }
         } catch (_e) {}
       });
       return iframe;
@@ -470,9 +461,8 @@
         if (!node || !item) return;
         const slot = node.querySelector(".tz-sdeck-iframe-slot");
         if (!slot || slot.querySelector("iframe")) return;
-        // Warm up with autoplay=1&mute=1 so YouTube actually buffers video frames,
-        // then onYtMessage immediately pauses & seeks to 0 on first PLAYING event.
-        slot.appendChild(createShortIframe(item, true, true));
+        // Preload player shell with autoplay=0 so manual click starts immediately & counts for YT history/views
+        slot.appendChild(createShortIframe(item));
         node.classList.add("is-preloaded");
         preloadedIdx = nextIdx;
       }, 300);
@@ -495,31 +485,21 @@
       const slot = node.querySelector(".tz-sdeck-iframe-slot");
       if (!slot) return;
 
-      // Fast path: promote already-buffered preloaded iframe (already paused & unmuted at 0:00)
+      // Fast path: promote already-preloaded autoplay=0 iframe
       const existingIframe = preloadedIdx === idx ? slot.querySelector("iframe") : null;
       if (existingIframe) {
         preloadedIdx = -1;
-        delete existingIframe.dataset.preloadWarming;
+        node.classList.remove("is-preloaded");
+        node.classList.add("has-iframe");
         mountedIdx = idx;
         mountedSinceMs = Date.now();
-        existingIframe.dataset.playOnReady = "1";
-        // Ensure unMute is applied BEFORE playVideo so video never starts silently
-        sendIframeCmd(idx, "unMute");
-        sendIframeCmd(idx, "seekTo", [0, true]);
-        setTimeout(() => {
-          if (mountedIdx !== idx) return;
-          sendIframeCmd(idx, "unMute");
-          sendIframeCmd(idx, "playVideo");
-          node.classList.remove("is-preloaded");
-          node.classList.add("has-iframe");
-        }, 80);
         schedulePreloadNext(idx);
         return;
       }
 
-      // Fresh mount fallback
+      // Fresh mount with autoplay=0 (user clicks inside YouTube player to play)
       slot.innerHTML = "";
-      slot.appendChild(createShortIframe(item, true, false));
+      slot.appendChild(createShortIframe(item));
       node.classList.remove("is-preloaded");
       node.classList.add("has-iframe");
       mountedIdx = idx;
