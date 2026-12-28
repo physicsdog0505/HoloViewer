@@ -2492,9 +2492,11 @@
     await ensureYouTubeApi();
 
     if (!state.ytPlayer) {
+      const safeStartInt = Math.max(0, Math.floor(Number(startSec) || 0));
       state.ytLoadedVideoId = videoId;
       state.ytPlayerReady = false;
       state.radioAwaitingInitialClick = state.playMode === "sync_radio";
+      state.initialClickTargetSec = Number(startSec) || 0;
       state.ytPlayer = window.HoloViewerYoutubeEmbed.mount(window.YT,"mzYtPlayerHost", {
         videoId,
         playerVars: {
@@ -2504,17 +2506,22 @@
           modestbranding: 1,
           enablejsapi: 1,
           origin: location.origin,
-          start: startSec,
+          start: safeStartInt,
         },
         events: {
           onReady: (e) => {
             state.ytPlayerReady = true;
             const target = state.pendingTarget;
+            const wantVid = (target && target.videoId) || state.ytLoadedVideoId;
+            const wantStart = (target && Number.isFinite(Number(target.startSeconds)))
+              ? Number(target.startSeconds)
+              : (Number(startSec) || 0);
+            state.initialClickTargetSec = wantStart;
             try {
-              if (target && target.videoId !== state.ytLoadedVideoId) {
-                state.ytLoadedVideoId = target.videoId;
+              if (wantVid !== state.ytLoadedVideoId || wantStart > 0) {
+                state.ytLoadedVideoId = wantVid;
                 if (typeof e.target.cueVideoById === "function") {
-                  e.target.cueVideoById({ videoId: target.videoId, startSeconds: target.startSeconds });
+                  e.target.cueVideoById({ videoId: wantVid, startSeconds: Math.max(0, wantStart) });
                 }
               }
             } catch {}
@@ -2558,6 +2565,18 @@
       $("mzAutoplayGate").hidden = true;
       setPlayPauseIcon(true);
       startPlaybackPolling();
+      if (state.initialClickTargetSec !== null && state.initialClickTargetSec !== undefined) {
+        const expectedStart = Number(state.initialClickTargetSec) || 0;
+        state.initialClickTargetSec = null;
+        if (state.playMode !== "sync_radio" && expectedStart > 0 && state.ytPlayer && typeof state.ytPlayer.getCurrentTime === "function") {
+          try {
+            const curT = Number(state.ytPlayer.getCurrentTime() || 0);
+            if (Math.abs(curT - expectedStart) > 3 && typeof state.ytPlayer.seekTo === "function") {
+              state.ytPlayer.seekTo(expectedStart, true);
+            }
+          } catch {}
+        }
+      }
       if (state.radioAwaitingInitialClick) {
         state.radioAwaitingInitialClick = false;
         if (
