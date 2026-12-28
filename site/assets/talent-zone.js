@@ -331,10 +331,31 @@
     let settleTimer = null;
     let rafId = null;
     let mountedIdx = -1;
+    let mountedSinceMs = 0;
     let preloadedIdx = -1;
     let preloadTimer = null;
     let renderedCenterIdx = -999;
     const cardMap = new Map(); // idx -> DOM element
+
+    function flushActiveShortWatch(useBeacon = false) {
+      if (mountedIdx < 0 || !mountedSinceMs) return;
+      const elapsedSec = Math.round((Date.now() - mountedSinceMs) / 1000);
+      mountedSinceMs = 0;
+      const item = allShorts[mountedIdx];
+      const talent = state.data && state.data.talent;
+      if (!item || !talent || !talent.channel_id || elapsedSec < 3) return;
+      if (window.HoloUser && typeof window.HoloUser.recordMediaWatch === "function") {
+        window.HoloUser.recordMediaWatch({
+          videoId: item.id,
+          channelId: talent.channel_id,
+          channelName: talent.name_jp || talent.name_zh || "",
+          videoTitle: item.title || "",
+          deltaSeconds: elapsedSec,
+          source: "shorts",
+          useBeacon,
+        });
+      }
+    }
 
     function createShortIframe(item, autoplay, isPreload = false) {
       const originParam = `&enablejsapi=1&origin=${encodeURIComponent(window.location.origin)}`;
@@ -343,7 +364,8 @@
       const iframe = document.createElement("iframe");
       iframe.src = src;
       iframe.title = item.title || "YouTube Short";
-      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen";
+      iframe.referrerPolicy = "strict-origin-when-cross-origin";
       iframe.allowFullscreen = true;
       if (isPreload) {
         iframe.dataset.preloadWarming = "1";
@@ -426,6 +448,7 @@
 
     function unmountIframe() {
       clearTimeout(preloadTimer);
+      flushActiveShortWatch(false);
       if (mountedIdx >= 0) {
         clearSlotAt(mountedIdx);
         mountedIdx = -1;
@@ -461,6 +484,7 @@
 
       // Pause & clear previous active iframe (unless it happens to be our target)
       if (mountedIdx >= 0 && mountedIdx !== idx) {
+        flushActiveShortWatch(false);
         clearSlotAt(mountedIdx);
         mountedIdx = -1;
       }
@@ -477,6 +501,7 @@
         preloadedIdx = -1;
         delete existingIframe.dataset.preloadWarming;
         mountedIdx = idx;
+        mountedSinceMs = Date.now();
         existingIframe.dataset.playOnReady = "1";
         // Ensure unMute is applied BEFORE playVideo so video never starts silently
         sendIframeCmd(idx, "unMute");
@@ -498,6 +523,7 @@
       node.classList.remove("is-preloaded");
       node.classList.add("has-iframe");
       mountedIdx = idx;
+      mountedSinceMs = Date.now();
       schedulePreloadNext(idx);
     }
 
@@ -767,9 +793,31 @@
     return true;
   }
 
+  let mediaModalWatchSession = null;
+
+  function flushMediaModalWatch(useBeacon = false) {
+    if (!mediaModalWatchSession) return;
+    const s = mediaModalWatchSession;
+    mediaModalWatchSession = null;
+    const elapsedSec = Math.round((Date.now() - s.startedAt) / 1000);
+    if (elapsedSec < 5) return;
+    if (window.HoloUser && typeof window.HoloUser.recordMediaWatch === "function") {
+      window.HoloUser.recordMediaWatch({
+        videoId: s.videoId,
+        channelId: s.channelId,
+        channelName: s.channelName,
+        videoTitle: s.title,
+        deltaSeconds: elapsedSec,
+        source: "viewer",
+        useBeacon,
+      });
+    }
+  }
+
   function openMediaModal({ videoId, title, meta, startSec = 0, isShort = false, vodLink = false }) {
     if (!els.modal) return;
     if (isShort && openShortsDeckModal(videoId)) return;
+    flushMediaModalWatch(false);
     els.modal.classList.add("is-video-mode");
     els.modalMeta.textContent = meta || "";
     els.modalTitle.textContent = title || "";
@@ -782,7 +830,7 @@
     const embedOrigin = (window.HoloUser && typeof window.HoloUser.getYtEmbedOrigin === "function")
       ? window.HoloUser.getYtEmbedOrigin()
       : "https://www.youtube-nocookie.com";
-    const embedSrc = `${embedOrigin}/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0${startParam}`;
+    const embedSrc = `${embedOrigin}/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0&playsinline=1${startParam}`;
     const extraBtn = vodLink
       ? `<div class="tz-modal-vod-cta">
            <a class="tz-btn tz-btn-primary" href="${viewerUrl(videoId)}">${esc(t("watchWithSub"))}</a>
@@ -791,15 +839,26 @@
 
     els.modalBody.innerHTML = `
       <div class="tz-embed-wrap ${isShort ? "is-short" : ""}">
-        <iframe src="${embedSrc}" title="${esc(title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        <iframe src="${embedSrc}" title="${esc(title)}" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>
       </div>
       ${extraBtn}
     `;
+    const talent = state.data && state.data.talent;
+    if (talent && talent.channel_id) {
+      mediaModalWatchSession = {
+        videoId,
+        channelId: talent.channel_id,
+        channelName: talent.name_jp || talent.name_zh || "",
+        title: title || "",
+        startedAt: Date.now(),
+      };
+    }
     els.modal.showModal();
   }
 
   function closeMediaModal() {
     if (!els.modal) return;
+    flushMediaModalWatch(false);
     if (shortsDeckCleanup) {
       shortsDeckCleanup();
       shortsDeckCleanup = null;

@@ -281,7 +281,7 @@
     const items = global.HoloUser ? global.HoloUser.getAnonWatchHistory() : [];
     const now = Math.floor(Date.now() / 1000);
     const filtered = items.filter((it) => {
-      const src = it.source === "music" ? "music" : "viewer";
+      const src = it.source === "music" ? "music" : (it.source === "shorts" ? "shorts" : "viewer");
       if (currentSource !== "all" && src !== currentSource) return false;
       const ts = Number(it.last_watched_at || 0);
       if (currentRange === "7d") return ts >= now - 7 * 86400;
@@ -1562,18 +1562,34 @@
         ? Number(summary.total_watch_count || 0)
         : rawChannels.reduce((sum, c) => sum + Number(c.watch_count || 0), 0);
 
-    const srcPrefix = currentSource === "viewer" ? "直播" : currentSource === "music" ? "歌回" : "累計總";
+    const srcPrefix =
+      currentSource === "viewer"
+        ? "影片"
+        : currentSource === "music"
+          ? "歌回"
+          : currentSource === "shorts"
+            ? "Shorts "
+            : "累計總";
     const kpiTitleByMetric =
       currentMetric === "views"
         ? `${srcPrefix}點擊次數`
         : currentMetric === "videos"
           ? `${srcPrefix}不重複影片`
           : currentSource === "viewer"
-            ? "直播觀看時長"
+            ? "影片觀看時長"
             : currentSource === "music"
               ? "歌回聆聽時長"
-              : "累計總觀看時長";
-    const vidLabel = currentSource === "viewer" ? "區間觀看直播" : currentSource === "music" ? "區間聆聽歌回" : "區間觀看影片";
+              : currentSource === "shorts"
+                ? "Shorts 觀看時長"
+                : "累計總觀看時長";
+    const vidLabel =
+      currentSource === "viewer"
+        ? "區間觀看影片"
+        : currentSource === "music"
+          ? "區間聆聽歌回"
+          : currentSource === "shorts"
+            ? "區間觀看 Shorts"
+            : "區間觀看影片";
     const rangeHintEl = $("meRangeHint");
     if (rangeHintEl) rangeHintEl.textContent = `目前統計範圍：${rangeLabel}（總統計、探索星圖與成員佔比皆同步連動）`;
     $("kpiHoursLabel").textContent = `${kpiTitleByMetric}（${rangeLabel}）`;
@@ -1808,7 +1824,7 @@
         const delBtn = el("button", "me-secondary-btn", "移除");
         delBtn.type = "button";
         delBtn.addEventListener("click", async () => {
-          const srcKey = isMusic ? "music" : "viewer";
+          const srcKey = r.source === "music" ? "music" : (r.source === "shorts" ? "shorts" : "viewer");
           if (state.authenticated) {
             await fetch(`/api/user/watch?video_id=${encodeURIComponent(r.video_id)}&source=${srcKey}`, {
               method: "DELETE",
@@ -1825,9 +1841,10 @@
       }
     }
 
-    const viewerRecent = recent.filter((r) => r.source !== "music").slice(0, 50);
+    const viewerRecent = recent.filter((r) => r.source !== "music" && r.source !== "shorts").slice(0, 50);
     const musicRecent = recent.filter((r) => r.source === "music").slice(0, 50);
-    renderHistoryRows($("meRecentList"), viewerRecent, false, "目前沒有直播觀看紀錄。", {
+    const shortsRecent = recent.filter((r) => r.source === "shorts").slice(0, 50);
+    renderHistoryRows($("meRecentList"), viewerRecent, false, "目前沒有影片觀看紀錄。", {
       href: "/",
       label: "前往今日直播",
       icon: "live",
@@ -1837,6 +1854,13 @@
       label: "前往 HoloDocchi Music",
       icon: "music",
     });
+    if ($("meRecentShortsList")) {
+      renderHistoryRows($("meRecentShortsList"), shortsRecent, false, "目前沒有 Shorts 觀看紀錄，去推し專區滑幾支短片就會出現在這裡。", {
+        href: "/oshi/",
+        label: "前往推し專區",
+        icon: "live",
+      });
+    }
   }
 
   async function loadDashboard() {

@@ -736,10 +736,12 @@
       session.playingSince = nowMs;
     }
     const delta = Math.min(1800, Math.round(session.pendingSec));
-    if (delta < 10) return;
-
     const meta = videoMetaCache.get(session.videoId) || {};
     if (!CHANNEL_ID_RE.test(meta.channel_id || "")) return;
+    const resolvedSource =
+      meta.source === "music" ? "music" : (meta.source === "shorts" ? "shorts" : detectDefaultSource());
+    const minDelta = resolvedSource === "shorts" ? 3 : 10;
+    if (delta < minDelta) return;
     session.pendingSec = 0;
 
     const payload = {
@@ -747,7 +749,7 @@
       channel_id: meta.channel_id,
       channel_name: meta.channel_name || "",
       video_title: meta.video_title || "",
-      source: meta.source === "music" ? "music" : detectDefaultSource(),
+      source: resolvedSource,
       delta_seconds: delta,
       last_position: Math.max(0, Math.round(session.lastPosition || 0)),
       stat_date: localDateStr(),
@@ -769,6 +771,46 @@
       } catch {
         // fallback to fetch
       }
+    }
+    fetch("/api/user/watch", {
+      method: "POST",
+      credentials: "same-origin",
+      headers: { "content-type": "application/json" },
+      body,
+      keepalive: true,
+    }).catch(() => {});
+  }
+
+  function recordMediaWatch({ videoId, channelId, channelName, videoTitle, deltaSeconds, source = "viewer", useBeacon = false }) {
+    if (!VIDEO_ID_RE.test(String(videoId || ""))) return;
+    if (!CHANNEL_ID_RE.test(String(channelId || ""))) return;
+    const resolvedSource = source === "music" ? "music" : (source === "shorts" ? "shorts" : "viewer");
+    const minDelta = resolvedSource === "shorts" ? 3 : 5;
+    const delta = Math.min(1800, Math.round(Number(deltaSeconds) || 0));
+    if (delta < minDelta) return;
+
+    const payload = {
+      video_id: String(videoId),
+      channel_id: String(channelId),
+      channel_name: String(channelName || "").slice(0, 100),
+      video_title: String(videoTitle || "").slice(0, 200),
+      source: resolvedSource,
+      delta_seconds: delta,
+      last_position: delta,
+      stat_date: localDateStr(),
+      stat_hour: new Date().getHours(),
+    };
+    if (!userState.authenticated) {
+      recordAnonWatch(payload);
+      return;
+    }
+    if (userState.user && userState.user.pause_history) return;
+    const body = JSON.stringify(payload);
+    if (useBeacon && typeof navigator.sendBeacon === "function") {
+      try {
+        navigator.sendBeacon("/api/user/watch", new Blob([body], { type: "application/json" }));
+        return;
+      } catch {}
     }
     fetch("/api/user/watch", {
       method: "POST",
@@ -1237,6 +1279,7 @@
   global.HoloUser = Object.freeze({
     getState: getPublicState,
     getYtEmbedOrigin,
+    recordMediaWatch,
     refresh: refreshUser,
     refreshUser,
     updateSettings,

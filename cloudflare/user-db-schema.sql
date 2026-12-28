@@ -16,7 +16,7 @@ CREATE TABLE IF NOT EXISTS users (
 CREATE TABLE IF NOT EXISTS watch_history (
   user_id TEXT NOT NULL,
   video_id TEXT NOT NULL,
-  source TEXT NOT NULL DEFAULT 'viewer' CHECK (source IN ('viewer', 'music')),
+  source TEXT NOT NULL DEFAULT 'viewer' CHECK (source IN ('viewer', 'music', 'shorts')),
   channel_id TEXT NOT NULL,
   video_title TEXT NOT NULL DEFAULT '',
   channel_name TEXT NOT NULL DEFAULT '',
@@ -42,7 +42,7 @@ CREATE TABLE IF NOT EXISTS watch_daily_stats (
   channel_id TEXT NOT NULL,
   channel_name TEXT NOT NULL DEFAULT '',
   stat_date TEXT NOT NULL,                  -- YYYY-MM-DD (local date reported by client or UTC)
-  source TEXT NOT NULL DEFAULT 'viewer' CHECK (source IN ('viewer', 'music')),
+  source TEXT NOT NULL DEFAULT 'viewer' CHECK (source IN ('viewer', 'music', 'shorts')),
   watch_seconds INTEGER NOT NULL DEFAULT 0,
   PRIMARY KEY (user_id, channel_id, stat_date, source)
 );
@@ -58,7 +58,7 @@ CREATE TABLE IF NOT EXISTS watch_hourly_stats (
   channel_id TEXT NOT NULL,
   stat_date TEXT NOT NULL,
   stat_hour INTEGER NOT NULL CHECK (stat_hour >= 0 AND stat_hour <= 23),
-  source TEXT NOT NULL DEFAULT 'viewer' CHECK (source IN ('viewer', 'music')),
+  source TEXT NOT NULL DEFAULT 'viewer' CHECK (source IN ('viewer', 'music', 'shorts')),
   watch_seconds INTEGER NOT NULL DEFAULT 0,
   PRIMARY KEY (user_id, channel_id, stat_date, stat_hour, source)
 );

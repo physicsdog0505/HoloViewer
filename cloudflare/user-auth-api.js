@@ -746,7 +746,7 @@ async function handlePostWatch(request, env, url) {
   const statDate = STAT_DATE_RE.test(String(body.stat_date || "")) ? String(body.stat_date) : utcDateStr(now);
   const rawHour = Number(body.stat_hour);
   const statHour = Number.isInteger(rawHour) && rawHour >= 0 && rawHour <= 23 ? rawHour : new Date(now * 1000).getUTCHours();
-  const source = body.source === "music" ? "music" : "viewer";
+  const source = body.source === "music" ? "music" : (body.source === "shorts" ? "shorts" : "viewer");
 
   const stmts = [
     env.USER_DB.prepare(
@@ -807,7 +807,7 @@ async function handleMergeWatch(request, env, url) {
     const lastAt = Math.min(now, Math.max(1500000000, Math.round(Number(item.last_watched_at) || now)));
     const title = cleanText(item.video_title, 200);
     const chName = cleanText(item.channel_name, 100);
-    const src = item.source === "music" ? "music" : "viewer";
+    const src = item.source === "music" ? "music" : (item.source === "shorts" ? "shorts" : "viewer");
     const statDate = STAT_DATE_RE.test(String(item.stat_date || "")) ? String(item.stat_date) : utcDateStr(lastAt);
     const rawHour = Number(item.stat_hour);
     const statHour = Number.isInteger(rawHour) && rawHour >= 0 && rawHour <= 23
@@ -858,7 +858,7 @@ async function handleDeleteWatch(request, env, url) {
   const sourceParam = url.searchParams.get("source");
   if (videoId) {
     if (!VIDEO_ID_RE.test(videoId)) return jsonResponse({ error: "invalid_video_id" }, 400);
-    if (sourceParam === "viewer" || sourceParam === "music") {
+    if (sourceParam === "viewer" || sourceParam === "music" || sourceParam === "shorts") {
       await env.USER_DB.prepare("DELETE FROM watch_history WHERE user_id = ? AND video_id = ? AND source = ?")
         .bind(userId, videoId, sourceParam)
         .run();
@@ -887,7 +887,7 @@ async function handleGetDashboard(request, env, url) {
 
   const range = url.searchParams.get("range") || "all";
   const rawSource = url.searchParams.get("source") || "all";
-  const sourceFilter = rawSource === "viewer" || rawSource === "music" ? rawSource : "all";
+  const sourceFilter = rawSource === "viewer" || rawSource === "music" || rawSource === "shorts" ? rawSource : "all";
   const srcClause = sourceFilter === "all" ? "" : " AND source = ?";
   const srcBind = sourceFilter === "all" ? [] : [sourceFilter];
   const yearParam = String(url.searchParams.get("year") || "");
