@@ -2418,65 +2418,84 @@ html.tz-shorts-deck-open body {
 }
 
 .tz-sdeck {
+  position: relative;
   width: 100%;
   height: 100%;
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  padding: 14px 20px 18px;
+  justify-content: center;
+  padding: 0;
   box-sizing: border-box;
   user-select: none;
 }
 
-.tz-sdeck-topbar {
-  width: 100%;
-  max-width: 1180px;
+.tz-sdeck-top-actions {
+  position: fixed;
+  top: max(14px, env(safe-area-inset-top));
+  left: 18px;
+  right: 18px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  z-index: 40;
+  pointer-events: none;
+  z-index: 50;
+}
+
+.tz-sdeck-top-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  pointer-events: auto;
 }
 
 .tz-sdeck-counter {
-  font-size: 13px;
+  pointer-events: auto;
+  font-size: 12.5px;
   font-weight: 700;
-  color: rgba(255, 255, 255, 0.9);
-  background: rgba(255, 255, 255, 0.1);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  padding: 5px 12px;
+  color: rgba(255, 255, 255, 0.82);
+  background: rgba(16, 15, 22, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(8px);
+  padding: 5px 11px;
   border-radius: 999px;
 }
 
-.tz-sdeck-hint {
-  font-size: 12px;
-  color: rgba(255, 255, 255, 0.58);
-}
-
-.tz-sdeck-close {
+.tz-sdeck-icon-btn {
   width: 38px;
   height: 38px;
   border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(16, 15, 22, 0.62);
+  backdrop-filter: blur(8px);
   color: #fff;
-  font-size: 22px;
+  font-size: 20px;
   line-height: 1;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
   transition: background 0.14s ease, transform 0.14s ease;
 }
 
-.tz-sdeck-close:hover {
+.tz-sdeck-icon-btn:hover {
   background: rgba(255, 255, 255, 0.22);
   transform: scale(1.06);
 }
 
 .tz-sdeck-stage {
   position: relative;
-  flex: 1 1 auto;
   width: 100%;
-  min-height: 0;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tz-sdeck-track {
+  position: relative;
+  width: 100%;
+  height: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -2485,75 +2504,62 @@ html.tz-shorts-deck-open body {
   overflow: visible;
 }
 
+.tz-sdeck-arrow {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 45;
+  width: 46px;
+  height: 46px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(18, 17, 24, 0.66);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  font-size: 28px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.14s ease, transform 0.14s ease, opacity 0.14s ease;
+}
+
+.tz-sdeck-arrow.is-prev {
+  left: max(16px, calc(50% - min(46vh, 460px) * 9 / 16 - 76px));
+}
+
+.tz-sdeck-arrow.is-next {
+  right: max(16px, calc(50% - min(46vh, 460px) * 9 / 16 - 76px));
+}
+
+.tz-sdeck-arrow:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.22);
+  transform: translateY(-50%) scale(1.07);
+}
+
+.tz-sdeck-arrow:disabled {
+  opacity: 0.22;
+  cursor: default;
+}
+
 .tz-sdeck-card {
   position: absolute;
-  height: min(76vh, 760px);
+  height: min(92vh, 920px);
   aspect-ratio: 9 / 16;
-  border-radius: 18px;
+  border-radius: 16px;
   overflow: hidden;
   background: #0e0d12;
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
-  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease, filter 0.28s ease;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.6);
   will-change: transform, opacity;
 }
 
 .tz-sdeck-card.is-center {
-  z-index: 30;
-  transform: translate3d(0, 0, 0) scale(1);
-  opacity: 1;
-  filter: none;
-  box-shadow: 0 28px 72px rgba(0, 0, 0, 0.68), 0 0 0 1px rgba(255, 255, 255, 0.14);
+  box-shadow: 0 28px 76px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(255, 255, 255, 0.12);
 }
 
 .tz-sdeck-card.is-side {
   cursor: pointer;
-}
-
-.tz-sdeck-card[data-offset="-1"] {
-  z-index: 20;
-  transform: translate3d(-84%, 0, -140px) rotateY(14deg) scale(0.84);
-  opacity: 0.72;
-  filter: brightness(0.72);
-}
-
-.tz-sdeck-card[data-offset="1"] {
-  z-index: 20;
-  transform: translate3d(84%, 0, -140px) rotateY(-14deg) scale(0.84);
-  opacity: 0.72;
-  filter: brightness(0.72);
-}
-
-.tz-sdeck-card[data-offset="-1"]:hover {
-  opacity: 0.92;
-  filter: brightness(0.92);
-  transform: translate3d(-80%, 0, -110px) rotateY(10deg) scale(0.87);
-}
-
-.tz-sdeck-card[data-offset="1"]:hover {
-  opacity: 0.92;
-  filter: brightness(0.92);
-  transform: translate3d(80%, 0, -110px) rotateY(-10deg) scale(0.87);
-}
-
-.tz-sdeck-card[data-offset="-2"] {
-  z-index: 10;
-  transform: translate3d(-150%, 0, -280px) rotateY(22deg) scale(0.68);
-  opacity: 0.34;
-  filter: brightness(0.5);
-}
-
-.tz-sdeck-card[data-offset="2"] {
-  z-index: 10;
-  transform: translate3d(150%, 0, -280px) rotateY(-22deg) scale(0.68);
-  opacity: 0.34;
-  filter: brightness(0.5);
-}
-
-@media (max-width: 1120px) {
-  .tz-sdeck-card[data-offset="-2"],
-  .tz-sdeck-card[data-offset="2"] {
-    display: none;
-  }
 }
 
 .tz-sdeck-media {
@@ -2561,13 +2567,6 @@ html.tz-shorts-deck-open body {
   width: 100%;
   height: 100%;
   background: #0e0d12;
-}
-
-.tz-sdeck-media iframe {
-  width: 100%;
-  height: 100%;
-  border: 0;
-  display: block;
 }
 
 .tz-sdeck-media img {
@@ -2578,15 +2577,34 @@ html.tz-shorts-deck-open body {
   display: block;
 }
 
+.tz-sdeck-iframe-slot {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+
+.tz-sdeck-iframe-slot iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
 .tz-sdeck-side-cap {
   position: absolute;
   inset: auto 0 0 0;
+  z-index: 3;
   padding: 36px 12px 12px;
   background: linear-gradient(to top, rgba(0, 0, 0, 0.88) 0%, rgba(0, 0, 0, 0.45) 55%, transparent 100%);
   color: #fff;
   display: grid;
   gap: 3px;
   pointer-events: none;
+  transition: opacity 0.16s ease;
+}
+
+.tz-sdeck-card.has-iframe .tz-sdeck-side-cap {
+  opacity: 0;
 }
 
 .tz-sdeck-side-cap span {
@@ -2603,109 +2621,14 @@ html.tz-shorts-deck-open body {
   overflow: hidden;
 }
 
-.tz-sdeck-footer {
-  width: 100%;
-  max-width: 720px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 10px 16px;
-  border-radius: 16px;
-  background: rgba(20, 19, 26, 0.78);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  backdrop-filter: blur(10px);
-  color: #fff;
-  z-index: 40;
-}
-
-.tz-sdeck-info {
-  min-width: 0;
-  display: grid;
-  gap: 2px;
-}
-
-.tz-sdeck-date {
-  font-size: 11.5px;
-  font-weight: 700;
-  color: var(--tz-accent, #f472b6);
-}
-
-.tz-sdeck-title {
-  margin: 0;
-  font-size: 14px;
-  font-weight: 600;
-  line-height: 1.35;
-  color: #fff;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-
-.tz-sdeck-controls {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-shrink: 0;
-}
-
-.tz-sdeck-nav {
-  width: 34px;
-  height: 34px;
-  border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  background: rgba(255, 255, 255, 0.1);
-  color: #fff;
-  font-size: 20px;
-  line-height: 1;
-  cursor: pointer;
-}
-
-.tz-sdeck-nav:hover:not(:disabled) {
-  background: rgba(255, 255, 255, 0.22);
-}
-
-.tz-sdeck-nav:disabled {
-  opacity: 0.3;
-  cursor: default;
-}
-
-.tz-sdeck-yt {
-  font-size: 12px;
-  font-weight: 700;
-  color: #fff;
-  text-decoration: none;
-  padding: 7px 12px;
-  border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  background: rgba(255, 255, 255, 0.1);
-  white-space: nowrap;
-}
-
-.tz-sdeck-yt:hover {
-  background: rgba(255, 255, 255, 0.22);
-}
-
 @media (max-width: 760px) {
-  .tz-sdeck {
-    padding: max(10px, env(safe-area-inset-top)) 0 max(10px, env(safe-area-inset-bottom));
-  }
-  .tz-sdeck-topbar {
-    padding: 0 12px;
-  }
-  .tz-sdeck-hint,
-  .tz-sdeck-card.is-side {
+  .tz-sdeck-arrow {
     display: none;
   }
-  .tz-sdeck-card.is-center {
-    height: min(74dvh, 660px);
-    max-width: calc(100vw - 16px);
+  .tz-sdeck-card {
+    height: min(92dvh, 820px);
+    max-width: calc(100vw - 12px);
     border-radius: 14px;
-  }
-  .tz-sdeck-footer {
-    width: calc(100vw - 20px);
-    padding: 8px 12px;
   }
 }
 

@@ -298,109 +298,181 @@
     els.modal.classList.add("is-video-mode", "is-shorts-deck");
     document.documentElement.classList.add("tz-shorts-deck-open");
 
-    let iframeTimer = null;
-    let mountedVid = null;
-
     els.modalBody.innerHTML = `
       <div class="tz-sdeck" role="region" aria-label="YouTube Shorts 播放器">
-        <div class="tz-sdeck-topbar">
+        <div class="tz-sdeck-top-actions">
           <span class="tz-sdeck-counter" id="tzSdeckCounter"></span>
-          <span class="tz-sdeck-hint">滾輪／觸控板左右滑切換 · ← →</span>
-          <button type="button" class="tz-sdeck-close" id="tzSdeckClose" aria-label="關閉">×</button>
+          <div class="tz-sdeck-top-right">
+            <a class="tz-sdeck-icon-btn" id="tzSdeckYt" target="_blank" rel="noopener noreferrer" title="${esc(t("openYoutube"))}" aria-label="${esc(t("openYoutube"))}">↗</a>
+            <button type="button" class="tz-sdeck-icon-btn" id="tzSdeckClose" aria-label="關閉">×</button>
+          </div>
         </div>
-        <div class="tz-sdeck-stage" id="tzSdeckStage"></div>
-        <div class="tz-sdeck-footer">
-          <div class="tz-sdeck-info">
-            <span class="tz-sdeck-date" id="tzSdeckDate"></span>
-            <h2 class="tz-sdeck-title" id="tzSdeckTitle"></h2>
-          </div>
-          <div class="tz-sdeck-controls">
-            <button type="button" class="tz-sdeck-nav" id="tzSdeckPrev" aria-label="上一支 Shorts">‹</button>
-            <button type="button" class="tz-sdeck-nav" id="tzSdeckNext" aria-label="下一支 Shorts">›</button>
-            <a class="tz-sdeck-yt" id="tzSdeckYt" target="_blank" rel="noopener noreferrer">${esc(t("openYoutube"))}</a>
-          </div>
+        <div class="tz-sdeck-stage" id="tzSdeckStage">
+          <button type="button" class="tz-sdeck-arrow is-prev" id="tzSdeckPrev" aria-label="上一支 Shorts">‹</button>
+          <div class="tz-sdeck-track" id="tzSdeckTrack"></div>
+          <button type="button" class="tz-sdeck-arrow is-next" id="tzSdeckNext" aria-label="下一支 Shorts">›</button>
         </div>
       </div>
     `;
 
     const stageEl = document.getElementById("tzSdeckStage");
+    const trackEl = document.getElementById("tzSdeckTrack");
     const counterEl = document.getElementById("tzSdeckCounter");
-    const dateEl = document.getElementById("tzSdeckDate");
-    const titleEl = document.getElementById("tzSdeckTitle");
     const ytEl = document.getElementById("tzSdeckYt");
     const prevBtn = document.getElementById("tzSdeckPrev");
     const nextBtn = document.getElementById("tzSdeckNext");
     const closeBtn = document.getElementById("tzSdeckClose");
 
-    function mountActiveIframe(item) {
-      if (!stageEl || !item) return;
-      const activeCard = stageEl.querySelector('.tz-sdeck-card[data-offset="0"]');
-      if (!activeCard) return;
-      if (mountedVid === item.id && activeCard.querySelector("iframe")) return;
-      mountedVid = item.id;
-      const mediaSlot = activeCard.querySelector(".tz-sdeck-media");
-      if (!mediaSlot) return;
-      const src = `${embedOrigin}/embed/${encodeURIComponent(item.id)}?autoplay=1&rel=0&loop=1&playlist=${encodeURIComponent(item.id)}`;
-      mediaSlot.innerHTML = `<iframe src="${src}" title="${esc(item.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
-    }
+    // Continuous floating-point carousel position for 1:1 native swipe feel
+    let pos = curIdx;
+    let targetPos = curIdx;
+    let isAnimating = false;
+    let isScrubbing = false;
+    let settleTimer = null;
+    let rafId = null;
+    let mountedIdx = -1;
+    let renderedCenterIdx = -999;
+    const cardMap = new Map(); // idx -> DOM element
 
-    function renderDeck(immediateMount) {
-      const item = allShorts[curIdx];
-      if (!item) return;
-      if (counterEl) counterEl.textContent = `${curIdx + 1} / ${allShorts.length}`;
-      if (dateEl) dateEl.textContent = `YouTube Shorts · ${item.date || ""}`;
-      if (titleEl) titleEl.textContent = item.title || "";
-      if (ytEl) ytEl.href = `https://www.youtube.com/shorts/${encodeURIComponent(item.id)}`;
-      if (prevBtn) prevBtn.disabled = curIdx <= 0;
-      if (nextBtn) nextBtn.disabled = curIdx >= allShorts.length - 1;
-
-      const slots = [-2, -1, 0, 1, 2];
-      const html = [];
-      for (const off of slots) {
-        const idx = curIdx + off;
-        if (idx < 0 || idx >= allShorts.length) continue;
-        const s = allShorts[idx];
-        const isCenter = off === 0;
-        html.push(`
-          <div class="tz-sdeck-card ${isCenter ? "is-center" : "is-side"}" data-offset="${off}" data-sdeck-idx="${idx}">
-            <div class="tz-sdeck-media">
-              <img src="${thumbUrl(s.id)}" alt="${esc(s.title)}" loading="eager" data-short-thumb="1">
-              ${!isCenter ? `<div class="tz-sdeck-side-cap"><span>${esc(s.date || "")}</span><strong>${esc(s.title || "")}</strong></div>` : ""}
-            </div>
-          </div>
-        `);
+    function ensureVisibleCards(centerIdx) {
+      if (renderedCenterIdx === centerIdx) return;
+      renderedCenterIdx = centerIdx;
+      const keep = new Set();
+      for (let off = -2; off <= 2; off++) {
+        const idx = centerIdx + off;
+        if (idx >= 0 && idx < allShorts.length) keep.add(idx);
       }
-      stageEl.innerHTML = html.join("");
-      stageEl.querySelectorAll('img[data-short-thumb="1"]').forEach((img) => {
+      // Remove cards out of window
+      for (const [idx, node] of cardMap.entries()) {
+        if (!keep.has(idx)) {
+          node.remove();
+          cardMap.delete(idx);
+          if (mountedIdx === idx) mountedIdx = -1;
+        }
+      }
+      // Create missing cards
+      for (const idx of keep) {
+        if (cardMap.has(idx)) continue;
+        const s = allShorts[idx];
+        const card = document.createElement("div");
+        card.className = "tz-sdeck-card";
+        card.dataset.sdeckIdx = String(idx);
+        card.innerHTML = `
+          <div class="tz-sdeck-media">
+            <img src="${thumbUrl(s.id)}" alt="${esc(s.title)}" loading="eager" draggable="false">
+            <div class="tz-sdeck-iframe-slot"></div>
+            <div class="tz-sdeck-side-cap"><span>${esc(s.date || "")}</span><strong>${esc(s.title || "")}</strong></div>
+          </div>
+        `;
+        const img = card.querySelector("img");
         img.addEventListener("error", () => {
           if (img.src.endsWith("/hq720.jpg")) img.src = img.src.replace(/\/hq720\.jpg$/, "/mqdefault.jpg");
         });
-      });
-
-      clearTimeout(iframeTimer);
-      mountedVid = null;
-      if (immediateMount) {
-        mountActiveIframe(item);
-      } else {
-        iframeTimer = setTimeout(() => mountActiveIframe(allShorts[curIdx]), 240);
+        trackEl.appendChild(card);
+        cardMap.set(idx, card);
       }
     }
 
-    function stepBy(delta, immediate = false) {
-      const next = Math.max(0, Math.min(allShorts.length - 1, curIdx + delta));
-      if (next === curIdx) return;
-      curIdx = next;
-      renderDeck(immediate);
+    function unmountIframe() {
+      if (mountedIdx < 0) return;
+      const node = cardMap.get(mountedIdx);
+      if (node) {
+        const slot = node.querySelector(".tz-sdeck-iframe-slot");
+        if (slot) slot.innerHTML = "";
+        node.classList.remove("has-iframe");
+      }
+      mountedIdx = -1;
     }
 
-    // Wheel & Mac Trackpad gesture engine:
-    // - Vertical wheel down => right (next), up => left (prev)
-    // - Horizontal Mac trackpad swipe => natural left/right, preventing browser Back navigation
-    // - Fast scroll scales step speed smoothly; iframe mounts only after scroll settles
-    let wheelAccum = 0;
-    let wheelResetTimer = null;
-    let lastStepAt = 0;
+    function mountIframeAt(idx) {
+      if (idx < 0 || idx >= allShorts.length) return;
+      if (mountedIdx === idx) return;
+      unmountIframe();
+      const node = cardMap.get(idx);
+      const item = allShorts[idx];
+      if (!node || !item) return;
+      const slot = node.querySelector(".tz-sdeck-iframe-slot");
+      if (!slot) return;
+      const src = `${embedOrigin}/embed/${encodeURIComponent(item.id)}?autoplay=1&rel=0&loop=1&playlist=${encodeURIComponent(item.id)}`;
+      slot.innerHTML = `<iframe src="${src}" title="${esc(item.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+      node.classList.add("has-iframe");
+      mountedIdx = idx;
+    }
 
+    function updateChrome(idx) {
+      const clamped = Math.max(0, Math.min(allShorts.length - 1, idx));
+      const item = allShorts[clamped];
+      if (!item) return;
+      if (counterEl) counterEl.textContent = `${clamped + 1} / ${allShorts.length}`;
+      if (ytEl) ytEl.href = `https://www.youtube.com/shorts/${encodeURIComponent(item.id)}`;
+      if (prevBtn) prevBtn.disabled = clamped <= 0;
+      if (nextBtn) nextBtn.disabled = clamped >= allShorts.length - 1;
+    }
+
+    function layoutCards() {
+      const nearest = Math.max(0, Math.min(allShorts.length - 1, Math.round(pos)));
+      ensureVisibleCards(nearest);
+      updateChrome(nearest);
+
+      const compact = window.innerWidth <= 1120;
+      for (const [idx, card] of cardMap.entries()) {
+        const rel = idx - pos; // 0 = dead center, +1 = right neighbor, -1 = left neighbor
+        const absRel = Math.abs(rel);
+
+        if (compact && absRel > 1.45) {
+          card.style.opacity = "0";
+          card.style.pointerEvents = "none";
+          continue;
+        }
+
+        // Smooth continuous 3D Coverflow curve
+        const tx = rel * 86; // % of card width
+        const tz = -Math.min(absRel, 2.2) * 145;
+        const ry = Math.max(-24, Math.min(24, -rel * 13));
+        const sc = Math.max(0.64, 1 - absRel * 0.16);
+        const op = Math.max(0, 1 - absRel * 0.34);
+        const br = Math.max(0.45, 1 - absRel * 0.26);
+        const zIdx = Math.round(30 - absRel * 10);
+
+        card.style.transform = `translate3d(${tx.toFixed(2)}%, 0, ${tz.toFixed(1)}px) rotateY(${ry.toFixed(2)}deg) scale(${sc.toFixed(4)})`;
+        card.style.opacity = op.toFixed(3);
+        card.style.filter = absRel < 0.02 ? "none" : `brightness(${br.toFixed(3)})`;
+        card.style.zIndex = String(zIdx);
+        card.style.pointerEvents = absRel > 2.2 ? "none" : "auto";
+        card.classList.toggle("is-center", absRel < 0.18);
+        card.classList.toggle("is-side", absRel >= 0.18);
+      }
+    }
+
+    function animateToTarget() {
+      isAnimating = true;
+      const step = () => {
+        const diff = targetPos - pos;
+        if (Math.abs(diff) < 0.004) {
+          pos = targetPos;
+          curIdx = Math.round(pos);
+          isAnimating = false;
+          layoutCards();
+          mountIframeAt(curIdx);
+          return;
+        }
+        pos += diff * 0.22;
+        layoutCards();
+        rafId = requestAnimationFrame(step);
+      };
+      cancelAnimationFrame(rafId);
+      rafId = requestAnimationFrame(step);
+    }
+
+    function snapTo(nextIdx) {
+      const clamped = Math.max(0, Math.min(allShorts.length - 1, nextIdx));
+      if (clamped !== mountedIdx) unmountIframe();
+      targetPos = clamped;
+      curIdx = clamped;
+      animateToTarget();
+    }
+
+    // 1:1 continuous wheel & Mac trackpad scrubbing
     const onWheel = (ev) => {
       if (!els.modal.open || !els.modal.classList.contains("is-shorts-deck")) return;
       ev.preventDefault();
@@ -408,92 +480,132 @@
 
       const absX = Math.abs(ev.deltaX);
       const absY = Math.abs(ev.deltaY);
-      const primary = absX > absY ? ev.deltaX : ev.deltaY;
-      if (Math.abs(primary) < 1.5) return;
+      const raw = absX > absY ? ev.deltaX : ev.deltaY;
+      if (Math.abs(raw) < 0.5) return;
 
-      const norm = ev.deltaMode === 1 ? primary * 28 : ev.deltaMode === 2 ? primary * 320 : primary;
-      wheelAccum += norm;
+      const px = ev.deltaMode === 1 ? raw * 28 : ev.deltaMode === 2 ? raw * 320 : raw;
+      // Convert scroll pixels directly into card-width progress (~340px = 1 full card)
+      const deltaCards = px / 340;
 
-      clearTimeout(wheelResetTimer);
-      wheelResetTimer = setTimeout(() => { wheelAccum = 0; }, 160);
+      cancelAnimationFrame(rafId);
+      isAnimating = false;
+      isScrubbing = true;
 
-      const now = performance.now();
-      const absAccum = Math.abs(wheelAccum);
-      const threshold = absAccum > 260 ? 55 : 88;
-      if (absAccum >= threshold && now - lastStepAt >= 65) {
-        const dir = wheelAccum > 0 ? 1 : -1;
-        const burstSteps = absAccum > 420 ? 3 : absAccum > 240 ? 2 : 1;
-        wheelAccum = 0;
-        lastStepAt = now;
-        stepBy(dir * burstSteps, false);
+      const minPos = -0.18;
+      const maxPos = allShorts.length - 1 + 0.18;
+      pos = Math.max(minPos, Math.min(maxPos, pos + deltaCards));
+      if (Math.abs(pos - mountedIdx) > 0.06) {
+        unmountIframe();
       }
+      layoutCards();
+
+      clearTimeout(settleTimer);
+      settleTimer = setTimeout(() => {
+        isScrubbing = false;
+        // Snap cleanly: if user moved >= 22% away from curIdx, advance; otherwise snap back
+        let snapped = Math.round(pos);
+        const movedFromStart = pos - curIdx;
+        if (Math.abs(movedFromStart) >= 0.22 && Math.abs(movedFromStart) < 0.5) {
+          snapped = curIdx + (movedFromStart > 0 ? 1 : -1);
+        }
+        snapTo(snapped);
+      }, 115);
     };
 
-    // Touch swipe for mobile/tablet
+    // Touch 1:1 horizontal drag for mobile / tablet
     let touchStartX = 0;
     let touchStartY = 0;
+    let touchStartPos = 0;
+    let touchLockedHoriz = null;
     const onTouchStart = (ev) => {
       if (ev.touches && ev.touches.length === 1) {
         touchStartX = ev.touches[0].clientX;
         touchStartY = ev.touches[0].clientY;
+        touchStartPos = pos;
+        touchLockedHoriz = null;
+        cancelAnimationFrame(rafId);
       }
     };
-    const onTouchEnd = (ev) => {
-      if (!ev.changedTouches || ev.changedTouches.length !== 1) return;
-      const dx = ev.changedTouches[0].clientX - touchStartX;
-      const dy = ev.changedTouches[0].clientY - touchStartY;
-      if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2) {
-        stepBy(dx < 0 ? 1 : -1, true);
+    const onTouchMove = (ev) => {
+      if (!ev.touches || ev.touches.length !== 1) return;
+      const dx = ev.touches[0].clientX - touchStartX;
+      const dy = ev.touches[0].clientY - touchStartY;
+      if (touchLockedHoriz === null && (Math.abs(dx) > 8 || Math.abs(dy) > 8)) {
+        touchLockedHoriz = Math.abs(dx) > Math.abs(dy);
       }
+      if (!touchLockedHoriz) return;
+      const width = Math.max(260, window.innerWidth * 0.72);
+      pos = Math.max(-0.2, Math.min(allShorts.length - 1 + 0.2, touchStartPos - dx / width));
+      if (Math.abs(pos - mountedIdx) > 0.06) unmountIframe();
+      layoutCards();
+    };
+    const onTouchEnd = () => {
+      if (!touchLockedHoriz) return;
+      let snapped = Math.round(pos);
+      const moved = pos - curIdx;
+      if (Math.abs(moved) >= 0.2 && Math.abs(moved) < 0.5) {
+        snapped = curIdx + (moved > 0 ? 1 : -1);
+      }
+      snapTo(snapped);
+      touchLockedHoriz = null;
     };
 
     const onKeyDown = (ev) => {
       if (!els.modal.open || !els.modal.classList.contains("is-shorts-deck")) return;
       if (ev.key === "ArrowRight" || ev.key === "ArrowDown") {
         ev.preventDefault();
-        stepBy(1, true);
+        snapTo(curIdx + 1);
       } else if (ev.key === "ArrowLeft" || ev.key === "ArrowUp") {
         ev.preventDefault();
-        stepBy(-1, true);
+        snapTo(curIdx - 1);
       }
     };
 
     const onStageClick = (ev) => {
+      if (isScrubbing) return;
       const card = ev.target.closest(".tz-sdeck-card[data-sdeck-idx]");
-      if (card && !card.classList.contains("is-center")) {
+      if (card) {
         const idx = Number(card.dataset.sdeckIdx);
         if (Number.isInteger(idx) && idx !== curIdx) {
-          curIdx = idx;
-          renderDeck(true);
+          snapTo(idx);
         }
         return;
       }
-      if (ev.target === stageEl) {
+      if (ev.target === stageEl || ev.target === trackEl) {
         closeMediaModal();
       }
     };
 
-    prevBtn.addEventListener("click", () => stepBy(-1, true));
-    nextBtn.addEventListener("click", () => stepBy(1, true));
+    const onResize = () => layoutCards();
+
+    prevBtn.addEventListener("click", (e) => { e.stopPropagation(); snapTo(curIdx - 1); });
+    nextBtn.addEventListener("click", (e) => { e.stopPropagation(); snapTo(curIdx + 1); });
     closeBtn.addEventListener("click", closeMediaModal);
     stageEl.addEventListener("click", onStageClick);
     els.modal.addEventListener("wheel", onWheel, { passive: false });
     els.modal.addEventListener("touchstart", onTouchStart, { passive: true });
+    els.modal.addEventListener("touchmove", onTouchMove, { passive: true });
     els.modal.addEventListener("touchend", onTouchEnd, { passive: true });
     window.addEventListener("keydown", onKeyDown);
+    window.addEventListener("resize", onResize);
 
     shortsDeckCleanup = () => {
-      clearTimeout(iframeTimer);
-      clearTimeout(wheelResetTimer);
+      clearTimeout(settleTimer);
+      cancelAnimationFrame(rafId);
+      unmountIframe();
+      cardMap.clear();
       els.modal.removeEventListener("wheel", onWheel);
       els.modal.removeEventListener("touchstart", onTouchStart);
+      els.modal.removeEventListener("touchmove", onTouchMove);
       els.modal.removeEventListener("touchend", onTouchEnd);
       window.removeEventListener("keydown", onKeyDown);
+      window.removeEventListener("resize", onResize);
       document.documentElement.classList.remove("tz-shorts-deck-open");
       els.modal.classList.remove("is-shorts-deck");
     };
 
-    renderDeck(true);
+    layoutCards();
+    mountIframeAt(curIdx);
     els.modal.showModal();
     return true;
   }
