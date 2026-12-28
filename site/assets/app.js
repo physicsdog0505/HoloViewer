@@ -314,7 +314,7 @@ function route(r,{pushHistory=false,skipHistory=false}={}){
  if(r==='multi')loadCollab();
  if(r==='watchalong')window.hvLoadWatchalongLanding?.();
 }
-async function api(path){if(!config.apiBase||!/^https:\/\//.test(config.apiBase))throw Error('尚未設定正式 Worker API');const base=config.apiBase.replace(/\/$/,'');const response=await fetch(base+path,{mode:'cors',credentials:'omit',headers:{Accept:'application/json'}});if(!response.ok)throw Error('API HTTP '+response.status);return response.json()}
+async function api(path,opts){if(!config.apiBase||!/^https:\/\//.test(config.apiBase))throw Error('尚未設定正式 Worker API');const base=config.apiBase.replace(/\/$/,'');const fetchOpts={mode:'cors',credentials:'omit',headers:{Accept:'application/json'}};if(opts&&opts.noCache)fetchOpts.cache='no-cache';const response=await fetch(base+path,fetchOpts);if(!response.ok)throw Error('API HTTP '+response.status);return response.json()}
 function catalogCard(item,container){if(!item||! /^[\w-]{11}$/.test(item.video_id||''))return;const card=node('div',undefined,'card');card.append(node('strong',String(item.title||item.video_id)));card.append(node('p',String(item.channel_name||item.lifecycle_state||''),'sub'));const btn=node('button','單人觀看');btn.onclick=()=>openStandaloneViewer([item.video_id],{pttMode:'video'});card.append(btn);card.append(' ');const multi=node('button','加入多人','secondary');multi.onclick=()=>{if(!state.multi.includes(item.video_id))state.multi.push(item.video_id);renderMulti();openStandaloneViewer(state.multi.slice(),{pttMode:'video'})};card.append(multi);container.append(card)}
 const HOME_FILTER_KEY='holoviewer-live-filter';
 const HOME_FILTERS=new Set(['hololive','holostars','mekpark','all']);
@@ -1096,7 +1096,7 @@ function requestHomeCatalogRows({force=false}={}){
   }
  }
  if(homeCatalogPromise)return homeCatalogPromise;
- homeCatalogPromise=Promise.all([api('/v1/catalog/today'),loadStaticChannelProfiles()])
+ homeCatalogPromise=Promise.all([api('/v1/catalog/today',{noCache:Boolean(force)}),loadStaticChannelProfiles()])
   .then(([data])=>acceptHomeCatalogRows(data.streams||data.items))
   .finally(()=>{homeCatalogPromise=null});
  return homeCatalogPromise;
@@ -1193,7 +1193,7 @@ async function loadHomeCollab(){
   if(homeCatalogRows.length)renderHomeRows(homeCatalogRows);
  }catch{}
 }
-async function loadHome(){
+async function loadHome({force=false}={}){
  stopHomeHoverPreview();
  if(homeLoadInFlight)return;
  const cachedRows=homeCatalogRows.length?[]:readHomeCatalogCache();
@@ -1206,7 +1206,7 @@ async function loadHome(){
  homeLoadInFlight=true;
  if(!cachedRows.length)$('home-empty').textContent='';
  try{
-  const rows=await requestHomeCatalogRows();
+  const rows=await requestHomeCatalogRows({force});
   renderHomeRows(rows);
   $('connection').textContent='API 已連線';
   loadHomeCollab();
@@ -2942,16 +2942,31 @@ const legacyHashRoute=['home','history','multi','watchalong'].includes(hashRoute
 const initialRoute=hashRoute==='custom-session'?'custom-session':legacyHashRoute||pathRoute||hashRoute||'home';
 route(initialRoute);
 
-const homePollTimer=setInterval(()=>{
- if(!document.hidden&&$('home').classList.contains('active'))loadHome();
-},30000);
+let homePollTimer=null;
+function startHomePoll(){
+ if(homePollTimer)return;
+ homePollTimer=setInterval(()=>{
+  if(!document.hidden&&$('home').classList.contains('active'))loadHome({force:true});
+ },30000);
+}
+function stopHomePoll(){
+ if(!homePollTimer)return;
+ clearInterval(homePollTimer);
+ homePollTimer=null;
+}
+startHomePoll();
 document.addEventListener('visibilitychange',()=>{
  if(document.hidden)return;
- if($('home').classList.contains('active'))loadHome();
+ startHomePoll();
+ if($('home').classList.contains('active'))loadHome({force:true});
+});
+window.addEventListener('pageshow',event=>{
+ startHomePoll();
+ if(event.persisted&&$('home').classList.contains('active'))loadHome({force:true});
 });
 window.addEventListener('pagehide',()=>{
- clearInterval(homePollTimer);
-},{once:true});
+ stopHomePoll();
+});
 
 /* Accepted 4174 custom-view selection controller with public read-only catalog adapter. */
 (function(){
