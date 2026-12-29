@@ -318,6 +318,49 @@ async function api(path,opts){if(!config.apiBase||!/^https:\/\//.test(config.api
 function catalogCard(item,container){if(!item||! /^[\w-]{11}$/.test(item.video_id||''))return;const card=node('div',undefined,'card');card.append(node('strong',String(item.title||item.video_id)));card.append(node('p',String(item.channel_name||item.lifecycle_state||''),'sub'));const btn=node('button','單人觀看');btn.onclick=()=>openStandaloneViewer([item.video_id],{pttMode:'video'});card.append(btn);card.append(' ');const multi=node('button','加入多人','secondary');multi.onclick=()=>{if(!state.multi.includes(item.video_id))state.multi.push(item.video_id);renderMulti();openStandaloneViewer(state.multi.slice(),{pttMode:'video'})};card.append(multi);container.append(card)}
 const HOME_FILTER_KEY='holoviewer-live-filter';
 const HOME_FILTERS=new Set(['hololive','holostars','mekpark','all']);
+const HOME_UNARCHIVED_KEYWORDS=['unarchived','no archive','no-archive','アーカイブなし','アーカイブ無し','ノーアーカイブ','不存檔','無存檔','不會留檔','沒有存檔'];
+const HOME_MEMBERS_ONLY_KEYWORDS=['メン限','メンバー限定','メンバーシップ','members only','member only','members-only','membership','會員限定','會限'];
+const HOME_CONTENT_TYPE_TABLE=[
+ ['all','全部',null],
+ ['singing','🎤 歌回',['歌枠','karaoke','singing','歌回','唱歌']],
+ ['watchalong','📺 同時視聽',['同時視聴','watchalong','watch along','同時視聽']],
+ ['asmr','🎧 ASMR',['asmr']],
+ ['chat','💬 雜談',['雑談','zatsudan','free talk','雜談']],
+ ['celebration','🎉 慶祝／記念',['誕生日','記念','周年','anniversary','birthday','慶祝']],
+ ['unarchived','⚠️ 不存檔',null]
+];
+const HOME_CONTENT_FILTERS=new Set(HOME_CONTENT_TYPE_TABLE.map(x=>x[0]));
+let activeHomeContentFilter='all';
+function normalizeHomeStreamText(raw){
+ if(window.HoloViewerRelayCore?.normalizeTitle)return window.HoloViewerRelayCore.normalizeTitle(raw);
+ return String(raw||'').normalize('NFKC').toLowerCase();
+}
+function isHomeStreamUnarchived(item){
+ if(window.HoloViewerRelayCore?.isUnarchived)return window.HoloViewerRelayCore.isUnarchived(item);
+ const norm=normalizeHomeStreamText((item?.title||'')+' '+(item?.source_label||''));
+ return Boolean(norm)&&HOME_UNARCHIVED_KEYWORDS.some(k=>norm.includes(k));
+}
+function isHomeStreamMembersOnly(item){
+ if(window.HoloViewerRelayCore?.isMembersOnly)return window.HoloViewerRelayCore.isMembersOnly(item);
+ const norm=normalizeHomeStreamText((item?.title||'')+' '+(item?.source_label||''));
+ return Boolean(norm)&&HOME_MEMBERS_ONLY_KEYWORDS.some(k=>norm.includes(k));
+}
+function classifyHomeStreamContentTypes(item){
+ if(window.HoloViewerRelayCore?.classifyContentTypes)return window.HoloViewerRelayCore.classifyContentTypes(item);
+ const norm=normalizeHomeStreamText(item?.title||'');
+ const out=[];
+ if(norm){
+  for(const [key,,keywords] of HOME_CONTENT_TYPE_TABLE){
+   if(Array.isArray(keywords)&&keywords.some(kw=>norm.includes(kw)))out.push(key);
+  }
+ }
+ if(isHomeStreamUnarchived(item))out.push('unarchived');
+ return out;
+}
+function hasContentTypeToken(rawTokens,filterKey){
+ if(!filterKey||filterKey==='all')return true;
+ return String(rawTokens||'').split(/\s+/).filter(Boolean).includes(filterKey);
+}
 const selectedHomeVideos=new Set();
 const HOME_HOVER_PREVIEW_DELAY_MS=300;
 let homeHoverPreviewFrame=0;
@@ -421,17 +464,60 @@ async function resolveVodWindow(id){
  return window;
 }
 function homeFilter(){try{const x=localStorage.getItem(HOME_FILTER_KEY);return HOME_FILTERS.has(x)?x:'hololive'}catch{return 'hololive'}}
-function setHomeFilter(value){if(!HOME_FILTERS.has(value))return;try{localStorage.setItem(HOME_FILTER_KEY,value)}catch{}applyHomeFilter(value)}
-function applyHomeFilter(value=homeFilter()){
- document.querySelectorAll('#homeDynamic .stream-card').forEach(card=>{card.hidden=value!=='all'&&card.dataset.group!==value});
+function homeContentFilter(){return HOME_CONTENT_FILTERS.has(activeHomeContentFilter)?activeHomeContentFilter:'all'}
+function setHomeFilter(value){if(!HOME_FILTERS.has(value))return;try{localStorage.setItem(HOME_FILTER_KEY,value)}catch{}applyHomeFilter(value,homeContentFilter())}
+function setHomeContentFilter(value){if(!HOME_CONTENT_FILTERS.has(value))return;activeHomeContentFilter=value;applyHomeFilter(homeFilter(),value)}
+function syncHomeContentFilterBar(groupValue,contentValue){
+ const counts={all:0,singing:0,watchalong:0,asmr:0,chat:0,celebration:0,unarchived:0};
+ const activeCards=document.querySelectorAll('#home-live .stream-card,#home-upcoming .stream-card');
+ activeCards.forEach(card=>{
+  if(groupValue!=='all'&&card.dataset.group!==groupValue)return;
+  counts.all+=1;
+  const tokens=String(card.dataset.contentTypes||'').split(/\s+/).filter(Boolean);
+  tokens.forEach(tok=>{if(Object.prototype.hasOwnProperty.call(counts,tok))counts[tok]+=1});
+ });
+ document.querySelectorAll('#homeContentFilter [data-content-filter]').forEach(btn=>{
+  const key=btn.dataset.contentFilter;
+  const count=Object.prototype.hasOwnProperty.call(counts,key)?counts[key]:0;
+  const isSelected=key===contentValue;
+  btn.classList.toggle('active',isSelected);
+  btn.setAttribute('aria-pressed',String(isSelected));
+  btn.dataset.hasCount=count>0?'1':'0';
+  const badge=btn.querySelector('[data-content-count]');
+  if(badge)badge.textContent=String(count);
+ });
+}
+function applyHomeFilter(value=homeFilter(),contentValue=homeContentFilter()){
+ document.querySelectorAll('#homeDynamic .stream-card').forEach(card=>{
+  const groupOk=value==='all'||card.dataset.group===value;
+  const contentOk=contentValue==='all'||hasContentTypeToken(card.dataset.contentTypes,contentValue);
+  card.hidden=!(groupOk&&contentOk);
+ });
+ let anySectionVisible=false;
  for(const key of ['live','upcoming','ended']){
   const box=$('home-'+key),sec=$('home-'+key+'-section');
-  if(box&&sec)sec.hidden=![...box.querySelectorAll('.stream-card')].some(card=>!card.hidden);
+  if(box&&sec){
+   const hasVisible=[...box.querySelectorAll('.stream-card')].some(card=>!card.hidden);
+   sec.hidden=!hasVisible;
+   if(hasVisible)anySectionVisible=true;
+  }
  }
- document.querySelectorAll('#live-channel-list .live-channel-rail-item').forEach(card=>{card.hidden=value!=='all'&&card.dataset.group!==value});
+ const railItems=[...document.querySelectorAll('#live-channel-list .live-channel-rail-item')];
+ railItems.forEach(card=>{
+  const groupOk=value==='all'||card.dataset.group===value;
+  const contentOk=contentValue==='all'||hasContentTypeToken(card.dataset.contentTypes,contentValue);
+  card.hidden=!(groupOk&&contentOk);
+ });
+ if($('live-channel-rail'))$('live-channel-rail').hidden=!railItems.some(card=>!card.hidden);
  document.querySelectorAll('#homeDynamic .stream-filter-button').forEach(button=>button.classList.toggle('active',button.dataset.filter===value));
- renderHomeHighlights(homeCatalogRows,value);
- window.HoloViewerHomeRelay?.onFilterChange?.(value);
+ syncHomeContentFilterBar(value,contentValue);
+ renderHomeHighlights(homeCatalogRows,value,contentValue);
+ window.HoloViewerHomeRelay?.onFilterChange?.(value,contentValue);
+ if(homeCatalogRows.length&&$('home-empty')){
+  const relaySec=$('home-relay-section');
+  const relayVisible=Boolean(relaySec&&!relaySec.hidden);
+  $('home-empty').textContent=(anySectionVisible||relayVisible)?'':'目前篩選條件下沒有符合的直播場次。';
+ }
 }
 function homeSelection(){
  document.querySelectorAll('#homeDynamic .stream-card[data-multiview-id],#historyDynamic .stream-card[data-multiview-id]').forEach(card=>{const on=selectedHomeVideos.has(card.dataset.multiviewId);card.classList.toggle('multi-selected',on);card.setAttribute('aria-selected',String(on))});
@@ -866,6 +952,16 @@ function homeCard(item,container,{collabMap=homeCollabByVideo,history=false}={})
  if(history&&archiveWindow)historyVodWindows.set(id,{...archiveWindow,scheduledStart:archiveScheduledStart(item,archiveWindow)});
  const href=standaloneViewerUrl([id],{vodWindows:history?historyVodWindows:null,pttMode:history?'video':''});
  const card=node('a',undefined,'client-card stream-card');card.href=href;card.dataset.group=group;card.dataset.channelId=String(item.channel_id||'');card.id='stream-'+id;
+ const contentTypes=!history?classifyHomeStreamContentTypes(item):[];
+ if(!history){
+  card.dataset.contentTypes=contentTypes.join(' ');
+  card.dataset.lifecycleBucket=lifecycleBucket;
+ }
+ const showActiveAlert=!history&&(lifecycleBucket==='live'||lifecycleBucket==='upcoming');
+ const isUnarchivedStream=showActiveAlert&&contentTypes.includes('unarchived');
+ const isMembersOnlyStream=showActiveAlert&&isHomeStreamMembersOnly(item);
+ if(isUnarchivedStream){card.classList.add('is-unarchived');card.dataset.unarchived='1'}
+ if(isMembersOnlyStream){card.dataset.membersOnly='1'}
  applyHomeSupportStyle(card,item);
  const chId=String(item.channel_id||'');
  const isFavChannel=Boolean(chId&&window.HoloUser?.isFavoriteChannel?.(chId));
@@ -903,7 +999,19 @@ function homeCard(item,container,{collabMap=homeCollabByVideo,history=false}={})
   directWatch.addEventListener('touchstart',()=>{if(!history||!historySubtitleAvailabilityIds.size||historySubtitleAvailabilityIds.has(id))prefetchVodAssetsNow(id)},{passive:true});
  }
  const overlay=node('div',undefined,'thumb-overlay');
- if(!history)overlay.append(node('span',status[0],'thumb-badge '+status[1]));
+ if(!history){
+  overlay.append(node('span',status[0],'thumb-badge '+status[1]));
+  if(isUnarchivedStream){
+   const unarchBadge=node('span','⚠️ 不存檔','thumb-badge thumb-badge-unarchived');
+   unarchBadge.title='依標題判斷，實際以直播說明為準';
+   overlay.append(unarchBadge);
+  }
+  if(isMembersOnlyStream){
+   const memBadge=node('span','會員限定','thumb-badge thumb-badge-members');
+   memBadge.title='依標題判斷為會員限定直播';
+   overlay.append(memBadge);
+  }
+ }
  if(history&&historySubtitleAvailabilityIds.has(id))overlay.append(node('span','中文字幕','thumb-badge subtitle-ready'));
  const time=homeStartLabel(item,{includeYear:history});const duration=history?historyDurationLabel(item):'';overlay.append(node('span',time+(duration?' · '+duration:''),'thumb-time'));thumb.append(overlay);
  if(!history&&lifecycleBucket==='live'){
@@ -948,7 +1056,7 @@ function homeCard(item,container,{collabMap=homeCollabByVideo,history=false}={})
 }
 function homeRail(items){const box=$('live-channel-list');box.replaceChildren();const seen=new Set();
  items.forEach(item=>{const id=item.video_id;if(!/^[A-Za-z0-9_-]{11}$/.test(id||''))return;const key=item.channel_id||item.channel_name||item.channel_title||id;if(seen.has(key))return;seen.add(key);
- const link=node('a',undefined,'live-channel-rail-item');link.href='#stream-'+id;link.dataset.liveVideoId=id;link.dataset.channelId=String(item.channel_id||'');link.dataset.group=String(item.group||item.channel_group||'other').toLowerCase();
+ const link=node('a',undefined,'live-channel-rail-item');link.href='#stream-'+id;link.dataset.liveVideoId=id;link.dataset.channelId=String(item.channel_id||'');link.dataset.group=String(item.group||item.channel_group||'other').toLowerCase();link.dataset.contentTypes=classifyHomeStreamContentTypes(item).join(' ');
  const avatar=node('span',undefined,'live-channel-avatar');const name=String(item.channel_title||item.channel_name||'頻道資訊待補');
  applyHomeSupportStyle(link,item);
  const avatarNode=homeAvatarChild(item,name);if(!avatarNode.matches('img'))avatarNode.className='';avatar.append(avatarNode);avatar.append(node('i'));link.append(avatar);link.append(node('strong',name));
@@ -997,8 +1105,12 @@ function chooseHomeHighlights(rows){
  // video ID only, never invent shared event identity from titles or dates.
  return candidates.slice(0,6);
 }
-function renderHomeHighlights(rows,filter=homeFilter()){
- const visibleRows=(filter==='all'?rows:rows.filter(row=>String(row?.group||row?.channel_group||'other').toLowerCase()===filter));
+function renderHomeHighlights(rows,filter=homeFilter(),contentFilter=homeContentFilter()){
+ const visibleRows=rows.filter(row=>{
+  const gOk=filter==='all'||String(row?.group||row?.channel_group||'other').toLowerCase()===filter;
+  const cOk=contentFilter==='all'||classifyHomeStreamContentTypes(row).includes(contentFilter);
+  return gOk&&cOk;
+ });
  const picks=chooseHomeHighlights(visibleRows);
  const highlights=$('home-highlights'),announcement=$('home-announcements');
  highlights.replaceChildren();announcement.replaceChildren();
@@ -1134,9 +1246,9 @@ function renderHomeRows(rows){
  for(const id of selectedHomeVideos){if(!allowed.has(id))selectedHomeVideos.delete(id)}
  homeSelection();
  homeRail(buckets.live);
+ window.HoloViewerHomeRelay?.onCatalogRows?.(rows,homeFilter(),homeContentFilter());
  applyHomeFilter();
- window.HoloViewerHomeRelay?.onCatalogRows?.(rows,homeFilter());
- $('home-empty').textContent=rows.length?'':'目前沒有今天的直播資料。';
+ if(!rows.length)$('home-empty').textContent='目前沒有今天的直播資料。';
  document.documentElement.classList.add('home-hydrated');
  if($('timeHub')?.open)renderTimeHub();
 }
@@ -2785,6 +2897,7 @@ $('collabDateClose').onclick=()=>$('collabDateHub').close();
 $('collabDateHub').addEventListener('click',event=>{if(event.target===$('collabDateHub'))$('collabDateHub').close()});
 
 document.querySelectorAll('#homeDynamic .stream-filter-button').forEach(button=>button.addEventListener('click',()=>setHomeFilter(button.dataset.filter)));
+document.querySelectorAll('#homeContentFilter [data-content-filter]').forEach(button=>button.addEventListener('click',()=>setHomeContentFilter(button.dataset.contentFilter)));
 window.addEventListener('storage',event=>{if(event.key===HOME_FILTER_KEY){applyHomeFilter();applyCustomLibraryFilter()}});
 $('historyMultiClear').onclick=()=>{selectedHomeVideos.clear();homeSelection()};
 $('historyMultiWatch').onclick=()=>{const ids=[...selectedHomeVideos];if(!ids.length)return;openStandaloneViewer(ids,{vodWindows:historyVodWindows,pttMode:'video'})};

@@ -6,6 +6,7 @@
 
   let latestCatalogRows = [];
   let currentGroupFilter = "hololive";
+  let currentContentFilter = "all";
   let builderOpen = false;
   const builderItems = [];
   const builderMeta = new Map();
@@ -137,7 +138,10 @@
     if (!section) return;
     let relays = [];
     try {
-      relays = core.detectRelays(latestCatalogRows, { groupFilter: currentGroupFilter });
+      relays = core.detectRelays(latestCatalogRows, {
+        groupFilter: currentGroupFilter,
+        contentFilter: currentContentFilter,
+      });
     } catch {
       relays = [];
     }
@@ -623,17 +627,23 @@
     }
   }
 
-  function onCatalogRows(rows, groupFilter) {
+  function onCatalogRows(rows, groupFilter, contentFilter) {
     latestCatalogRows = Array.isArray(rows) ? rows : [];
     if (groupFilter) currentGroupFilter = String(groupFilter).toLowerCase();
+    if (contentFilter !== undefined) {
+      currentContentFilter = String(contentFilter || "all").toLowerCase();
+    }
     for (const r of latestCatalogRows) rememberMeta(r);
     bindHomeDelegation();
     renderDetectedRelays();
     syncHomeCardCheckState();
   }
 
-  function onFilterChange(groupFilter) {
+  function onFilterChange(groupFilter, contentFilter) {
     if (groupFilter) currentGroupFilter = String(groupFilter).toLowerCase();
+    if (contentFilter !== undefined) {
+      currentContentFilter = String(contentFilter || "all").toLowerCase();
+    }
     renderDetectedRelays();
     syncHomeCardCheckState();
   }

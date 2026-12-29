@@ -41,6 +41,39 @@
     "watching relay",
   ];
 
+  const UNARCHIVED_PATTERNS = Object.freeze([
+    "unarchived",
+    "no archive",
+    "no-archive",
+    "アーカイブなし",
+    "アーカイブ無し",
+    "ノーアーカイブ",
+    "不存檔",
+    "無存檔",
+    "不會留檔",
+    "沒有存檔",
+  ]);
+
+  const MEMBERS_ONLY_PATTERNS = Object.freeze([
+    "メン限",
+    "メンバー限定",
+    "メンバーシップ",
+    "members only",
+    "member only",
+    "members-only",
+    "membership",
+    "會員限定",
+    "會限",
+  ]);
+
+  const CONTENT_TYPE_PATTERNS = Object.freeze({
+    singing: Object.freeze(["歌枠", "karaoke", "singing", "歌回", "唱歌"]),
+    watchalong: Object.freeze(["同時視聴", "watchalong", "watch along", "同時視聽"]),
+    asmr: Object.freeze(["asmr"]),
+    chat: Object.freeze(["雑談", "zatsudan", "free talk", "雜談"]),
+    celebration: Object.freeze(["誕生日", "記念", "周年", "anniversary", "birthday", "慶祝"]),
+  });
+
   const UNEMBEDDABLE_PATTERNS = [
     "メン限",
     "メンバー限定",
@@ -192,6 +225,49 @@
     );
     if (!norm) return false;
     return UNEMBEDDABLE_PATTERNS.some((pat) => norm.includes(pat));
+  }
+
+  function isUnarchived(item) {
+    const raw =
+      typeof item === "string"
+        ? item
+        : `${item?.title || ""} ${item?.source_label || ""}`;
+    const norm = normalizeTitle(raw);
+    if (!norm) return false;
+    return UNARCHIVED_PATTERNS.some((pat) => norm.includes(pat));
+  }
+
+  function isMembersOnly(item) {
+    const raw =
+      typeof item === "string"
+        ? item
+        : `${item?.title || ""} ${item?.source_label || ""}`;
+    const norm = normalizeTitle(raw);
+    if (!norm) return false;
+    return MEMBERS_ONLY_PATTERNS.some((pat) => norm.includes(pat));
+  }
+
+  function classifyContentTypes(item) {
+    const rawTitle = typeof item === "string" ? item : String(item?.title || "");
+    const norm = normalizeTitle(rawTitle);
+    const matched = [];
+    if (norm) {
+      for (const [typeKey, keywords] of Object.entries(CONTENT_TYPE_PATTERNS)) {
+        if (keywords.some((kw) => norm.includes(kw))) {
+          matched.push(typeKey);
+        }
+      }
+    }
+    if (isUnarchived(item)) {
+      matched.push("unarchived");
+    }
+    return matched;
+  }
+
+  function matchesContentType(item, contentFilter) {
+    const filterKey = String(contentFilter || "all").toLowerCase();
+    if (!filterKey || filterKey === "all") return true;
+    return classifyContentTypes(item).includes(filterKey);
   }
 
   function taipeiDayFromMs(ms) {
@@ -412,6 +488,13 @@
       return a.firstStartMs - b.firstStartMs;
     });
 
+    const contentFilter = String(options.contentFilter || "all").toLowerCase();
+    if (contentFilter && contentFilter !== "all") {
+      return relays.filter((r) =>
+        r.legs.some((leg) => matchesContentType(leg.raw || leg, contentFilter))
+      );
+    }
+
     return relays;
   }
 
@@ -536,8 +619,15 @@
     parseRelayParam,
     buildRelayViewerUrl,
     normalizeTitle,
+    UNARCHIVED_PATTERNS,
+    MEMBERS_ONLY_PATTERNS,
+    CONTENT_TYPE_PATTERNS,
     isRelayReactionExcluded,
     isPotentiallyUnembeddable,
+    isUnarchived,
+    isMembersOnly,
+    classifyContentTypes,
+    matchesContentType,
     taipeiDayFromMs,
     formatTaipeiTime,
     streamStartMs,

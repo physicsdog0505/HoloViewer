@@ -1062,12 +1062,62 @@ async function loadAndRenderDay(day,content,status){
   }else if(result.state==='MISSING')setStatus(status,tr('notGeneratedYet',{day:displayDay(day)}),'MISSING');
   else setStatus(status,tr('loadError'),'ERROR');
 }
+function initFeedSubscribe(){
+  const wrap=document.querySelector('.daily-feed-subscribe');
+  const btn=document.getElementById('dailyFeedCopyBtn');
+  if(!wrap||!btn)return;
+  const label=btn.querySelector('.daily-feed-copy-label');
+  const status=document.getElementById('dailyFeedCopyStatus');
+  const hint=document.getElementById('dailyFeedCopyHint');
+  const fallback=document.getElementById('dailyFeedFallback');
+  const fallbackInput=document.getElementById('dailyFeedFallbackInput');
+  const feedUrl=text(wrap.dataset.feedUrl)||'https://holodocchi.com/daily/feed.xml';
+  let resetTimer=0;
+  if(fallbackInput){
+    fallbackInput.value=feedUrl;
+    fallbackInput.addEventListener('click',()=>{fallbackInput.select()});
+  }
+  btn.addEventListener('click',async()=>{
+    if(resetTimer){clearTimeout(resetTimer);resetTimer=0}
+    let copied=false;
+    if(navigator.clipboard&&typeof navigator.clipboard.writeText==='function'){
+      try{
+        await navigator.clipboard.writeText(feedUrl);
+        copied=true;
+      }catch{
+        copied=false;
+      }
+    }
+    if(hint)hint.hidden=false;
+    if(copied){
+      btn.classList.add('is-copied');
+      if(label)label.textContent='已複製';
+      if(status){status.textContent='已複製 RSS 訂閱網址';status.hidden=false}
+      if(fallback)fallback.hidden=true;
+      resetTimer=setTimeout(()=>{
+        btn.classList.remove('is-copied');
+        if(label)label.textContent='RSS 訂閱';
+      },4000);
+    }else{
+      btn.classList.remove('is-copied');
+      if(label)label.textContent='RSS 訂閱';
+      if(status){status.textContent='無法自動複製，請手動複製網址';status.hidden=false}
+      if(fallback)fallback.hidden=false;
+      if(fallbackInput){
+        fallbackInput.value=feedUrl;
+        fallbackInput.focus();
+        fallbackInput.select();
+      }
+    }
+  });
+}
 async function initDaily(){
   const root=document.getElementById('daily-digest-page');if(!root)return;
   const content=document.getElementById('daily-digest-content'),status=document.getElementById('daily-digest-status'),title=document.getElementById('daily-digest-date-label');
   const pageHead=root.querySelector('.daily-digest-page-head');
   if(pageHead&&i18n()?.mountSwitcher)i18n().mountSwitcher(pageHead);
   i18n()?.applyStaticChrome?.();
+  initFeedSubscribe();
   const today=taipeiDay();
   let day=selectedDay();
   setStatus(status,tr('loading'),'loading');content.replaceChildren();

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Hololive 用語・梗字典 — HoloDocchi</title>
+  <meta name="description" content="繁體中文 Hololive 成員招呼語、口頭禪、圈內老梗與看台基本用語字典，附讀音、由來與 HoloDocchi 觀看頁時間碼出處。">
+  <link rel="stylesheet" href="/assets/shared-shell.css">
+  <link rel="stylesheet" href="/assets/user-system.css">
+  <link rel="stylesheet" href="/assets/glossary.css">
+  <link rel="stylesheet" href="/assets/feedback-fab.css">
+  <script src="/assets/site-theme.js"></script>
+  <link rel="stylesheet" href="/assets/site-dark.css">
+  <link rel="stylesheet" href="/assets/oshi/oshi-ui-base.css">
+  <link rel="stylesheet" href="/assets/oshi/oshi-skins-all-68.css">
+  <link rel="stylesheet" href="/assets/oshi/oshi-presence.css">
+  <script src="/assets/oshi/oshi-theme-engine.js"></script>
+  <script src="/assets/oshi/oshi-presence.js" defer></script>
+  <link rel="alternate" type="text/markdown" href="/llms.txt" title="HoloDocchi AI Reference">
+  <link rel="stylesheet" href="/assets/ai-help.css">
+  <link rel="canonical" href="https://holodocchi.com/glossary/">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#faf7f3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141418" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="HoloDocchi">
+</head>
+<body>
+  <div data-oshi-slot="ambient" aria-hidden="true"></div>
+  <aside class="client-rail" aria-label="主要功能">
+    <a class="rail-brand" href="/" aria-label="HoloDocchi 首頁"><span class="rail-icon">H</span><span class="rail-label">HoloDocchi</span></a>
+    <nav class="rail-nav">
+      <a href="/"><span class="rail-icon">今</span><span class="rail-label">今日直播</span></a>
+      <a href="/history"><span class="rail-icon">史</span><span class="rail-label">歷史直播</span></a>
+      <a href="/m"><span class="rail-icon">♪</span><span class="rail-label">Music</span></a>
+      <a href="/watchalong"><span class="rail-icon">視</span><span class="rail-label">同時視聽</span></a>
+      <a href="/daily/"><span class="rail-icon">News</span><span class="rail-label">Docchi News</span></a>
+      <a href="/oshi/"><span class="rail-icon">推</span><span class="rail-label">推し專區</span></a>
+      <a href="/learn/"><span class="rail-icon">學</span><span class="rail-label">日文學習</span></a>
+      <a href="/glossary/" aria-current="page"><span class="rail-icon">典</span><span class="rail-label">用語字典</span></a>
+      <a href="/ptt-today/"><span class="rail-icon">PTT</span><span class="rail-label">PTT 今日專串</span></a>
+    </nav>
+  </aside>
+
+  <nav class="mobile-bottom-dock" aria-label="手機主要功能">
+    <a data-mobile-dock-route="home" href="/" aria-label="今日直播"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10.5V20h13v-9.5M9.5 20v-5h5v5"/></svg></a>
+    <a data-mobile-dock-route="history" href="/history" aria-label="歷史直播"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></a>
+    <a data-mobile-dock-route="music" href="/m" aria-label="HoloDocchi Music"><span aria-hidden="true">♪</span></a>
+    <a href="/daily/" aria-label="Docchi News 日報"><span>News</span></a>
+    <a data-mobile-dock-route="ptt" href="/ptt-today/" aria-label="PTT 今日專串"><span>PTT</span></a>
+  </nav>
+
+  <header class="client-topbar" data-oshi-slot="shell-topbar">
+    <a class="mobile-top-brand" href="/">HoloDocchi</a>
+    <span class="top-status">Hololive 用語・梗字典</span>
+  </header>
+
+  <main class="client-main glossary-shell">
+    <header class="glossary-hero">
+      <p class="glossary-eyebrow">HOLODOCCHI GLOSSARY · ZH-TW HOLOLIVE DICTIONARY</p>
+      <h1>Hololive 用語・梗字典</h1>
+      <p class="glossary-hero-copy">專為繁體中文觀眾整理的成員固定招呼語、圈內老梗與看台基本用語。支援依成員與關鍵字反查「這是誰的話？」，並附上讀音、由來與站內影片時間碼出處。</p>
+      <div class="glossary-hero-links">
+        <a class="glossary-hero-link" href="/learn/">📖 前往日文學習（8 週真實直播課表） →</a>
+        <a class="glossary-hero-link" href="/oshi/">✨ 探索 68 位成員推し專區 →</a>
+      </div>
+    </header>
+
+    <section class="glossary-controls" aria-label="詞條篩選與搜尋">
+      <div class="glossary-search-row">
+        <input id="glossarySearchInput" class="glossary-search-input" type="search" autocomplete="off" placeholder="搜尋日文原文、讀音、繁中意思或成員（例：こんなきり、PON、歌回）" aria-label="搜尋詞條">
+        <select id="glossaryMemberSelect" class="glossary-member-select" aria-label="依成員篩選（這是誰的話？）">
+          <option value="all">全部成員（不限）</option>
+        </select>
+      </div>
+      <div class="glossary-cat-tabs" role="tablist" aria-label="用語分類">
+        <button type="button" role="tab" class="glossary-cat-tab active" data-glossary-category="all" aria-selected="true">全部用語</button>
+        <button type="button" role="tab" class="glossary-cat-tab" data-glossary-category="greeting" aria-selected="false">招呼語／口頭禪</button>
+        <button type="button" role="tab" class="glossary-cat-tab" data-glossary-category="meme" aria-selected="false">梗／名場面</button>
+        <button type="button" role="tab" class="glossary-cat-tab" data-glossary-category="basic" aria-selected="false">看台基本用語</button>
+      </div>
+    </section>
+
+    <div class="glossary-status-bar">
+      <p id="glossaryStatus" class="glossary-status" role="status" aria-live="polite">正在載入詞條資料…</p>
+      <button type="button" id="glossaryResetBtn" class="glossary-reset-btn" hidden>清除篩選</button>
+    </div>
+
+    <section id="glossaryGrid" class="glossary-grid" aria-live="polite"></section>
+  </main>
+
+  <div id="glossaryModalBackdrop" class="glossary-modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="glossaryModalTitle">
+    <div class="glossary-modal-dialog">
+      <div class="glossary-modal-top">
+        <div>
+          <span id="glossaryModalBadge" class="glossary-cat-badge"></span>
+          <h2 id="glossaryModalTitle" class="glossary-term-title"></h2>
+          <p id="glossaryModalReading" class="glossary-term-reading"></p>
+        </div>
+        <button type="button" id="glossaryModalClose" class="glossary-modal-close" aria-label="關閉詞條詳情">✕</button>
+      </div>
+
+      <div class="glossary-modal-section">
+        <h3>繁中意思</h3>
+        <p id="glossaryModalMeaning" class="glossary-meaning"></p>
+      </div>
+
+      <div class="glossary-modal-section">
+        <h3>由來與用法</h3>
+        <p id="glossaryModalOrigin" class="glossary-origin"></p>
+      </div>
+
+      <div id="glossaryModalAliasesWrap" class="glossary-modal-section" hidden>
+        <h3>別名／相關寫法</h3>
+        <div id="glossaryModalAliases" class="glossary-aliases"></div>
+      </div>
+
+      <div id="glossaryModalMembersWrap" class="glossary-modal-section">
+        <h3>所屬成員</h3>
+        <div id="glossaryModalMembers" class="glossary-members"></div>
+      </div>
+
+      <div id="glossaryModalSourcesWrap" class="glossary-modal-section" hidden>
+        <h3>影片出處（HoloDocchi 觀看頁）</h3>
+        <div id="glossaryModalSources" class="glossary-card-actions"></div>
+      </div>
+
+      <div id="glossaryModalLessonsWrap" class="glossary-modal-section" hidden>
+        <h3>對應日文課程</h3>
+        <div id="glossaryModalLessons" class="glossary-card-actions"></div>
+      </div>
+
+      <div class="glossary-modal-footer">
+        <button type="button" id="glossaryModalCopyBtn" class="glossary-detail-btn">複製詞條連結</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/assets/config.js"></script>
+  <script src="/assets/user-system.js"></script>
+  <script src="/assets/glossary-core.js"></script>
+  <script src="/assets/glossary.js"></script>
+  <script src="/assets/feedback-fab.js" defer></script>
+  <script src="/assets/clarity-loader.js" defer></script>
+  <script src="/assets/ai-help.js" defer></script>
+  <script src="/assets/talent-origin.js" defer></script>
+</body>
+</html>

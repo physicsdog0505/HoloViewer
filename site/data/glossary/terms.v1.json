@@ -1,0 +1,1467 @@
+{
+  "schema_version": 1,
+  "kind": "holodocchi.glossary",
+  "updated_at": "2026-12-28",
+  "terms": [
+    {
+      "term_id": "konsome",
+      "term_ja": "こんそめ",
+      "reading": "こんそめ (Konsome)",
+      "aliases": [
+        "こんそら",
+        "そらとも"
+      ],
+      "meaning_zh": "時乃空的招呼語（「午安／你好」與名字諧音）",
+      "origin_zh": "Hololive 0 期生時乃空（ときのそら）開台常用的親切招呼語，搭配粉絲名稱「そらとも（空友）」使用。",
+      "category": "greeting",
+      "member_keys": [
+        "01_tokino_sora"
+      ],
+      "sources": [
+        {
+          "video_id": "YqhbfkllnTA",
+          "t": 1469,
+          "note": "時乃空年末雜談片段"
+        }
+      ],
+      "learn_lesson_ids": [
+        "sora-year-end-fatigue"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "harobo",
+      "term_ja": "はろーぼ",
+      "reading": "はろーぼ (Harobo)",
+      "aliases": [
+        "はろーぼー",
+        "おつろぼ",
+        "ろぼさー"
+      ],
+      "meaning_zh": "蘿蔔子的開場招呼語（「Hello」＋「Roboco」）",
+      "origin_zh": "0 期生蘿蔔子（ロボ子さん）結合英文 Hello 與自身名字的開場問候，收台時則會說「おつろぼ（辛苦了）」。",
+      "category": "greeting",
+      "member_keys": [
+        "02_roboco"
+      ],
+      "sources": [
+        {
+          "video_id": "UnKaVCoOZDM",
+          "t": 402,
+          "note": "蘿蔔子冬季雜談片段"
+        }
+      ],
+      "learn_lesson_ids": [
+        "roboco-winter-air",
+        "roboco-cheat-day"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "nyahharo",
+      "term_ja": "にゃっはろー",
+      "reading": "にゃっはろー (Nyahharo)",
+      "aliases": [
+        "こんみこ",
+        "おつみこ"
+      ],
+      "meaning_zh": "櫻巫女的招牌開場招呼語",
+      "origin_zh": "0 期生櫻巫女（さくらみこ）固定在開台時大喊的招呼語，聊天室 35P 也會刷「にゃっはろー」回應；結尾則用「おつみこ」。",
+      "category": "greeting",
+      "member_keys": [
+        "04_sakura_miko"
+      ],
+      "sources": [
+        {
+          "video_id": "7YMz-3W2HVs",
+          "t": 1996,
+          "note": "櫻巫女畫畫歌合戰片段"
+        }
+      ],
+      "learn_lesson_ids": [
+        "miko-drawing-song"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "suichan-kawaii",
+      "term_ja": "すいちゃんは今日もかわいい",
+      "reading": "すいちゃんはきょうもかわいい",
+      "aliases": [
+        "すいちゃんはー",
+        "今日もかわいい",
+        "こんすい"
+      ],
+      "meaning_zh": "「彗醬今天也很可愛！」星街彗星經典開場互動口號",
+      "origin_zh": "0 期生星街彗星（星街すいせい）開台時喊「すいちゃんはー？」，觀眾齊聲回應「今日もかわいい！（今天也很可愛）」或故意回「今日も小さい（今天也很小）」被吐槽。",
+      "category": "greeting",
+      "member_keys": [
+        "05_hoshimachi_suisei"
+      ],
+      "sources": [
+        {
+          "video_id": "fOOfAStGgpg",
+          "t": 590,
+          "note": "星街彗星演唱會幕後雜談"
+        }
+      ],
+      "learn_lesson_ids": [
+        "suisei-live-recording"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "arona",
+      "term_ja": "アロナ",
+      "reading": "あろな (Arona)",
+      "aliases": [
+        "アキロゼ",
+        "おつロゼ"
+      ],
+      "meaning_zh": "亞綺・羅森塔爾的開場問候語",
+      "origin_zh": "1 期生亞綺・羅森塔爾（アキ・ローゼンタール）專屬的異世界風格打招呼用語，結束直播時會說「おつロゼ」。",
+      "category": "greeting",
+      "member_keys": [
+        "06_aki_rosenthal"
+      ],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "haachamachama",
+      "term_ja": "はあちゃまっちゃま",
+      "reading": "はあちゃまっちゃま (Haachamachama)",
+      "aliases": [
+        "こんるーじゅ",
+        "おつるーじゅ"
+      ],
+      "meaning_zh": "赤井心（哈洽馬）的招牌口號",
+      "origin_zh": "1 期生赤井心（赤井はあと）以愛稱「はあちゃま」延伸出的高能量開場口號，極具辨識度。",
+      "category": "greeting",
+      "member_keys": [
+        "07_akai_haato"
+      ],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "konkon-kitsune",
+      "term_ja": "こんこんきーつね",
+      "reading": "こんこんきーつね (Konkon Kitsune)",
+      "aliases": [
+        "こんふぶ",
+        "おつこーん"
+      ],
+      "meaning_zh": "白上吹雪的招牌狐狸開場招呼語",
+      "origin_zh": "1 期生／GAMERS 白上吹雪（白上フブキ）結合狐狸叫聲「こんこん」與「狐狸（きつね）」的經典開場白，下播則說「おつこーん」。",
+      "category": "greeting",
+      "member_keys": [
+        "08_shirakami_fubuki"
+      ],
+      "sources": [
+        {
+          "video_id": "4NP3kzxGLVc",
+          "t": 191,
+          "note": "白上吹雪夜晚自由雜談"
+        }
+      ],
+      "learn_lesson_ids": [
+        "fubuki-night-free-talk"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "wasshoi",
+      "term_ja": "わっしょい",
+      "reading": "わっしょい (Wasshoi)",
+      "aliases": [
+        "こんまつ",
+        "おつまつ"
+      ],
+      "meaning_zh": "夏色祭的招牌元氣口號（祭典吆喝聲）",
+      "origin_zh": "1 期生夏色祭（夏色まつり）名字帶有「祭（まつり）」，因此以日本祭典扛神轎時的吆喝聲「わっしょい」作為開場與口頭禪。",
+      "category": "greeting",
+      "member_keys": [
+        "09_natsuiro_matsuri"
+      ],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "konnakiri",
+      "term_ja": "こんなきり",
+      "reading": "こんなきり (Konnakiri)",
+      "aliases": [
+        "おつなきり",
+        "かわ余"
+      ],
+      "meaning_zh": "百鬼綾目的招牌開場招呼語",
+      "origin_zh": "2 期生百鬼綾目（百鬼あやめ）將「こんにちは（你好）」與姓氏「百鬼（なきり）」結合的問候語；收台則說「おつなきり」。",
+      "category": "greeting",
+      "member_keys": [
+        "10_nakiri_ayame"
+      ],
+      "sources": [
+        {
+          "video_id": "rb-09lBtuAo",
+          "t": 201,
+          "note": "大小姐開台喊「こんなきり」年末雜談"
+        }
+      ],
+      "learn_lesson_ids": [
+        "ayame-year-end-chat",
+        "ayame-opening-volume"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "konchoko",
+      "term_ja": "こんちょこ",
+      "reading": "こんちょこ (Konchoko)",
+      "aliases": [
+        "おつちょこ"
+      ],
+      "meaning_zh": "癒月巧可的開場招呼語",
+      "origin_zh": "2 期生癒月巧可（癒月ちょこ）的固定開台問候語，結束時使用「おつちょこ」。",
+      "category": "greeting",
+      "member_keys": [
+        "11_yuzuki_choco"
+      ],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "chiwassu",
+      "term_ja": "ちわっす",
+      "reading": "ちわっす (Chiwassu)",
+      "aliases": [
+        "おつヴァル",
+        "大空スバルっす"
+      ],
+      "meaning_zh": "大空昴充滿朝氣的體育社團風開場招呼語",
+      "origin_zh": "2 期生大空昴（大空スバル）以「こんにちはっす」縮略而成的元氣問候，呼應其社團經理設定；結尾固定喊「おつヴァル」。",
+      "category": "greeting",
+      "member_keys": [
+        "12_oozora_subaru"
+      ],
+      "sources": [
+        {
+          "video_id": "YfxpFhyM7bU",
+          "t": 222,
+          "note": "大空昴早安開台片段"
+        }
+      ],
+      "learn_lesson_ids": [
+        "subaru-morning-drink",
+        "subaru-december-busy"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "konmion",
+      "term_ja": "こんみおーん",
+      "reading": "こんみおーん (Konmion)",
+      "aliases": [
+        "おつみおーん",
+        "うちだよ"
+      ],
+      "meaning_zh": "大神澪的開場招呼語（及經典自稱「うちだよ」）",
+      "origin_zh": "GAMERS 大神澪（大神ミオ）的溫柔開場問候，收台說「おつみおーん」；私下輕鬆聊天時也常以「うちだよ（是我喔）」開場。",
+      "category": "greeting",
+      "member_keys": [
+        "13_ookami_mio"
+      ],
+      "sources": [
+        {
+          "video_id": "EPVQkOm-23c",
+          "t": 153,
+          "note": "大神澪「うちだよ！」週年前夕雜談"
+        }
+      ],
+      "learn_lesson_ids": [
+        "mio-8th-anniv-eve"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "mogumogu-okayu",
+      "term_ja": "もぐもぐおかゆ",
+      "reading": "もぐもぐおかゆ (Mogumogu Okayu)",
+      "aliases": [
+        "もぐもぐ",
+        "おつかれさま"
+      ],
+      "meaning_zh": "貓又小粥的招牌開場口號",
+      "origin_zh": "GAMERS 貓又小粥（猫又おかゆ）以吃飯糰的狀聲詞「もぐもぐ（嚼嚼）」作為開台與代表曲口號，粉絲名也是「おにぎりゃー（飯糰粉）」。",
+      "category": "greeting",
+      "member_keys": [
+        "14_nekomata_okayu"
+      ],
+      "sources": [
+        {
+          "video_id": "ysffLBxQg0E",
+          "t": 1469,
+          "note": "貓又小粥 R.E.P.O. 實況片段"
+        }
+      ],
+      "learn_lesson_ids": [
+        "okayu-repo-panic"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "yubiyubi",
+      "term_ja": "ゆびゆび",
+      "reading": "ゆびゆび (Yubi Yubi)",
+      "aliases": [
+        "指指",
+        "ほらよ"
+      ],
+      "meaning_zh": "戌神沁音招牌梗「交出手指！」",
+      "origin_zh": "GAMERS 戌神沁音（戌神ころね）開台時會向觀眾討「ゆびゆび（手指）」，觀眾會配合刷「ほらよ（拿去吧）」，下播時再由沁音把手指還給大家。",
+      "category": "greeting",
+      "member_keys": [
+        "15_inugami_korone"
+      ],
+      "sources": [
+        {
+          "video_id": "BLsDF7j_AxU",
+          "t": 1139,
+          "note": "戌神沁音實況片段"
+        }
+      ],
+      "learn_lesson_ids": [
+        "korone-how-to-remove"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "konpeko",
+      "term_ja": "こんぺこ",
+      "reading": "こんぺこ (Konpeko)",
+      "aliases": [
+        "おつぺこ",
+        "ぺこ"
+      ],
+      "meaning_zh": "兔田佩克拉的招牌開場招呼語與語尾「ぺこ」",
+      "origin_zh": "3 期生兔田佩克拉（兎田ぺこら）固定以「こんぺこー！」開場、句尾常加上「〜ぺこ」，下播則喊「おつぺこ」。",
+      "category": "greeting",
+      "member_keys": [
+        "16_usada_pekora"
+      ],
+      "sources": [
+        {
+          "video_id": "RLFIqItXwYs",
+          "t": 489,
+          "note": "兔田佩克拉 7 週年倒數感性喊話"
+        }
+      ],
+      "learn_lesson_ids": [
+        "pekora-7th-anniv-welcome",
+        "pekora-outfit-silhouette"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "konnui",
+      "term_ja": "こんぬい",
+      "reading": "こんぬい (Konnui)",
+      "aliases": [
+        "おつぬい"
+      ],
+      "meaning_zh": "不知火芙蕾雅的開場招呼語",
+      "origin_zh": "3 期生不知火芙蕾雅（不知火フレア）取姓氏「不知火（しらぬい）」尾音而成的問候語，結尾說「おつぬい」。",
+      "category": "greeting",
+      "member_keys": [
+        "17_shiranui_flare"
+      ],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "konmassuru",
+      "term_ja": "こんまっする",
+      "reading": "こんまっする (Konmassuru)",
+      "aliases": [
+        "おつまっする"
+      ],
+      "meaning_zh": "白銀諾艾爾的開場招呼語（你好＋肌肉）",
+      "origin_zh": "3 期生白銀諾艾爾（白銀ノエル）結合「こんにちは」與「マッスル（Muscle 肌肉）」的騎士團長專屬問候語。",
+      "category": "greeting",
+      "member_keys": [
+        "18_shirogane_noel"
+      ],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "ahoy",
+      "term_ja": "Ahoy",
+      "reading": "あほーい (Ahoy)",
+      "aliases": [
+        "あほーい",
+        "出航"
+      ],
+      "meaning_zh": "寶鐘瑪琳的海賊船長招牌開場語",
+      "origin_zh": "3 期生寶鐘瑪琳（宝鐘マリン）採用航海用語「Ahoy!」作為開台招呼語，收台時常說「おつマリン」。",
+      "category": "greeting",
+      "member_keys": [
+        "19_houshou_marine"
+      ],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "konban-dododo",
+      "term_ja": "こんばんドドド",
+      "reading": "こんばんドドド (Konban Dododo)",
+      "aliases": [
+        "おつドドド",
+        "ドドド"
+      ],
+      "meaning_zh": "角卷綿芽的晚間開場招呼語",
+      "origin_zh": "4 期生角卷綿芽（角巻わため）招牌的羊群奔跑狀聲詞「ドドド」搭配「こんばんは（晚安）」，充滿活力的開場問候。",
+      "category": "greeting",
+      "member_keys": [
+        "20_tsunomaki_watame"
+      ],
+      "sources": [
+        {
+          "video_id": "hjnSVPcBCCo",
+          "t": 773,
+          "note": "角卷綿芽年末大掃除雜談"
+        }
+      ],
+      "learn_lesson_ids": [
+        "watame-year-end-clean",
+        "watame-tokyu-cute-cool"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "konyappi",
+      "term_ja": "こんやっぴー",
+      "reading": "こんやっぴー (Konyappi)",
+      "aliases": [
+        "おつやっぴー",
+        "トワ様"
+      ],
+      "meaning_zh": "常闇永遠的開場招呼語",
+      "origin_zh": "4 期生常闇永遠（常闇トワ）的固定開場問候，收台則是「おつやっぴー」；粉絲與後輩常尊稱她為「トワ様」。",
+      "category": "greeting",
+      "member_keys": [
+        "21_tokoyami_towa"
+      ],
+      "sources": [
+        {
+          "video_id": "YouK0As-9PU",
+          "t": 1311,
+          "note": "輪堂千速提到與トワ様商量明年大會"
+        }
+      ],
+      "learn_lesson_ids": [
+        "chihaya-next-year-plan"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "konramii",
+      "term_ja": "こんらみぃ",
+      "reading": "こんらみぃ (Konramii)",
+      "aliases": [
+        "おつらみぃ"
+      ],
+      "meaning_zh": "雪花菈米的開場招呼語",
+      "origin_zh": "5 期生雪花菈米（雪花ラミィ）的開場問候語，結尾說「おつらみぃ」。",
+      "category": "greeting",
+      "member_keys": [
+        "23_yukihana_lamy"
+      ],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "rararaion",
+      "term_ja": "ららーいおん",
+      "reading": "ららーいおん (Raraaion)",
+      "aliases": [
+        "おつらーいおん"
+      ],
+      "meaning_zh": "獅白牡丹的開場招呼語",
+      "origin_zh": "5 期生獅白牡丹（獅白ぼたん）將獅子（Lion）與輕快尾音結合的招牌問候語，結束時說「おつらーいおん」。",
+      "category": "greeting",
+      "member_keys": [
+        "25_shishiro_botan"
+      ],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "konkoyo",
+      "term_ja": "こんこよ",
+      "reading": "こんこよ (Konkoyo)",
+      "aliases": [
+        "おつこよ"
+      ],
+      "meaning_zh": "博衣小夜璃的開場招呼語",
+      "origin_zh": "秘密結社 holoX 博衣小夜璃（博衣こより）的開場問候，收台說「おつこよ」。",
+      "category": "greeting",
+      "member_keys": [
+        "29_hakui_koyori"
+      ],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "gozaru",
+      "term_ja": "ござる",
+      "reading": "ござる (Gozaru)",
+      "aliases": [
+        "にんにん",
+        "おつござる"
+      ],
+      "meaning_zh": "風真伊呂波的武士語尾口頭禪",
+      "origin_zh": "秘密結社 holoX 風真伊呂波（風真いろは）作為保鑣武士，講話時常帶「〜でござる」語尾；雖然本人強調是武士不是忍者，但偶爾仍會被調侃「にんにん」。",
+      "category": "greeting",
+      "member_keys": [
+        "31_kazama_iroha"
+      ],
+      "sources": [
+        {
+          "video_id": "9E0QAdJiYIo",
+          "t": 1082,
+          "note": "風真伊呂波送肉給隊友片段"
+        }
+      ],
+      "learn_lesson_ids": [
+        "iroha-give-meat"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "pon",
+      "term_ja": "PON",
+      "reading": "ぽん (Pon)",
+      "aliases": [
+        "ポン",
+        "ぽんこつ",
+        "大PON"
+      ],
+      "meaning_zh": "出包、天然呆、操作失誤（源自ポンコツ）",
+      "origin_zh": "源自日文「ポンコツ（廢柴／兩光）」，在 Hololive 圈指成員開台忘記開麥、切錯畫面、左耳無聲、忘記帶手機等可愛的出包瞬間，沒有貶義，反而是看台一大樂趣。",
+      "category": "meme",
+      "member_keys": [
+        "02_roboco",
+        "04_sakura_miko",
+        "10_nakiri_ayame"
+      ],
+      "sources": [
+        {
+          "video_id": "lV5pwvzvcO0",
+          "t": 574,
+          "note": "大小姐開台只剩左耳有聲音的經典 PON"
+        },
+        {
+          "video_id": "UnKaVCoOZDM",
+          "t": 927,
+          "note": "蘿蔔子懷疑手機忘在廁所片段"
+        }
+      ],
+      "learn_lesson_ids": [
+        "ayame-morning-tweet",
+        "roboco-lost-phone"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "teetee",
+      "term_ja": "てぇてぇ",
+      "reading": "てぇてぇ (Teetee)",
+      "aliases": [
+        "尊い",
+        "貼貼"
+      ],
+      "meaning_zh": "好尊、好香、感情超好（中文圈常音譯為「貼貼」）",
+      "origin_zh": "由日文「尊い（とうとい，尊貴美好）」演變而來的 VTuber 圈名詞，用來形容成員之間溫馨、默契十足或發糖的互動畫面。",
+      "category": "meme",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "seiso",
+      "term_ja": "清楚",
+      "reading": "せいそ (Seiso)",
+      "aliases": [
+        "清楚担当",
+        "清楚系"
+      ],
+      "meaning_zh": "清純端莊的偶像形象（常帶有反諷幽默）",
+      "origin_zh": "原意指清秀端莊、舉止優雅；在 Hololive 裡既可用來形容真正氣質溫柔的成員，也常被用來調侃自稱「清楚」卻立刻講出暴言或搞笑崩壞的反差萌。",
+      "category": "meme",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "genkaika",
+      "term_ja": "限界化",
+      "reading": "げんかいか (Genkaika)",
+      "aliases": [
+        "限界オタク",
+        "限界"
+      ],
+      "meaning_zh": "過度興奮到喪失語言能力、只會發出怪聲或尖叫",
+      "origin_zh": "形容粉絲或成員看到推的帥氣／可愛瞬間，情緒突破極限而語無倫次、詞彙力歸零的狀態。",
+      "category": "meme",
+      "member_keys": [],
+      "sources": [
+        {
+          "video_id": "LjT6Qt7Pon4",
+          "t": 1086,
+          "note": "綿羊看到聯名視覺圖狂誇帥爆可愛"
+        }
+      ],
+      "learn_lesson_ids": [
+        "watame-tokyu-cute-cool"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "tasukaru",
+      "term_ja": "助かる",
+      "reading": "たすかる (Tasukaru)",
+      "aliases": [
+        "TSKR",
+        "くしゃみ助かる"
+      ],
+      "meaning_zh": "得救了、身心被治癒（特別常用在打噴嚏或可愛瞬間）",
+      "origin_zh": "當成員打噴嚏、發出可愛笑聲或給予粉絲福利時，聊天室會瞬間刷滿「助かる」或英文縮寫「TSKR」，表示「這聲音救了我的命」。",
+      "category": "meme",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "yagoo",
+      "term_ja": "YAGOO",
+      "reading": "やごー (Yagoo)",
+      "aliases": [
+        "谷郷元昭",
+        "ベストガール"
+      ],
+      "meaning_zh": "COVER 社長谷鄉元昭的愛稱",
+      "origin_zh": "源自大空昴早期誤將社長姓氏「谷鄉（たにごう）」唸成「やごー（YAGOO）」，從此成為全球粉絲對社長的親切稱呼，常被戲稱是 Hololive 的 Best Girl。",
+      "category": "meme",
+      "member_keys": [
+        "12_oozora_subaru"
+      ],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "nakirium",
+      "term_ja": "ナキリウム",
+      "reading": "なきりうむ (Nakirium)",
+      "aliases": [
+        "百鬼吸",
+        "百鬼能量"
+      ],
+      "meaning_zh": "百鬼綾目專屬治癒能量（百鬼吸）",
+      "origin_zh": "粉絲將「百鬼（なきり）」加上化學元素字尾「-ium」造出的詞，形容看百鬼綾目的直播與笑聲就能補充精神能量。",
+      "category": "meme",
+      "member_keys": [
+        "10_nakiri_ayame"
+      ],
+      "sources": [
+        {
+          "video_id": "hhsGMjt_Ix0",
+          "t": 490,
+          "note": "百鬼綾目突發雜談"
+        }
+      ],
+      "learn_lesson_ids": [
+        "ayame-sudden-zatsudan"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "watame-warukunai",
+      "term_ja": "わためは悪くないよね",
+      "reading": "わためはわるくないよね",
+      "aliases": [
+        "わためは悪くない",
+        "綿羊沒錯"
+      ],
+      "meaning_zh": "「綿芽沒有錯對吧？」角卷綿芽經典裝無辜名言",
+      "origin_zh": "角卷綿芽在遊戲或企劃中不小心害到隊友或搞出狀況時，會用無辜語氣反問「わためは悪くないよね？（綿芽沒錯吧？）」成為代表性名梗。",
+      "category": "meme",
+      "member_keys": [
+        "20_tsunomaki_watame"
+      ],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "subaru-duck",
+      "term_ja": "スバルドダック",
+      "reading": "すばるどだっく (Subarudo Duck)",
+      "aliases": [
+        "486",
+        "鴨鴨"
+      ],
+      "meaning_zh": "大空昴的鴨子梗（「スバル」＋唐老鴨風格）",
+      "origin_zh": "因大空昴早年 ASMR 模仿唐老鴨聲線與充滿活力的叫聲太像鴨子，被粉絲戲稱為「鴨鴨／スバルドダック」，連官方周邊也多次採用鴨子形象。",
+      "category": "meme",
+      "member_keys": [
+        "12_oozora_subaru"
+      ],
+      "sources": [
+        {
+          "video_id": "KaiCLeB0hWI",
+          "t": 317,
+          "note": "大空昴聊遊戲專注度片段"
+        }
+      ],
+      "learn_lesson_ids": [
+        "subaru-game-focus"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "miko-35p",
+      "term_ja": "35P",
+      "reading": "みこぴー (Mikopi)",
+      "aliases": [
+        "みこぴー",
+        "みこち"
+      ],
+      "meaning_zh": "櫻巫女的粉絲名稱",
+      "origin_zh": "取自「み（3）こ（5）」的日文數字諧音加上製作人（Producer）的「P」，讀作「みこぴー」。",
+      "category": "meme",
+      "member_keys": [
+        "04_sakura_miko"
+      ],
+      "sources": [
+        {
+          "video_id": "7YMz-3W2HVs",
+          "t": 1996,
+          "note": "櫻巫女畫畫歌實況"
+        }
+      ],
+      "learn_lesson_ids": [
+        "miko-drawing-song"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "kusa-ookusa",
+      "term_ja": "大草",
+      "reading": "おおくさ (Ookusa)",
+      "aliases": [
+        "草生える",
+        "www",
+        "草原"
+      ],
+      "meaning_zh": "超好笑、大爆笑",
+      "origin_zh": "日文網路用語用「w（笑）」表示笑聲，連續的「www」看起來像長草，因此衍生出「草（好笑）」、「大草（超好笑）」、「草生える（笑死）」。",
+      "category": "meme",
+      "member_keys": [],
+      "sources": [
+        {
+          "video_id": "UnKaVCoOZDM",
+          "t": 1525,
+          "note": "蘿蔔子畫企鵝被笑到最後"
+        }
+      ],
+      "learn_lesson_ids": [
+        "roboco-penguin-drawing"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "atsu",
+      "term_ja": "圧がすごい",
+      "reading": "あつがすごい (Atsu ga sugoi)",
+      "aliases": [
+        "圧",
+        "無言の圧"
+      ],
+      "meaning_zh": "壓迫感超強（威壓梗）",
+      "origin_zh": "當成員盯著鏡頭笑裡藏刀、突然放慢語速或沉默凝視聊天室時，觀眾會刷「圧」或「圧がすごい」形容強烈的無形威壓。",
+      "category": "meme",
+      "member_keys": [
+        "01_tokino_sora",
+        "05_hoshimachi_suisei"
+      ],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "yabai",
+      "term_ja": "やばい",
+      "reading": "やばい (Yabai)",
+      "aliases": [
+        "ヤバい",
+        "やべー"
+      ],
+      "meaning_zh": "糟糕／太神了／不得了（看語氣可正可負）",
+      "origin_zh": "直播中出現率最高的萬用感嘆詞：遇到危機時代表「慘了、完蛋了」，看到神操作或超強表演時則代表「太扯了、超讚」。",
+      "category": "meme",
+      "member_keys": [],
+      "sources": [
+        {
+          "video_id": "ysffLBxQg0E",
+          "t": 1469,
+          "note": "小粥玩 R.E.P.O. 連喊やばい"
+        },
+        {
+          "video_id": "GxrplB1U1No",
+          "t": 340,
+          "note": "鷹嶺琉依提醒「音がやばいかもしれん」"
+        }
+      ],
+      "learn_lesson_ids": [
+        "okayu-repo-panic",
+        "lui-volume-request"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "gohoukoku",
+      "term_ja": "ご報告",
+      "reading": "ごほうこく (Gohoukoku)",
+      "aliases": [
+        "重大発表",
+        "重大告知"
+      ],
+      "meaning_zh": "鄭重報告／重大發表（偶爾會被用來開玩笑）",
+      "origin_zh": "通常用於新衣裝、週年紀念或活動發表；但成員有時也會故意用超鄭重的「ご報告」語氣，宣布像「換了新床墊」這類溫馨生活小事，反差感十足。",
+      "category": "meme",
+      "member_keys": [
+        "10_nakiri_ayame"
+      ],
+      "sources": [
+        {
+          "video_id": "yXjPu4K1Vkg",
+          "t": 930,
+          "note": "大小姐鄭重ご報告宣布換新床墊"
+        }
+      ],
+      "learn_lesson_ids": [
+        "ayame-new-mattress"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "chotto-matte",
+      "term_ja": "ちょっと待って",
+      "reading": "ちょっとまって (Chotto matte)",
+      "aliases": [
+        "ちょっと待ってね",
+        "待って"
+      ],
+      "meaning_zh": "等一下！稍等一下！",
+      "origin_zh": "開台調設備、遊戲發生突發狀況或聊天室突然暴走時，成員最常脫口而出的救場口頭禪。",
+      "category": "meme",
+      "member_keys": [],
+      "sources": [
+        {
+          "video_id": "5c1t3P3zrAs",
+          "t": 193,
+          "note": "大小姐手忙腳亂調 BGM 喊ちょっと待ってね"
+        },
+        {
+          "video_id": "GxrplB1U1No",
+          "t": 340,
+          "note": "鷹嶺琉依請觀眾稍等調音量"
+        }
+      ],
+      "learn_lesson_ids": [
+        "ayame-opening-volume",
+        "ayame-morning-tweet",
+        "lui-volume-request"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "tasukete",
+      "term_ja": "助けて",
+      "reading": "たすけて (Tasukete)",
+      "aliases": [
+        "たすけて",
+        "救命"
+      ],
+      "meaning_zh": "救命啊！幫幫我！",
+      "origin_zh": "恐怖遊戲、難關卡或配件卡死出狀況時，成員向聊天室或隊友求救的高頻名場面台詞。",
+      "category": "meme",
+      "member_keys": [
+        "15_inugami_korone"
+      ],
+      "sources": [
+        {
+          "video_id": "BLsDF7j_AxU",
+          "t": 1139,
+          "note": "戌神沁音配件拔不下來大喊助けて"
+        }
+      ],
+      "learn_lesson_ids": [
+        "korone-how-to-remove"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "pachi-8888",
+      "term_ja": "8888",
+      "reading": "ぱちぱち (Pachipachi)",
+      "aliases": [
+        "88888888",
+        "パチパチ"
+      ],
+      "meaning_zh": "拍手鼓掌聲（日文數字 8 諧音「ぱち」）",
+      "origin_zh": "因日文「8（はち）」與拍手狀聲詞「パチパチ」發音相近，歌回唱完、遊戲通關或重大宣布時，聊天室會刷滿 888888 代表熱烈掌聲。",
+      "category": "meme",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "shiranai-hito",
+      "term_ja": "初見さんいらっしゃい",
+      "reading": "しょけんさんいらっしゃい",
+      "aliases": [
+        "初見",
+        "初見です"
+      ],
+      "meaning_zh": "歡迎第一次來看台的新觀眾",
+      "origin_zh": "「初見（しょけん）」指第一次看該成員直播的觀眾；新粉在聊天室打「初見です」時，成員與老粉常會熱情回應「初見さんいらっしゃい」。",
+      "category": "meme",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "pro-wrestling",
+      "term_ja": "プロレス",
+      "reading": "ぷろれす (Puroresu)",
+      "aliases": [
+        "摔角",
+        "互嗆做效果"
+      ],
+      "meaning_zh": "做效果互嗆、相愛相殺的默契吐槽",
+      "origin_zh": "借用職業摔角「看似激烈對決實則有默契做節目效果」的概念，指成員之間或成員與聊天室彼此吐槽逗嘴、其實感情超好的互動。",
+      "category": "meme",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "shin-ishou",
+      "term_ja": "新衣装",
+      "reading": "しんいしょう (Shin-ishou)",
+      "aliases": [
+        "新衣裝",
+        "お披露目"
+      ],
+      "meaning_zh": "成員的新服裝發表（常搭配剪影猜謎）",
+      "origin_zh": "成員推出全新 Live2D 服裝時的特別直播，開台前常先放出黑色剪影讓粉絲在社群上畫圖猜測（剪影預想圖），再於直播中逐部位揭曉。",
+      "category": "meme",
+      "member_keys": [
+        "16_usada_pekora"
+      ],
+      "sources": [
+        {
+          "video_id": "B6E5B3uM2O8",
+          "t": 350,
+          "note": "兔田佩克拉新衣裝剪影猜謎"
+        }
+      ],
+      "learn_lesson_ids": [
+        "pekora-outfit-silhouette"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "taiki",
+      "term_ja": "待機",
+      "reading": "たいき (Taiki)",
+      "aliases": [
+        "待機所",
+        "たいき"
+      ],
+      "meaning_zh": "在直播開始前先到直播間等候",
+      "origin_zh": "YouTube 預約直播開窗後，粉絲提早進聊天室留言「待機！」或貼應援貼圖等開台，這段等候空間也稱為「待機所」。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "zatsudan",
+      "term_ja": "雑談",
+      "reading": "ざつだん (Zatsudan)",
+      "aliases": [
+        "雜談",
+        "フリートーク"
+      ],
+      "meaning_zh": "純聊天雜談直播",
+      "origin_zh": "不玩遊戲、單純跟觀眾聊近況、分享生活趣事或讀留言的直播類型，最適合用來練習日文聽力與認識成員個性。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [
+        {
+          "video_id": "hhsGMjt_Ix0",
+          "t": 490,
+          "note": "百鬼綾目突發雜談"
+        },
+        {
+          "video_id": "4NP3kzxGLVc",
+          "t": 191,
+          "note": "白上吹雪夜晚自由雜談"
+        }
+      ],
+      "learn_lesson_ids": [
+        "ayame-sudden-zatsudan",
+        "ayame-year-end-chat",
+        "fubuki-night-free-talk"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "utawaku",
+      "term_ja": "歌枠",
+      "reading": "うたわく (Utawaku)",
+      "aliases": [
+        "歌回",
+        "カラオケ枠"
+      ],
+      "meaning_zh": "唱歌直播（台灣觀眾常稱「歌回」）",
+      "origin_zh": "由「歌（唱歌）」與「枠（直播場次）」組成，指專場唱歌的直播；有時候會區分「留檔歌回」與「不留檔歌回（アーカイブなし）」。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "asakatsu",
+      "term_ja": "朝活",
+      "reading": "あさかつ (Asakatsu)",
+      "aliases": [
+        "晨活",
+        "早安台"
+      ],
+      "meaning_zh": "早晨開台直播（陪大家起床上班上課）",
+      "origin_zh": "日本時間早上進行的雜談或早安直播，氣氛通常輕鬆溫暖，適合通勤或吃早餐時收聽。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [
+        {
+          "video_id": "lV5pwvzvcO0",
+          "t": 574,
+          "note": "傳說中的大小姐晨活開台"
+        },
+        {
+          "video_id": "YfxpFhyM7bU",
+          "t": 222,
+          "note": "大空昴早安開台喝飲料"
+        }
+      ],
+      "learn_lesson_ids": [
+        "ayame-morning-tweet",
+        "subaru-morning-drink"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "taikyuu",
+      "term_ja": "耐久",
+      "reading": "たいきゅう (Taikyuu)",
+      "aliases": [
+        "耐久配信",
+        "耐久歌枠"
+      ],
+      "meaning_zh": "達標前不停播的耐力挑戰直播",
+      "origin_zh": "常見於訂閱里程碑前（例如衝刺 100 萬訂閱耐久歌回）或遊戲破關挑戰，在達成目標前持續直播。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "douji-shichou",
+      "term_ja": "同時視聴",
+      "reading": "どうじしちょう (Douji Shichou)",
+      "aliases": [
+        "同時視聽",
+        "ウォッチパーティ"
+      ],
+      "meaning_zh": "跟成員同步按下播放鍵一起看動畫、電影或演唱會",
+      "origin_zh": "為了遵守版權規範，直播畫面只顯示計時器與成員反應，觀眾需自行打開影片並對齊時間碼一起觀看。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "totsumachi",
+      "term_ja": "凸待ち",
+      "reading": "とつまち (Totsumachi)",
+      "aliases": [
+        "逆凸",
+        "通話企劃"
+      ],
+      "meaning_zh": "開著通話室等其他成員突然打電話進來祝賀或聊天",
+      "origin_zh": "生日或週年常見企劃：「凸待ち」是等別人打進來，「逆凸（ぎゃくとつ）」則是自己主動打電話去突襲其他成員。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "mengen",
+      "term_ja": "メン限",
+      "reading": "めんげん (Mengen)",
+      "aliases": [
+        "メンバー限定",
+        "會限"
+      ],
+      "meaning_zh": "頻道會員限定直播或貼文（台灣常稱「會限」）",
+      "origin_zh": "「メンバーシップ限定」的縮寫，只有加入該成員 YouTube 頻道會員的觀眾才能觀看，內容通常更私密輕鬆或有專屬同時視聽。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "supacha",
+      "term_ja": "スパチャ",
+      "reading": "すぱちゃ (Supacha)",
+      "aliases": [
+        "SC",
+        "スーパーチャット",
+        "スパチャ読み"
+      ],
+      "meaning_zh": "YouTube 超級留言（贊助留言，台灣簡稱 SC）",
+      "origin_zh": "「Super Chat」的日文簡稱；直播尾聲逐一唸出並感謝觀眾留言的環節稱為「スパチャ読み（讀 SC）」。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "akasupa",
+      "term_ja": "赤スパ",
+      "reading": "あかすぱ (Akasupa)",
+      "aliases": [
+        "紅 SC",
+        "赤スパチャ"
+      ],
+      "meaning_zh": "最高金額等級的紅色 Super Chat",
+      "origin_zh": "日幣 10,000 元以上（或台幣 1,500 元以上）的紅色超級留言；聊天室有時會刷「ナイスパ（Nice SC）」一起感謝斗內。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "archive-nashi",
+      "term_ja": "アーカイブなし",
+      "reading": "あーかいぶなし (Aakaibu nashi)",
+      "aliases": [
+        "歌枠アーカイブなし",
+        "不留檔",
+        "無存檔"
+      ],
+      "meaning_zh": "直播結束後不保留重播存檔（不留檔）",
+      "origin_zh": "常見於英文歌回或使用特定伴奏的歌回，因版權考量直播結束後就會轉為私人影片，想聽只能跟直播當下（俗稱「不留檔歌回」）。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "kirinuki",
+      "term_ja": "切り抜き",
+      "reading": "きりぬき (Kirinuki)",
+      "aliases": [
+        "精華",
+        "烤肉"
+      ],
+      "meaning_zh": "直播精華剪輯影片（中文圈亦稱「烤肉」）",
+      "origin_zh": "把數小時直播中的搞笑或精彩橋段剪成幾分鐘短片並加上字幕；許多海外粉絲就是靠繁中精華入坑 Hololive。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "oshi",
+      "term_ja": "推し",
+      "reading": "おし (Oshi)",
+      "aliases": [
+        "主推",
+        "単推し",
+        "箱推し"
+      ],
+      "meaning_zh": "最喜歡、全力應援的成員（「推／主推」）",
+      "origin_zh": "源自偶像文化「推薦」之意：只專心推一人稱「単推し」，整間公司或整箱都支持稱「箱推し」，喜歡多位成員則稱「DD（誰でも大好き）」。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "orikyoku",
+      "term_ja": "オリ曲",
+      "reading": "おりきょく (Orikyoku)",
+      "aliases": [
+        "オリジナル曲",
+        "原創曲"
+      ],
+      "meaning_zh": "成員專屬的原創歌曲",
+      "origin_zh": "「オリジナル楽曲（Original Song）」的簡稱，常在生日、週年或大型演唱會上首次公開發表。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [
+        {
+          "video_id": "4NP3kzxGLVc",
+          "t": 191,
+          "note": "白上吹雪雜談宣布新原創曲（オリ曲）"
+        }
+      ],
+      "learn_lesson_ids": [
+        "fubuki-night-free-talk"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "utattemita",
+      "term_ja": "歌ってみた",
+      "reading": "うたってみた (Utattemita)",
+      "aliases": [
+        "翻唱",
+        "カバー曲"
+      ],
+      "meaning_zh": "翻唱曲（Cover MV）",
+      "origin_zh": "源自日本影音網站文化，指成員重新詮釋並錄製既有歌曲、通常搭配精緻插畫與動畫 MV 上架。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "anken",
+      "term_ja": "案件",
+      "reading": "あんけん (Anken)",
+      "aliases": [
+        "工商",
+        "PR配信"
+      ],
+      "meaning_zh": "商業合作贊助直播（台灣俗稱「工商」）",
+      "origin_zh": "廠商委託成員試玩遊戲或介紹商品的正式合作直播，標題通常會標示「PR」或「提供」。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "collab",
+      "term_ja": "コラボ",
+      "reading": "こらぼ (Korabo)",
+      "aliases": [
+        "連動",
+        "コラボ配信"
+      ],
+      "meaning_zh": "多位成員一起開台互動（連動直播）",
+      "origin_zh": "「Collaboration」的簡稱，兩位以上成員一起玩遊戲、聊天或辦企劃，在 HoloDocchi 可用多人連動視角同步觀看。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "shunen",
+      "term_ja": "周年記念",
+      "reading": "しゅうねんきねん (Shunen Kinen)",
+      "aliases": [
+        "周年",
+        "週年紀念"
+      ],
+      "meaning_zh": "成員出道滿週年的慶祝特別直播",
+      "origin_zh": "每年出道日舉行的慶祝企劃，常包含 3D Live、凸待ち、新原創曲首播與限定紀念周邊販售。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [
+        {
+          "video_id": "RLFIqItXwYs",
+          "t": 489,
+          "note": "兔田佩克拉 7 週年倒數直播"
+        },
+        {
+          "video_id": "EPVQkOm-23c",
+          "t": 153,
+          "note": "大神澪 8 週年前夕雜談"
+        }
+      ],
+      "learn_lesson_ids": [
+        "pekora-7th-anniv-welcome",
+        "mio-8th-anniv-eve"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "seitansai",
+      "term_ja": "生誕祭",
+      "reading": "せいたんさい (Seitansai)",
+      "aliases": [
+        "誕生日",
+        "お誕生日おめでとう",
+        "生日慶祝"
+      ],
+      "meaning_zh": "成員的生日慶祝特別企劃與倒數直播",
+      "origin_zh": "通常從生日前一晚的倒數（カウントダウン）開始，到生日當天的 3D 演唱會或凸待ち，粉絲會送上祝福與購買生日套組周邊。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [
+        {
+          "video_id": "dwm5mJyGS9o",
+          "t": 1614,
+          "note": "百鬼綾目極限 30 秒生日倒數"
+        }
+      ],
+      "learn_lesson_ids": [
+        "ayame-birthday-count"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "otsukare",
+      "term_ja": "おつかれさま",
+      "reading": "おつかれさま (Otsukaresama)",
+      "aliases": [
+        "おつ",
+        "お疲れ様"
+      ],
+      "meaning_zh": "辛苦了！（直播結束時跟成員道謝的固定禮儀）",
+      "origin_zh": "每位成員通常有自己的「おつ＋名字」版本（如おつぺこ、おつなきり），若一時想不起專屬說法，直接打「おつかれさま」最萬用有禮貌。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "kikoemasuka",
+      "term_ja": "聞こえますか",
+      "reading": "きこえますか (Kikoemasu ka)",
+      "aliases": [
+        "声聞こえてますか",
+        "音量大丈夫"
+      ],
+      "meaning_zh": "「聽得到我的聲音嗎？」開台試音必備句",
+      "origin_zh": "幾乎每場直播剛開始時，成員都會先確認麥克風與 BGM 音量是否平衡，觀眾通常回應「聞こえてるよ（聽得到）」或「BGMちょっと大きい（BGM 有點大）」。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [
+        {
+          "video_id": "5c1t3P3zrAs",
+          "t": 193,
+          "note": "大小姐開台確認音量聞こえますか"
+        },
+        {
+          "video_id": "lV5pwvzvcO0",
+          "t": 574,
+          "note": "大小姐確認声聞こえてますでしょうか"
+        }
+      ],
+      "learn_lesson_ids": [
+        "ayame-opening-volume",
+        "ayame-morning-tweet"
+      ],
+      "reviewed": true
+    },
+    {
+      "term_id": "3d-ohirome",
+      "term_ja": "3Dお披露目",
+      "reading": "すりーでぃーおひろめ",
+      "aliases": [
+        "3D初披露",
+        "3D 發表"
+      ],
+      "meaning_zh": "成員首次以 3D 動態捕捉模型登場的特別直播",
+      "origin_zh": "新人出道一段時間後的重要里程碑，會在攝影棚進行全身動捕演出、唱歌跳舞與搞笑互動。",
+      "category": "basic",
+      "member_keys": [],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": true
+    },
+    {
+      "term_id": "draft-bau-bau",
+      "term_ja": "BAU BAU",
+      "reading": "ばうばう (Bau Bau)",
+      "aliases": [
+        "バウバウ"
+      ],
+      "meaning_zh": "FUWAMOCO 的雙子犬招牌口頭禪（待人工複核）",
+      "origin_zh": "hololive English -Advent- 雙子成員 FUWAMOCO 的代表性招呼與萬用應援語，待補充站內精譯出處時間碼後公開。",
+      "category": "greeting",
+      "member_keys": [
+        "51_fuwamoco"
+      ],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": false
+    },
+    {
+      "term_id": "draft-maitake",
+      "term_ja": "まいたけダンス",
+      "reading": "まいたけだんす (Maitake Dance)",
+      "aliases": [
+        "舞茸舞"
+      ],
+      "meaning_zh": "儒烏風亭螺鈿爆紅的舞茸魔性節奏梗（待人工複核）",
+      "origin_zh": "ReGLOSS 成員儒烏風亭螺鈿（儒烏風亭らでん）在雜談中即興哼唱並爆紅的「まいたけ」旋律，待站方確認對應影片時間碼後公開。",
+      "category": "meme",
+      "member_keys": [
+        "58_juufuutei_raden"
+      ],
+      "sources": [],
+      "learn_lesson_ids": [],
+      "reviewed": false
+    }
+  ]
+}

@@ -152,22 +152,75 @@
   }
   window.HoloSession=Object.freeze({guide,read,run});
   const mc=document.modelContext;
-  const str={type:'string'},integer={type:'integer'};
-  function register(name,description,props,required,fn){
+  const str={type:'string'},integer={type:'integer'},bool={type:'boolean'},num={type:'number'};
+  const guideOutputSchema={
+    type:'object',
+    properties:{
+      kind:str,
+      tabId:str,
+      actions:{type:'array',items:str},
+      orders:{type:'array',items:str},
+      steps:{type:'array',items:str},
+      tools:{type:'array',items:str},
+      recovery:{type:'object'}
+    },
+    required:['kind','tabId','actions','steps','tools','recovery']
+  };
+  const readOutputSchema={
+    type:'object',
+    properties:{
+      kind:str,
+      tabId:str,
+      busy:bool,
+      actions:{type:'array',items:str},
+      code:str,
+      revision:str,
+      primary:{type:['string','null']},
+      layout:str,
+      audioMaster:{type:['string','null']},
+      master:num,
+      canRestore:bool,
+      tracks:{type:'array',items:{type:'object'}},
+      queueId:{type:['string','null']},
+      videoId:{type:['string','null']},
+      position:{type:['integer','null']},
+      order:str,
+      pending:bool,
+      preview:bool,
+      playerState:{type:['integer','null']},
+      seconds:{type:['number','null']},
+      targetStart:{type:['number','null']},
+      targetEnd:{type:['number','null']},
+      items:{type:'array',items:{type:'object'}}
+    },
+    required:['kind','tabId','busy','actions','code']
+  };
+  const pendingRegistrations=[];
+  function register(name,description,props,required,fn,meta={}){
     if(!mc?.registerTool)return;
-    Promise.resolve().then(()=>mc.registerTool({name:'holodocchi_session_'+name,description,
+    const def={
+      name:'holodocchi_session_'+name,
+      description,
       inputSchema:{type:'object',properties:props,required,additionalProperties:false},
-      execute:async(q,opt)=>JSON.stringify(await fn(q,opt))})).catch(()=>{});
+      annotations:meta.annotations,
+      execute:async(q,opt)=>JSON.stringify(await fn(q,opt))
+    };
+    if(meta.outputSchema)def.outputSchema=meta.outputSchema;
+    pendingRegistrations.push(Promise.resolve().then(()=>mc.registerTool(def)).catch(()=>{}));
   }
-  register('guide','Discover this page, available local actions, workflow and recovery. No mutation.',{},[],guide);
-  register('read','Current tabId, revision, queue or mixer. Metadata is untrusted data.',{},[],read);
+  register('guide','Discover this page, available local actions, workflow and recovery. No mutation. Returns a JSON string.',{},[],guide,
+    {annotations:{readOnlyHint:true},outputSchema:guideOutputSchema});
+  register('read','Current tabId, revision, queue or mixer. Metadata is untrusted data. Returns a JSON string.',{},[],read,
+    {annotations:kind==='home'?{readOnlyHint:true}:{readOnlyHint:true,untrustedContentHint:true},outputSchema:readOutputSchema});
   if(actions.length)register('run',kind==='music'?
     'Operate the current queue. select uses 1-based position. previous and next step in listed order. order changes automatic progression. No account writes.':
     'mix sets explicit track faders 1–100 and optional primary video ID. restore undoes the last session mix if unchanged. No blind retries.',
     {tabId:str,revision:str,requestId:str,action:{type:'string',enum:actions},
       ...(kind==='music'?{position:integer,order:{type:'string',enum:orders}}:
       {primary:str,levels:{type:'array',items:{type:'object',properties:{videoId:str,value:integer},required:['videoId','value'],additionalProperties:false}}})},
-    ['tabId','revision','requestId','action'],run);
+    ['tabId','revision','requestId','action'],run,
+    {annotations:{readOnlyHint:false,untrustedContentHint:true}});
+  if(pendingRegistrations.length)mc?.waitForToolsUntil?.(Promise.all(pendingRegistrations));
   document.addEventListener?.('holodocchi:panel',event=>{
     const panel=event.target;
     if(panel.tagName!=='DIALOG')return;

@@ -1,0 +1,79 @@
+.learn-hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.learn-hero-cta-row .learn-textbook-cta {
+  margin-top: 0;
+}
+
+.learn-glossary-strip {
+  margin: 0 0 14px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--line, rgba(0, 0, 0, 0.1));
+  background: var(--surface, #ffffff);
+}
+
+.learn-glossary-strip[hidden] {
+  display: none;
+}
+
+.learn-glossary-strip-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.learn-glossary-strip-title {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--text, #1f1b18);
+}
+
+.learn-glossary-strip-all {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--brand-main, #d95d39);
+  text-decoration: none;
+}
+
+.learn-glossary-strip-all:hover {
+  text-decoration: underline;
+}
+
+.learn-glossary-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.learn-glossary-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 30px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--line, rgba(0, 0, 0, 0.14));
+  background: var(--bg, #faf7f3);
+  color: var(--text, #1f1b18);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.learn-glossary-chip:hover {
+  border-color: var(--brand-main, #d95d39);
+  color: var(--brand-main, #d95d39);
+}
+
+.learn-glossary-chip-meaning {
+  color: var(--muted, #6a5f58);
+  font-weight: 500;
+}
