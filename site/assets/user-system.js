@@ -96,17 +96,8 @@
 
   async function setPrimaryOshi(channelId) {
     const next = CHANNEL_ID_RE.test(String(channelId || "")) ? String(channelId) : null;
-    const prev = userState.primaryOshi;
+    const prev = userState.primaryOshi || loadLocalPrimaryOshi();
     userState.primaryOshi = next;
-    if (!next && prev && userState.authenticated && CHANNEL_ID_RE.test(String(prev))) {
-      // Clear cloud primary flag so other devices also reset to the default theme
-      fetch("/api/user/favorites", {
-        method: "POST",
-        credentials: "same-origin",
-        headers: { "content-type": "application/json" },
-        body: JSON.stringify({ target_type: "channel", target_id: prev, is_primary: false }),
-      }).catch(() => {});
-    }
     try {
       if (next) global.localStorage.setItem(PRIMARY_OSHI_KEY, next);
       else global.localStorage.removeItem(PRIMARY_OSHI_KEY);
@@ -116,17 +107,33 @@
     if (next) {
       userState.favorites.add(next);
       if (!userState.authenticated) saveAnonFavorites(userState.favorites);
-      if (userState.authenticated) {
-        try {
-          await fetch("/api/user/favorites", {
-            method: "POST",
-            credentials: "same-origin",
-            headers: { "content-type": "application/json" },
-            body: JSON.stringify({ target_type: "channel", target_id: next, is_primary: true }),
-          });
-        } catch {
-          // ignore
-        }
+    }
+    if (userState.loaded) writeMeCache();
+    if (!next && prev && userState.authenticated && CHANNEL_ID_RE.test(String(prev))) {
+      // Clear cloud primary flag so other devices also reset to the default theme
+      try {
+        await fetch("/api/user/favorites", {
+          method: "POST",
+          credentials: "same-origin",
+          keepalive: true,
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({ target_type: "channel", target_id: prev, is_primary: false }),
+        });
+      } catch {
+        // ignore
+      }
+    }
+    if (next && userState.authenticated) {
+      try {
+        await fetch("/api/user/favorites", {
+          method: "POST",
+          credentials: "same-origin",
+          keepalive: true,
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({ target_type: "channel", target_id: next, is_primary: true }),
+        });
+      } catch {
+        // ignore
       }
     }
     await loadOshiProfiles();
