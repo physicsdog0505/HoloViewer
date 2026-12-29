@@ -1621,3 +1621,31 @@ html[data-theme="dark"] .mz-talent-origin-pill {
   background: rgba(232, 126, 154, 0.15);
   color: #f3b0c2;
 }
+
+/* Match homepage (.client-topbar / .mobile-bottom-dock) Oshi theme header & dock tint */
+:root[data-oshi]:not([data-oshi="none"]) .mz-topbar {
+  background: color-mix(in srgb, var(--oshi-primary) 7%, rgba(255, 253, 250, 0.94));
+  border-bottom-color: color-mix(in srgb, var(--oshi-primary) 24%, var(--line, #e6e1da));
+}
+:root[data-oshi]:not([data-oshi="none"]) .mz-bottom-dock {
+  background: color-mix(in srgb, var(--oshi-primary) 9%, rgba(255, 253, 250, 0.88));
+  border-color: color-mix(in srgb, var(--oshi-primary) 26%, var(--line, #e6e1da));
+}
+:root[data-theme="dark"][data-oshi]:not([data-oshi="none"]) .mz-topbar {
+  background: color-mix(in srgb, var(--oshi-primary) 11%, rgba(20, 23, 31, 0.94));
+  border-bottom-color: color-mix(in srgb, var(--oshi-primary) 26%, rgba(255, 255, 255, 0.1));
+}
+:root[data-theme="dark"][data-oshi]:not([data-oshi="none"]) .mz-bottom-dock {
+  background: color-mix(in srgb, var(--oshi-primary) 13%, rgba(20, 23, 31, 0.88));
+  border-color: color-mix(in srgb, var(--oshi-primary) 30%, rgba(255, 255, 255, 0.12));
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"])[data-oshi]:not([data-oshi="none"]) .mz-topbar {
+    background: color-mix(in srgb, var(--oshi-primary) 11%, rgba(20, 23, 31, 0.94));
+    border-bottom-color: color-mix(in srgb, var(--oshi-primary) 26%, rgba(255, 255, 255, 0.1));
+  }
+  :root:not([data-theme="light"])[data-oshi]:not([data-oshi="none"]) .mz-bottom-dock {
+    background: color-mix(in srgb, var(--oshi-primary) 13%, rgba(20, 23, 31, 0.88));
+    border-color: color-mix(in srgb, var(--oshi-primary) 30%, rgba(255, 255, 255, 0.12));
+  }
+}
