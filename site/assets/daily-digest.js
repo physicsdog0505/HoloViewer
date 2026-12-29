@@ -1744,6 +1744,13 @@ async function initDaily(){
   initFeedSubscribe();
   const talentSlug=selectedTalentSlug();
   if(talentSlug){
+    const topTrigger=document.getElementById('dailyDigestDateTrigger');
+    if(topTrigger){
+      topTrigger.removeAttribute('aria-haspopup');
+      topTrigger.removeAttribute('aria-controls');
+      topTrigger.title='前往全站 Docchi News 每日日報';
+      topTrigger.addEventListener('click',()=>{location.href='/daily/';});
+    }
     await loadAndRenderTalentPersonalDaily(talentSlug,content,status,title,pageHead);
     window.addEventListener('holodocchi:daily-lang-change',()=>{
       void loadAndRenderTalentPersonalDaily(talentSlug,content,status,title,pageHead);
