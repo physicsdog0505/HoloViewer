@@ -476,9 +476,13 @@ function syncHomeContentFilterBar(groupValue,contentValue){
   const tokens=String(card.dataset.contentTypes||'').split(/\s+/).filter(Boolean);
   tokens.forEach(tok=>{if(Object.prototype.hasOwnProperty.call(counts,tok))counts[tok]+=1});
  });
+ let visibleCategoryCount=0;
  document.querySelectorAll('#homeContentFilter [data-content-filter]').forEach(btn=>{
   const key=btn.dataset.contentFilter;
   const count=Object.prototype.hasOwnProperty.call(counts,key)?counts[key]:0;
+  const isEmptyCat=key!=='all'&&count===0;
+  btn.hidden=isEmptyCat;
+  if(key!=='all'&&count>0)visibleCategoryCount+=1;
   const isSelected=key===contentValue;
   btn.classList.toggle('active',isSelected);
   btn.setAttribute('aria-pressed',String(isSelected));
@@ -486,8 +490,17 @@ function syncHomeContentFilterBar(groupValue,contentValue){
   const badge=btn.querySelector('[data-content-count]');
   if(badge)badge.textContent=String(count);
  });
+ const bar=$('homeContentFilter');
+ if(bar)bar.hidden=counts.all===0||visibleCategoryCount===0;
+ return counts;
 }
 function applyHomeFilter(value=homeFilter(),contentValue=homeContentFilter()){
+ const counts=syncHomeContentFilterBar(value,contentValue);
+ if(contentValue!=='all'&&!(counts[contentValue]>0)){
+  activeHomeContentFilter='all';
+  contentValue='all';
+  syncHomeContentFilterBar(value,contentValue);
+ }
  document.querySelectorAll('#homeDynamic .stream-card').forEach(card=>{
   const groupOk=value==='all'||card.dataset.group===value;
   const contentOk=contentValue==='all'||hasContentTypeToken(card.dataset.contentTypes,contentValue);
