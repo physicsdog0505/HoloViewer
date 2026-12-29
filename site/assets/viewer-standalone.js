@@ -4299,15 +4299,23 @@ if(vodTranscriptList){
  vodTranscriptList.addEventListener('touchstart',pauseFollow,{passive:true});
  vodTranscriptList.addEventListener('pointerdown',pauseFollow,{passive:true});
 }
+function updateSubtitleLine(el,text,cue){
+ if(el.textContent!==text)el.textContent=text;
+ const color=viewerSubtitleColorForCue(cue);
+ if(el.style.getPropertyValue('--subtitle-stroke-color')!==color)el.style.setProperty('--subtitle-stroke-color',color);
+}
+function setSubtitleHidden(el,hidden){
+ if(el.hidden!==hidden)el.hidden=hidden;
+}
 function renderMobileSubtitlePanel(){
  if(!mobileSubtitlePanel||!mobilePortraitMedia.matches)return;
  const videoId=viewerPrimaryVideoId(),current=viewerPrimaryCurrentSeconds();
  const selection=mobileSubtitleSelection(videoId);
- if(mobileSubtitleControl)mobileSubtitleControl.hidden=!selection;
- mobileSubtitlePanel.hidden=!(selection&&mobileSubtitleOpen);
+ if(mobileSubtitleControl)setSubtitleHidden(mobileSubtitleControl,!selection);
+ setSubtitleHidden(mobileSubtitlePanel,!(selection&&mobileSubtitleOpen));
  if(mobileSubtitleAiBar){
   const isAi=Boolean(selection&&mobileSubtitleOpen&&viewerLocalSubtitleMode==='holodocchi');
-  mobileSubtitleAiBar.hidden=!isAi;
+  setSubtitleHidden(mobileSubtitleAiBar,!isAi);
  }
  if(!selection||!mobileSubtitleOpen||!Number.isFinite(current)||!mobileSubtitleText)return;
  if(selection.mode==='A-B'){
@@ -4315,8 +4323,7 @@ function renderMobileSubtitlePanel(){
   const parts=[];
   if(aCue?.translation)parts.push('A '+String(aCue.translation));
   if(bCue?.translation)parts.push('B '+String(bCue.translation));
-  mobileSubtitleText.textContent=parts.join(' ｜ ');
-  mobileSubtitleText.style.setProperty('--subtitle-stroke-color',viewerSubtitleColorForCue(aCue||bCue));
+  updateSubtitleLine(mobileSubtitleText,parts.join(' ｜ '),aCue||bCue);
   return;
  }
  const cue=viewerLocalSubtitleCue(
@@ -4324,8 +4331,7 @@ function renderMobileSubtitlePanel(){
   current,
   {lengthAwareHold:viewerLocalSubtitleMode==='holodocchi'}
  );
- mobileSubtitleText.textContent=String(cue?.translation||'');
- mobileSubtitleText.style.setProperty('--subtitle-stroke-color',viewerSubtitleColorForCue(cue));
+ updateSubtitleLine(mobileSubtitleText,String(cue?.translation||''),cue);
 }
 function readMobileSubtitlePreference(){
  let open=!isNonZhTwUser;
@@ -4337,12 +4343,14 @@ function readMobileSubtitlePreference(){
  setMobileSubtitleOpen(open,{persist:false});
  refreshMobileSubtitleAvailability();
 }
+let paintedSubtitleOverlay=null;
 function clearViewerLocalSubtitleOverlays(){
+ paintedSubtitleOverlay=null;
  playerCards.forEach(card=>{
   const overlay=card?.querySelector('.viewer-local-subtitle-overlay');
-  if(overlay)overlay.hidden=true;
+  if(overlay)setSubtitleHidden(overlay,true);
   const aiMeta=card?.querySelector('.viewer-subtitle-ai-meta');
-  if(aiMeta)aiMeta.hidden=true;
+  if(aiMeta)setSubtitleHidden(aiMeta,true);
  });
 }
 function setViewerSubtitleFontSize(value,{persist=true}={}){
@@ -4434,22 +4442,29 @@ function renderViewerLocalSubtitle(){
  renderMobileSubtitlePanel();
  const current=viewerPrimaryCurrentSeconds();
  if(transcriptMode)syncTranscriptActiveLine(current);
- clearViewerLocalSubtitleOverlays();
- if(viewerSubtitleMutedByKey&&!mobilePortraitMedia.matches)return;
- const overlay=viewerLocalSubtitleOverlay();
- if(!overlay||!Number.isFinite(current))return;
+ const overlay=viewerSubtitleMutedByKey&&!mobilePortraitMedia.matches?null:viewerLocalSubtitleOverlay();
+ if(!overlay||!Number.isFinite(current)){
+  if(paintedSubtitleOverlay)clearViewerLocalSubtitleOverlays();
+  return;
+ }
+ if(overlay!==paintedSubtitleOverlay){
+  clearViewerLocalSubtitleOverlays();
+  paintedSubtitleOverlay=overlay;
+ }
  const single=overlay.querySelector('.viewer-local-subtitle-single');
  const comparison=overlay.querySelector('.viewer-local-subtitle-comparison');
  if(viewerLocalSubtitleMode==='A-B'){
   const a=viewerLocalSubtitleSlots.A,b=viewerLocalSubtitleSlots.B;
   if(!a||!b||a.videoId!==videoId||b.videoId!==videoId)return;
   const aCue=viewerLocalSubtitleCue(a,current),bCue=viewerLocalSubtitleCue(b,current);
+  const aiMeta=overlay.closest('.player-card')?.querySelector('.viewer-subtitle-ai-meta');
+  if(aiMeta&&!aiMeta.hidden)setSubtitleHidden(aiMeta,true);
   const rows=comparison?.querySelectorAll('span')||[];
-  if(single)single.hidden=true;
-  if(comparison)comparison.hidden=false;
-  if(rows[0]){rows[0].textContent=String(aCue?.translation||'—');rows[0].style.color='#fff';rows[0].style.setProperty('--subtitle-stroke-color',viewerSubtitleColorForCue(aCue))}
-  if(rows[1]){rows[1].textContent=String(bCue?.translation||'—');rows[1].style.color='#fff';rows[1].style.setProperty('--subtitle-stroke-color',viewerSubtitleColorForCue(bCue))}
-  overlay.hidden=!(aCue||bCue);
+  if(single)setSubtitleHidden(single,true);
+  if(comparison)setSubtitleHidden(comparison,false);
+  if(rows[0]){updateSubtitleLine(rows[0],String(aCue?.translation||'—'),aCue);if(!rows[0].style.color)rows[0].style.color='#fff'}
+  if(rows[1]){updateSubtitleLine(rows[1],String(bCue?.translation||'—'),bCue);if(!rows[1].style.color)rows[1].style.color='#fff'}
+  setSubtitleHidden(overlay,!(aCue||bCue));
   return;
  }
  const slot=viewerLocalSubtitleMode==='holodocchi'?viewerVodSubtitle:viewerLocalSubtitleSlots[viewerLocalSubtitleMode];
@@ -4459,14 +4474,14 @@ function renderViewerLocalSubtitle(){
   current,
   {lengthAwareHold:viewerLocalSubtitleMode==='holodocchi'}
  );
- if(single){single.hidden=false;single.textContent=String(cue?.translation||'');single.style.color='#fff';single.style.setProperty('--subtitle-stroke-color',viewerSubtitleColorForCue(cue))}
- if(comparison)comparison.hidden=true;
+ if(single){setSubtitleHidden(single,false);updateSubtitleLine(single,String(cue?.translation||''),cue);if(!single.style.color)single.style.color='#fff'}
+ if(comparison)setSubtitleHidden(comparison,true);
  const aiMeta=overlay.closest('.player-card')?.querySelector('.viewer-subtitle-ai-meta');
  if(aiMeta){
   const showAi=Boolean(viewerLocalSubtitleMode==='holodocchi'&&slot&&slot.videoId===videoId);
-  aiMeta.hidden=!showAi;
+  setSubtitleHidden(aiMeta,!showAi);
  }
- overlay.hidden=!cue;
+ setSubtitleHidden(overlay,!cue);
 }
 function startViewerLocalSubtitleLoop(){
  if(viewerLocalSubtitleTimer)return;

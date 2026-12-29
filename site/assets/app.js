@@ -1240,6 +1240,44 @@ async function ensureLiveRail(){
  }catch{}
 }
 window.hvEnsureLiveRail=ensureLiveRail;
+// Card identity is local to each bucket. Keep the original favorite-prepend
+// ordering and refresh event closures when their input changes.
+const homeCardState=new WeakMap();
+function reconcileHomeCards(container,items){
+ const previous=new Map([...container.children].map(card=>[card.dataset.multiviewId,card]));
+ const favorites=[],regular=[];
+ for(const item of items){
+  const id=item.video_id;
+  if(!/^[A-Za-z0-9_-]{11}$/.test(id||''))continue;
+  const favorite=Boolean(item.channel_id&&window.HoloUser?.isFavoriteChannel?.(String(item.channel_id)));
+  const input=JSON.stringify([item,homeAvatarUrl(item),favorite,window.HoloUser?.isFavoriteVideo?.(id),
+   window.HoloUser?.getState?.().authenticated,Boolean(window.HoloUser?.makeBookmarkSvg)]);
+  const event=homeCollabByVideo.get(id);
+  const collab=JSON.stringify(event);
+  let card=previous.get(id);
+  previous.delete(id);
+  const state=homeCardState.get(card);
+  if(state?.input!==input){
+   const fragment=document.createDocumentFragment();
+   homeCard(item,fragment);
+   card=fragment.firstElementChild;
+  }else if(state.collab!==collab){
+   card.querySelector('.stream-collab-entry')?.remove();
+   const button=collabEntry(event);
+   if(button)card.append(button);
+  }
+  homeCardState.set(card,{input,collab});
+  (favorite?favorites:regular).push(card);
+ }
+ const ordered=favorites.reverse().concat(regular);
+ const keep=new Set(ordered);
+ for(const old of [...container.children])if(!keep.has(old))old.remove();
+ let cursor=container.firstElementChild;
+ for(const card of ordered){
+  if(card===cursor)cursor=cursor.nextElementSibling;
+  else container.insertBefore(card,cursor);
+ }
+}
 function renderHomeRows(rows){
  homeCatalogRows=rows;
  customCatalogCache=rows;
@@ -1247,12 +1285,12 @@ function renderHomeRows(rows){
  const buckets=homeBuckets(rows);
  for(const key of Object.keys(buckets)){
   const el=$('home-'+key);
-  el.replaceChildren();
   if(key==='unknown'){
+   el.replaceChildren();
    $('home-unknown-section').hidden=true;
    continue;
   }
-  buckets[key].forEach(item=>homeCard(item,el));
+  reconcileHomeCards(el,buckets[key]);
   $('home-'+key+'-section').hidden=!el.children.length;
  }
  const allowed=new Set(rows.map(item=>item.video_id));
@@ -2068,11 +2106,15 @@ function historyContentAliasGroups(registry){
   .filter(group=>Array.isArray(group)&&group.length>1)
   .map(group=>group.map(value=>normalizeHistorySearchText(value)).filter(Boolean));
 }
+// The static dictionary is replaced as a unit. Do not retain discarded versions.
+const historyAliasIndexes=new WeakMap();
 function historyContentAliasIndex(registry){
+ if(historyAliasIndexes.has(registry))return historyAliasIndexes.get(registry);
  const index=new Map();
  for(const group of historyContentAliasGroups(registry)){
   for(const alias of group)index.set(alias.replace(/ /g,''),group);
  }
+ if(registry&&typeof registry==="object")historyAliasIndexes.set(registry,index);
  return index;
 }
 function historyContentAliasPhrases(registry){
@@ -2416,8 +2458,7 @@ async function loadHistory({append=false}={}){
       historySearchSourceHasMore=Boolean(progress.has_more);
       historySearchSummaryState=query?{dateIntent,searchQuery,parsedSearch,resultCount:progressItems.length}:null;
       if(searchQuery||historySubtitleDiscoveryEnabled){
-       const progressSearchRows=searchQuery?historySearchRows(progressItems,parsedSearch):[];
-       if(searchQuery&&!historyRenderedVideoIds.size)renderHistorySearchIntent(parsedSearch,progressSearchRows);
+       if(searchQuery&&!historyRenderedVideoIds.size)renderHistorySearchIntent(parsedSearch,historySearchRows(progressItems,parsedSearch));
        if(historySubtitleDiscoveryEnabled){
         renderHistoryChannelFacets(historyChannelFacetRows);
        }else if(!historyRenderedVideoIds.size){
