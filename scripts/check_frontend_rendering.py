@@ -69,6 +69,7 @@ def check_viewer(browser):
         .row {padding:4px;border-bottom:1px solid}
       </style><div id="feed"></div>
     """)
+    page.add_script_tag(path=str(SITE / "assets/ptt-links.js"))
     # Exercise the production renderer without YouTube, timers or network.
     for start, stop in [
         ("function buildVodPttPresentationTimes", "const vodPttWindow="),
@@ -78,7 +79,7 @@ def check_viewer(browser):
     page.evaluate("""() => {
       const feed=document.getElementById('feed');
       const rows=Array.from({length:20000},(_,i)=>i);
-      const list=createVodPttWindow(feed,i=>{
+      const list=window.HOLOVIEWER_PTT_LINKS.createVodPttWindow(feed,i=>{
         const e=document.createElement('div');
         e.className='row';
         e.dataset.i=i;

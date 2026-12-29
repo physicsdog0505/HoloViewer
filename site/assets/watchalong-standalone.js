@@ -102,6 +102,13 @@ let pttPrimeTimers=[];
 let hostWindow=null;
 let pttRows=[];
 let pttVisible=0;
+let pttEpochs=[];
+const pttWindow=window.HOLOVIEWER_PTT_LINKS?.createVodPttWindow?.(pttFeed,pttRow);
+function refreshPttWindow(){
+ if(!pttWindow||!hostWindow||!pttVisible)return;
+ pttWindow.draw(pttRows,pttVisible,pttFollowing);
+ if(pttFollowing)pttFeed.scrollTop=pttFeed.scrollHeight;
+}
 let pttFollowing=true;
 let pttUserScrollIntentUntil=0;
 function isTraditionalChineseLocale(){
@@ -505,7 +512,7 @@ function subtitleModeLabel(){
  return '關閉';
 }
 function clearDanmaku(){
- danmakuLayer?.replaceChildren();
+ if(danmakuLayer?.firstChild)danmakuLayer.replaceChildren();
  lastDanmakuCueId='';
 }
 function refreshSubtitleModeUi(){
@@ -778,11 +785,16 @@ document.getElementById('captureOffset').onclick=()=>{
   if(Number.isFinite(host)&&Number.isFinite(source))setOffset(source-host-segmentBaseOffsetSeconds);
  }catch{}
 };
-pttShowFloor.onchange=()=>pttPanel.classList.toggle('ptt-floor-hidden',!pttShowFloor.checked);
+pttShowFloor.onchange=()=>{
+ pttPanel.classList.toggle('ptt-floor-hidden',!pttShowFloor.checked);
+ refreshPttWindow();
+};
+if(pttWindow&&'ResizeObserver' in window)new ResizeObserver(refreshPttWindow).observe(pttFeed);
 pttFontSize.addEventListener('input',()=>{
  const size=Math.max(12,Math.min(26,Number(pttFontSize.value)||14));
  pttFontValue.textContent=size+'px';
  document.documentElement.style.setProperty('--ptt-font-size',size+'px');
+ refreshPttWindow();
  try{localStorage.setItem('holoviewer-viewer-ptt-font',String(size))}catch{}
 });
 try{
@@ -790,8 +802,9 @@ try{
  pttFontSize.value=String(font);pttFontValue.textContent=font+'px';
  document.documentElement.style.setProperty('--ptt-font-size',font+'px');
 }catch{}
-pttNewest.onclick=()=>{pttFollowing=true;pttFeed.scrollTop=pttFeed.scrollHeight;pttNewest.hidden=true};
+pttNewest.onclick=()=>{pttFollowing=true;refreshPttWindow();pttFeed.scrollTop=pttFeed.scrollHeight;pttNewest.hidden=true};
 pttFeed.addEventListener('scroll',()=>{
+ pttWindow?.scrollDeferred();
  // Seeking can rebuild the PTT DOM and move scrollTop without user intent.
  // Only explicit PTT scroll gestures are allowed to change follow state.
  if(!hasPttUserScrollIntent())return;
@@ -1117,6 +1130,12 @@ function spawnDanmaku(row){
  danmakuLayer.append(item);
  while(danmakuLayer.children.length>8)danmakuLayer.firstElementChild?.remove();
 }
+function updateWatchalongLine(el,text,row){
+ if(el.textContent!==text)el.textContent=text;
+ if(!el.style.color)el.style.color='#fff';
+ const color=watchalongSubtitleColor(row);
+ if(el.style.getPropertyValue('--subtitle-stroke-color')!==color)el.style.setProperty('--subtitle-stroke-color',color);
+}
 function renderSubtitleCue(row){
  const cueId=row?String(row.id||row.index||row.start):'';
  if(subtitleTranslation)subtitleTranslation.hidden=false;
@@ -1125,13 +1144,9 @@ function renderSubtitleCue(row){
  if(sourceSubtitleComparison)sourceSubtitleComparison.hidden=true;
  if(subtitleEnabled){
   const text=row?.translation||'';
-  subtitleTranslation.textContent=text;
-  subtitleTranslation.style.color='#fff';
-  subtitleTranslation.style.setProperty('--subtitle-stroke-color',watchalongSubtitleColor(row));
+  updateWatchalongLine(subtitleTranslation,text,row);
   subtitleOverlay.hidden=!text;
-  sourceSubtitleTranslation.textContent=text;
-  sourceSubtitleTranslation.style.color='#fff';
-  sourceSubtitleTranslation.style.setProperty('--subtitle-stroke-color',watchalongSubtitleColor(row));
+  updateWatchalongLine(sourceSubtitleTranslation,text,row);
   sourceSubtitleOverlay.hidden=danmakuEnabled||!text;
  }else{
   subtitleOverlay.hidden=true;
@@ -1157,10 +1172,10 @@ function renderSubtitlePair(a,b){
  if(sourceSubtitleTranslation)sourceSubtitleTranslation.hidden=true;
  if(subtitleComparison)subtitleComparison.hidden=false;
  if(sourceSubtitleComparison)sourceSubtitleComparison.hidden=false;
- if(subtitleTranslationA){subtitleTranslationA.textContent=aText||'—';subtitleTranslationA.style.color='#fff';subtitleTranslationA.style.setProperty('--subtitle-stroke-color',watchalongSubtitleColor(a))}
- if(subtitleTranslationB){subtitleTranslationB.textContent=bText||'—';subtitleTranslationB.style.color='#fff';subtitleTranslationB.style.setProperty('--subtitle-stroke-color',watchalongSubtitleColor(b))}
- if(sourceSubtitleTranslationA){sourceSubtitleTranslationA.textContent=aText||'—';sourceSubtitleTranslationA.style.color='#fff';sourceSubtitleTranslationA.style.setProperty('--subtitle-stroke-color',watchalongSubtitleColor(a))}
- if(sourceSubtitleTranslationB){sourceSubtitleTranslationB.textContent=bText||'—';sourceSubtitleTranslationB.style.color='#fff';sourceSubtitleTranslationB.style.setProperty('--subtitle-stroke-color',watchalongSubtitleColor(b))}
+ if(subtitleTranslationA){updateWatchalongLine(subtitleTranslationA,aText||'—',a)}
+ if(subtitleTranslationB){updateWatchalongLine(subtitleTranslationB,bText||'—',b)}
+ if(sourceSubtitleTranslationA){updateWatchalongLine(sourceSubtitleTranslationA,aText||'—',a)}
+ if(sourceSubtitleTranslationB){updateWatchalongLine(sourceSubtitleTranslationB,bText||'—',b)}
  subtitleOverlay.hidden=!subtitleEnabled||!hasText;
  sourceSubtitleOverlay.hidden=!subtitleEnabled||danmakuEnabled||!hasText;
  clearDanmaku();
@@ -1361,11 +1376,12 @@ function pttKey(row){
  if(aid&&Number.isInteger(line)&&line>=0)return aid+':'+line;
  return String(row?.source_record_key||row?.push_id||aid+':'+rawLine);
 }
+const pttClock=new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',hour:'2-digit',minute:'2-digit',hour12:false});
 function pttRow(row){
  const el=document.createElement('div');el.className='ptt-row';
  const kind=String(row?.kind||'→'),kindEl=document.createElement('span');kindEl.className='ptt-kind'+(kind==='噓'?' boo':kind==='→'?' arrow':'');kindEl.textContent=kind;
  const when=new Date(String(row?.occurred_at||'')),time=document.createElement('span');time.className='ptt-time';
- if(Number.isFinite(when.getTime()))time.textContent=new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',hour:'2-digit',minute:'2-digit',hour12:false}).format(when);
+ if(Number.isFinite(when.getTime()))time.textContent=pttClock.format(when);
  const floor=document.createElement('span');floor.className='ptt-floor';floor.textContent=Number.isInteger(row?.floor)&&row.floor>0?row.floor+'樓':'';
  const body=document.createElement('span');body.className='ptt-body';
  const author=document.createElement('span');author.className='ptt-author';author.textContent=String(row?.author||'unknown')+':';
@@ -1374,17 +1390,49 @@ function pttRow(row){
  else content.textContent=String(row?.content||'');
  body.append(author,content);el.append(kindEl,time,floor,body);el.dataset.pushId=pttKey(row);return el;
 }
-function setPttRows(rows){
- pttRows=(Array.isArray(rows)?rows:[]).filter(row=>row&&typeof row.content==='string'&&Number.isFinite(Date.parse(String(row.occurred_at||'')))).sort((a,b)=>Date.parse(a.occurred_at)-Date.parse(b.occurred_at)||pttKey(a).localeCompare(pttKey(b)));
- pttVisible=0;pttFeed.replaceChildren();
+function setPttRows(rows,live=false){
+ const entries=[];
+ for(const row of Array.isArray(rows)?rows:[]){
+  if(typeof row?.content!=='string')continue;
+  const time=Date.parse(String(row.occurred_at||''));
+  if(Number.isFinite(time))entries.push({row,time});
+ }
+ entries.sort((a,b)=>a.time-b.time||pttKey(a.row).localeCompare(pttKey(b.row)));
+ pttRows=entries.map(entry=>entry.row);
+ pttEpochs=entries.map(entry=>entry.time);
+ pttVisible=0;
+ pttWindow?.reset();
+ if(!live)pttFeed.replaceChildren();
 }
+function renderLivePtt(){
+ const previous=new Map([...pttFeed.children].map(el=>[el.dataset.pushId,el]));
+ const ordered=[];
+ for(const row of pttRows.slice(-300)){
+  const key=pttKey(row);
+  const signature=JSON.stringify([row.kind,row.occurred_at,row.floor,row.author,row.content]);
+  let el=previous.get(key);
+  previous.delete(key);
+  if(!el||livePttInputs.get(el)!==signature)el=pttRow(row);
+  livePttInputs.set(el,signature);
+  ordered.push(el);
+ }
+ const keep=new Set(ordered);
+ for(const el of [...pttFeed.children])if(!keep.has(el))el.remove();
+ let cursor=pttFeed.firstElementChild;
+ for(const el of ordered){
+  if(cursor===el)cursor=cursor.nextElementSibling;
+  else pttFeed.insertBefore(el,cursor);
+ }
+}
+const livePttInputs=new WeakMap();
 function syncPttToHost(hostSeconds){
  if(!hostWindow||!pttRows.length||!Number.isFinite(hostSeconds))return;
  const absolute=Date.parse(hostWindow.start)+Math.max(0,hostSeconds)*1000;
  let low=0,high=pttRows.length;
- while(low<high){const mid=(low+high)>>1;if(Date.parse(pttRows[mid].occurred_at)<=absolute)low=mid+1;else high=mid}
+ while(low<high){const mid=(low+high)>>1;if(pttEpochs[mid]<=absolute)low=mid+1;else high=mid}
  if(low===pttVisible)return;
- if(low>pttVisible){const frag=document.createDocumentFragment();for(let i=pttVisible;i<low;i++)frag.append(pttRow(pttRows[i]));pttFeed.append(frag)}
+ if(pttWindow)pttWindow.draw(pttRows,low,pttFollowing);
+ else if(low>pttVisible){const frag=document.createDocumentFragment();for(let i=pttVisible;i<low;i++)frag.append(pttRow(pttRows[i]));pttFeed.append(frag)}
  else pttFeed.replaceChildren(...pttRows.slice(0,low).map(pttRow));
  pttVisible=low;
  if(pttFollowing)requestAnimationFrame(()=>{pttFeed.scrollTop=pttFeed.scrollHeight});
@@ -1395,9 +1443,9 @@ async function loadTodayPtt(day,windowInfo=null){
   let data;try{data=await api('/v1/ptt/today?day='+encodeURIComponent(day)+'&limit=1000')}catch{data=await api('/v1/ptt/today?day='+encodeURIComponent(day)+'&limit=300')}
   if(!Array.isArray(data?.pushes))throw new Error('資料格式錯誤');
   const rows=windowInfo?data.pushes.filter(row=>{const t=Date.parse(String(row?.occurred_at||''));return Number.isFinite(t)&&t>=Date.parse(windowInfo.start)-3600000&&t<Date.parse(windowInfo.end)}):data.pushes;
-  setPttRows(rows);pttMeta.textContent=day.replaceAll('-','/')+' · '+rows.length+' 則'+(windowInfo?' · 對齊播放時間':' · 即時');
+  setPttRows(rows,!windowInfo);pttMeta.textContent=day.replaceAll('-','/')+' · '+rows.length+' 則'+(windowInfo?' · 對齊播放時間':' · 即時');
   if(windowInfo)primePttToHost();
-  if(!windowInfo){pttFeed.replaceChildren(...pttRows.slice(-300).map(pttRow));pttFollowing=true;requestAnimationFrame(()=>{pttFeed.scrollTop=pttFeed.scrollHeight})}
+  if(!windowInfo){renderLivePtt();pttFollowing=true;requestAnimationFrame(()=>{pttFeed.scrollTop=pttFeed.scrollHeight})}
  }catch(e){pttFeed.replaceChildren();const m=document.createElement('div');m.className='ptt-empty';m.textContent='PTT 暫時無法讀取：'+String(e?.message||e);pttFeed.append(m)}
 }
 async function archiveSha256Hex(buffer){const digest=await crypto.subtle.digest('SHA-256',buffer);return [...new Uint8Array(digest)].map(b=>b.toString(16).padStart(2,'0')).join('')}

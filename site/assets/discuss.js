@@ -40,6 +40,7 @@
   var mobileNavEl = document.getElementById("mobileNav");
 
   var messagesById = new Map();
+  var messageRows = new Map();
   var orderedIds = [];
   var hasMoreBefore = false;
   var nextBeforeId = null;
@@ -73,18 +74,19 @@
     }
   }
 
+  var taiwanFormatter;
   function formatTaiwanTime(isoStr) {
     try {
       var d = new Date(isoStr);
       if (Number.isNaN(d.getTime())) return "";
-      var parts = new Intl.DateTimeFormat("zh-TW", {
+      var parts = (taiwanFormatter || (taiwanFormatter = new Intl.DateTimeFormat("zh-TW", {
         timeZone: "Asia/Taipei",
         month: "2-digit",
         day: "2-digit",
         hour: "2-digit",
         minute: "2-digit",
         hour12: false,
-      }).formatToParts(d);
+      }))).formatToParts(d);
       var map = {};
       for (var i = 0; i < parts.length; i += 1) {
         map[parts[i].type] = parts[i].value;
@@ -265,6 +267,7 @@
   function mergeAndRender(incomingMessages, mode) {
     if (!Array.isArray(incomingMessages)) return 0;
     var added = 0;
+    var changed = false;
     var prevScrollHeight = listEl ? listEl.scrollHeight : 0;
     var prevScrollTop = listEl ? listEl.scrollTop : 0;
     var wasNearBottom = isNearBottom();
@@ -276,7 +279,8 @@
         messagesById.set(msg.id, msg);
         orderedIds.push(msg.id);
         added += 1;
-      } else {
+      } else if (JSON.stringify(messagesById.get(msg.id)) !== JSON.stringify(msg)) {
+        changed = true;
         messagesById.set(msg.id, msg);
       }
       if (latestKnownId === null || msg.id > latestKnownId) {
@@ -284,16 +288,27 @@
       }
     }
 
-    if (added > 0 || mode === "initial") {
-      orderedIds.sort(function (a, b) {
-        return a - b;
-      });
-      var frag = document.createDocumentFragment();
-      for (var j = 0; j < orderedIds.length; j += 1) {
-        frag.appendChild(createPushNode(messagesById.get(orderedIds[j])));
+    if (added || changed || mode === "initial") {
+      if (added) orderedIds.sort(function (a, b) { return a - b; });
+      if (mode === "initial") {
+        listEl.textContent = "";
+        messageRows.clear();
       }
-      listEl.textContent = "";
-      listEl.appendChild(frag);
+      var cursor = listEl.firstElementChild;
+      for (var j = 0; j < orderedIds.length; j += 1) {
+        var id = orderedIds[j];
+        var message = messagesById.get(id);
+        var entry = messageRows.get(id);
+        if (!entry || entry.message !== message) {
+          var row = createPushNode(message);
+          if (entry && entry.row === cursor) cursor = cursor.nextElementSibling;
+          if (entry) entry.row.remove();
+          listEl.insertBefore(row, cursor);
+          messageRows.set(id, { message: message, row: row });
+        } else {
+          cursor = entry.row.nextElementSibling;
+        }
+      }
     }
 
     if (orderedIds.length === 0) {
