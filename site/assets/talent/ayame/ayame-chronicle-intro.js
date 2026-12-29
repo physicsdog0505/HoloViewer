@@ -1225,6 +1225,16 @@
     ]
   };
 
+  // Data-only entry point. Never initialise the legacy player alongside v8.
+  if (document.currentScript?.hasAttribute("data-chronicle-story")) {
+    window.AyameChronicleStory = {
+      RAW_BEATS, MEDIA, OPENING_WIND, WIND_LEAF_SPECS, HERO_TILE_MAP, UI_I18N,
+      CREDITS_ERAS_I18N, parseDay, formatDay, ORIGIN_DAY, TOTAL_DAYS,
+      clamp, lerp, hash01, smoothstep, chronoAccelEase
+    };
+    return;
+  }
+
   function clamp(v, lo, hi) { return v < lo ? lo : v > hi ? hi : v; }
   function lerp(a, b, k) { return a + (b - a) * k; }
   function smoothstep(x) { const c = clamp(x, 0, 1); return c * c * (3 - 2 * c); }
@@ -1452,7 +1462,7 @@
     for (let i = 0; i < LEFT_PAGE_STICKERS.length; i++) {
       const st = LEFT_PAGE_STICKERS[i];
       parts.push(
-        '<div class="ay-memory-sticker" style="--st-x:' + st.x + ';--st-y:' + st.y + ';--st-w:' + st.w + ';--st-rot:' + st.rot + ';--st-tape-rot:' + st.tapeRot + ';">' +
+        '<div class="ay-memory-sticker">' +
           '<img class="ay-memory-sticker-img" data-sticker-hero="' + st.hero + '" alt="" src="">' +
           '<span class="ay-memory-sticker-cap">' + escapeHtml(st.cap) + '</span>' +
         '</div>'

@@ -1,0 +1,54 @@
+#ayIntroOverlay.av8{isolation:isolate;background:#050510;color:#fff6e6}
+.av8 [hidden]{display:none!important}
+.av8 button,.av8 select,#tzReplayIntroBtn{appearance:none;border:1px solid #fbdec14d;color:#ffebcf;background:#110e1ec9;min-height:34px;padding:6px 12px;cursor:pointer;font:500 12px/1.4 var(--ay-sans,system-ui);border-radius:4px;letter-spacing:.05em}
+.av8 button:hover,.av8 button:focus-visible,.av8 select:focus-visible,#tzReplayIntroBtn:hover{background:#572338;outline:1px solid #f6d7a8}
+.av-top,.av-tools{position:absolute;z-index:57;display:flex;gap:7px;align-items:center;left:0;right:0;padding:12px max(18px,env(safe-area-inset-right))}
+.av-top{top:env(safe-area-inset-top);justify-content:flex-end}
+.av-logo{font:12px var(--ay-mono);color:var(--ay-gold);letter-spacing:.19em;margin-right:auto}
+.av-tools{bottom:env(safe-area-inset-bottom);background:linear-gradient(transparent,#070410a8);padding-top:10px}
+.av-tools input{flex:1;min-width:32px;accent-color:#e2b986;cursor:pointer;height:22px}
+.av-tools select{max-width:min(25vw,235px);text-overflow:ellipsis}
+.av-tools time{font:12px var(--ay-mono);color:#f3d9b6}
+.av-gate{position:absolute;z-index:45;left:29.5%;top:61%;transform:translateX(-50%);width:min(56%,680px);text-align:center}
+.av-actions,.av-shortcuts{display:flex;align-items:center;justify-content:center;gap:12px}
+.av-gate button{font-size:14px;padding:13px 24px}
+.av8 .av-primary{background:#871e38;border-color:#edc99c99;box-shadow:0 5px 24px #980e393d;color:white}
+.av-shortcuts{margin-top:20px}
+.av-shortcuts button{font-size:12px;border:none;background:transparent;padding:5px;color:#ecd6c0}
+.av8:is(.av-compact,[data-phase="gate"],[data-phase="credits"]) [data-action="typing"]{display:none}
+.av8 .ay-live-stage-box{left:0;top:0;pointer-events:auto;border:none;box-shadow:none;opacity:1}
+.av8 .ay-live-stage-box iframe{position:absolute;inset:0;width:100%;height:100%;pointer-events:auto}
+.av8 .ay-live-subtitle-bar{opacity:1;bottom:64px;left:50%;max-width:min(95vw,1020px);border:0;border-radius:4px;width:max-content;line-height:1.48;font:500 clamp(14px,1.55vw,21px)/1.48 var(--ay-sans);text-align:center;transform:translateX(-50%);padding:6px 16px;color:#fff3da;background:#070711d9;box-shadow:none;backdrop-filter:none}
+.av8 .ay-cinema-letterbox{background:linear-gradient(#04030a80, transparent 12%,transparent 85%,#04030a80)}
+.av8[data-phase="play"].av-final .av-top,.av8[data-phase="play"].av-final .av-tools{opacity:.22;transition:opacity .3s}
+.av8.av-final :is(.av-top,.av-tools):is(:hover,:focus-within){opacity:1}
+.av-credits{position:absolute;inset:62px 0 64px;overflow:auto;z-index:38;padding:30vh max(9vw,(100vw - 740px)/2);text-align:center;overscroll-behavior:contain;mask-image:linear-gradient(transparent,black 9%,black 92%,transparent)}
+.av-credits h2{font-size:clamp(22px,4vw,42px);font-weight:400}
+.av-credits h3{color:#f0cb9c;letter-spacing:.08em;margin:48px 0 20px}
+.av-credits p{font:16px/1.8 var(--ay-sans);text-align:left}
+.av-credits b{display:block;font:13px var(--ay-mono);color:#f1c091}
+.av-credits button{margin:6px}
+@media(max-aspect-ratio:91/100){
+  .av-gate{left:50%;width:100%;top:68%}
+  .av-gate button{padding:12px 14px}
+  .av-shortcuts button{padding:3px}
+  .av8 .ay-live-subtitle-bar{bottom:13vh}
+}
+@media(max-width:760px),(max-height:510px){
+  .av-logo{display:none}
+  .av-top,.av-tools{padding:6px 7px;gap:4px;justify-content:center}
+  .av-top button,.av-tools button,.av-tools select{font-size:11px;letter-spacing:0;padding:5px 7px;min-height:32px}
+  .av-tools time{font-size:10px}
+  .av8 .ay-live-subtitle-bar{max-width:96vw;font-size:13px;bottom:49px}
+}
+@media(max-height:510px){
+  .av-shortcuts{margin-top:4px}.av-gate button{font-size:11px;padding:5px}
+  .av8 .ay-live-subtitle-bar{font-size:11px;bottom:42px;padding:4px}
+}
+@media(prefers-reduced-motion:reduce){.av8 *{transition:none!important;animation:none!important}}
+.av8:not([data-phase="gate"]) .av-logo{opacity:.65}
+.av8[data-phase="credits"] [data-action="voice"]{display:none}
+.av8[data-phase="play"] .av-tools,.av8[data-phase="play"] .av-top{transition:opacity .3s}
+.av8[data-phase="play"]:not(:hover):not(:focus-within) .av-tools{opacity:.45}
+.av8[data-phase="play"].av-final .av-tools:focus-within,.av8[data-phase="play"].av-final .av-top:focus-within{opacity:.78}
+@media(max-height:420px){.av8[data-phase="play"] .av-tools,.av8[data-phase="play"] .av-top{padding:4px 8px}}

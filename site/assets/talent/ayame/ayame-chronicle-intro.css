@@ -1872,3 +1872,12 @@ body.ay-intro-active {
     max-width: 58vw;
   }
 }
+
+
+/* Legacy collage positions, also under style-src self. */
+.ay-sticker-collage .ay-memory-sticker:nth-child(1) { --st-x: 5%; --st-y: 4%; --st-w: 40%; --st-rot: -4.5deg; --st-tape-rot: 2.5deg; }
+.ay-sticker-collage .ay-memory-sticker:nth-child(2) { --st-x: 53%; --st-y: 5%; --st-w: 41%; --st-rot: 4.1deg; --st-tape-rot: -2deg; }
+.ay-sticker-collage .ay-memory-sticker:nth-child(3) { --st-x: 7%; --st-y: 36%; --st-w: 39%; --st-rot: 2.6deg; --st-tape-rot: -3deg; }
+.ay-sticker-collage .ay-memory-sticker:nth-child(4) { --st-x: 52%; --st-y: 37%; --st-w: 41%; --st-rot: -3.4deg; --st-tape-rot: 2deg; }
+.ay-sticker-collage .ay-memory-sticker:nth-child(5) { --st-x: 6%; --st-y: 68%; --st-w: 39%; --st-rot: -3.1deg; --st-tape-rot: 1.5deg; }
+.ay-sticker-collage .ay-memory-sticker:nth-child(6) { --st-x: 51%; --st-y: 69%; --st-w: 42%; --st-rot: 3.3deg; --st-tape-rot: -2.5deg; }
