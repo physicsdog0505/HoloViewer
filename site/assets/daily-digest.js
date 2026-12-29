@@ -1238,12 +1238,17 @@ const PERSONAL_I18N={
 };
 const TALENT_MASCOT_MAP={
   ayame:'/assets/oshi/mascots/mascot_10_poyoyo.svg',
+  roboco:'/assets/oshi/mascots/mascot_02_robosa.svg',
   robocosan:'/assets/oshi/mascots/mascot_02_robosa.svg',
   pekora:'/assets/oshi/mascots/mascot_16_nousagi.svg',
-  subaru:'/assets/oshi/mascots/mascot_11_subarudo_duck.svg',
-  suisei:'/assets/oshi/mascots/mascot_04_hoshiyomi.svg',
+  subaru:'/assets/oshi/mascots/mascot_12_subarudoduck.svg',
+  suisei:'/assets/oshi/mascots/mascot_05_takoyaki.svg',
   sora:'/assets/oshi/mascots/mascot_01_ankimo.svg',
-  miko:'/assets/oshi/mascots/mascot_05_35p.svg',
+  miko:'/assets/oshi/mascots/mascot_04_35p.svg',
+};
+const TALENT_ZONE_ROUTE={
+  roboco:'/robocosan/',
+  robocosan:'/robocosan/',
 };
 async function loadAndRenderTalentPersonalDaily(talentSlug,content,status,title,pageHead){
   setStatus(status,tr('loading'),'loading');
@@ -1310,7 +1315,7 @@ async function loadAndRenderTalentPersonalDaily(talentSlug,content,status,title,
       nav.style.marginTop='10px';
       const backA=document.createElement('a');
       backA.className='daily-talent-back-pill';
-      backA.href=`/${encodeURIComponent(talentSlug)}/`;
+      backA.href=TALENT_ZONE_ROUTE[talentSlug]||`/${encodeURIComponent(talentSlug)}/`;
       backA.style.display='inline-flex';
       backA.style.alignItems='center';
       backA.style.gap='9px';
@@ -1342,6 +1347,7 @@ async function loadAndRenderTalentPersonalDaily(talentSlug,content,status,title,
         img.style.objectFit='contain';
         img.style.imageRendering=TALENT_MASCOT_MAP[talentSlug]?'pixelated':'auto';
         if(!TALENT_MASCOT_MAP[talentSlug])img.style.borderRadius='50%';
+        img.onerror=()=>{img.style.display='none';};
         backA.appendChild(img);
       }
       backA.appendChild(el('span','',L.backTo(displayName)));

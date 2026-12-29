@@ -208,10 +208,12 @@ export async function handleTalentDigestApiRoute(request, url, ctx) {
       headers: { "Content-Type": "application/json; charset=utf-8" },
     });
   }
+  const SLUG_ALIAS = { robocosan: "roboco" };
+  const jsonSlug = SLUG_ALIAS[rawSlug] || rawSlug;
   const rawLang = (url.searchParams.get("lang") || "zh").trim().toLowerCase();
   const lang = rawLang === "en" || rawLang === "ja" ? rawLang : "zh";
 
-  const cacheKeyUrl = `https://holodocchi.com/api/daily-digest/talent?slug=${encodeURIComponent(rawSlug)}&lang=${lang}&cv=${CACHE_VERSION}`;
+  const cacheKeyUrl = `https://holodocchi.com/api/daily-digest/talent?slug=${encodeURIComponent(jsonSlug)}&lang=${lang}&cv=${CACHE_VERSION}`;
   const cacheKey = new Request(cacheKeyUrl, { method: "GET" });
   const cache = typeof caches !== "undefined" ? caches.default : null;
 
@@ -234,7 +236,7 @@ export async function handleTalentDigestApiRoute(request, url, ctx) {
 
   const needPrevUpfront = dayOfMonth <= 20;
   const [talentData, curMonthJson, prevMonthJsonEarly] = await Promise.all([
-    fetchEdgeJson(`${TALENT_STATIC_BASE}/data/talent/${encodeURIComponent(rawSlug)}.json`),
+    fetchEdgeJson(`${TALENT_STATIC_BASE}/data/talent/${encodeURIComponent(jsonSlug)}.json`),
     fetchMonthForLang(curMonth, lang),
     needPrevUpfront ? fetchMonthForLang(prevMonth, lang) : Promise.resolve(null),
   ]);
@@ -246,7 +248,7 @@ export async function handleTalentDigestApiRoute(request, url, ctx) {
     });
   }
 
-  const matcher = buildMatcher(talentData, rawSlug);
+  const matcher = buildMatcher(talentData, jsonSlug);
   const outDays = {};
   const monthsLoaded = [];
 
