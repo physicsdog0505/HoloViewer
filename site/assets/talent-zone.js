@@ -1204,8 +1204,7 @@
     });
   }
 
-  function matchesTokenGroups(text, tokenGroups) {
-    const hay = normSearchText(text);
+  function matchesTokenGroups(hay, tokenGroups) {
     if (!hay || !tokenGroups.length) return false;
     return tokenGroups.every((aliases) => aliases.some((a) => hay.includes(a)));
   }
@@ -1221,26 +1220,46 @@
     })
     .catch(() => {});
 
-  function renderSearchResults(q) {
-    const tokenGroups = expandTokenGroups(q);
-    const { vods, games, music_videos, non_live_videos } = state.data;
+  // Normalize once per catalog. Query aliases may arrive later and are applied at search time.
+  const searchByCatalog = new WeakMap();
+  function talentSearchIndex(data, names) {
+    if (searchByCatalog.has(data)) return searchByCatalog.get(data);
+    const tracks = [];
+    const videos = data.vods.map(vod => {
+      for (const track of vod.tracks || []) {
+        tracks.push({ vod, track, text: normSearchText(`${track.title} ${track.artist || ""}`) });
+      }
+      const guests = (vod.collabs || []).map(id => names.get(id) || id).join(" ");
+      return { item: vod, text: normSearchText(`${vod.title} ${vod.game_name || ""} ${guests}`) };
+    });
+    const titles = items => items.map(item => ({ item, text: normSearchText(item.title) }));
+    const index = {
+      videos, tracks,
+      games: data.games.map(item => ({ item, text: normSearchText(item.name) })),
+      mv: titles(data.music_videos),
+      other: titles(data.non_live_videos),
+    };
+    searchByCatalog.set(data, index);
+    return index;
+  }
 
-    const matchedGames = games.filter((g) => matchesTokenGroups(g.name, tokenGroups));
-    const matchedSongs = [];
-    vods.forEach((v) => {
-      (v.tracks || []).forEach((tr) => {
-        if (matchesTokenGroups(`${tr.title} ${tr.artist || ""}`, tokenGroups)) {
-          matchedSongs.push({ vod: v, track: tr });
-        }
-      });
-    });
-    const matchedMv = music_videos.filter((m) => matchesTokenGroups(m.title, tokenGroups));
-    const matchedNonLive = non_live_videos.filter((m) => matchesTokenGroups(m.title, tokenGroups));
-    const matchedVods = vods.filter((v) => {
-      const collabNames = (v.collabs || []).map((id) => state.memberNameById.get(id) || id).join(" ");
-      const combined = `${v.title} ${v.game_name || ""} ${collabNames}`;
-      return matchesTokenGroups(combined, tokenGroups);
-    });
+  function searchTalent(data, names, tokenGroups) {
+    const index = talentSearchIndex(data, names);
+    const matches = entry => matchesTokenGroups(entry.text, tokenGroups);
+    const items = entries => entries.filter(matches).map(entry => entry.item);
+    return {
+      matchedGames: items(index.games),
+      matchedSongs: index.tracks.filter(matches).map(({ vod, track }) => ({ vod, track })),
+      matchedMv: items(index.mv),
+      matchedNonLive: items(index.other),
+      matchedVods: items(index.videos),
+    };
+  }
+
+  function renderSearchResults(q) {
+    const { games } = state.data;
+    const { matchedGames, matchedSongs, matchedMv, matchedNonLive, matchedVods } =
+      searchTalent(state.data, state.memberNameById, expandTokenGroups(q));
 
     const total = matchedGames.length + matchedSongs.length + matchedMv.length + matchedNonLive.length + matchedVods.length;
     els.status.textContent = t("searchSummary", { q: q.trim(), n: total });

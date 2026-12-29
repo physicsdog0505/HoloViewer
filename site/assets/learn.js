@@ -391,6 +391,8 @@
   function closeLesson(pushHistory) {
     destroyPlayer();
     state.activeLesson = null;
+    subtitleRows.length = 0;
+    highlightedToken = -1;
     document.body.classList.remove("learn-lesson-active");
     els.lessonView.hidden = true;
     els.catalogView.hidden = false;
@@ -578,11 +580,15 @@
     }
   }
 
+  const subtitleRows = [];
+  let highlightedToken = -1;
   function renderSubtitleList() {
     if (!state.activeLesson) {
       return;
     }
     clearNode(els.subtitlePanel);
+    subtitleRows.length = 0;
+    highlightedToken = -1;
     const clipStart = state.activeLesson.meta.clip_start;
     (state.activeLesson.subtitles || []).forEach(function (sub, idx) {
       const btn = el("button", "subtitle-row" + (idx === state.activeSubtitleIndex ? " active" : ""));
@@ -616,6 +622,7 @@
         removeClipEndedBanner();
         seekAndPlay(sub.start, 1);
       });
+      subtitleRows.push({ row: btn, tokens: btn.querySelectorAll(".karaoke-token") });
       els.subtitlePanel.appendChild(btn);
     });
     if (state.clipEndAutoPaused) {
@@ -682,12 +689,10 @@
       return;
     }
     const activeTokIdx = Core.findActiveTokenIndex(sub.tokens, currentSec);
-    const row = els.subtitlePanel.querySelector('.subtitle-row[data-sub-index="' + subIdx + '"]');
-    if (!row) {
-      return;
-    }
-    const spans = row.querySelectorAll(".karaoke-token");
-    spans.forEach(function (span, idx) {
+    const entry = subtitleRows[subIdx];
+    if (!entry || highlightedToken === activeTokIdx) return;
+    highlightedToken = activeTokIdx;
+    entry.tokens.forEach(function (span, idx) {
       span.classList.toggle("is-current", idx === activeTokIdx);
       span.classList.toggle("is-spoken", activeTokIdx !== -1 && idx < activeTokIdx);
     });
@@ -695,20 +700,18 @@
 
   function updateActiveSubtitleHighlight(newIdx, currentSec) {
     if (newIdx !== state.activeSubtitleIndex) {
+      const previous = subtitleRows[state.activeSubtitleIndex];
+      if (previous) {
+        previous.row.classList.remove("active");
+        previous.tokens.forEach(span => span.classList.remove("is-current", "is-spoken"));
+      }
       state.activeSubtitleIndex = newIdx;
-      const rows = els.subtitlePanel.querySelectorAll(".subtitle-row");
-      rows.forEach(function (row, idx) {
-        const isActive = idx === newIdx;
-        row.classList.toggle("active", isActive);
-        if (!isActive) {
-          row.querySelectorAll(".karaoke-token").forEach(function (span) {
-            span.classList.remove("is-current", "is-spoken");
-          });
-        }
-        if (isActive && state.lessonMode === "subtitle") {
-          scrollSubtitleRowToCenter(row);
-        }
-      });
+      highlightedToken = -1;
+      const next = subtitleRows[newIdx];
+      if (next) {
+        next.row.classList.add("active");
+        if (state.lessonMode === "subtitle") scrollSubtitleRowToCenter(next.row);
+      }
     }
     updateKaraokeHighlight(newIdx, currentSec);
   }
@@ -980,8 +983,9 @@
       const clipEnd = state.activeLesson.meta.clip_end;
       const relNow = Math.max(0, Math.min(now - clipStart, clipEnd - clipStart));
       const relDur = Math.max(0, clipEnd - clipStart);
-      els.clipClock.textContent = Core.formatClock(relNow) + " / " + Core.formatClock(relDur) + (state.clipEndAutoPaused ? " · 已播完" : "");
+      const clock = Core.formatClock(relNow) + " / " + Core.formatClock(relDur) + (state.clipEndAutoPaused ? " · 已播完" : "");
 
+      if (els.clipClock.textContent !== clock) els.clipClock.textContent = clock;
       if (now < clipEnd - 0.5 && state.clipEndAutoPaused) {
         state.clipEndAutoPaused = false;
         removeClipEndedBanner();
