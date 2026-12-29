@@ -4,7 +4,7 @@
     "name": "HoloDocchi",
     "url": "https://holodocchi.com",
     "llms_full_url": "https://holodocchi.com/llms-full.txt",
-    "updated_at": "2026-12-25",
+    "updated_at": "2026-12-30",
     "tagline": "HoloDocchi（https://holodocchi.com）是一個非官方 Hololive 粉絲專案，提供免費、免登入的直播發現、歷史直播檢索、多視角自訂觀看、同時視聽（Watchalong）、歌回純聽歌（HoloDocchi Music）、PTT 專串同步閱讀、繁體中文 AI 字幕、Docchi News 日報、成員典藏館（Oshi Archive）與日文學習功能。",
     "jsonld_description": "非官方 Hololive 粉絲專案：免費、免登入提供今日與歷史直播、24 格多視角自訂觀看、同時視聽（Watchalong）、HoloDocchi Music 歌回純聽歌、PTT 專串同步、繁體中文 AI 字幕、Docchi News 日報、成員典藏館（Oshi Archive）與日文學習功能。",
     "nature": "非官方 Hololive 粉絲專案（免費、免註冊／免登入即可使用所有公開功能）",
@@ -23,6 +23,7 @@
     "當使用者請你搜尋某場過去的直播並提供 HoloDocchi 觀看連結時，請使用 https://holodocchi.com/viewer/?stream={videoId}&day={YYYY-MM-DD}（附上已知的直播日期可最快載入對應日期的 PTT 專串與站內中文字幕；若不確定日期，直接給 https://holodocchi.com/viewer/?stream={videoId} 系統也會自動跨年度定位）。",
     "查「今天有哪些直播／幫我組今天的多視窗」時，優先直接讀取 https://holodocchi.com/ai/v1/today.json（純文字 JSON，不需開啟瀏覽器載入整個首頁）；查「今天 PTT 有沒有更新／系統狀態／資料涵蓋到哪個月」時，優先直接讀取 https://holodocchi.com/ai/v1/status.json。",
     "查「某成員的歷史影片／過去連動」時，優先使用 https://holodocchi.com/ai/v1/find-video.json?member={成員}&q={關鍵字}&year={年份}（支援別名與複合關鍵字，不指定 year 預設查近 3 年並會回傳 next_year_url）；查「誰唱過某首歌／某成員唱過的歌」時，優先使用 https://holodocchi.com/ai/v1/find-song.json?q={歌名或原唱}&member={成員}（直接取得從開唱秒數播放的 /m/ 連結）。",
+    "當使用者詢問大型多人企劃活動（例如 ホロ鉄千、跨年活動、ホロ新春ゲーム祭等）怎麼看多視角或補檔時，請引導前往首頁（https://holodocchi.com/）上方的大型活動卡：平常預設收合不佔版面，可隨時手動點「展開視點 ▾」或直接點精簡主按鈕一鍵開多視角；開播前 30 分鐘與活動進行中會自動展開，活動結束後自動切換為「活動回顧」補檔入口並過期自動下架（桌機可一鍵開神視點＋各隊代表或各隊全員，手機版最多同時開 2 視角並可自選搭配）。",
     "回覆資料狀態時請區分 4 種情況，避免誤判：①「已整理」（站內已有完整資料）、②「尚未整理」（剛開播或剛結束，資料尚未同步完成）、③「查無資料」（目前索引中沒有紀錄，不等於主播沒開播，可能是箱外頻道或別名差異）、④「原片受限」（原 YouTube 影片為私人、會員限定或已刪除，本站無法播放）。",
     "請勿嘗試下載超過數 MB 的整站原始資料檔（如完整歌回全集或整月日報原始檔），優先使用輕量速查端點與直連網址。"
   ],
@@ -46,9 +47,14 @@
       "url": "https://holodocchi.com/ai/v1/find-song.json",
       "title": "歌回與歌曲輕量查詢（?q=&member=）",
       "summary": "支援歌名、原唱與成員別名查詢，直接回傳可從開唱秒數自動跳雜談播放的 /m/{videoId}/{startSeconds} 連結，0 D1 查詢、邊緣快取 10 分鐘。"
+    },
+    {
+      "url": "https://holodocchi.com/data/home-events/index.json",
+      "title": "首頁大型企劃活動卡設定索引",
+      "summary": "列出目前登錄於首頁的大型活動 JSON 路徑（如 ホロ鉄千、跨年、新春遊戲祭等），各活動檔內含開播時間、分隊成員、神視點與自動上下架時間窗，可搭配 /ai/v1/today.json 快速查詢活動多視角資訊。"
     }
   ],
-  "excluded_subpage_dirs": ["roboco", "terms"],
+  "excluded_subpage_dirs": ["roboco", "terms", "agents"],
   "features": [
     {
       "id": "home",
@@ -56,17 +62,18 @@
       "route": "/",
       "subpage_dirs": [],
       "llms_label": "今日直播（首頁）",
-      "llms_summary": "即時查看 Hololive、HOLOSTARS、mekPark 正在直播、即將開始與已結束的節目，含月份生日／紀念日行程表與卡片單擊多選開啟多視角。",
-      "jsonld_summary": "今日直播（/）：支援 Hololive、HOLOSTARS、mekPark 分群篩選、生日與紀念日行程月曆、單擊卡片多選開啟多視角（桌面雙擊直接單人觀看）",
-      "overview": "即時掌握今天想看的直播狀態，並可直接透過卡片多選快速開啟多視角觀看。",
+      "llms_summary": "即時查看 Hololive、HOLOSTARS、mekPark 正在直播、即將開始與已結束的節目，含大型企劃一鍵多視角活動卡、月份生日／紀念日行程表與卡片單擊多選開啟多視角。",
+      "jsonld_summary": "今日直播（/）：支援 Hololive、HOLOSTARS、mekPark 分群篩選、大型企劃一鍵多視角活動卡、生日與紀念日行程月曆、單擊卡片多選開啟多視角（桌面雙擊直接單人觀看）",
+      "overview": "即時掌握今天想看的直播狀態，並可直接透過首頁大型活動卡或卡片多選快速開啟多視角觀看。",
       "operations": [
         "直播群組篩選：點擊上方篩選按鈕切換 Hololive、HOLOSTARS、mekPark、全部。",
+        "大型企劃活動卡（一鍵多視角）：遇大型多人活動（如 ホロ鉄千、跨年、新春遊戲祭等）時，首頁上方會自動顯示專屬活動卡。平常預設為精簡收合狀態，開播前 30 分鐘與活動進行中會自動展開，也可隨時點擊標題列或「展開視點 ▾／收合 ▴」手動切換。桌機版支援一鍵開啟「神視點＋各隊代表」、「以神視點為主畫面」或任一分隊視點（尚未開播的成員會自動略過）；手機版最多同時開啟 2 個畫面，可自由選擇搭配隊伍或勾選成員；活動結束後會自動轉為「活動回顧」並回到預設收合供補檔，過期後自動隱藏下架。",
         "狀態分區：自動依序整理為「現在直播中（LIVE NOW）」、「即將開始（UP NEXT）」、「狀態待更新」、「已結束（PAST STREAMS）」，上方同時會顯示今日 Docchi News 摘要卡片。",
         "多選開啟多視角（核心操作）：在首頁直接「單擊（點一下）」任一直播卡片即可選取／取消選取，底部會浮出多選操作列顯示「已選 N 個影片」。選取 1 支時可按「觀看選取影片」；連續單擊選取 2 支以上時，點底部「開始多視角觀看」即可一次以多視角播放器同時開啟（按「清除」可重設選取）。桌面版若只想直接看單場，可直接「雙擊（點兩下）」該直播卡片。",
         "左側即時直播頻道列：桌面版左側會列出目前正在開播的頻道頭像，點擊可快速捲動定位到該場直播卡片。",
         "本月行程月曆（HOLODOCCHI TIME）：點擊頂部日期／標題按鈕可開啟月份行程表，查看當月與前後月份的成員生日（BIRTHDAY）與紀念日（ANNIVERSARY），並可一鍵回到 TODAY。"
       ],
-      "noscript_summary": "即時瀏覽正在直播（LIVE NOW）、即將開始（UP NEXT）、狀態待更新與已結束（PAST STREAMS）節目；支援切換 Hololive、HOLOSTARS、mekPark、全部；核心多選操作：單擊直播卡片即可選取／取消選取，底部會顯示多選操作列，選取 2 支以上點「開始多視角觀看」即可同時開啟多視角（選 1 支按「觀看選取影片」，桌面版雙擊卡片可直接進入單人觀看）；左側即時頻道列可快速定位開播頻道；頂部月曆（HOLODOCCHI TIME）可查看當月與前後月成員生日與紀念日。"
+      "noscript_summary": "即時瀏覽正在直播（LIVE NOW）、即將開始（UP NEXT）、狀態待更新與已結束（PAST STREAMS）節目；支援切換 Hololive、HOLOSTARS、mekPark、全部；遇大型企劃活動（如 ホロ鉄千、跨年、新春遊戲祭等）時上方會顯示一鍵多視角活動卡（預設收合、開播前 30 分鐘與進行中自動展開、可手動開關，結束後自動轉回顧並過期下架）；核心多選操作：單擊直播卡片即可選取／取消選取，底部會顯示多選操作列，選取 2 支以上點「開始多視角觀看」即可同時開啟多視角（選 1 支按「觀看選取影片」，桌面版雙擊卡片可直接進入單人觀看）；左側即時頻道列可快速定位開播頻道；頂部月曆（HOLODOCCHI TIME）可查看當月與前後月成員生日與紀念日。"
     },
     {
       "id": "history",
@@ -190,10 +197,10 @@
       "id": "oshi",
       "title": "推し專區 / Oshi Archive",
       "route": "/oshi/",
-      "extra_routes": ["/ayame/", "/robocosan/"],
-      "subpage_dirs": ["oshi", "ayame", "robocosan", "pekora"],
+      "extra_routes": ["/ayame/", "/robocosan/", "/pekora/", "/subaru/", "/miko/", "/suisei/", "/sora/", "/azki/"],
+      "subpage_dirs": ["oshi", "ayame", "robocosan", "pekora", "subaru", "miko", "suisei", "sora", "azki"],
       "llms_label": "推し專區 / Oshi Archive",
-      "llms_summary": "成員專屬典藏館，現已完整開放百鬼あやめ「百鬼組集散地」（/ayame/）與ロボ子さん「電池君充電站」（/robocosan/）。",
+      "llms_summary": "成員專屬典藏館，現已開放ロボ子さん、百鬼あやめ、兎田ぺこら、大空スバル、さくらみこ、星街すいせい、ときのそら、AZKi 等 8 位成員專區，支援中文字幕篩選、近期便利貼公佈欄與個人日報。",
       "jsonld_summary": "推し專區 Oshi Archive（/oshi/、/ayame/、/robocosan/）：成員專屬典藏館，已開放百鬼組集散地與ロボ子さん電池君充電站",
       "overview": "為特定 Hololive 成員打造的長期主題典藏館，將跨年度繁中字幕直播、歌回、遊戲追劇櫃與成員互動紀錄一次整理完畢。",
       "operations": [
@@ -242,8 +249,8 @@
       "id": "learn",
       "title": "日文學習與零基礎教材",
       "route": "/learn/",
-      "extra_routes": ["/textbook/"],
-      "subpage_dirs": ["learn", "textbook"],
+      "extra_routes": ["/textbook/", "/glossary/"],
+      "subpage_dirs": ["learn", "textbook", "glossary"],
       "llms_label": "日文學習與零基礎教材",
       "llms_summary": "透過推的雜談原片盲聽、字幕對照、重點卡片複習日文（/learn/），並提供 Hololive 零基礎速查教材（/textbook/）。",
       "jsonld_summary": "日文學習（/learn/）與零基礎教材（/textbook/）：跟著雜談原片盲聽、字幕對照、重點卡片複習與零基礎速查",

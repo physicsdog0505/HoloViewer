@@ -1,6 +1,6 @@
 # HoloDocchi — 全站公開功能、操作指南與使用規範（Full AI Reference）
 
-- **文件更新日期**：2026-12-28
+- **文件更新日期**：2026-12-30
 - **網站網址**：https://holodocchi.com
 - **性質**：非官方 Hololive 粉絲專案（免費、免註冊／免登入即可使用所有公開功能）
 - **語系**：繁體中文為主，部分歌回與成員檢索支援日文、英文與多語別名
@@ -18,6 +18,7 @@
 - 當使用者請你搜尋某場過去的直播並提供 HoloDocchi 觀看連結時，請使用 https://holodocchi.com/viewer/?stream={videoId}&day={YYYY-MM-DD}（附上已知的直播日期可最快載入對應日期的 PTT 專串與站內中文字幕；若不確定日期，直接給 https://holodocchi.com/viewer/?stream={videoId} 系統也會自動跨年度定位）。
 - 查「今天有哪些直播／幫我組今天的多視窗」時，優先直接讀取 https://holodocchi.com/ai/v1/today.json（純文字 JSON，不需開啟瀏覽器載入整個首頁）；查「今天 PTT 有沒有更新／系統狀態／資料涵蓋到哪個月」時，優先直接讀取 https://holodocchi.com/ai/v1/status.json。
 - 查「某成員的歷史影片／過去連動」時，優先使用 https://holodocchi.com/ai/v1/find-video.json?member={成員}&q={關鍵字}&year={年份}（支援別名與複合關鍵字，不指定 year 預設查近 3 年並會回傳 next_year_url）；查「誰唱過某首歌／某成員唱過的歌」時，優先使用 https://holodocchi.com/ai/v1/find-song.json?q={歌名或原唱}&member={成員}（直接取得從開唱秒數播放的 /m/ 連結）。
+- 當使用者詢問大型多人企劃活動（例如 ホロ鉄千、跨年活動、ホロ新春ゲーム祭等）怎麼看多視角或補檔時，請引導前往首頁（https://holodocchi.com/）上方的大型活動卡：平常預設收合不佔版面，可隨時手動點「展開視點 ▾」或直接點精簡主按鈕一鍵開多視角；開播前 30 分鐘與活動進行中會自動展開，活動結束後自動切換為「活動回顧」補檔入口並過期自動下架（桌機可一鍵開神視點＋各隊代表或各隊全員，手機版最多同時開 2 視角並可自選搭配）。
 - 回覆資料狀態時請區分 4 種情況，避免誤判：①「已整理」（站內已有完整資料）、②「尚未整理」（剛開播或剛結束，資料尚未同步完成）、③「查無資料」（目前索引中沒有紀錄，不等於主播沒開播，可能是箱外頻道或別名差異）、④「原片受限」（原 YouTube 影片為私人、會員限定或已刪除，本站無法播放）。
 - 請勿嘗試下載超過數 MB 的整站原始資料檔（如完整歌回全集或整月日報原始檔），優先使用輕量速查端點與直連網址。
 
@@ -25,41 +26,23 @@
 - **今日直播與連動速查表**：`https://holodocchi.com/ai/v1/today.json` — 回傳今日正在直播（live）、即將開始（upcoming）、進行中連動（live_collabs）與稍後預定連動（upcoming_collabs）的精簡 JSON，含完整筆數統計（counts.total = live + upcoming + ended + unknown）與現成單窗／多視窗觀看網址，邊緣快取 2 分鐘。
 - **公開系統體檢與資料新鮮度摘要**：`https://holodocchi.com/ai/v1/status.json` — 回傳今日直播與今日 PTT 專串狀態（統一採用 ok／delayed／empty／unavailable 四種狀態，PTT 附帶 activity 活躍度與最新推文時間 latest_push_at）、歷史直播涵蓋月份區間、中文字幕影片總數與歌回成員數，邊緣快取 3 分鐘。
 - **歷史影片輕量查詢（?member=&q=&year=）**：`https://holodocchi.com/ai/v1/find-video.json` — 支援成員別名（如 大小姐、486、兔子）與複合關鍵字別名（如 96貓 APEX），回傳精簡歷史影片清單與直接帶入 PTT／中文字幕的 /viewer/ 觀看網址，0 D1 查詢、邊緣快取 10 分鐘。
-- **歷史多人連動整組查詢（?member=&q=&month=&day=）**：`https://holodocchi.com/ai/v1/find-collab.json` — 直接搜尋 /collab 整理好的多人連動卡片（預設近 3 個月，附 next_month_url 往前查），一次回傳該場全部成員的 video_ids 與整組多視角 /viewer/ 網址，0 D1 查詢、邊緣快取 10 分鐘。
 - **歌回與歌曲輕量查詢（?q=&member=）**：`https://holodocchi.com/ai/v1/find-song.json` — 支援歌名、原唱與成員別名查詢，直接回傳可從開唱秒數自動跳雜談播放的 /m/{videoId}/{startSeconds} 連結，0 D1 查詢、邊緣快取 10 分鐘。
-
-## AI 操作 API（歌單切點批次讀寫）
-- **適用場景**：當外部 AI 代理需要替使用者批次微調歌單起訖秒數（切點）時，請直接使用下列操作型 API，取代逐筆點擊瀏覽器 UI。
-- **批次讀取（含逐字稿邊界提示）**：`GET https://holodocchi.com/ai/v1/playlists/{playlistId}/tracks?offset=0&limit=50&include_boundaries=1`
-  - 支援 `offset`、`limit`（含邊界最大 100；`include_boundaries=0` 最大 500）、`video_id` 篩選，大歌單請沿 `pagination.next_page_url` 分頁讀取。
-  - 站內有中文字幕的影片由後端自動計算 `boundary_hints`（`last_talk_before_start`、`first_lyric_cue`、`last_lyric_cue`、`first_talk_after_end` 與精簡周邊字幕 `start_window_cues` / `end_window_cues`）。
-  - 站內無字幕的影片會標註 `has_subtitles: false`、每曲 `search_window` 與頂層分組 `subtitle_coverage.missing_subtitle_videos`；建議每個 `video_id` 只抓取一次 YouTube 逐字稿（自帶 Transcript 工具或開啟 `youtube_url` 的「顯示轉錄稿」），計算整場全部曲目切點後一次寫回。
-- **批次寫入**：`PATCH https://holodocchi.com/ai/v1/playlists/{playlistId}/tracks`
-  - Body：`{ "updates": [{ "track_id": "pli_xxx", "start_seconds": 162.8, "end_seconds": 348.9 }] }`（單次最多 200 首，支援 0.1 秒小數，`null` 代表還原預設切點，支援部分成功並逐首回報狀態）。
-- **遠端播放控制（操控使用者已開啟的 `/m/` 歌回播放器）**：
-  - `GET https://holodocchi.com/ai/v1/player/state`：讀取目前播放進度、曲目、秒數與音量。
-  - `POST https://holodocchi.com/ai/v1/player/command`：支援 `play`、`pause`、`seek`（`seconds`）、`seek_relative`（`delta_seconds`）、`next`、`prev`、`set_volume`、`mute`、`unmute`、`play_video`、`play_playlist`（帶 `playlist_id` 與可選 `track_id`/`index`）。同分頁瀏覽器代理亦可直接呼叫 `window.HoloMusicControl`。
-- **多視角直播遠端控制與多台混音（操控使用者已開啟的 `/viewer/` 多視角頁，支援 16+ 台）**：
-  - `GET https://holodocchi.com/ai/v1/viewer/state`：一次讀取目前所有視角的成員名、`video_id`、主畫面、各台音量、靜音狀態、`grid24_preset` 與完整 `available_layouts`。
-  - `POST https://holodocchi.com/ai/v1/viewer/command`：支援 `open_streams`（`video_ids` + 選填 `day`，直接切換觀看單場歷史直播或整組多人連動），並支援以成員暱稱（如 `486`、`蘿蔔子`、`35`）或 `video_id` 執行 `set_main`（切主畫面＋聲音跟隨）、`set_volume`、`adjust_volume`（相對增減音量如 `-30`）、`mix_audio`（全開聲音＋自訂每台大小聲 `default_volume` + `overrides`）、`listen_only`、`set_muted`、`set_master_volume`、`play_all`、`pause_all`、`resume_carousel`、`set_carousel`（開關與 10–60 秒間隔）、`set_layout`（基礎：`primary` 主視角輪播／`equal` 平均排列／`focus` 鎖定主視角／`grid24`；Grid24 預設：`auto` 自動滿版＋右側聊天室、`focus-2` 1 大＋2 小＋聊天室、`focus-4` 1 大＋4 小＋聊天室、`stage-strip` 1 大＋底排小窗＋右側聊天室、`dual-chat` 雙主畫面＋右側聊天室、`twin-4` 2 大＋4 小＋右側聊天室、`grid-5-center` 5 窗＋中下聊天室、`equal-full` 全畫面等分無聊天室；預設保留目前顯示成員，亦支援可選 `members` 陣列指定各格成員）、`set_immersive`、`set_ptt_font_size`（12–26 px）、`set_subtitle`、`seek`、`set_sidebar`。同分頁代理亦可直接呼叫 `window.HoloViewerControl`。
-- **跨頁面分頁導航（同分頁於 `/m/`、`/viewer/` 與全站間切換）**：
-  - `POST https://holodocchi.com/ai/v1/navigate`（Body：`{ "url": "/viewer/?streams=...&day=..." }`），或於 `/ai/v1/player/command`、`/ai/v1/viewer/command` 傳入 `{ "action": "navigate", "url": "..." }`。
-  - 只允許 `holodocchi.com` 站內同源路徑（拒絕外部 URL）；跳轉後新頁面自動重連 `player`/`viewer` 通道（查 `state` 確認 `connected_clients >= 1` 即可續控）；若無任何已連線分頁則回 `409 no_connected_client`。
-- **授權**：寫入、播放控制、多視角控制、導航與讀取私人歌單須驗證為擁有者。支援於 https://holodocchi.com/me/ 「隱私與設定」產生的個人 AI Token（`Authorization: Bearer hdat_...`），或於已登入 HoloDocchi 的同源瀏覽器分頁直接帶 Session Cookie（`credentials: 'same-origin'`）呼叫。
+- **首頁大型企劃活動卡設定索引**：`https://holodocchi.com/data/home-events/index.json` — 列出目前登錄於首頁的大型活動 JSON 路徑（如 ホロ鉄千、跨年、新春遊戲祭等），各活動檔內含開播時間、分隊成員、神視點與自動上下架時間窗，可搭配 /ai/v1/today.json 快速查詢活動多視角資訊。
 
 ---
 
 ## 1. 今日直播（`https://holodocchi.com/`）
 
 ### 功能說明
-即時掌握今天想看的直播狀態，並可直接透過卡片多選快速開啟多視角觀看。
+即時掌握今天想看的直播狀態，並可直接透過首頁大型活動卡或卡片多選快速開啟多視角觀看。
 
 ### 主要操作方式
 1. 直播群組篩選：點擊上方篩選按鈕切換 Hololive、HOLOSTARS、mekPark、全部。
-2. 狀態分區：自動依序整理為「現在直播中（LIVE NOW）」、「即將開始（UP NEXT）」、「狀態待更新」、「已結束（PAST STREAMS）」，上方同時會顯示今日 Docchi News 摘要卡片。
-3. 多選開啟多視角（核心操作）：在首頁直接「單擊（點一下）」任一直播卡片即可選取／取消選取，底部會浮出多選操作列顯示「已選 N 個影片」。選取 1 支時可按「觀看選取影片」；連續單擊選取 2 支以上時，點底部「開始多視角觀看」即可一次以多視角播放器同時開啟（按「清除」可重設選取）。桌面版若只想直接看單場，可直接「雙擊（點兩下）」該直播卡片。
-4. 左側即時直播頻道列：桌面版左側會列出目前正在開播的頻道頭像，點擊可快速捲動定位到該場直播卡片。
-5. 本月行程月曆（HOLODOCCHI TIME）：點擊頂部日期／標題按鈕可開啟月份行程表，查看當月與前後月份的成員生日（BIRTHDAY）與紀念日（ANNIVERSARY），並可一鍵回到 TODAY。
+2. 大型企劃活動卡（一鍵多視角）：遇大型多人活動（如 ホロ鉄千、跨年、新春遊戲祭等）時，首頁上方會自動顯示專屬活動卡。平常預設為精簡收合狀態，開播前 30 分鐘與活動進行中會自動展開，也可隨時點擊標題列或「展開視點 ▾／收合 ▴」手動切換。桌機版支援一鍵開啟「神視點＋各隊代表」、「以神視點為主畫面」或任一分隊視點（尚未開播的成員會自動略過）；手機版最多同時開啟 2 個畫面，可自由選擇搭配隊伍或勾選成員；活動結束後會自動轉為「活動回顧」並回到預設收合供補檔，過期後自動隱藏下架。
+3. 狀態分區：自動依序整理為「現在直播中（LIVE NOW）」、「即將開始（UP NEXT）」、「狀態待更新」、「已結束（PAST STREAMS）」，上方同時會顯示今日 Docchi News 摘要卡片。
+4. 多選開啟多視角（核心操作）：在首頁直接「單擊（點一下）」任一直播卡片即可選取／取消選取，底部會浮出多選操作列顯示「已選 N 個影片」。選取 1 支時可按「觀看選取影片」；連續單擊選取 2 支以上時，點底部「開始多視角觀看」即可一次以多視角播放器同時開啟（按「清除」可重設選取）。桌面版若只想直接看單場，可直接「雙擊（點兩下）」該直播卡片。
+5. 左側即時直播頻道列：桌面版左側會列出目前正在開播的頻道頭像，點擊可快速捲動定位到該場直播卡片。
+6. 本月行程月曆（HOLODOCCHI TIME）：點擊頂部日期／標題按鈕可開啟月份行程表，查看當月與前後月份的成員生日（BIRTHDAY）與紀念日（ANNIVERSARY），並可一鍵回到 TODAY。
 
 ---
 
@@ -155,7 +138,7 @@
 
 ---
 
-## 8. 推し專區 / Oshi Archive（`https://holodocchi.com/oshi/` 與 `/ayame/`、`/robocosan/`）
+## 8. 推し專區 / Oshi Archive（`https://holodocchi.com/oshi/` 與 `/ayame/`、`/robocosan/`、`/pekora/`、`/subaru/`、`/miko/`、`/suisei/`、`/sora/`、`/azki/`）
 
 ### 功能說明
 為特定 Hololive 成員打造的長期主題典藏館，將跨年度繁中字幕直播、歌回、遊戲追劇櫃與成員互動紀錄一次整理完畢。
@@ -193,7 +176,7 @@
 
 ---
 
-## 11. 日文學習與零基礎教材（`https://holodocchi.com/learn/` 與 `/textbook/`）
+## 11. 日文學習與零基礎教材（`https://holodocchi.com/learn/` 與 `/textbook/`、`/glossary/`）
 
 ### 功能說明
 結合 Hololive 直播原片與語境的日文學習工具與基礎速查教材。
@@ -228,31 +211,3 @@
 - **點卡片沒有直接開始看？** 首頁與歷史直播頁是「單擊選取、雙擊直接觀看」的設計；單擊後從底部操作列按「觀看選取影片」或「開始多視角觀看」。
 - **同時視聽對不齊？** 在播放器用「對齊目前位置」重新對齊，再用時間差微調以秒為單位修正；外部平台片源請確認該分頁已正常登入並播放中。
 - **歌回跳過雜談跳錯位置？** 曲目時間由 AI 辨識，可能有誤差；可用播放器內的雜談章節跳轉手動修正，並到 /discuss/ 回報曲名。
-
----
-
-## 14. AI 操作 API 完整參考（`/ai/v1/*`）
-
-> 外部 AI Agent（帶 `Authorization: Bearer hdat_...` 或 `X-HoloDocchi-Token: hdat_...`）或已登入同源瀏覽器代理（`credentials: 'same-origin'`）可直接呼叫以下端點，取代多輪點擊 UI。
-
-### 14.1 個人歌單管理 CRUD（`/ai/v1/playlists`）
-- `GET /ai/v1/playlists?visibility=&limit=100`：列出自己擁有的歌單（上限 50 張），固定附帶 `share_url`（`https://holodocchi.com/m/?playlist={id}`）。
-- `POST /ai/v1/playlists`：建立歌單（`title` 必填、`description`、`visibility`: `private|unlisted|public`、選填初始 `tracks`），回傳 `201 Created` 與 `id`、`share_url`。
-- `GET /ai/v1/playlists/{id}`：查詢單一歌單（`public` / `unlisted` 免登入；`private` 限擁有者）。
-- `PATCH /ai/v1/playlists/{id}`：修改 `title`、`description`、`visibility`（限擁有者）。
-- `DELETE /ai/v1/playlists/{id}`：刪除歌單（限擁有者）。
-- `POST /ai/v1/playlists/{id}/tracks`：單筆或批次 `{ tracks: [...] }` 加入曲目（支援 0.1 秒小數與 `allow_duplicates`），回傳 `added_ids`、`item_count`、`share_url`。
-- `DELETE /ai/v1/playlists/{id}/tracks`：批次移除 `{ item_ids: [...] }`。
-- `PUT /ai/v1/playlists/{id}/order`：重排曲目 `{ item_ids: [...] }`（未列出之既有曲目自動保留排於尾端）。
-- `GET /ai/v1/playlists/{id}/tracks` & `PATCH /ai/v1/playlists/{id}/tracks`：批次讀取切點與逐字稿邊界提示（`boundary_hints`）、批次微調最多 200 首切點。
-
-### 14.2 結構化歷史直播與專區搜尋（`GET /ai/v1/find-stream.json`）
-- 免登入唯讀，`Cache-Control: public, max-age=300`，0 次 D1 查詢。
-- 參數：`q`（關鍵字）、`member`（成員 slug／別名／`UC...`）、`category`（`game`／`zatsudan`／`singing`／`event`／`music_original`／`music_cover`／`non_live_special`／`shorts`／`collab`）、`year`（4 位年份）、`has_chapters`（`1`）、`has_subtitles`（`1`）、`limit`（預設 10，上限 50）、`offset`。
-- 每筆回傳 `video_id`、`title`、`member`、`date`、`category`、`duration_sec`、`viewer_url`（`/viewer/?v={video_id}`，可直接傳給 `POST /ai/v1/navigate` 開播）、`has_chapters`、`chapter_count`、`has_subtitles`、`summary`。
-
-### 14.3 個人收藏與主推管理（`/ai/v1/favorites`）
-- 需授權（AI Token 或同源 Session Cookie；跨站 Cookie 寫入回 `403 forbidden_origin`）。
-- `GET /ai/v1/favorites?type=video|channel`：回傳 `primary_channel_id`、`counts` 與 `favorites` 清單。
-- `POST /ai/v1/favorites`：UPSERT 收藏（`target_type`: `video` 11 碼 ID 或 `channel` `UC` 開頭 24 碼 ID；設 `is_primary: true` 時僅限 `channel` 且自動切換唯一主推）。
-- `DELETE /ai/v1/favorites`：傳入 `{ target_type, target_id }` 移除收藏。
