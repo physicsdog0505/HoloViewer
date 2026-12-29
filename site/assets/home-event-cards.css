@@ -32,11 +32,62 @@ html.dark .hec-card {
 .hec-head {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
   gap: 10px 16px;
   padding-bottom: 12px;
   border-bottom: 1px solid var(--line, rgba(35, 31, 28, 0.1));
+  cursor: pointer;
+}
+
+.hec-card.is-collapsed {
+  padding: 12px 18px;
+}
+
+.hec-card.is-collapsed .hec-head {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.hec-card.is-collapsed .hec-title {
+  font-size: 1.05rem;
+}
+
+.hec-body[hidden] {
+  display: none;
+}
+
+.hec-toggle-btn {
+  appearance: none;
+  border: 1px solid var(--line, rgba(35, 31, 28, 0.16));
+  background: transparent;
+  color: var(--text, #231f1c);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.hec-toggle-btn:hover {
+  border-color: var(--brand-main, #a65788);
+  color: var(--brand-main, #a65788);
+  background: color-mix(in srgb, var(--brand-main, #a65788) 8%, transparent);
+}
+
+:root[data-theme="dark"] .hec-toggle-btn,
+html.dark .hec-toggle-btn {
+  border-color: rgba(255, 255, 255, 0.18);
+  color: var(--text, #f3f2f0);
+}
+
+.hec-btn--compact {
+  padding: 5px 12px;
+  font-size: 0.8rem;
+  min-height: 0;
 }
 
 .hec-title-group {

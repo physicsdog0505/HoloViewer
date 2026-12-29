@@ -130,6 +130,39 @@ test("3. Phase transitions: pre -> live -> archive (explicit ended & fallback) -
   );
 });
 
+test("3b. Default expand rule: collapsed by default, auto-expands 30m before start & during live, collapsed in archive", () => {
+  const startMs = Date.parse("2026-12-30T20:00:00+08:00");
+  const before31m = startMs - 31 * 60 * 1000;
+  const before30m = startMs - 30 * 60 * 1000;
+  const before5m = startMs - 5 * 60 * 1000;
+  const archiveMs = Date.parse("2026-12-31T05:00:00+08:00");
+
+  assert.strictEqual(
+    hec.shouldDefaultExpand(TETSUSEN_CFG, { phase: "pre" }, before31m),
+    false
+  );
+  assert.strictEqual(
+    hec.shouldDefaultExpand(TETSUSEN_CFG, { phase: "pre" }, before30m),
+    true
+  );
+  assert.strictEqual(
+    hec.shouldDefaultExpand(TETSUSEN_CFG, { phase: "pre" }, before5m),
+    true
+  );
+  assert.strictEqual(
+    hec.shouldDefaultExpand(TETSUSEN_CFG, { phase: "live" }, startMs + 60000),
+    true
+  );
+  assert.strictEqual(
+    hec.shouldDefaultExpand(TETSUSEN_CFG, { phase: "archive" }, archiveMs),
+    false
+  );
+  assert.strictEqual(
+    hec.shouldDefaultExpand(TETSUSEN_CFG, { phase: "hidden" }, archiveMs),
+    false
+  );
+});
+
 test("4. Current actual data: main opens OAON9AIGCr4 + TMDk6YEYD2g; Ollie 15:00 early stream excluded", () => {
   const rows = [
     {

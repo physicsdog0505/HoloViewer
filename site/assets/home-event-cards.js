@@ -494,6 +494,16 @@
     return out;
   }
 
+  const AUTO_EXPAND_BEFORE_START_MS = 30 * 60 * 1000;
+
+  function shouldDefaultExpand(cfg, state, nowMs) {
+    if (!state || state.phase === "hidden" || state.phase === "archive") return false;
+    if (state.phase === "live") return true;
+    const startMs = parseMs(cfg && cfg.start_at);
+    if (!Number.isFinite(startMs)) return false;
+    return nowMs >= startMs - AUTO_EXPAND_BEFORE_START_MS;
+  }
+
   // --- Browser Runtime ---
 
   function readEventCache(eventId) {
@@ -598,11 +608,15 @@
     let tickTimer = null;
 
     // Preserved per-event UI state (survives 30s catalog refreshes)
-    // uiState[eventId] = { mobileOverviewTeamId: string|null, mobileTeamPicks: { [teamId]: Set<memberKey> } }
+    // uiState[eventId] = { mobileOverviewTeamId: string|null, mobileTeamPicks: Map, expandedOverride: boolean|null }
     const uiState = new Map();
     function getUiState(eventId) {
       if (!uiState.has(eventId)) {
-        uiState.set(eventId, { mobileOverviewTeamId: null, mobileTeamPicks: new Map() });
+        uiState.set(eventId, {
+          mobileOverviewTeamId: null,
+          mobileTeamPicks: new Map(),
+          expandedOverride: null,
+        });
       }
       return uiState.get(eventId);
     }
@@ -790,12 +804,34 @@
       const labels = cfg.labels || {};
       const dayStr = formatTaipeiDay(cfg.start_at, cfg.timezone);
       const uState = getUiState(cfg.id);
+      const isExpanded =
+        uState.expandedOverride !== null
+          ? Boolean(uState.expandedOverride)
+          : shouldDefaultExpand(cfg, state, nowMs);
 
-      const card = createEl("article", `hec-card hec-card--${state.phase}`);
+      const card = createEl(
+        "article",
+        `hec-card hec-card--${state.phase}${isExpanded ? "" : " is-collapsed"}`
+      );
       card.setAttribute("data-hec-event-id", cfg.id);
+
+      const bodyId = `hec-body-${String(cfg.id || "event").replace(/[^a-zA-Z0-9_-]/g, "")}`;
+      const combo = buildMainComboData(cfg, state, uState);
+      const mainBtnLabel = isArchive
+        ? labels.archive_main || "看回顧"
+        : labels.main || "一鍵開啟多視角";
+
+      const toggleExpanded = () => {
+        uState.expandedOverride = !isExpanded;
+        renderAll();
+      };
 
       // Header
       const header = createEl("header", "hec-head");
+      header.addEventListener("click", (e) => {
+        if (e.target && e.target.closest("a, button, input, select, label")) return;
+        toggleExpanded();
+      });
       const titleGroup = createEl("div", "hec-title-group");
       const titleRow = createEl("div", "hec-title-row");
       const h2 = createEl("h2", "hec-title", isArchive ? `${cfg.title} 回顧` : cfg.title);
@@ -809,7 +845,7 @@
       titleRow.appendChild(phasePill);
       titleGroup.appendChild(titleRow);
 
-      if (cfg.subtitle) {
+      if (cfg.subtitle && isExpanded) {
         titleGroup.appendChild(createEl("p", "hec-subtitle", cfg.subtitle));
       }
       header.appendChild(titleGroup);
@@ -824,22 +860,53 @@
         cd.setAttribute("data-hec-countdown", cfg.id);
         metaGroup.appendChild(cd);
       }
-      if (cfg.source_url) {
+      if (!isExpanded && combo.primary.url) {
+        const quickA = createEl("a", "hec-btn hec-btn--primary hec-btn--compact");
+        quickA.href = combo.primary.url;
+        quickA.target = "_blank";
+        quickA.rel = "noopener noreferrer";
+        const suffix = combo.primary.count > 0 ? `（${combo.primary.count}）` : "";
+        quickA.textContent = `${mainBtnLabel}${suffix}`;
+        const refreshQuickHref = () => {
+          const freshState = resolveEventState(cfg, getAllRows(), Date.now(), readEventCache(cfg.id));
+          const freshCombo = buildMainComboData(cfg, freshState, uState);
+          if (freshCombo.primary.url) quickA.href = freshCombo.primary.url;
+        };
+        quickA.addEventListener("pointerdown", refreshQuickHref);
+        quickA.addEventListener("click", refreshQuickHref);
+        metaGroup.appendChild(quickA);
+      }
+      if (cfg.source_url && isExpanded) {
         const srcA = createEl("a", "hec-source-link", "官方公告 ↗");
         srcA.href = cfg.source_url;
         srcA.target = "_blank";
         srcA.rel = "noopener noreferrer";
         metaGroup.appendChild(srcA);
       }
+      const toggleBtn = createEl(
+        "button",
+        "hec-toggle-btn",
+        isExpanded ? "收合 ▴" : "展開視點 ▾"
+      );
+      toggleBtn.type = "button";
+      toggleBtn.setAttribute("aria-expanded", String(isExpanded));
+      toggleBtn.setAttribute("aria-controls", bodyId);
+      toggleBtn.setAttribute("data-hec-focus-key", `${cfg.id}:toggle`);
+      toggleBtn.addEventListener("click", toggleExpanded);
+      metaGroup.appendChild(toggleBtn);
       header.appendChild(metaGroup);
       card.appendChild(header);
 
+      const body = createEl("div", "hec-body");
+      body.id = bodyId;
+      if (!isExpanded) {
+        body.hidden = true;
+        card.appendChild(body);
+        return card;
+      }
+
       // Overview + Main CTA Bar
       const mainBar = createEl("div", "hec-main-bar");
-      const combo = buildMainComboData(cfg, state, uState);
-      const mainBtnLabel = isArchive
-        ? labels.archive_main || "看回顧"
-        : labels.main || "一鍵開啟多視角";
 
       if (state.overview) {
         const ovRow = createEl("div", "hec-overview-row");
@@ -960,7 +1027,7 @@
         );
       }
 
-      card.appendChild(mainBar);
+      body.appendChild(mainBar);
 
       // Teams Grid
       const teamsGrid = createEl("div", "hec-teams-grid");
@@ -1151,7 +1218,7 @@
         teamCard.appendChild(teamFoot);
         teamsGrid.appendChild(teamCard);
       });
-      card.appendChild(teamsGrid);
+      body.appendChild(teamsGrid);
 
       // Early streams separate note (excluded from official combos)
       const earlyList = Array.isArray(cfg.early_streams) ? cfg.early_streams : [];
@@ -1165,13 +1232,14 @@
           a.rel = "noopener noreferrer";
           earlyBox.appendChild(a);
         });
-        card.appendChild(earlyBox);
+        body.appendChild(earlyBox);
       }
 
       if (isMobile) {
-        card.appendChild(createEl("p", "hec-mobile-cap-note", `手機版最多同時開 ${mobileLimit} 個畫面`));
+        body.appendChild(createEl("p", "hec-mobile-cap-note", `手機版最多同時開 ${mobileLimit} 個畫面`));
       }
 
+      card.appendChild(body);
       return card;
     }
 
@@ -1248,7 +1316,13 @@
               : "hidden"
             : "hidden";
           const nextState = resolveEventState(cfg, allRows, nowMs, readEventCache(cfg.id));
-          if (nextState.phase !== prevPhase) {
+          const uState = getUiState(cfg.id);
+          const wasExpanded = cardEl ? !cardEl.classList.contains("is-collapsed") : false;
+          const autoExpandChanged =
+            cardEl &&
+            uState.expandedOverride === null &&
+            shouldDefaultExpand(cfg, nextState, nowMs) !== wasExpanded;
+          if (nextState.phase !== prevPhase || autoExpandChanged) {
             phaseChanged = true;
           } else if (nextState.phase === "pre") {
             const cdEl = container.querySelector(`[data-hec-countdown="${CSS.escape(cfg.id)}"]`);
@@ -1359,5 +1433,6 @@
     paginateTeamMembers,
     statusLabel,
     normalizeHistoryVideo,
+    shouldDefaultExpand,
   };
 });
