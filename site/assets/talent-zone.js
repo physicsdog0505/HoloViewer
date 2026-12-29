@@ -1310,6 +1310,69 @@
     });
   }
 
+  let bulletinAssetsLoading = false;
+  function ensureBulletinAssetsAndMount() {
+    if (window.HoloTalentZoneNews) {
+      mountBulletinBoard();
+      return;
+    }
+    if (bulletinAssetsLoading) return;
+    bulletinAssetsLoading = true;
+    if (!document.querySelector('link[href*="/assets/talent-zone-news.css"]')) {
+      const link = document.createElement("link");
+      link.rel = "stylesheet";
+      link.href = "/assets/talent-zone-news.css?v=75f131f9";
+      document.head.appendChild(link);
+    }
+    if (!document.querySelector('script[src*="/assets/talent-zone-news.js"]')) {
+      const sc = document.createElement("script");
+      sc.src = "/assets/talent-zone-news.js?v=5e69fe38";
+      sc.onload = () => {
+        bulletinAssetsLoading = false;
+        mountBulletinBoard();
+      };
+      sc.onerror = () => {
+        bulletinAssetsLoading = false;
+      };
+      document.body.appendChild(sc);
+    }
+  }
+
+  function mountBulletinBoard() {
+    if (!state.data) return;
+    if (!window.HoloTalentZoneNews) {
+      ensureBulletinAssetsAndMount();
+      return;
+    }
+    const hero = document.getElementById("tzHero");
+    const newsStrip = document.getElementById("tzNewsStrip");
+    let slot = document.getElementById("tzRecentNewsSection");
+    const isNoArt = Boolean(hero && hero.classList.contains("tz-hero--no-art"));
+    if (!slot) {
+      slot = document.createElement("section");
+      slot.id = "tzRecentNewsSection";
+      slot.hidden = true;
+      if (isNoArt && hero) {
+        slot.className = "tz-recent-news tz-hero-board-slot";
+        hero.appendChild(slot);
+      } else if (newsStrip && newsStrip.parentNode) {
+        slot.className = "tz-section tz-recent-news is-below-hero";
+        newsStrip.insertAdjacentElement("afterend", slot);
+      }
+    }
+    if (!slot) return;
+    window.HoloTalentZoneNews.mount({
+      container: slot,
+      data: state.data,
+      lang: i18n.getLang(),
+      onLoaded: (res) => {
+        if (isNoArt && hero) {
+          hero.classList.toggle("tz-hero--has-board", Boolean(res && res.items && res.items.length));
+        }
+      }
+    });
+  }
+
   function renderNewsStrip() {
     if (!els.newsStrip || !state.data) return;
     if (newsRotateTimer) {
@@ -4049,6 +4112,7 @@
       renderHero();
       setupHeroCarousel();
       renderNewsStrip();
+      mountBulletinBoard();
       renderRecentStrip();
       renderActiveView();
       fetchLiveAndUpcoming();
@@ -4056,6 +4120,7 @@
         hintBtnLabelSync();
         renderHero();
         renderNewsStrip();
+        mountBulletinBoard();
         renderLiveStrip();
         renderRecentStrip();
         renderActiveView();

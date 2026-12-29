@@ -1111,6 +1111,543 @@ function initFeedSubscribe(){
     }
   });
 }
+
+function selectedTalentSlug(){
+  const raw=new URLSearchParams(location.search).get('talent')||'';
+  return /^[a-z0-9_-]{2,40}$/i.test(raw.trim())?raw.trim().toLowerCase():'';
+}
+function normToken(v){
+  return String(v||'').normalize('NFKC').toLowerCase().replace(/ch\.?$/i,'').replace(/[\s\u3000·・\-_/()（）【】\[\]]+/g,'').trim();
+}
+async function fetchMonthForLang(month,lang){
+  const probe=month+'-01';
+  const url=artifactUrl(probe,lang);
+  if(url){
+    try{
+      const r=await fetch(url,{credentials:'omit',cache:'no-cache'});
+      if(r.ok){
+        const payload=await r.json();
+        if(payload&&payload.days&&typeof payload.days==='object')return payload;
+      }
+    }catch{}
+  }
+  return fetchMonthArtifact(month).catch(()=>null);
+}
+const PERSONAL_I18N={
+  zh:{
+    pageSuffix:'近期資訊',
+    backTo:(n)=>`回到 ${n} 專區`,
+    glance:'近 30 天焦點',
+    summary:(n,s,a)=>`${n} 近 30 天共收錄 ${s} 場個人直播${a?`與 ${a} 則專屬公告`:''}。`,
+    countUnit:(c)=>`${c} 場`,
+    bundleTitle:(rng,n,c)=>`${rng} ${n} 精選場次合輯（${c} 場）`,
+    bundleShort:(rng,c)=>`${rng} 精選合輯（${c} 場）`,
+    expandCh:(r,t)=>`▾ 展開其餘 ${r} 個章節（共 ${t} 章）`,
+    collapseCh:'▴ 收合章節',
+    noData:(n)=>`近 30 天尚無 ${n} 的單人資訊收錄紀錄。`,
+    latestFallback:(n)=>`${n} 最新直播紀錄`,
+    weekFallback:(n,c)=>`${n} 共 ${c} 場直播紀錄`,
+  },
+  ja:{
+    pageSuffix:'最近のまとめ',
+    backTo:(n)=>`${n} 専区へ戻る`,
+    glance:'直近30日間のハイライト',
+    summary:(n,s,a)=>`${n} の直近30日間：配信 ${s} 件${a?`・お知らせ ${a} 件`:''}。`,
+    countUnit:(c)=>`${c} 件`,
+    bundleTitle:(rng,n,c)=>`${rng} ${n} 配信まとめ（${c} 件）`,
+    bundleShort:(rng,c)=>`${rng} 配信まとめ（${c} 件）`,
+    expandCh:(r,t)=>`▾ 残り ${r} チャプターを表示（全 ${t} 章）`,
+    collapseCh:'▴ チャプターを閉じる',
+    noData:(n)=>`直近30日間の ${n} の配信まとめはまだありません。`,
+    latestFallback:(n)=>`${n} の最新配信`,
+    weekFallback:(n,c)=>`${n} 配信 ${c} 件`,
+  },
+  en:{
+    pageSuffix:'Recent Updates',
+    backTo:(n)=>`Back to ${n} Zone`,
+    glance:'LAST 30 DAYS',
+    summary:(n,s,a)=>`${n} · ${s} streams${a?` & ${a} announcements`:''} in the last 30 days.`,
+    countUnit:(c)=>`${c} streams`,
+    bundleTitle:(rng,n,c)=>`${rng} ${n} Highlights (${c} streams)`,
+    bundleShort:(rng,c)=>`${rng} Highlights (${c} streams)`,
+    expandCh:(r,t)=>`▾ Show ${r} more chapters (${t} total)`,
+    collapseCh:'▴ Hide chapters',
+    noData:(n)=>`No recent updates found for ${n} in the last 30 days.`,
+    latestFallback:(n)=>`Latest stream from ${n}`,
+    weekFallback:(n,c)=>`${c} streams by ${n}`,
+  },
+};
+const TALENT_MASCOT_MAP={
+  ayame:'/assets/oshi/mascots/mascot_10_poyoyo.svg',
+  robocosan:'/assets/oshi/mascots/mascot_02_robosa.svg',
+  pekora:'/assets/oshi/mascots/mascot_16_nousagi.svg',
+  subaru:'/assets/oshi/mascots/mascot_11_subarudo_duck.svg',
+  suisei:'/assets/oshi/mascots/mascot_04_hoshiyomi.svg',
+  sora:'/assets/oshi/mascots/mascot_01_ankimo.svg',
+  miko:'/assets/oshi/mascots/mascot_05_35p.svg',
+};
+async function loadAndRenderTalentPersonalDaily(talentSlug,content,status,title,pageHead){
+  setStatus(status,tr('loading'),'loading');
+  content.replaceChildren();
+  const dateHub=document.getElementById('daily-date-hub');
+  if(dateHub)dateHub.hidden=true;
+  const subBar=document.querySelector('.daily-feed-subscribe');
+  if(subBar){subBar.hidden=true;subBar.style.display='none';}
+  const lang=activeLang();
+  const L=PERSONAL_I18N[lang]||PERSONAL_I18N.zh;
+  try{
+    const tRes=await fetch(`https://holoviewer-talent-static-assets.singlebagel.workers.dev/data/talent/${encodeURIComponent(talentSlug)}.json`,{cache:'no-cache'});
+    if(!tRes.ok)throw new Error('HTTP '+tRes.status);
+    const tData=await tRes.json();
+    const t=tData.talent||{};
+    const displayName=(lang==='en'?(t.name_en||t.name_jp||t.name_zh):lang==='ja'?(t.name_jp||t.name_zh):(t.name_zh||t.name_jp))||talentSlug;
+    const tzAccent=(t.theme&&t.theme.accent)||'#a65788';
+    document.title=`${displayName} ${L.pageSuffix} · Docchi News`;
+    if(title)title.textContent=`${displayName} ${L.pageSuffix}`;
+    if(pageHead){
+      const oldNav=pageHead.querySelector('.daily-talent-nav');
+      const existingSwitcher=pageHead.querySelector('.daily-lang-switcher');
+      if(oldNav){
+        if(existingSwitcher&&oldNav.contains(existingSwitcher))pageHead.appendChild(existingSwitcher);
+        oldNav.remove();
+      }
+      const nav=el('div','daily-talent-nav');
+      nav.style.display='flex';
+      nav.style.alignItems='center';
+      nav.style.justifyContent='space-between';
+      nav.style.flexWrap='wrap';
+      nav.style.gap='12px';
+      nav.style.width='100%';
+      nav.style.marginTop='10px';
+      const backA=document.createElement('a');
+      backA.className='daily-talent-back-pill';
+      backA.href=`/${encodeURIComponent(talentSlug)}/`;
+      backA.style.display='inline-flex';
+      backA.style.alignItems='center';
+      backA.style.gap='9px';
+      backA.style.padding='7px 15px 7px 11px';
+      backA.style.borderRadius='999px';
+      backA.style.border=`1.5px solid color-mix(in srgb, ${tzAccent} 38%, rgba(128,128,128,0.22))`;
+      backA.style.background=`linear-gradient(135deg, color-mix(in srgb, ${tzAccent} 13%, var(--surface, #fffdfa)), var(--surface, #fffdfa))`;
+      backA.style.color='var(--text, #242321)';
+      backA.style.fontSize='13px';
+      backA.style.fontWeight='800';
+      backA.style.textDecoration='none';
+      backA.style.boxShadow=`0 4px 14px color-mix(in srgb, ${tzAccent} 14%, transparent)`;
+      backA.style.transition='transform 0.14s ease, box-shadow 0.14s ease';
+      backA.addEventListener('pointerenter',()=>{backA.style.transform='translateY(-1px)';});
+      backA.addEventListener('pointerleave',()=>{backA.style.transform='';});
+
+      const arrow=el('span','','←');
+      arrow.style.color=tzAccent;
+      arrow.style.fontWeight='900';
+      backA.appendChild(arrow);
+
+      const mascotSrc=TALENT_MASCOT_MAP[talentSlug]||t.avatar_url||'';
+      if(mascotSrc){
+        const img=document.createElement('img');
+        img.src=mascotSrc;
+        img.alt='';
+        img.style.width='22px';
+        img.style.height='22px';
+        img.style.objectFit='contain';
+        img.style.imageRendering=TALENT_MASCOT_MAP[talentSlug]?'pixelated':'auto';
+        if(!TALENT_MASCOT_MAP[talentSlug])img.style.borderRadius='50%';
+        backA.appendChild(img);
+      }
+      backA.appendChild(el('span','',L.backTo(displayName)));
+      nav.appendChild(backA);
+      if(existingSwitcher){
+        existingSwitcher.style.margin='0';
+        existingSwitcher.style.alignSelf='center';
+        nav.appendChild(existingSwitcher);
+      }
+      pageHead.appendChild(nav);
+    }
+
+    const vodSet=new Set((Array.isArray(tData.vods)?tData.vods:[]).map(v=>v&&v.id).filter(Boolean));
+    const aliasSet=new Set();
+    [t.name_zh,t.name_jp,t.name_en,t.display_name,t.channel_name,talentSlug,...(Array.isArray(t.aliases)?t.aliases:[])].forEach(a=>{
+      const n=normToken(a);
+      if(n.length>=2)aliasSet.add(n);
+    });
+    const matchesName=(raw)=>{
+      const n=normToken(raw);
+      if(!n)return false;
+      for(const a of aliasSet){if(n===a||n.includes(a)||a.includes(n))return true}
+      return false;
+    };
+
+    const today=taipeiDay();
+    const todayDate=new Date(`${today}T00:00:00+08:00`);
+    const cutoffDate=new Date(todayDate.getTime()-30*86400000);
+    const cutoffDay=taipeiDay(cutoffDate);
+    const curMonth=today.slice(0,7);
+    const [cy,cm]=curMonth.split('-').map(Number);
+    const prevMonth=cm===1?`${cy-1}-12`:`${cy}-${String(cm-1).padStart(2,'0')}`;
+
+    const months=[];
+    for(const m of [curMonth,prevMonth]){
+      const r=await fetchMonthForLang(m,lang);
+      if(r&&r.days&&typeof r.days==='object'){
+        months.push(r);
+      }
+    }
+
+    const streams=[];
+    const streamRecords=[];
+    const announcements=[];
+    const seenVids=new Set();
+    const seenAnns=new Set();
+
+    for(const mo of months){
+      const dayKeys=Object.keys(mo.days||{}).sort((a,b)=>a<b?1:a>b?-1:0);
+      for(const dk of dayKeys){
+        if(dk<cutoffDay)continue;
+        const dayObj=mo.days[dk];
+        if(!dayObj||typeof dayObj!=='object')continue;
+        const shortDay=dk.slice(5).replace('-','/');
+        const ownedDayVids=new Set(vodSet);
+
+        const dStreams=Array.isArray(dayObj.streams)?dayObj.streams:[];
+        for(const sr of dStreams){
+          if(!sr||sr.verification_status==='unverified')continue;
+          const vid=sr.video_id||'';
+          if(!(vid&&vodSet.has(vid))&&!matchesName(sr.channel_name))continue;
+          if(vid)ownedDayVids.add(vid);
+          if(vid&&seenVids.has(vid))continue;
+          if(vid)seenVids.add(vid);
+          const enriched={
+            ...sr,
+            stream_title:`[${shortDay}] ${sr.stream_title||displayName}`,
+          };
+          streams.push(enriched);
+          streamRecords.push({
+            day:dk,
+            month:dk.slice(0,7),
+            shortDay,
+            vid,
+            sr:enriched,
+            rawTitle:sr.stream_title||displayName,
+            summary:sr.public_summary||sr.summary||'',
+            isRich:Boolean((sr.announcement_ids&&sr.announcement_ids.length)||(sr.summary||'').length>=95||sr.summary_depth==='deep'),
+          });
+        }
+
+        const dAnns=Array.isArray(dayObj.announcements)?dayObj.announcements:[];
+        for(const an of dAnns){
+          if(!an)continue;
+          const vids=Array.isArray(an.video_ids)?an.video_ids.filter(Boolean):[];
+          const names=Array.isArray(an.member_names)?an.member_names.filter(Boolean):[];
+          const hit=vids.some(v=>ownedDayVids.has(v))||names.some(matchesName);
+          if(!hit)continue;
+          const anyOwned=vids.some(v=>ownedDayVids.has(v));
+          const allOwned=vids.length>0&&vids.every(v=>ownedDayVids.has(v));
+          const titleHit=matchesName(an.short_title||an.title||'');
+          if(!allOwned&&names.length>3)continue;
+          if(!anyOwned&&!titleHit)continue;
+          const key=`${dk}:${an.title||an.id||''}`;
+          if(seenAnns.has(key))continue;
+          seenAnns.add(key);
+          announcements.push({
+            ...an,
+            title:`[${shortDay}] ${an.title||''}`,
+          });
+        }
+      }
+    }
+
+    if(!streams.length&&!announcements.length){
+      setStatus(status,L.noData(displayName),'MISSING');
+      return;
+    }
+
+    // Group last 30 days into weekly buckets (7-day rolling weeks from today)
+    function weekBucketIndex(dayStr){
+      const dMs=new Date(`${dayStr}T00:00:00+08:00`).getTime();
+      const diffDays=Math.max(0,Math.floor((todayDate.getTime()-dMs)/86400000));
+      return Math.min(4,Math.floor(diffDays/7));
+    }
+
+    const stories=[];
+    const weekFirstStoryIndex=new Map();
+    const weekMap=new Map();
+    let briefBuf=[];
+    const markWeekAnchor=(dayStr,storyIdx)=>{
+      const wi=weekBucketIndex(dayStr);
+      if(!weekFirstStoryIndex.has(wi))weekFirstStoryIndex.set(wi,storyIdx);
+    };
+    const flushBrief=()=>{
+      if(!briefBuf.length)return;
+      const storyIdx=stories.length;
+      if(briefBuf.length===1){
+        const r=briefBuf[0];
+        markWeekAnchor(r.day,storyIdx);
+        stories.push({
+          id:`personal-s-${r.day}-${r.vid||storyIdx}`,
+          title:`[${r.shortDay}] ${r.rawTitle}`,
+          short_title:`[${r.shortDay}] ${r.rawTitle}`,
+          public_summary:r.summary,
+          member_names:[displayName],
+          video_ids:r.vid?[r.vid]:[],
+          rank:storyIdx+1,
+        });
+      }else{
+        const firstDay=briefBuf[briefBuf.length-1].shortDay;
+        const lastDay=briefBuf[0].shortDay;
+        markWeekAnchor(briefBuf[0].day,storyIdx);
+        const rangeLabel=firstDay===lastDay?lastDay:`${firstDay}–${lastDay}`;
+        const combinedSummary=briefBuf
+          .map(r=>`• [${r.shortDay}] ${r.summary||r.rawTitle}`)
+          .join('\n');
+        stories.push({
+          id:`personal-bundle-${storyIdx}`,
+          title:L.bundleTitle(rangeLabel,displayName,briefBuf.length),
+          short_title:L.bundleShort(rangeLabel,briefBuf.length),
+          editorial_summary:combinedSummary,
+          public_summary:combinedSummary,
+          member_names:[displayName],
+          video_ids:briefBuf.map(r=>r.vid).filter(Boolean),
+          rank:storyIdx+1,
+        });
+      }
+      briefBuf=[];
+    };
+
+    for(const r of streamRecords){
+      const wi=weekBucketIndex(r.day);
+      if(!weekMap.has(wi))weekMap.set(wi,[]);
+      weekMap.get(wi).push(r);
+      if(!r.summary&&!r.vid)continue;
+      if(r.isRich&&stories.length<10){
+        flushBrief();
+        const storyIdx=stories.length;
+        markWeekAnchor(r.day,storyIdx);
+        stories.push({
+          id:`personal-feat-${r.day}-${r.vid||storyIdx}`,
+          title:`[${r.shortDay}] ${r.rawTitle}`,
+          short_title:`[${r.shortDay}] ${r.rawTitle}`,
+          editorial_summary:r.summary,
+          public_summary:r.summary,
+          member_names:[displayName],
+          video_ids:r.vid?[r.vid]:[],
+          rank:storyIdx+1,
+        });
+      }else{
+        briefBuf.push(r);
+        if(briefBuf.length>=3)flushBrief();
+      }
+    }
+    flushBrief();
+
+    // Top overview: 1 full-width Hero card (latest stream) + 4 balanced 2x2 weekly jump cards below
+    const weekEntries=Array.from(weekMap.entries()).sort((a,b)=>a[0]-b[0]);
+    const weeklyJumpTargets=[];
+    const overviewHighlights=[];
+
+    const latestRec=streamRecords.find(r=>r.vid&&(r.summary||r.rawTitle))||streamRecords[0];
+    if(latestRec){
+      weeklyJumpTargets.push('daily-story-1');
+      overviewHighlights.push({
+        title:`[${latestRec.shortDay}] ${latestRec.rawTitle}`,
+        summary:latestRec.summary||L.latestFallback(displayName),
+        video_ids:latestRec.vid?[latestRec.vid]:[],
+        rank:1,
+      });
+    }
+
+    weekEntries.slice(0,4).forEach(([wi,recs],idx)=>{
+      const newest=recs[0].shortDay;
+      const oldest=recs[recs.length-1].shortDay;
+      const rangeStr=newest===oldest?newest:`${oldest}–${newest}`;
+      const topRec=recs.find(x=>x.isRich)||recs[0];
+      const topics=recs.slice(0,3).map(x=>x.rawTitle.replace(/【[^】]*】/g,'').trim()).filter(Boolean).slice(0,2);
+      const summaryLine=topRec.summary||topics.join('、')||L.weekFallback(displayName,recs.length);
+      const targetStoryIdx=weekFirstStoryIndex.has(wi)?weekFirstStoryIndex.get(wi):0;
+      weeklyJumpTargets.push(`daily-story-${targetStoryIdx+1}`);
+      overviewHighlights.push({
+        title:`${rangeStr} · ${L.countUnit(recs.length)}`,
+        summary:summaryLine,
+        video_ids:recs.map(x=>x.vid).filter(Boolean).slice(0,4),
+        rank:idx+2,
+      });
+    });
+
+    // Bottom weekly archive index (date range only)
+    const categories=weekEntries.map(([wi,recs])=>{
+      const newest=recs[0].shortDay;
+      const oldest=recs[recs.length-1].shortDay;
+      const rangeStr=newest===oldest?newest:`${oldest}–${newest}`;
+      return {
+        key:`week-${wi}`,
+        label:`${rangeStr}（${L.countUnit(recs.length)}）`,
+        video_ids:recs.map(x=>x.vid).filter(Boolean),
+      };
+    });
+
+    const personalArtifact={
+      schema_version:SCHEMA_VERSION,
+      kind:KIND,
+      target_day:today,
+      overview:{
+        layout:'lead',
+        summary:L.summary(displayName,streams.length,announcements.length),
+        highlights:overviewHighlights,
+      },
+      stories,
+      announcements,
+      streams,
+      categories,
+      unverified:[],
+    };
+
+function formatChapterTs(ms){
+  const totalSec=Math.max(0,Math.floor(Number(ms||0)/1000));
+  const h=Math.floor(totalSec/3600);
+  const m=Math.floor((totalSec%3600)/60);
+  const s=totalSec%60;
+  const pad=n=>String(n).padStart(2,'0');
+  return h>0?`${h}:${pad(m)}:${pad(s)}`:`${pad(m)}:${pad(s)}`;
+}
+async function enrichPersonalDailyWithChapters(content,stories,lang){
+  const subBase=String(window.HOLOVIEWER_CONFIG?.vodSubtitleStaticBase||window.HOLOVIEWER_CONFIG?.vodSubtitleAvailability?.base||'').replace(/\/+$/,'');
+  if(!subBase||!content||!Array.isArray(stories)||!stories.length)return;
+  const targets=[];
+  stories.forEach((st,idx)=>{
+    const vids=Array.isArray(st.video_ids)?st.video_ids.filter(Boolean):[];
+    if(vids.length===1&&targets.length<14){
+      targets.push({idx,vid:vids[0]});
+    }
+  });
+  await Promise.all(targets.map(async({idx,vid})=>{
+    try{
+      const res=await fetch(`${subBase}/data/chapters/videos/${encodeURIComponent(vid)}.json`,{credentials:'omit',cache:'force-cache'});
+      if(!res.ok)return;
+      const data=await res.json();
+      const chs=Array.isArray(data?.chapters)?data.chapters:[];
+      const ov=(lang==='en'?data?.overview_i18n?.en:lang==='ja'?data?.overview_i18n?.ja:data?.overview)||data?.overview||'';
+      if(!chs.length&&!ov)return;
+      const card=content.querySelector(`#daily-story-${idx+1}`);
+      if(!card||card.querySelector('.daily-personal-chapters'))return;
+      // Keep left-column thumbnail locked in its exact original spot right under the title (zero shift when chapters expand)
+      card.style.alignItems='start';
+      card.style.gridTemplateRows='min-content min-content min-content 1fr';
+      const vis=card.querySelector('.daily-story-visual');
+      if(vis){
+        vis.style.alignSelf='start';
+        vis.style.position='static';
+        vis.style.marginTop='14px';
+      }
+      const box=el('div','daily-personal-chapters');
+      box.style.marginTop='10px';
+      box.style.paddingTop='10px';
+      box.style.borderTop='1px dashed var(--line, rgba(128,128,128,0.22))';
+      const existingCopyLen=(card.querySelector('.daily-story-summary-block')?.textContent||'').trim().length;
+      if(ov&&ov.length>40&&existingCopyLen<30){
+        const ovP=el('p','daily-story-copy',ov);
+        ovP.style.margin='0 0 8px';
+        ovP.style.fontWeight='600';
+        box.appendChild(ovP);
+      }
+      if(chs.length){
+        const renderChRow=(ch)=>{
+          const row=el('div','daily-ch-row');
+          row.style.display='grid';
+          row.style.gridTemplateColumns='52px minmax(0,1fr)';
+          row.style.gap='8px';
+          row.style.padding='4px 0';
+          row.style.fontSize='13px';
+          row.style.lineHeight='1.55';
+          const sec=Math.max(0,Math.floor(Number(ch.start_ms||0)/1000));
+          const tsA=el('a','daily-ch-ts',formatChapterTs(ch.start_ms));
+          tsA.href=`/viewer/?streams=${encodeURIComponent(vid)}&t=${sec}`;
+          tsA.style.fontFamily='ui-monospace,SFMono-Regular,Menlo,monospace';
+          tsA.style.fontSize='12px';
+          tsA.style.fontWeight='700';
+          tsA.style.color='var(--brand-main, #a65788)';
+          tsA.style.textDecoration='none';
+          const loc=(lang==='en'?ch.i18n?.en:lang==='ja'?ch.i18n?.ja:null)||{};
+          const chTitle=loc.title||ch.title||'';
+          const chSum=loc.summary||ch.summary||'';
+          const body=el('div','daily-ch-body');
+          const strong=el('strong','',chTitle);
+          body.appendChild(strong);
+          if(chSum){
+            body.appendChild(document.createTextNode(` — ${chSum}`));
+          }
+          row.append(tsA,body);
+          return row;
+        };
+        const previewCount=5;
+        const listWrap=el('div','daily-ch-list');
+        chs.slice(0,previewCount).forEach(ch=>listWrap.appendChild(renderChRow(ch)));
+        box.appendChild(listWrap);
+        if(chs.length>previewCount){
+          const extraWrap=el('div','daily-ch-extra');
+          extraWrap.hidden=true;
+          chs.slice(previewCount).forEach(ch=>extraWrap.appendChild(renderChRow(ch)));
+          box.appendChild(extraWrap);
+
+          const toggleBtn=el('button','daily-ch-toggle',L.expandCh(chs.length-previewCount,chs.length));
+          toggleBtn.type='button';
+          toggleBtn.style.marginTop='8px';
+          toggleBtn.style.padding='4px 12px';
+          toggleBtn.style.borderRadius='999px';
+          toggleBtn.style.border='1px solid var(--line, rgba(128,128,128,0.28))';
+          toggleBtn.style.background='transparent';
+          toggleBtn.style.cursor='pointer';
+          toggleBtn.style.fontSize='12px';
+          toggleBtn.style.fontWeight='700';
+          toggleBtn.style.color='var(--muted, #6e6a63)';
+          toggleBtn.addEventListener('click',()=>{
+            const opening=extraWrap.hidden;
+            extraWrap.hidden=!opening;
+            toggleBtn.textContent=opening
+              ?L.collapseCh
+              :L.expandCh(chs.length-previewCount,chs.length);
+          });
+          box.appendChild(toggleBtn);
+        }
+      }
+      const summaryBlock=card.querySelector('.daily-story-summary-block');
+      if(summaryBlock)summaryBlock.appendChild(box);
+      else card.appendChild(box);
+    }catch{}
+  }));
+}
+
+    const rendered=renderArtifact(content,personalArtifact);
+    if(rendered){
+      // Force lead hero card on top so the first weekly card renders full-width with large visual
+      const hlGrid=content.querySelector('.daily-highlight-grid');
+      if(hlGrid)hlGrid.dataset.layout='lead';
+      // Replace "今日" / "TODAY AT A GLANCE" labels in personal mode only
+      content.querySelectorAll('h2, .daily-section-title, .daily-story-eyebrow span').forEach((node)=>{
+        const txt=node.textContent||'';
+        if(/今天發生什麼|TODAY AT A GLANCE|今日のまとめ/i.test(txt))node.textContent=L.glance;
+        else if(txt.includes('今日'))node.textContent=txt.replace(/今日/g,'當日');
+      });
+      // Wire top weekly overview cards to jump directly to that week's first story
+      const hlCards=content.querySelectorAll('.daily-highlight-card');
+      hlCards.forEach((hc,i)=>{
+        const targetId=weeklyJumpTargets[i];
+        if(!targetId)return;
+        hc.style.cursor='pointer';
+        hc.addEventListener('click',(ev)=>{
+          if(ev.target.closest('a'))return;
+          const dest=document.getElementById(targetId);
+          if(dest)dest.scrollIntoView({behavior:'smooth',block:'start'});
+        });
+      });
+      setStatus(status,'','READY');
+      void enrichPersonalDailyWithChapters(content,stories,lang);
+    }
+    else setStatus(status,tr('noDisplayableContent'),'MISSING');
+  }catch(err){
+    setStatus(status,tr('loadError'),'ERROR');
+  }
+}
+
 async function initDaily(){
   const root=document.getElementById('daily-digest-page');if(!root)return;
   const content=document.getElementById('daily-digest-content'),status=document.getElementById('daily-digest-status'),title=document.getElementById('daily-digest-date-label');
@@ -1118,6 +1655,14 @@ async function initDaily(){
   if(pageHead&&i18n()?.mountSwitcher)i18n().mountSwitcher(pageHead);
   i18n()?.applyStaticChrome?.();
   initFeedSubscribe();
+  const talentSlug=selectedTalentSlug();
+  if(talentSlug){
+    await loadAndRenderTalentPersonalDaily(talentSlug,content,status,title,pageHead);
+    window.addEventListener('holodocchi:daily-lang-change',()=>{
+      void loadAndRenderTalentPersonalDaily(talentSlug,content,status,title,pageHead);
+    });
+    return;
+  }
   const today=taipeiDay();
   let day=selectedDay();
   setStatus(status,tr('loading'),'loading');content.replaceChildren();
