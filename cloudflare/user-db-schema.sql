@@ -193,3 +193,29 @@ CREATE INDEX IF NOT EXISTS idx_radio_rooms_owner
 
 CREATE INDEX IF NOT EXISTS idx_radio_rooms_playlist
   ON radio_rooms (playlist_id, status);
+
+-- Dedicated subtitle error report queue (dual-written alongside discussion feedback for direct auto-triage & rework)
+CREATE TABLE IF NOT EXISTS subtitle_error_reports (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  video_id TEXT NOT NULL,
+  dedupe_key TEXT NOT NULL,
+  sec INTEGER NOT NULL DEFAULT 0,
+  cue_id TEXT NOT NULL DEFAULT '',
+  cue_start TEXT NOT NULL DEFAULT '',
+  cue_end TEXT NOT NULL DEFAULT '',
+  artifact TEXT NOT NULL DEFAULT '',
+  text_excerpt TEXT NOT NULL DEFAULT '',
+  note TEXT NOT NULL DEFAULT '',
+  report_count INTEGER NOT NULL DEFAULT 1,
+  status TEXT NOT NULL DEFAULT 'pending' CHECK (status IN ('pending', 'checked_ok', 'queued_rework', 'stale', 'dismissed', 'reworked')),
+  diagnosis TEXT NOT NULL DEFAULT '',
+  created_at INTEGER NOT NULL,
+  updated_at INTEGER NOT NULL,
+  checked_at INTEGER
+);
+
+CREATE INDEX IF NOT EXISTS idx_suberr_status_created
+  ON subtitle_error_reports (status, report_count DESC, created_at ASC);
+
+CREATE INDEX IF NOT EXISTS idx_suberr_video_dedupe
+  ON subtitle_error_reports (video_id, dedupe_key, status);

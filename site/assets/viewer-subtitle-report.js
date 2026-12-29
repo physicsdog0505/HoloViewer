@@ -531,6 +531,28 @@
           const result = await postToDiscussion(payload, activeIdempotencyKey, dcfgNow);
           if (result.ok && result.data && result.data.ok) {
             recordSuccessfulReport(snapshot.videoId, snapshot.cueId, snapshot.sec, storage);
+            if (!dcfgNow.useMock && typeof global.fetch === "function") {
+              global
+                .fetch("/api/user/subtitle-report", {
+                  method: "POST",
+                  keepalive: true,
+                  headers: { "content-type": "application/json" },
+                  body: JSON.stringify({
+                    video_id: snapshot.videoId,
+                    sec: Math.max(0, Math.floor(Number(snapshot.sec) || 0)),
+                    cue_id:
+                      snapshot.cueId !== undefined && snapshot.cueId !== null
+                        ? String(snapshot.cueId).trim()
+                        : "",
+                    cue_start: formatCueSeconds(snapshot.cueStart),
+                    cue_end: formatCueSeconds(snapshot.cueEnd),
+                    artifact: sanitizeSingleLineField(snapshot.artifact || ""),
+                    text: truncateChars(sanitizeSingleLineField(snapshot.text || ""), 220),
+                    note: truncateChars(sanitizeSingleLineField(noteInput.value || ""), MAX_NOTE_CHARS),
+                  }),
+                })
+                .catch(() => {});
+            }
             statusRow.className = "viewer-suberr-status is-ok";
             statusRow.replaceChildren();
             statusRow.appendChild(el("span", "", "已送出翻譯回報，謝謝！ "));

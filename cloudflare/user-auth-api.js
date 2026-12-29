@@ -1544,6 +1544,142 @@ async function handleGetFavoritesStatus(env) {
   }
 }
 
+const SUBERR_ALLOWED_STATUSES = new Set([
+  "pending",
+  "checked_ok",
+  "queued_rework",
+  "stale",
+  "dismissed",
+  "reworked",
+]);
+
+function makeSubtitleReportDedupeKey(cueId, sec) {
+  const cleanCue = String(cueId || "").trim().slice(0, 64);
+  if (cleanCue) return `cue:${cleanCue}`;
+  const bucket = Math.max(0, Math.floor(Math.max(0, Number(sec) || 0) / 5)) * 5;
+  return `sec:${bucket}`;
+}
+
+async function handlePostSubtitleReport(request, env) {
+  if (!env?.USER_DB) return jsonResponse({ error: "db_not_configured" }, 503);
+  const body = await parseJsonBody(request);
+  if (!body || typeof body !== "object" || Array.isArray(body)) {
+    return jsonResponse({ error: "invalid_json" }, 400);
+  }
+  const videoId = String(body.video_id || "").trim();
+  if (!VIDEO_ID_RE.test(videoId)) {
+    return jsonResponse({ error: "invalid_video_id" }, 400);
+  }
+  const sec = Math.max(0, Math.min(86400 * 3, Math.floor(Number(body.sec) || 0)));
+  const cueId = String(body.cue_id ?? "").trim().slice(0, 64);
+  const cueStart = String(body.cue_start ?? "").trim().slice(0, 24);
+  const cueEnd = String(body.cue_end ?? "").trim().slice(0, 24);
+  const artifact = String(body.artifact ?? "").trim().slice(0, 128);
+  const textExcerpt = String(body.text ?? "").replace(/[\r\n\t]+/g, " ").trim().slice(0, 220);
+  const note = String(body.note ?? "").replace(/[\r\n\t]+/g, " ").trim().slice(0, 160);
+  const dedupeKey = makeSubtitleReportDedupeKey(cueId, sec);
+  const now = Math.floor(Date.now() / 1000);
+
+  const existing = await env.USER_DB.prepare(
+    `SELECT id, report_count, note FROM subtitle_error_reports
+     WHERE video_id = ? AND dedupe_key = ? AND status = 'pending'
+     ORDER BY id DESC LIMIT 1`
+  )
+    .bind(videoId, dedupeKey)
+    .first();
+
+  if (existing && existing.id) {
+    const nextNote = existing.note || note;
+    await env.USER_DB.prepare(
+      `UPDATE subtitle_error_reports
+       SET report_count = report_count + 1,
+           note = ?,
+           updated_at = ?
+       WHERE id = ?`
+    )
+      .bind(nextNote, now, existing.id)
+      .run();
+    return jsonResponse({ ok: true, id: Number(existing.id), deduped: true });
+  }
+
+  const res = await env.USER_DB.prepare(
+    `INSERT INTO subtitle_error_reports
+      (video_id, dedupe_key, sec, cue_id, cue_start, cue_end, artifact, text_excerpt, note, report_count, status, diagnosis, created_at, updated_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 1, 'pending', '', ?, ?)`
+  )
+    .bind(videoId, dedupeKey, sec, cueId, cueStart, cueEnd, artifact, textExcerpt, note, now, now)
+    .run();
+
+  return jsonResponse({
+    ok: true,
+    id: Number(res?.meta?.last_row_id || 0),
+    deduped: false,
+  });
+}
+
+async function handleInternalSubtitleReportsPending(request, env) {
+  if (!env?.USER_DB) return jsonResponse({ error: "db_not_configured" }, 503);
+  if (!isInternalAuthorized(request, env)) return jsonResponse({ error: "unauthorized" }, 401);
+
+  const res = await env.USER_DB.prepare(
+    `SELECT id, video_id, dedupe_key, sec, cue_id, cue_start, cue_end, artifact,
+            text_excerpt, note, report_count, status, diagnosis, created_at, updated_at
+     FROM subtitle_error_reports
+     WHERE status = 'pending'
+     ORDER BY report_count DESC, created_at ASC
+     LIMIT 50`
+  ).all();
+
+  const items = (res.results || []).map((row) => ({
+    id: Number(row.id),
+    video_id: row.video_id,
+    dedupe_key: row.dedupe_key,
+    sec: Number(row.sec || 0),
+    cue_id: row.cue_id || "",
+    cue_start: row.cue_start || "",
+    cue_end: row.cue_end || "",
+    artifact: row.artifact || "",
+    text: row.text_excerpt || "",
+    note: row.note || "",
+    report_count: Number(row.report_count || 1),
+    created_at: Number(row.created_at || 0),
+    updated_at: Number(row.updated_at || 0),
+  }));
+
+  return jsonResponse({ ok: true, total: items.length, items });
+}
+
+async function handleInternalPostSubtitleReportsStatus(request, env) {
+  if (!env?.USER_DB) return jsonResponse({ error: "db_not_configured" }, 503);
+  if (!isInternalAuthorized(request, env)) return jsonResponse({ error: "unauthorized" }, 401);
+
+  const body = await parseJsonBody(request);
+  if (!body || typeof body !== "object" || !Array.isArray(body.updates)) {
+    return jsonResponse({ error: "invalid_updates" }, 400);
+  }
+
+  const now = Math.floor(Date.now() / 1000);
+  const stmts = [];
+  for (const item of body.updates.slice(0, 100)) {
+    if (!item || typeof item !== "object") continue;
+    const id = Number(item.id);
+    const status = String(item.status || "").trim();
+    if (!Number.isInteger(id) || id <= 0 || !SUBERR_ALLOWED_STATUSES.has(status)) continue;
+    const diagnosis = String(item.diagnosis || "").trim().slice(0, 400);
+    stmts.push(
+      env.USER_DB.prepare(
+        `UPDATE subtitle_error_reports
+         SET status = ?, diagnosis = ?, checked_at = ?, updated_at = ?
+         WHERE id = ?`
+      ).bind(status, diagnosis, now, now, id)
+    );
+  }
+  if (stmts.length) {
+    await env.USER_DB.batch(stmts);
+  }
+  return jsonResponse({ ok: true, updated: stmts.length });
+}
+
 export async function handleUserApiRoute(request, env, url) {
   const { pathname } = url;
   if (pathname === "/auth/google/start" && request.method === "GET") {
@@ -1593,6 +1729,15 @@ export async function handleUserApiRoute(request, env, url) {
   }
   if (pathname === "/api/internal/favorites-status" && request.method === "POST") {
     return handleInternalPostFavoritesStatus(request, env);
+  }
+  if (pathname === "/api/user/subtitle-report" && request.method === "POST") {
+    return handlePostSubtitleReport(request, env);
+  }
+  if (pathname === "/api/internal/subtitle-reports-pending" && request.method === "GET") {
+    return handleInternalSubtitleReportsPending(request, env);
+  }
+  if (pathname === "/api/internal/subtitle-reports-status" && request.method === "POST") {
+    return handleInternalPostSubtitleReportsStatus(request, env);
   }
   const playlistRes = await handleMusicPlaylistsApiRoute(request, env, url, {
     jsonResponse,
