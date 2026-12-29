@@ -136,7 +136,20 @@
     return name || "";
   }
 
+  // A rebuilt member index must not reuse aliases from an earlier data set.
+  const singerBlobs = new WeakMap();
   function getMemberBlob(memberIndex, name, channelId) {
+    if (channelId) return buildMemberBlob(memberIndex, name, channelId);
+    let byName = singerBlobs.get(memberIndex);
+    if (!byName) {
+      byName = new Map();
+      singerBlobs.set(memberIndex, byName);
+    }
+    if (!byName.has(name)) byName.set(name, buildMemberBlob(memberIndex, name, null));
+    return byName.get(name);
+  }
+
+  function buildMemberBlob(memberIndex, name, channelId) {
     const parts = [];
     if (channelId && memberIndex.byChannel.has(channelId)) {
       parts.push(memberIndex.byChannel.get(channelId));
@@ -2686,6 +2699,10 @@
     }
   }
 
+  function updateClockLabel(element, value) {
+    if (element.textContent !== value) element.textContent = value;
+  }
+
   function pollPlaybackProgress() {
     if ((state.activeView !== "player" && !state.miniPlayerActive) || !state.ytPlayer || !state.currentStream) return;
     if (typeof state.ytPlayer.getCurrentTime !== "function") return;
@@ -2746,7 +2763,7 @@
 
     if ((track || customOv) && win) {
       const endLabel = dispEnd !== null && dispEnd !== undefined ? formatTime(dispEnd) : "--:--";
-      $("mzNpTime").textContent = `${formatTime(now)} / ${endLabel}`;
+      updateClockLabel($("mzNpTime"), `${formatTime(now)} / ${endLabel}`);
       const pCur = $("mzPocketTimeCur");
       const pEnd = $("mzPocketTimeEnd");
       const pFill = $("mzPocketBarFill");
@@ -2755,9 +2772,10 @@
         const total = dispEnd !== null && dispEnd !== undefined && dispEnd > dispStart
           ? dispEnd - dispStart
           : 0;
-        pCur.textContent = formatTime(elapsed);
-        pEnd.textContent = total > 0 ? formatTime(total) : "--:--";
-        pFill.style.width = total > 0 ? `${Math.max(0, Math.min(100, (elapsed / total) * 100)).toFixed(1)}%` : "0%";
+        updateClockLabel(pCur, formatTime(elapsed));
+        updateClockLabel(pEnd, total > 0 ? formatTime(total) : "--:--");
+        const width = total > 0 ? `${Math.max(0, Math.min(100, (elapsed / total) * 100)).toFixed(1)}%` : "0%";
+        if (pFill.style.width !== width) pFill.style.width = width;
       }
 
       // Arm auto-skip only after playback has genuinely entered the requested track window
@@ -4063,7 +4081,6 @@
       }
     };
 
-    // Player controls
     $("mzPrevBtn").onclick = goToPreviousTrack;
     $("mzNextBtn").onclick = () => advanceToNext("manual_next");
     $("mzPlayPauseBtn").onclick = () => {
@@ -4207,7 +4224,6 @@
       };
     }
 
-    // Share / copy buttons
     $("mzCopyTrackLink").onclick = () => {
       const track = getCurrentTrack();
       if (!state.currentStream) return;
@@ -4279,7 +4295,6 @@
       if (state.currentStream) renderTalkChapters(state.currentStream);
     });
 
-    // Mobile tabs
     const playerView = $("mzPlayerView");
     playerView.dataset.mobilePanel = state.mobilePanel;
     document.querySelectorAll("[data-mobile-panel]").forEach((btn) => {
@@ -4780,7 +4795,7 @@
     const initialRoute = parseMusicRoute(location.pathname);
     try {
       if ((initialRoute.mode === "player" && initialRoute.videoId) || initialRoute.mode === "playlist" || initialRoute.mode === "radio") {
-        // Direct player link: open player immediately in parallel instead of blocking on 11MB browse indexes
+        // Direct links must start playback without waiting for the browse indexes.
         const indexesPromise = loadIndexes();
         await handleCurrentRoute();
         await indexesPromise;
