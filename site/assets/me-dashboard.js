@@ -3292,6 +3292,31 @@
     }
     populateYearMonthSelectors();
     bindControls();
+    (function initOverviewFilterToggle() {
+      const toggleBtn = $("meFilterToggleBtn");
+      const filterBar = $("meOverviewFilterBar");
+      const summaryEl = $("meFilterSummaryText");
+      if (!toggleBtn || !filterBar) return;
+      const syncSummary = () => {
+        if (!summaryEl) return;
+        const mTxt = (document.querySelector("#meMetricTabs button.active")?.textContent || "時長").trim();
+        const sTxt = (document.querySelector("#meSourceTabs button.active")?.textContent || "全部").trim();
+        const yVal = $("meYearSelect")?.value || "";
+        const moVal = $("meMonthSelect")?.value || "";
+        const rTxt = yVal
+          ? (moVal ? `${yVal}/${moVal}` : `${yVal} 年`)
+          : (document.querySelector("#meRangeTabs button.active")?.textContent || "全部").trim();
+        summaryEl.textContent = `${mTxt} · ${sTxt} · ${rTxt}`;
+      };
+      toggleBtn.addEventListener("click", () => {
+        const isCollapsed = filterBar.classList.toggle("is-collapsed");
+        toggleBtn.setAttribute("aria-expanded", String(!isCollapsed));
+        toggleBtn.classList.toggle("is-open", !isCollapsed);
+      });
+      filterBar.addEventListener("click", () => setTimeout(syncSummary, 0));
+      filterBar.addEventListener("change", () => setTimeout(syncSummary, 0));
+      syncSummary();
+    })();
     const initTab = new URLSearchParams(global.location.search).get("tab")
       || (global.location.hash ? global.location.hash.replace(/^#/, "") : "");
     if (initTab) setActiveMeTab(initTab, false);

@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="/assets/ai-help.css">
 <link rel="stylesheet" href="/assets/user-system.css?v=3ab8cfe2">
 <link rel="stylesheet" href="/assets/feedback-fab.css?v=aa4369f9">
-<link rel="stylesheet" href="/assets/me-dashboard.css?v=da455c73">
+<link rel="stylesheet" href="/assets/me-dashboard.css?v=5f239d50">
 <link rel="stylesheet" href="/assets/me-constellation.css?v=9fba8ef8">
 <link rel="stylesheet" href="/assets/me-playlists-section.css?v=dcb2b9f0">
 <link rel="stylesheet" href="/assets/me-recap-card.css?v=ae271a01">
@@ -106,10 +106,14 @@
     <div id="mePaneOverview" class="me-tab-pane" role="tabpanel">
     <section class="me-kpi-section">
       <div class="me-section-head">
-        <div>
+        <div class="me-section-head-top">
           <h2>觀看總覽</h2>
+          <button id="meFilterToggleBtn" class="me-filter-toggle-btn" type="button" aria-expanded="false" aria-controls="meOverviewFilterBar">
+            <span id="meFilterSummaryText">時長 · 全部 · 全部</span>
+            <span class="me-filter-toggle-caret" aria-hidden="true">▾</span>
+          </button>
         </div>
-        <div class="me-filter-bar">
+        <div id="meOverviewFilterBar" class="me-filter-bar is-collapsed">
           <div id="meMetricTabs" class="me-range-tabs me-metric-tabs" role="tablist" aria-label="統計指標切換">
             <button type="button" data-metric="seconds" class="active" role="tab" aria-selected="true">時長</button>
             <button type="button" data-metric="views" role="tab" aria-selected="false">點擊次數</button>
@@ -435,7 +439,7 @@
 <script src="/assets/user-system.js?v=9740feb2"></script>
 <script src="/assets/me-recap-card.js?v=aa21b35a"></script>
 <script src="/assets/me-constellation.js?v=79f1bb9f"></script>
-<script src="/assets/me-dashboard.js?v=9b72ce8e"></script>
+<script src="/assets/me-dashboard.js?v=c46111a8"></script>
 <script src="/assets/oshi-wall.js?v=dcfc2acb"></script>
 <script src="/assets/feedback-fab.js" defer></script>
 <script src="/assets/ai-help.js" defer></script>
