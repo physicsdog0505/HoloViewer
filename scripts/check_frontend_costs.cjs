@@ -6,6 +6,10 @@ const vm = require('node:vm');
 const {execFileSync} = require('node:child_process');
 const assert = require('node:assert/strict');
 const base = process.argv[2] || '35e9066e82330d0a305e4937c413c7bf82c2158d';
+// The benchmark needs pre-virtualization code. Compare request sites against
+// the selected release independently, including the later favorites changes.
+const requestBase = process.argv[3] || '3b875b2ab1cce79c3d34e3e010c376a51e81b732';
+console.log('Benchmark base',base,'request base',requestBase);
 const assets = ['app','discuss','learn','music-zone','oshi/oshi-theme-engine',
   'ptt-links','ptt-today','talent-zone','user-system','viewer-standalone','watchalong-standalone'];
 const before = {}, after = {};
@@ -15,7 +19,9 @@ for (const name of assets) {
   after[name] = fs.readFileSync(path,'utf8');
   const calls = src => src.split('\n').filter(line =>
     /\b(fetch|api|setInterval|setTimeout)\s*\(|\b[A-Z_]+(?:POLL|REFRESH)[A-Z_]*\s*=/.test(line));
-  assert.deepEqual(calls(after[name]), calls(before[name]), name+' request/timer source changed');
+  const reference = requestBase===base ? before[name] :
+    execFileSync('git',['show',requestBase+':'+path],{encoding:'utf8'});
+  assert.deepEqual(calls(after[name]), calls(reference), name+' request/timer source changed');
 }
 function section(s, start, end) {
   const a=s.indexOf(start), b=s.indexOf(end,a);
