@@ -1724,7 +1724,8 @@ function historyHubFilteredDayAvatars(dayRows,members,displayByChannel){
    out.push({item:historyDisplayRow(ownRaw,displayByChannel),appearance:'own'});
    continue;
   }
-  if(!dayRows.some(item=>historyMemberMatched(item,member)))continue;
+  const guest=compileHistoryMember(member);
+  if(!dayRows.some(item=>guest.matches(historySearchField(item,historyChapterTags(item),false))))continue;
   const profile=displayByChannel?.get(id)||canonicalChannelProfileCache.get(id);
   if(profile)out.push({item:profile,appearance:'guest'});
  }
@@ -2060,12 +2061,23 @@ async function loadHistoryContentAliases(){
  return historyContentAliasesPromise;
 }
 function historyAliasTokens(value){return normalizeHistorySearchText(value).split(' ').filter(Boolean)}
-function historyAliasMatchesText(text,alias){
- const normalizedText=normalizeHistorySearchText(text),normalizedAlias=normalizeHistorySearchText(alias);
- if(!normalizedAlias)return false;
- if(/[\u3040-\u30ff\u3400-\u9fff]/u.test(normalizedAlias))return normalizedText.replace(/ /g,'').includes(normalizedAlias.replace(/ /g,''));
- const aliasTokens=historyAliasTokens(normalizedAlias),textTokens=new Set(historyAliasTokens(normalizedText));
- return aliasTokens.length===1?textTokens.has(aliasTokens[0]):normalizedText.includes(normalizedAlias);
+// Preserve exact word matches for Latin aliases and spacing-insensitive CJK matches.
+function compileHistoryAliases(values){
+ const tests=values.map(normalizeHistorySearchText).filter(Boolean).map(alias=>{
+  if(/[\u3040-\u30ff\u3400-\u9fff]/u.test(alias)){
+   const compact=alias.replace(/ /g,'');
+   return field=>(field.compact??=field.text.replace(/ /g,'')).includes(compact);
+  }
+  if(alias.includes(' '))return field=>field.text.includes(alias);
+  return field=>(field.words??=new Set(field.text.split(' '))).has(alias);
+ });
+ return field=>tests.some(test=>test(field));
+}
+function historySearchField(item,tags,includeChannelId){
+ const parts=[item?.title,item?.channel_name,item?.channel_title];
+ if(includeChannelId)parts.push(item?.channel_id);
+ parts.push(tags);
+ return {text:normalizeHistorySearchText(parts.filter(Boolean).join(' '))};
 }
 function historyAliasIndex(registry,strength){
  const map=new Map();
@@ -2130,11 +2142,8 @@ function historyMemberAliases(member){
   .filter(alias=>alias?.enabled!==false&&alias?.strength==='strong'&&alias?.match_scope!=='query_only')
   .map(alias=>alias.value);
 }
-function historyMemberMatched(item,member){
- if(String(item?.channel_id||'')===String(member?.channel_id||''))return true;
- const extraTags=window.HoloHistoryChaptersSearch?.getVideoTagsText?.(item?.video_id)||'';
- const text=[item?.title,item?.channel_name,item?.channel_title,extraTags].filter(Boolean).join(' ');
- return historyMemberAliases(member).some(alias=>historyAliasMatchesText(text,alias));
+function compileHistoryMember(member){
+ return {id:String(member?.channel_id||''),matches:compileHistoryAliases(historyMemberAliases(member))};
 }
 function historyContentAliasGroups(registry){
  return (registry?.groups||[])
@@ -2178,23 +2187,43 @@ function historyKeywordVariants(keyword,registry){
  const compact=normalized.replace(/ /g,'');
  return historyContentAliasIndex(registry).get(compact)||[normalized];
 }
-function historyKeywordMatches(item,keyword,contentRegistry){
- const extraTags=window.HoloHistoryChaptersSearch?.getVideoTagsText?.(item?.video_id)||'';
- const text=[item?.title,item?.channel_name,item?.channel_title,item?.channel_id,extraTags].filter(Boolean).join(' ');
- return historyKeywordVariants(keyword,contentRegistry).some(variant=>historyAliasMatchesText(text,variant));
+function historyChapterTags(item){
+ return window.HoloHistoryChaptersSearch?.getVideoTagsText?.(item?.video_id)||'';
 }
-function historySearchScore(item,parsed){
- const matched=parsed.members.filter(member=>historyMemberMatched(item,member)).length;
- const keywordMatched=parsed.keywords.filter(keyword=>historyKeywordMatches(item,keyword,parsed.contentAliases)).length;
- const weakHintMatched=(parsed.weakHints||[]).filter(hint=>historyMemberMatched(item,hint.member)||historyKeywordMatches(item,hint.term,parsed.contentAliases)).length;
- const allMembers=parsed.members.length>0&&matched===parsed.members.length;
- const allKeywords=parsed.keywords.length===0||keywordMatched===parsed.keywords.length;
- const hostRequested=parsed.memberIds.has(String(item?.channel_id||''))?1:0;
- return {matched,keywordMatched,weakHintMatched,allMembers,allKeywords,hostRequested};
+function compileHistoryScore(parsed){
+ const keywordTest=term=>compileHistoryAliases(historyKeywordVariants(term,parsed.contentAliases));
+ const members=parsed.members.map(compileHistoryMember);
+ const keywords=parsed.keywords.map(keywordTest);
+ const hints=(parsed.weakHints||[]).map(h=>({member:compileHistoryMember(h.member),keyword:keywordTest(h.term)}));
+ return item=>{
+  // Chapter tags can load between searches. Reuse fields only within this row.
+  const id=String(item?.channel_id||'');
+  let memberField,keywordField,tags;
+  function memberHit(member){
+   if(member.id===id)return true;
+   tags??=historyChapterTags(item);
+   memberField??=historySearchField(item,tags,false);
+   return member.matches(memberField);
+  }
+  function keywordHit(test){
+   tags??=historyChapterTags(item);
+   keywordField??=historySearchField(item,tags,true);
+   return test(keywordField);
+  }
+  let matched=0,keywordMatched=0,weakHintMatched=0;
+  for(const member of members)if(memberHit(member))matched++;
+  for(const test of keywords)if(keywordHit(test))keywordMatched++;
+  for(const hint of hints)if(memberHit(hint.member)||keywordHit(hint.keyword))weakHintMatched++;
+  const allMembers=members.length>0&&matched===members.length;
+  const allKeywords=keywordMatched===keywords.length;
+  const hostRequested=parsed.memberIds.has(id)?1:0;
+  return {matched,keywordMatched,weakHintMatched,allMembers,allKeywords,hostRequested};
+ };
 }
 function historySearchRows(items,parsed){
  const start=historyStartIndex();
- const scored=items.map(item=>({item,score:historySearchScore(item,parsed)}));
+ const score=compileHistoryScore(parsed);
+ const scored=items.map(item=>({item,score:score(item)}));
  let filtered;
  if(parsed.members.length){
   filtered=scored.filter(row=>row.score.matched>0&&row.score.allKeywords);
