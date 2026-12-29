@@ -84,6 +84,7 @@
     collabUnit: "all",
     collabMember: "all",
     programYear: "all",
+    programSubOnly: false,
     programLimit: 36,
     // Music tab
     songQuery: "",
@@ -92,6 +93,7 @@
     // All streams tab
     allYear: "all",
     allCategory: "all",
+    allSubOnly: false,
     allOrder: "desc",
     allLimit: 36,
     // Live & Upcoming + dynamic recent ended streams from public workers
@@ -964,18 +966,23 @@
     const uM = t("unitSong");
     const uG = t("unitGame");
     const yearsTargetTab = hasChronicleTab() ? "chronicle" : "all";
+    const zhSubCount = (state.data.vods || []).filter((v) => v && v.has_zh_sub).length;
     const pills = [
       { label: t("statStreams"), val: `${stats.total_vods}${uS ? " " + uS : ""}`, highlight: true, tab: "all" },
+      ...(zhSubCount > 0
+        ? [{ label: isZh() ? "中文字幕" : t("chrZhSubPill"), val: `${zhSubCount}${uS ? " " + uS : ""}`, tab: "all", subOnly: true }]
+        : []),
       { label: t("statYears"), val: stats.year_span, highlight: hasChronicleTab(), tab: yearsTargetTab },
       { label: t("statHours"), val: `${stats.total_hours.toLocaleString()} hr`, tab: "programs", sub: "zatsudan" },
       { label: t("statSongs"), val: `${stats.original_songs_count + stats.cover_songs_count}${uM ? " " + uM : ""}`, tab: "music" },
       { label: t("statTracks"), val: `${stats.song_tracks_count}${uM ? " " + uM : ""}`, tab: "music", focusSong: true },
       { label: t("statGames"), val: `${stats.game_titles_count}${uG ? " " + uG : ""}`, tab: "games" },
     ];
+    els.stats.classList.toggle("is-7-cols", pills.length >= 7);
     els.stats.innerHTML = pills
       .map(
         (p) =>
-          `<button type="button" class="tz-stat-pill ${p.highlight ? "is-highlight" : ""}" data-stat-tab="${p.tab}" ${p.sub ? `data-stat-sub="${p.sub}"` : ""} ${p.focusSong ? `data-stat-song="1"` : ""}>
+          `<button type="button" class="tz-stat-pill ${p.highlight ? "is-highlight" : ""}" data-stat-tab="${p.tab}" ${p.sub ? `data-stat-sub="${p.sub}"` : ""} ${p.subOnly ? `data-stat-subonly="1"` : ""} ${p.focusSong ? `data-stat-song="1"` : ""}>
             <strong>${esc(p.val)}</strong><span>${esc(p.label)}</span>
           </button>`
       )
@@ -1071,10 +1078,15 @@
       tags.push(`<span class="tz-tag">YouTube ↗</span>`);
     }
 
+    const subBadgeHtml = v.has_zh_sub
+      ? `<span class="tz-badge-tl is-zh-sub">${esc(isZh() ? "中文字幕" : t("chrZhSubPill"))}</span>`
+      : "";
+
     return `
       <article class="tz-card">
         <a class="tz-card-media" href="${cardHref}"${extAttr}>
           <img src="${thumbUrl(v.id)}" alt="${esc(v.title)}" loading="lazy">
+          ${subBadgeHtml}
           ${dur ? `<span class="tz-badge-br">${dur}</span>` : ""}
         </a>
         <div class="tz-card-body">
@@ -2187,9 +2199,17 @@
     if (state.programYear !== "all") {
       filtered = filtered.filter((v) => v.year === state.programYear);
     }
+    const programSubCount = filtered.filter((v) => v && v.has_zh_sub).length;
+    if (state.programSubOnly) {
+      filtered = filtered.filter((v) => v && v.has_zh_sub);
+    }
 
     const visible = filtered.slice(0, state.programLimit);
     els.status.textContent = "";
+
+    const programSubChip = programSubCount > 0 || state.programSubOnly
+      ? `<button type="button" class="tz-chip tz-chip--sub ${state.programSubOnly ? "active" : ""}" data-toggle-program-sub="1">${esc(isZh() ? "中文字幕" : t("chrZhSubPill"))}<span class="tz-chip-count">${programSubCount}</span></button>`
+      : "";
 
     els.content.innerHTML = `
       <div class="tz-program-bar">
@@ -2200,6 +2220,7 @@
                 `<button type="button" class="tz-chip ${state.programSub === s.id ? "active" : ""}" data-program-sub="${s.id}">${esc(s.label)}</button>`
             )
             .join("")}
+          ${programSubChip}
         </div>
         <select id="tzProgramYear" class="tz-select tz-toolbar-end-ctl" aria-label="Year">
           <option value="all" ${state.programYear === "all" ? "selected" : ""}>${esc(t("allYears"))}</option>
@@ -2315,6 +2336,8 @@
     let list = vods;
     if (state.allYear !== "all") list = list.filter((v) => v.year === state.allYear);
     if (state.allCategory !== "all") list = list.filter((v) => v.category === state.allCategory);
+    const allSubCount = list.filter((v) => v && v.has_zh_sub).length;
+    if (state.allSubOnly) list = list.filter((v) => v && v.has_zh_sub);
     if (state.allOrder === "asc") list = [...list].reverse();
 
     const visible = list.slice(0, state.allLimit);
@@ -2327,6 +2350,9 @@
       { id: "singing", label: t("cat_singing") },
       { id: "event", label: t("cat_event") },
     ];
+    const allSubChip = allSubCount > 0 || state.allSubOnly
+      ? `<button type="button" class="tz-chip tz-chip--sub ${state.allSubOnly ? "active" : ""}" data-toggle-all-sub="1">${esc(isZh() ? "中文字幕" : t("chrZhSubPill"))}<span class="tz-chip-count">${allSubCount}</span></button>`
+      : "";
 
     els.content.innerHTML = `
       <div class="tz-program-bar">
@@ -2356,6 +2382,7 @@
               </button>`
           )
           .join("")}
+        ${allSubChip}
       </div>
       ${
         visible.length
@@ -3648,6 +3675,20 @@
         return;
       }
 
+      if (e.target.closest("[data-toggle-program-sub]")) {
+        state.programSubOnly = !state.programSubOnly;
+        state.programLimit = 36;
+        renderProgramsTab();
+        return;
+      }
+
+      if (e.target.closest("[data-toggle-all-sub]")) {
+        state.allSubOnly = !state.allSubOnly;
+        state.allLimit = 36;
+        renderAllStreamsTab();
+        return;
+      }
+
       if (e.target.closest("[data-toggle-all-order]")) {
         state.allOrder = state.allOrder === "desc" ? "asc" : "desc";
         renderAllStreamsTab();
@@ -3945,6 +3986,14 @@
         if (!btn) return;
         state.activeTab = btn.dataset.statTab;
         if (btn.dataset.statSub) state.programSub = btn.dataset.statSub;
+        if (btn.dataset.statSubonly === "1") {
+          state.allSubOnly = true;
+          state.allYear = "all";
+          state.allCategory = "all";
+          state.allLimit = 36;
+        } else if (btn.dataset.statTab === "all") {
+          state.allSubOnly = false;
+        }
         state.selectedGameId = null;
         state.query = "";
         if (els.searchInput) els.searchInput.value = "";
