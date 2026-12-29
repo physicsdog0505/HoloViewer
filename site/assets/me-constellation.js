@@ -115,9 +115,10 @@
   function determineCoreCount(watched, statByCh) {
     const pctAt = (idx) => (watched[idx] ? Number(statByCh.get(watched[idx].channel_id)?.percentage || 0) : 0);
     if (watched.length === 0) return 0;
-    if (watched.length === 1 || pctAt(0) >= 50) return 1;
-    if (watched.length >= 2 && pctAt(0) + pctAt(1) >= 60 && pctAt(1) >= 15) return 2;
-    if (watched.length >= 3 && pctAt(0) + pctAt(1) + pctAt(2) >= 60 && pctAt(2) >= 12) return 3;
+    if (watched.length === 1 || pctAt(0) >= 45) return 1;
+    if (watched.length >= 2 && pctAt(0) + pctAt(1) >= 42 && pctAt(1) >= 14) return 2;
+    if (watched.length >= 3 && pctAt(0) + pctAt(1) + pctAt(2) >= 52 && pctAt(2) >= 12) return 3;
+    if (pctAt(0) >= 22) return 1;
     return 0;
   }
 
@@ -163,13 +164,13 @@
       const ratio = Math.min(1, v1 / v0);
       const r0 = Math.round(56 * coreScale);
       const r1 = Math.round((42 + ratio * 10) * coreScale);
-      const dist = Math.round(66 * coreScale);
+      const dist = Math.round(52 * coreScale);
       const baseTilt = -0.42;
       nodes.push({
         m: watched[0],
         rankIdx: 0,
-        x: CX + Math.cos(baseTilt) * (dist * 0.92),
-        y: CY + Math.sin(baseTilt) * (dist * 0.92) - 4,
+        x: CX + Math.cos(baseTilt) * (dist * 0.9),
+        y: CY + Math.sin(baseTilt) * (dist * 0.9) - 3,
         radius: r0,
         isCore: true,
         ringIdx: 0,
@@ -177,16 +178,16 @@
       nodes.push({
         m: watched[1],
         rankIdx: 1,
-        x: CX + Math.cos(baseTilt + Math.PI) * (dist * 1.04),
-        y: CY + Math.sin(baseTilt + Math.PI) * (dist * 1.04) + 6,
+        x: CX + Math.cos(baseTilt + Math.PI) * (dist * 1.02),
+        y: CY + Math.sin(baseTilt + Math.PI) * (dist * 1.02) + 4,
         radius: r1,
         isCore: true,
         ringIdx: 0,
       });
-      coreOuterEdge = dist + r0 + 16;
+      coreOuterEdge = dist + r0 + 12;
     } else if (coreCount === 3) {
       const r = Math.round(45 * coreScale);
-      const dist = Math.round(68 * coreScale);
+      const dist = Math.round(56 * coreScale);
       const angles = [-1.62, 0.35, 2.38];
       for (let i = 0; i < 3; i++) {
         const a = angles[i];
@@ -218,7 +219,7 @@
 
     // Organic 3-arm spiral galaxy with dramatic size hierarchy & breathing voids
     const armBases = [-0.55, 1.58, 3.68];
-    const minR = Math.max(coreOuterEdge + 16, 108);
+    const minR = coreCount === 0 ? 18 : Math.max(coreOuterEdge + 12, 86);
     const maxR = rLimit - 14;
 
     rest.forEach((m, idx) => {
@@ -267,7 +268,7 @@
     });
 
     const minPairGap = restCount > 45 ? 4.5 : (restCount > 24 ? 6.5 : 8.5);
-    const minCoreDist = coreCount === 0 ? 34 : coreOuterEdge;
+    const minCoreDist = coreCount === 0 ? 0 : coreOuterEdge;
 
     for (let iter = 0; iter < 72; iter++) {
       let moved = false;
