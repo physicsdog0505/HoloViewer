@@ -982,7 +982,9 @@ function homeCard(item,container,{collabMap=homeCollabByVideo,history=false}={})
  const states={live:['LIVE','live'],waiting:['等待中','upcoming'],upcoming:['即將開始','upcoming'],ended:['已結束','ended'],unknown:['狀態待更新','']};
  const status=lifecycleBucket==='unknown'?states.unknown:(states[lifecycle]||states.unknown);
  if(lifecycleBucket!=='unknown'){card.dataset.multiviewId=id;card.setAttribute('aria-selected','false')}
- const thumb=node('div',undefined,'card-thumb');const img=node('img');img.src='https://i.ytimg.com/vi/'+id+'/hq720.jpg';img.alt='';img.loading='lazy';img.decoding='async';const fallbackThumb=()=>{if(img.dataset.thumbFallback==='1')return;img.dataset.thumbFallback='1';img.src='https://i.ytimg.com/vi/'+id+'/mqdefault.jpg'};img.addEventListener('error',fallbackThumb);img.addEventListener('load',()=>{if(img.naturalWidth>0&&img.naturalWidth<=120)fallbackThumb()});thumb.append(img);
+ const thumb=node('div',undefined,'card-thumb');const img=node('img');
+ img.loading='lazy';img.decoding='async';
+ img.src='https://i.ytimg.com/vi/'+id+'/hq720.jpg';img.alt='';const fallbackThumb=()=>{if(img.dataset.thumbFallback==='1')return;img.dataset.thumbFallback='1';img.src='https://i.ytimg.com/vi/'+id+'/mqdefault.jpg'};img.addEventListener('error',fallbackThumb);img.addEventListener('load',()=>{if(img.naturalWidth>0&&img.naturalWidth<=120)fallbackThumb()});thumb.append(img);
  const youTube=node('span','YouTube ↗','youtube-source-link');youTube.role='link';youTube.tabIndex=0;youTube.dataset.youtubeHref='https://www.youtube.com/watch?v='+id;thumb.append(youTube);
  const bookmark=node('button',undefined,'card-bookmark-btn');bookmark.type='button';bookmark.dataset.bookmarkVideoId=id;bookmark.dataset.bookmarkIconOnly='1';
  const isSavedVid=Boolean(window.HoloUser?.isFavoriteVideo?.(id));
@@ -1118,6 +1120,7 @@ function chooseHomeHighlights(rows){
  // video ID only, never invent shared event identity from titles or dates.
  return candidates.slice(0,6);
 }
+let lastHomeHighlights=null;
 function renderHomeHighlights(rows,filter=homeFilter(),contentFilter=homeContentFilter()){
  const visibleRows=rows.filter(row=>{
   const gOk=filter==='all'||String(row?.group||row?.channel_group||'other').toLowerCase()===filter;
@@ -1125,6 +1128,9 @@ function renderHomeHighlights(rows,filter=homeFilter(),contentFilter=homeContent
   return gOk&&cOk;
  });
  const picks=chooseHomeHighlights(visibleRows);
+ const signature=JSON.stringify(picks);
+ if(signature===lastHomeHighlights)return;
+ lastHomeHighlights=signature;
  const highlights=$('home-highlights'),announcement=$('home-announcements');
  highlights.replaceChildren();announcement.replaceChildren();
  const announce=picks.filter(x=>['生日','重大告知','三期生告知'].includes(x.label));
@@ -1152,7 +1158,11 @@ function renderHomeHighlights(rows,filter=homeFilter(),contentFilter=homeContent
   const slide=node('div',undefined,'highlight-slide');slide.dataset.slide=String(i);slide.hidden=i!==0;
   const card=node('a',undefined,'home-highlight');card.href=standaloneViewerUrl([id],{pttMode:'video'});
   card.onclick=e=>{if(e.target.closest('[data-youtube-href]'))return;e.preventDefault();openStandaloneViewer([id],{pttMode:'video'})};
-  const thumb=node('div',undefined,'highlight-thumb');const img=node('img');img.src='https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';img.alt='';img.loading='lazy';thumb.append(img);
+  const thumb=node('div',undefined,'highlight-thumb');const img=node('img');
+  img.decoding='async';
+  img.loading='lazy';
+  if(i===0)img.fetchPriority='high';
+  img.src='https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';img.alt='';thumb.append(img);
   const source=node('span','YouTube ↗','youtube-source-link');source.dataset.youtubeHref='https://www.youtube.com/watch?v='+id;source.setAttribute('role','link');source.tabIndex=0;
   source.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();window.open(source.dataset.youtubeHref,'_blank','noopener,noreferrer')});
   source.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();window.open(source.dataset.youtubeHref,'_blank','noopener,noreferrer')}});
