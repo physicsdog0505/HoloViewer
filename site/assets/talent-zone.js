@@ -294,9 +294,10 @@
     const embedOrigin = (window.HoloUser && typeof window.HoloUser.getYtEmbedOrigin === "function")
       ? window.HoloUser.getYtEmbedOrigin()
       : "https://www.youtube-nocookie.com";
-    const autoPlayShorts = Boolean(
-      window.HoloUser && typeof window.HoloUser.getShortsAutoplay === "function" && window.HoloUser.getShortsAutoplay()
-    );
+    const autoPlayShorts =
+      window.HoloUser && typeof window.HoloUser.getShortsAutoplay === "function"
+        ? Boolean(window.HoloUser.getShortsAutoplay())
+        : true;
 
     els.modal.classList.add("is-video-mode", "is-shorts-deck");
     document.documentElement.classList.add("tz-shorts-deck-open");
@@ -833,9 +834,10 @@
     const embedOrigin = (window.HoloUser && typeof window.HoloUser.getYtEmbedOrigin === "function")
       ? window.HoloUser.getYtEmbedOrigin()
       : "https://www.youtube-nocookie.com";
-    const autoPlayShorts = Boolean(
-      window.HoloUser && typeof window.HoloUser.getShortsAutoplay === "function" && window.HoloUser.getShortsAutoplay()
-    );
+    const autoPlayShorts =
+      window.HoloUser && typeof window.HoloUser.getShortsAutoplay === "function"
+        ? Boolean(window.HoloUser.getShortsAutoplay())
+        : true;
     const embedSrc = `${embedOrigin}/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0&playsinline=1${startParam}`;
     const extraBtn = vodLink
       ? `<div class="tz-modal-vod-cta">

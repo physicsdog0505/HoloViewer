@@ -208,9 +208,9 @@
       return userState.user.settings.shorts_autoplay;
     }
     try {
-      return global.localStorage.getItem(SHORTS_AUTOPLAY_KEY) === "1";
+      return global.localStorage.getItem(SHORTS_AUTOPLAY_KEY) !== "0";
     } catch {
-      return false;
+      return true;
     }
   }
 
@@ -230,9 +230,9 @@
       return userState.user.settings.music_auto_next_stream;
     }
     try {
-      return global.localStorage.getItem(MUSIC_AUTO_NEXT_KEY) === "1";
+      return global.localStorage.getItem(MUSIC_AUTO_NEXT_KEY) !== "0";
     } catch {
-      return false;
+      return true;
     }
   }
 

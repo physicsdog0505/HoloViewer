@@ -2468,9 +2468,9 @@
       return Boolean(window.HoloUser.getMusicAutoNextStream());
     }
     try {
-      return localStorage.getItem("hv_music_auto_next_stream_v1") === "1";
+      return localStorage.getItem("hv_music_auto_next_stream_v1") !== "0";
     } catch {
-      return false;
+      return true;
     }
   }
 

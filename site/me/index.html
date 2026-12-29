@@ -333,11 +333,11 @@
           <div class="me-setting-info">
             <div class="me-setting-title">Shorts 自動連播（Autoplay）</div>
             <div class="me-setting-desc">
-              預設關閉（手動點擊畫面播放，確保每次觀看都能回饋至創作者的 YouTube 觀看數、觀看紀錄與推播演算法）。開啟後滑動與播畢時會自動連播下一支 Shorts；<strong>請注意：依 YouTube 嵌入式播放規範，自動播放可能無法回饋至創作者的 YouTube 觀看數與推播</strong>（站內 /me/ 的 Shorts 觀看紀錄不受影響）。
+              預設開啟（滑動與播畢時自動連播下一支 Shorts）。關閉後改為手動點擊畫面播放；<strong>請注意：依 YouTube 嵌入式播放規範，自動播放可能無法回饋至創作者的 YouTube 觀看數與推播</strong>（站內 /me/ 的 Shorts 觀看紀錄不受影響）。
             </div>
           </div>
           <label class="me-switch">
-            <input id="meShortsAutoplayToggle" type="checkbox">
+            <input id="meShortsAutoplayToggle" type="checkbox" checked>
             <span class="me-switch-slider" aria-hidden="true"></span>
           </label>
         </div>
@@ -346,11 +346,11 @@
           <div class="me-setting-info">
             <div class="me-setting-title">歌回跨場自動連播（Music Autoplay）</div>
             <div class="me-setting-desc">
-              預設關閉（同一場歌回內仍會自動順播下一首；切換到不同場直播時會對齊時間軸並等待手動點擊播放，確保每場直播都能回饋至創作者的 YouTube 觀看數與觀看紀錄）。開啟後跨場切換也會自動連播；<strong>請注意：依 YouTube 嵌入式播放規範，自動切換的後續場次可能無法計入創作者的 YouTube 觀看數與觀看紀錄</strong>（免登入即可設定）。
+              預設開啟（同一場歌回內與切換到不同場直播時皆會自動連播下一首）。關閉後跨場切換時會對齊時間軸並等待手動點擊播放；<strong>請注意：依 YouTube 嵌入式播放規範，自動切換的後續場次可能無法計入創作者的 YouTube 觀看數與觀看紀錄</strong>（免登入即可設定）。
             </div>
           </div>
           <label class="me-switch">
-            <input id="meMusicAutoNextToggle" type="checkbox">
+            <input id="meMusicAutoNextToggle" type="checkbox" checked>
             <span class="me-switch-slider" aria-hidden="true"></span>
           </label>
         </div>
@@ -436,7 +436,7 @@
 </dialog>
 
 <script src="/assets/config.js"></script>
-<script src="/assets/user-system.js?v=9740feb2"></script>
+<script src="/assets/user-system.js?v=8f5c6c90"></script>
 <script src="/assets/me-recap-card.js?v=aa21b35a"></script>
 <script src="/assets/me-constellation.js?v=8b50610c"></script>
 <script src="/assets/me-dashboard.js?v=c46111a8"></script>
