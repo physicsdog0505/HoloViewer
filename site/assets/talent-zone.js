@@ -1326,7 +1326,7 @@
     }
     if (!document.querySelector('script[src*="/assets/talent-zone-news.js"]')) {
       const sc = document.createElement("script");
-      sc.src = "/assets/talent-zone-news.js?v=5e69fe38";
+      sc.src = "/assets/talent-zone-news.js?v=6090e19c";
       sc.onload = () => {
         bulletinAssetsLoading = false;
         mountBulletinBoard();

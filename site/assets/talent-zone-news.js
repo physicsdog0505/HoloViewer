@@ -688,6 +688,29 @@
     return runner;
   }
 
+  const TZN_SS_TTL_MS = 10 * 60 * 1000;
+  function readTznSession(key) {
+    try {
+      const raw = global.sessionStorage && global.sessionStorage.getItem(key);
+      if (!raw) return null;
+      const parsed = JSON.parse(raw);
+      if (!parsed || !parsed.ts || Date.now() - parsed.ts > TZN_SS_TTL_MS) {
+        global.sessionStorage.removeItem(key);
+        return null;
+      }
+      return parsed.data || null;
+    } catch (_) {
+      return null;
+    }
+  }
+  function writeTznSession(key, data) {
+    try {
+      if (global.sessionStorage) {
+        global.sessionStorage.setItem(key, JSON.stringify({ ts: Date.now(), data }));
+      }
+    } catch (_) {}
+  }
+
   async function loadTalentRecentNews(options) {
     const opts = options || {};
     const lang = normalizeLang(opts.lang || (global.TALENT_I18N && global.TALENT_I18N.getLang && global.TALENT_I18N.getLang()));
@@ -696,6 +719,38 @@
     const currentMonth = opts.month || getTaipeiYearMonth(opts.now);
     const prevMonth = getPreviousYearMonth(currentMonth);
     const matcher = buildMemberMatcher(opts.data);
+    const tObj = (opts.data && opts.data.talent) || opts.data || {};
+    const slug = String(tObj.slug || tObj.id || "").trim().toLowerCase();
+
+    // Fast path #1 & #2: shared 10-min sessionStorage OR ~15KB edge-cached /api/daily-digest/talent
+    if (slug && !opts.month && !cfg.disableCache) {
+      const ssKey = `hd_td_v1:${slug}:${lang}`;
+      let edgePayload = readTznSession(ssKey);
+      if (!edgePayload) {
+        try {
+          const edgeRes = await fetchImpl(
+            `/api/daily-digest/talent?slug=${encodeURIComponent(slug)}&lang=${encodeURIComponent(lang)}`,
+            { credentials: "omit", cache: "default" }
+          );
+          if (edgeRes.ok) {
+            const j = await edgeRes.json();
+            if (j && j.kind === "holodocchi.talent_recent_digest" && j.days) {
+              edgePayload = j;
+              writeTznSession(ssKey, j);
+            }
+          }
+        } catch (_) {}
+      }
+      if (edgePayload && edgePayload.days) {
+        const edgeItems = extractMatchedItemsFromMonth(edgePayload, matcher);
+        return {
+          items: edgeItems,
+          totalMatched: edgeItems.length,
+          monthsLoaded: Array.isArray(edgePayload.months_loaded) ? edgePayload.months_loaded : [currentMonth],
+          lang
+        };
+      }
+    }
 
     let items = [];
     let monthsLoaded = [];

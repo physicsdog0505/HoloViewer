@@ -1119,19 +1119,78 @@ function selectedTalentSlug(){
 function normToken(v){
   return String(v||'').normalize('NFKC').toLowerCase().replace(/ch\.?$/i,'').replace(/[\s\u3000·・\-_/()（）【】\[\]]+/g,'').trim();
 }
+const _personalTalentMemCache=new Map();
+const _personalMonthMemCache=new Map();
+const _personalEdgeMemCache=new Map();
+const PERSONAL_SS_TTL_MS=10*60*1000;
+
+function readSessionCache(key){
+  try{
+    const raw=sessionStorage.getItem(key);
+    if(!raw)return null;
+    const parsed=JSON.parse(raw);
+    if(!parsed||typeof parsed!=='object'||!parsed.ts||Date.now()-parsed.ts>PERSONAL_SS_TTL_MS){
+      sessionStorage.removeItem(key);
+      return null;
+    }
+    return parsed.data||null;
+  }catch{return null}
+}
+function writeSessionCache(key,data){
+  try{
+    sessionStorage.setItem(key,JSON.stringify({ts:Date.now(),data}));
+  }catch{}
+}
+async function fetchTalentDigestEdge(slug,lang){
+  const memKey=`${slug}|${lang}`;
+  if(_personalEdgeMemCache.has(memKey))return _personalEdgeMemCache.get(memKey);
+  const ssKey=`hd_td_v1:${slug}:${lang}`;
+  const ssHit=readSessionCache(ssKey);
+  if(ssHit&&ssHit.days&&ssHit.talent){
+    _personalEdgeMemCache.set(memKey,ssHit);
+    return ssHit;
+  }
+  try{
+    const r=await fetch(`/api/daily-digest/talent?slug=${encodeURIComponent(slug)}&lang=${encodeURIComponent(lang)}`,{credentials:'omit',cache:'default'});
+    if(r.ok){
+      const payload=await r.json();
+      if(payload&&payload.kind==='holodocchi.talent_recent_digest'&&payload.days&&payload.talent){
+        _personalEdgeMemCache.set(memKey,payload);
+        writeSessionCache(ssKey,payload);
+        return payload;
+      }
+    }
+  }catch{}
+  return null;
+}
+async function fetchTalentJsonCached(slug){
+  if(_personalTalentMemCache.has(slug))return _personalTalentMemCache.get(slug);
+  const r=await fetch(`https://holoviewer-talent-static-assets.singlebagel.workers.dev/data/talent/${encodeURIComponent(slug)}.json`,{credentials:'omit',cache:'default'});
+  if(!r.ok)throw new Error('HTTP '+r.status);
+  const data=await r.json();
+  _personalTalentMemCache.set(slug,data);
+  return data;
+}
 async function fetchMonthForLang(month,lang){
+  const memKey=`${month}|${lang}`;
+  if(_personalMonthMemCache.has(memKey))return _personalMonthMemCache.get(memKey);
   const probe=month+'-01';
   const url=artifactUrl(probe,lang);
   if(url){
     try{
-      const r=await fetch(url,{credentials:'omit',cache:'no-cache'});
+      const r=await fetch(url,{credentials:'omit',cache:'default'});
       if(r.ok){
         const payload=await r.json();
-        if(payload&&payload.days&&typeof payload.days==='object')return payload;
+        if(payload&&payload.days&&typeof payload.days==='object'){
+          _personalMonthMemCache.set(memKey,payload);
+          return payload;
+        }
       }
     }catch{}
   }
-  return fetchMonthArtifact(month).catch(()=>null);
+  const fallback=await fetchMonthArtifact(month).catch(()=>null);
+  if(fallback&&fallback.days)_personalMonthMemCache.set(memKey,fallback);
+  return fallback;
 }
 const PERSONAL_I18N={
   zh:{
@@ -1196,10 +1255,40 @@ async function loadAndRenderTalentPersonalDaily(talentSlug,content,status,title,
   const lang=activeLang();
   const L=PERSONAL_I18N[lang]||PERSONAL_I18N.zh;
   try{
-    const tRes=await fetch(`https://holoviewer-talent-static-assets.singlebagel.workers.dev/data/talent/${encodeURIComponent(talentSlug)}.json`,{cache:'no-cache'});
-    if(!tRes.ok)throw new Error('HTTP '+tRes.status);
-    const tData=await tRes.json();
-    const t=tData.talent||{};
+    const today=taipeiDay();
+    const todayDate=new Date(`${today}T00:00:00+08:00`);
+    const dayOfMonth=Number(today.slice(8,10))||15;
+    const cutoffDate=new Date(todayDate.getTime()-30*86400000);
+    const cutoffDay=taipeiDay(cutoffDate);
+    const curMonth=today.slice(0,7);
+    const [cy,cm]=curMonth.split('-').map(Number);
+    const prevMonth=cm===1?`${cy-1}-12`:`${cy}-${String(cm-1).padStart(2,'0')}`;
+
+    let t={};
+    let vodSet=new Set();
+    let months=[];
+    let isPreSliced=false;
+
+    // Fast path: edge-cached ~15KB single-talent slice (or 0ms sessionStorage hit)
+    const edgeData=await fetchTalentDigestEdge(talentSlug,lang);
+    if(edgeData&&edgeData.talent&&edgeData.days){
+      t=edgeData.talent;
+      months=[{days:edgeData.days}];
+      isPreSliced=true;
+    }else{
+      // Fallback: parallel fetch talent.json + curMonth (and prevMonth only when day <= 20)
+      const needPrevUpfront=dayOfMonth<=20;
+      const [tData,curMo,prevMoEarly]=await Promise.all([
+        fetchTalentJsonCached(talentSlug),
+        fetchMonthForLang(curMonth,lang),
+        needPrevUpfront?fetchMonthForLang(prevMonth,lang):Promise.resolve(null),
+      ]);
+      t=tData.talent||{};
+      vodSet=new Set((Array.isArray(tData.vods)?tData.vods:[]).map(v=>v&&v.id).filter(Boolean));
+      if(curMo&&curMo.days)months.push(curMo);
+      if(prevMoEarly&&prevMoEarly.days)months.push(prevMoEarly);
+    }
+
     const displayName=(lang==='en'?(t.name_en||t.name_jp||t.name_zh):lang==='ja'?(t.name_jp||t.name_zh):(t.name_zh||t.name_jp))||talentSlug;
     const tzAccent=(t.theme&&t.theme.accent)||'#a65788';
     document.title=`${displayName} ${L.pageSuffix} · Docchi News`;
@@ -1265,7 +1354,6 @@ async function loadAndRenderTalentPersonalDaily(talentSlug,content,status,title,
       pageHead.appendChild(nav);
     }
 
-    const vodSet=new Set((Array.isArray(tData.vods)?tData.vods:[]).map(v=>v&&v.id).filter(Boolean));
     const aliasSet=new Set();
     [t.name_zh,t.name_jp,t.name_en,t.display_name,t.channel_name,talentSlug,...(Array.isArray(t.aliases)?t.aliases:[])].forEach(a=>{
       const n=normToken(a);
@@ -1278,83 +1366,76 @@ async function loadAndRenderTalentPersonalDaily(talentSlug,content,status,title,
       return false;
     };
 
-    const today=taipeiDay();
-    const todayDate=new Date(`${today}T00:00:00+08:00`);
-    const cutoffDate=new Date(todayDate.getTime()-30*86400000);
-    const cutoffDay=taipeiDay(cutoffDate);
-    const curMonth=today.slice(0,7);
-    const [cy,cm]=curMonth.split('-').map(Number);
-    const prevMonth=cm===1?`${cy-1}-12`:`${cy}-${String(cm-1).padStart(2,'0')}`;
-
-    const months=[];
-    for(const m of [curMonth,prevMonth]){
-      const r=await fetchMonthForLang(m,lang);
-      if(r&&r.days&&typeof r.days==='object'){
-        months.push(r);
-      }
-    }
-
     const streams=[];
     const streamRecords=[];
     const announcements=[];
     const seenVids=new Set();
     const seenAnns=new Set();
 
-    for(const mo of months){
-      const dayKeys=Object.keys(mo.days||{}).sort((a,b)=>a<b?1:a>b?-1:0);
-      for(const dk of dayKeys){
-        if(dk<cutoffDay)continue;
-        const dayObj=mo.days[dk];
-        if(!dayObj||typeof dayObj!=='object')continue;
-        const shortDay=dk.slice(5).replace('-','/');
-        const ownedDayVids=new Set(vodSet);
+    const collectFromMonths=(monthList)=>{
+      for(const mo of monthList){
+        const dayKeys=Object.keys(mo.days||{}).sort((a,b)=>a<b?1:a>b?-1:0);
+        for(const dk of dayKeys){
+          if(dk<cutoffDay)continue;
+          const dayObj=mo.days[dk];
+          if(!dayObj||typeof dayObj!=='object')continue;
+          const shortDay=dk.slice(5).replace('-','/');
+          const ownedDayVids=new Set(vodSet);
 
-        const dStreams=Array.isArray(dayObj.streams)?dayObj.streams:[];
-        for(const sr of dStreams){
-          if(!sr||sr.verification_status==='unverified')continue;
-          const vid=sr.video_id||'';
-          if(!(vid&&vodSet.has(vid))&&!matchesName(sr.channel_name))continue;
-          if(vid)ownedDayVids.add(vid);
-          if(vid&&seenVids.has(vid))continue;
-          if(vid)seenVids.add(vid);
-          const enriched={
-            ...sr,
-            stream_title:`[${shortDay}] ${sr.stream_title||displayName}`,
-          };
-          streams.push(enriched);
-          streamRecords.push({
-            day:dk,
-            month:dk.slice(0,7),
-            shortDay,
-            vid,
-            sr:enriched,
-            rawTitle:sr.stream_title||displayName,
-            summary:sr.public_summary||sr.summary||'',
-            isRich:Boolean((sr.announcement_ids&&sr.announcement_ids.length)||(sr.summary||'').length>=95||sr.summary_depth==='deep'),
-          });
-        }
+          const dStreams=Array.isArray(dayObj.streams)?dayObj.streams:[];
+          for(const sr of dStreams){
+            if(!sr||sr.verification_status==='unverified')continue;
+            const vid=sr.video_id||'';
+            if(!isPreSliced&&!(vid&&vodSet.has(vid))&&!matchesName(sr.channel_name))continue;
+            if(vid)ownedDayVids.add(vid);
+            if(vid&&seenVids.has(vid))continue;
+            if(vid)seenVids.add(vid);
+            const enriched={
+              ...sr,
+              stream_title:`[${shortDay}] ${sr.stream_title||displayName}`,
+            };
+            streams.push(enriched);
+            streamRecords.push({
+              day:dk,
+              month:dk.slice(0,7),
+              shortDay,
+              vid,
+              sr:enriched,
+              rawTitle:sr.stream_title||displayName,
+              summary:sr.public_summary||sr.summary||'',
+              isRich:Boolean((sr.announcement_ids&&sr.announcement_ids.length)||(sr.summary||'').length>=95||sr.summary_depth==='deep'),
+            });
+          }
 
-        const dAnns=Array.isArray(dayObj.announcements)?dayObj.announcements:[];
-        for(const an of dAnns){
-          if(!an)continue;
-          const vids=Array.isArray(an.video_ids)?an.video_ids.filter(Boolean):[];
-          const names=Array.isArray(an.member_names)?an.member_names.filter(Boolean):[];
-          const hit=vids.some(v=>ownedDayVids.has(v))||names.some(matchesName);
-          if(!hit)continue;
-          const anyOwned=vids.some(v=>ownedDayVids.has(v));
-          const allOwned=vids.length>0&&vids.every(v=>ownedDayVids.has(v));
-          const titleHit=matchesName(an.short_title||an.title||'');
-          if(!allOwned&&names.length>3)continue;
-          if(!anyOwned&&!titleHit)continue;
-          const key=`${dk}:${an.title||an.id||''}`;
-          if(seenAnns.has(key))continue;
-          seenAnns.add(key);
-          announcements.push({
-            ...an,
-            title:`[${shortDay}] ${an.title||''}`,
-          });
+          const dAnns=Array.isArray(dayObj.announcements)?dayObj.announcements:[];
+          for(const an of dAnns){
+            if(!an)continue;
+            if(!isPreSliced){
+              const vids=Array.isArray(an.video_ids)?an.video_ids.filter(Boolean):[];
+              const names=Array.isArray(an.member_names)?an.member_names.filter(Boolean):[];
+              const hit=vids.some(v=>ownedDayVids.has(v))||names.some(matchesName);
+              if(!hit)continue;
+              const anyOwned=vids.some(v=>ownedDayVids.has(v));
+              const allOwned=vids.length>0&&vids.every(v=>ownedDayVids.has(v));
+              const titleHit=matchesName(an.short_title||an.title||'');
+              if(!allOwned&&names.length>3)continue;
+              if(!anyOwned&&!titleHit)continue;
+            }
+            const key=`${dk}:${an.title||an.id||''}`;
+            if(seenAnns.has(key))continue;
+            seenAnns.add(key);
+            announcements.push({
+              ...an,
+              title:`[${shortDay}] ${an.title||''}`,
+            });
+          }
         }
       }
+    };
+    collectFromMonths(months);
+    if(!isPreSliced&&months.length===1&&streams.length<4){
+      const prevMoLate=await fetchMonthForLang(prevMonth,lang);
+      if(prevMoLate&&prevMoLate.days)collectFromMonths([prevMoLate]);
     }
 
     if(!streams.length&&!announcements.length){

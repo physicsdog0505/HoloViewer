@@ -14,6 +14,7 @@ import { handleAiPlaylistsApiRoute } from "./ai-playlists-api.js";
 import { handleAiPlayerApiRoute } from "./ai-player-api.js";
 import { handleAiSearchOpsApi } from "./ai-search-ops-api.js";
 import { fetchPublicRadioOgMeta, MusicRadioRoomDO } from "./music-radio-api.js";
+import { handleTalentDigestApiRoute } from "./talent-digest-api.js";
 
 export { MusicRadioRoomDO };
 
@@ -1226,6 +1227,10 @@ export default {
     const url = new URL(request.url);
 
     // -4. User Auth (/auth/*), Watch History API (/api/user/*), and Internal Sync API (/api/internal/*)
+    if (url.pathname.startsWith("/api/daily-digest/")) {
+      const tdRes = await handleTalentDigestApiRoute(request, url, ctx);
+      if (tdRes) return tdRes;
+    }
     if (
       url.pathname.startsWith("/auth/") ||
       url.pathname.startsWith("/api/user/") ||
