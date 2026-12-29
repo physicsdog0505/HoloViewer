@@ -1240,6 +1240,7 @@ const TALENT_MASCOT_MAP={
   ayame:'/assets/oshi/mascots/mascot_10_poyoyo.svg',
   roboco:'/assets/oshi/mascots/mascot_02_robosa.svg',
   robocosan:'/assets/oshi/mascots/mascot_02_robosa.svg',
+  azki:'/assets/oshi/mascots/mascot_03_kaitakusha.svg',
   pekora:'/assets/oshi/mascots/mascot_16_nousagi.svg',
   subaru:'/assets/oshi/mascots/mascot_12_subarudoduck.svg',
   suisei:'/assets/oshi/mascots/mascot_05_takoyaki.svg',

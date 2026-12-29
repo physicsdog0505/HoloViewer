@@ -347,8 +347,8 @@
       const lowerRaw = String(channelName).toLowerCase();
       const compactLower = lowerRaw.replace(/\s+/g, "");
       for (const pref of latinChannelPrefixes) {
-        const reWord = new RegExp("\\b" + escapeRegExp(pref) + "\\s+ch\\b", "i");
-        const reCompact = new RegExp("(?:^|[^a-z0-9])" + escapeRegExp(pref) + "ch(?:\\.|[^a-z0-9]|$)", "i");
+        const reWord = new RegExp("\\b" + escapeRegExp(pref) + "\\s+(?:ch|channel)\\b", "i");
+        const reCompact = new RegExp("(?:^|[^a-z0-9])" + escapeRegExp(pref) + "(?:ch|channel)(?:\\.|[^a-z0-9]|$)", "i");
         if (reWord.test(lowerRaw) || reCompact.test(compactLower)) return true;
       }
       return false;
@@ -422,7 +422,7 @@
     return false;
   }
 
-  function extractMatchedItemsFromMonth(monthJson, matcher) {
+  function extractMatchedItemsFromMonth(monthJson, matcher, isPreSliced) {
     if (!monthJson || typeof monthJson !== "object" || !monthJson.days) return [];
     const daysObj = monthJson.days;
     const dayKeys = Array.isArray(daysObj)
@@ -451,7 +451,7 @@
         const vid = sr.video_id || "";
         const hitTier1 = vid ? matcher.matchesVideoIds([vid]) : false;
         const hitTier2 = matcher.matchesChannelName(sr.channel_name);
-        if (hitTier1 || hitTier2) {
+        if (isPreSliced || hitTier1 || hitTier2) {
           if (vid) memberOwnedDayVids.add(vid);
           if (sr.verification_status !== "unverified" && (sr.summary || sr.public_summary)) {
             matchedStreams.push(sr);
@@ -464,14 +464,16 @@
         if (!an) return;
         const vids = Array.isArray(an.video_ids) ? an.video_ids.filter(Boolean) : [];
         const names = Array.isArray(an.member_names) ? an.member_names.filter(Boolean) : [];
-        const hit = matcher.matchesVideoIds(vids) || matcher.matchesMemberNames(names);
-        if (!hit) return;
-        // Strict single-Oshi purity: exclude multi-member roundups AND announcements belonging to another member's stream unless this member is in the title
-        const anyOwnedVid = vids.some((v) => memberOwnedDayVids.has(v));
-        const allOwnedVids = vids.length > 0 && vids.every((v) => memberOwnedDayVids.has(v));
-        const titleMentionsMember = matcher.matchesText(an.short_title || an.title || "");
-        if (!allOwnedVids && names.length > 3) return;
-        if (!anyOwnedVid && !titleMentionsMember) return;
+        if (!isPreSliced) {
+          const hit = matcher.matchesVideoIds(vids) || matcher.matchesMemberNames(names);
+          if (!hit) return;
+          // Strict single-Oshi purity: exclude multi-member roundups AND announcements belonging to another member's stream unless this member is in the title
+          const anyOwnedVid = vids.some((v) => memberOwnedDayVids.has(v));
+          const allOwnedVids = vids.length > 0 && vids.every((v) => memberOwnedDayVids.has(v));
+          const titleMentionsMember = matcher.matchesText(an.short_title || an.title || "");
+          if (!allOwnedVids && names.length > 3) return;
+          if (!anyOwnedVid && !titleMentionsMember) return;
+        }
         const sig = an.editorial_signals || {};
         const imp = Number(sig.importance || 4);
         const str = Number(sig.announcement_strength || 4);
@@ -497,11 +499,13 @@
         if (!st) return;
         const vids = Array.isArray(st.video_ids) ? st.video_ids.filter(Boolean) : [];
         const names = Array.isArray(st.member_names) ? st.member_names.filter(Boolean) : [];
-        const hit = matcher.matchesVideoIds(vids) || matcher.matchesMemberNames(names);
-        if (!hit) return;
-        // Strict single-Oshi purity: ONLY keep solo stories (drop multi-member editorial bundles; member's own stream summary handles those days cleanly)
-        const allOwnedVids = vids.length > 0 && vids.every((v) => memberOwnedDayVids.has(v));
-        if (!(names.length <= 1 && (allOwnedVids || names.length === 1))) return;
+        if (!isPreSliced) {
+          const hit = matcher.matchesVideoIds(vids) || matcher.matchesMemberNames(names);
+          if (!hit) return;
+          // Strict single-Oshi purity: ONLY keep solo stories (drop multi-member editorial bundles; member's own stream summary handles those days cleanly)
+          const allOwnedVids = vids.length > 0 && vids.every((v) => memberOwnedDayVids.has(v));
+          if (!(names.length <= 1 && (allOwnedVids || names.length === 1))) return;
+        }
         const sig = st.editorial_signals || {};
         const imp = Number(sig.importance || 3);
         const str = Number(sig.announcement_strength || 0);
@@ -746,7 +750,7 @@
           Object.assign(opts.data.talent, edgePayload.talent);
         }
         const edgeMatcher = buildMemberMatcher(edgePayload.talent ? { talent: edgePayload.talent, vods: opts.data && opts.data.vods } : opts.data);
-        const edgeItems = extractMatchedItemsFromMonth(edgePayload, edgeMatcher);
+        const edgeItems = extractMatchedItemsFromMonth(edgePayload, edgeMatcher, true);
         return {
           items: edgeItems,
           totalMatched: edgeItems.length,
