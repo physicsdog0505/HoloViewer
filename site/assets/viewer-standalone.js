@@ -3077,6 +3077,7 @@ function pttToLatest(){
  pttFollowing=true;
 }
 function resetPttFeed(){
+ vodPttWindow.reset();
  pttLoaded=false;
  pttFollowing=true;
  pttNewest.hidden=true;
@@ -3189,24 +3190,24 @@ async function loadPttDayWindowRows(day,startMs,endMs){
  const incomplete=!reachedEnd&&Boolean(lastEnvelope?.page?.has_more);
  return {rows:dedupeArchiveRows(rows),pages,incomplete,envelope:lastEnvelope,source:'history'};
 }
-function buildVodPttPresentationTimes(rows){
+function buildVodPttPresentationTimes(rows,epochs=rows.map(row=>Date.parse(String(row?.occurred_at||'')))){
  const times=new Array(rows.length);
  let index=0;
  while(index<rows.length){
-  const raw=Date.parse(String(rows[index]?.occurred_at||''));
+  const raw=epochs[index];
   const minuteStart=Math.floor(raw/60000)*60000;
   let end=index+1;
   while(end<rows.length){
-   const next=Date.parse(String(rows[end]?.occurred_at||''));
+   const next=epochs[end];
    if(Math.floor(next/60000)*60000!==minuteStart)break;
    end+=1;
   }
   const count=end-index;
   const minuteOnly=Array.from({length:count},(_,offset)=>
-   Date.parse(String(rows[index+offset]?.occurred_at||''))===minuteStart
+   epochs[index+offset]===minuteStart
   ).every(Boolean);
   for(let offset=0;offset<count;offset++){
-   const occurred=Date.parse(String(rows[index+offset]?.occurred_at||''));
+   const occurred=epochs[index+offset];
    times[index+offset]=minuteOnly
     ?minuteStart+Math.floor(offset*60000/Math.max(1,count))
     :occurred;
@@ -3226,13 +3227,85 @@ function vodPttVisibleCountAt(rows,absoluteMs,presentationTimes=null){
  }
  return low;
 }
+// Keep the full timeline in memory. Only rows around the viewport enter
+// the DOM. Offscreen heights are estimates; anchor to an actual visible
+// row across window shifts so wrapped messages never accumulate drift.
+function createVodPttWindow(feed,makeRow){
+ const before=document.createElement('div'),after=document.createElement('div');
+ for(const spacer of [before,after])spacer.setAttribute('aria-hidden','true');
+ const estimate=34;
+ let start=0,end=0,source=null,count=0;
+ function reset(){
+  source=null;
+  start=end=count=0;
+  feed.style.removeProperty('overflow-anchor');
+ }
+ function draw(rows,visible,tail){
+  if(!visible){
+   reset();
+   feed.replaceChildren();
+   return;
+  }
+  const capacity=Math.max(120,Math.ceil(feed.clientHeight/18)+60);
+  const same=source===rows&&before.parentNode===feed;
+  let first=0,anchor=null,offset=0;
+  if(tail)first=Math.max(0,visible-capacity);
+  else if(same){
+   const y=feed.getBoundingClientRect().top;
+   const top=before.getBoundingClientRect().bottom;
+   const bottom=after.getBoundingClientRect().top;
+   if(y<top-1)first=Math.max(0,start-Math.ceil((top-y)/estimate)-30);
+   else if(y>=bottom)first=end+Math.floor((y-bottom)/estimate)-30;
+   else{
+    let i=start;
+    anchor=before.nextElementSibling;
+    while(anchor!==after&&anchor.getBoundingClientRect().bottom<=y){
+     anchor=anchor.nextElementSibling;
+     i++;
+    }
+    if(anchor===after)anchor=null;
+    if(anchor)offset=anchor.getBoundingClientRect().top;
+    first=(i-start>=15&&bottom-y>=feed.clientHeight+300)?start:i-30;
+   }
+  }
+  first=Math.max(0,Math.min(first,visible-capacity));
+  const last=Math.min(first+capacity,visible);
+  if(same&&first===start&&last===end&&visible===count)return;
+  if(!same){
+   feed.style.overflowAnchor='none';
+   feed.replaceChildren(before,after);
+   start=end=first;
+  }
+  // Keep overlapping nodes and their link handlers intact.
+  while(start<end&&start<first){before.nextElementSibling.remove();start++}
+  while(end>start&&end>last){after.previousElementSibling.remove();end--}
+  if(start===end)start=end=first;
+  while(start>first)before.after(makeRow(rows[--start]));
+  while(end<last)after.before(makeRow(rows[end++]));
+  before.style.height=(start*estimate)+'px';
+  after.style.height=((visible-end)*estimate)+'px';
+  source=rows;
+  count=visible;
+  if(tail)feed.scrollTop=feed.scrollHeight;
+  else if(anchor?.parentNode===feed)feed.scrollTop+=anchor.getBoundingClientRect().top-offset;
+ }
+ function scroll(){
+  if(source&&before.parentNode===feed)draw(source,count,false);
+ }
+ return {draw,scroll,reset};
+}
+const vodPttWindow=createVodPttWindow(pttFeed,pttRow);
 function setVodPttRows(rows){
- pttVodRows=(Array.isArray(rows)?rows:[]).filter(row=>
-  row&&typeof row.content==='string'&&Number.isFinite(Date.parse(String(row.occurred_at||'')))
- ).slice().sort((a,b)=>
-  Date.parse(String(a.occurred_at||''))-Date.parse(String(b.occurred_at||''))||
-  String(pttKey(a)).localeCompare(String(pttKey(b))));
- pttVodPresentationTimes=buildVodPttPresentationTimes(pttVodRows);
+ vodPttWindow.reset();
+ const entries=[];
+ for(const row of Array.isArray(rows)?rows:[]){
+  if(!row||typeof row.content!=='string')continue;
+  const time=Date.parse(String(row.occurred_at||''));
+  if(Number.isFinite(time))entries.push({row,time,key:String(pttKey(row))});
+ }
+ entries.sort((a,b)=>a.time-b.time||a.key.localeCompare(b.key));
+ pttVodRows=entries.map(entry=>entry.row);
+ pttVodPresentationTimes=buildVodPttPresentationTimes(pttVodRows,entries.map(entry=>entry.time));
  pttVodVisibleCount=0;
  pttVodLastSample=null;
  pttFeed.replaceChildren();
@@ -3255,15 +3328,8 @@ function syncVodPttTimeline({forceFollow=false}={}){
  pttVodLastSample={seconds:currentSeconds,wallMs:now,playing};
 
  const visible=vodPttVisibleCountAt(pttVodRows,absoluteMs,pttVodPresentationTimes);
- if(visible!==pttVodVisibleCount){
-  if(visible>pttVodVisibleCount){
-   const fragment=document.createDocumentFragment();
-   for(let i=pttVodVisibleCount;i<visible;i++)fragment.append(pttRow(pttVodRows[i]));
-   if(pttFeed.querySelector('.ptt-empty'))pttFeed.replaceChildren();
-   pttFeed.append(fragment);
-  }else{
-   pttFeed.replaceChildren(...pttVodRows.slice(0,visible).map(pttRow));
-  }
+ if(visible!==pttVodVisibleCount||seeked){
+  vodPttWindow.draw(pttVodRows,visible,seeked||pttFollowing);
   pttVodVisibleCount=visible;
  }
  if(!visible&&!pttFeed.children.length){
@@ -4727,6 +4793,7 @@ pttFontSize.addEventListener('input',()=>{
  try{localStorage.setItem('holoviewer-viewer-ptt-font',String(size))}catch{}
 });
 pttFeed.addEventListener('scroll',()=>{
+ vodPttWindow.scroll();
  // Layout/fullscreen/ResizeObserver can change scrollTop without user intent.
  // Only explicit user scroll gestures are allowed to change follow state.
  if(pttLayoutTransitionDepth>0||!hasPttUserScrollIntent())return;
@@ -4745,6 +4812,7 @@ pttFeed.addEventListener('touchstart',()=>markPttUserScrollIntent(2400),{passive
 pttFeed.addEventListener('pointerdown',()=>markPttUserScrollIntent(2400),{passive:true});
 if('ResizeObserver' in window){
  pttResizeObserver=new ResizeObserver(()=>{
+  vodPttWindow.scroll();
   if(pttFollowing)repinPttAfterLayout({force:true});
  });
  pttResizeObserver.observe(pttFeed);
