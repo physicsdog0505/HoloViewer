@@ -19,7 +19,7 @@
   "track_count": 3,
   "playable_track_count": 3,
   "talk_chapter_count": 6,
-  "clip_count": 12,
+  "clip_count": 13,
   "tracks": [
     {
       "track_index": 1,
@@ -218,6 +218,19 @@
       "channel_name": "エピログch【ホロライブ切り抜きエピソードログ】",
       "published_at": null,
       "duration_seconds": 595,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kdyqYIxRncc",
+      "title": "【週間 12/21〜12/27】ホロライブ草コメントランキング TOP30 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 1792,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,

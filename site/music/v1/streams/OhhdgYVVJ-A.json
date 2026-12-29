@@ -24,7 +24,7 @@
   "track_count": 2,
   "playable_track_count": 2,
   "talk_chapter_count": 0,
-  "clip_count": 18,
+  "clip_count": 21,
   "tracks": [
     {
       "track_index": 1,
@@ -67,6 +67,19 @@
       "channel_name": "Hololive台灣應援烤肉屋",
       "published_at": null,
       "duration_seconds": 13,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9SaWd6idnQw",
+      "title": "Miko Wanted Suisei To Do This Part (Hoshimachi Suisei / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 385,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,
@@ -205,6 +218,19 @@
       "needs_gemini_match": true
     },
     {
+      "clip_video_id": "e4WsCSQ3UkA",
+      "title": "Suisei On New Gen 0 Original Song (Hoshimachi Suisei / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 428,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
       "clip_video_id": "kpehhR_17kI",
       "title": "みこちの楽曲が一番難しかった!? すいちゃんが明かす0期生ライブの裏話【さくらみこ/星街すいせい/ホロライブ切り抜き】",
       "channel_name": "みこち切り抜き本舗【さくらみこ切り抜き】",
@@ -236,6 +262,19 @@
       "channel_name": "Hololive台灣應援烤肉屋",
       "published_at": null,
       "duration_seconds": 28,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "stir9CnawnA",
+      "title": "みこち0期生ライブ振り返りと好きすぎて滅!の裏話【さくらみこ/ホロライブ切り抜き】",
+      "channel_name": "ホロDEV_ISの部屋",
+      "published_at": null,
+      "duration_seconds": 1221,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,

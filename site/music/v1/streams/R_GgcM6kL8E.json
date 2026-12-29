@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 1,
-  "clip_count": 1,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -119,6 +119,19 @@
       "channel_name": "ぺこららら【ホロライブ切り抜き】",
       "published_at": null,
       "duration_seconds": 3557,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KZdPyFUnAtQ",
+      "title": "ノエルがぺこらのクリスマス凸待ちや、ぺこらへのプレゼント企画の裏話をいろいろ語る【ホロライブ切り抜き/白銀ノエル/兎田ぺこら/宝鐘マリン/綺々羅々ヴィヴィ】",
+      "channel_name": "ぺこららら【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 1244,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,
