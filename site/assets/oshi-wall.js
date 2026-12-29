@@ -137,7 +137,19 @@
     }
 
     const mode = getCurrentThemeMode();
+    const TALENT_ZONE_ROUTES = {
+      "01_tokino_sora": "/sora/",
+      "02_roboco_san": "/robocosan/",
+      "02_roboco": "/robocosan/",
+      "03_azki": "/azki/",
+      "04_sakura_miko": "/miko/",
+      "05_hoshimachi_suisei": "/suisei/",
+      "10_nakiri_ayame": "/ayame/",
+      "12_oozora_subaru": "/subaru/",
+      "16_usada_pekora": "/pekora/",
+    };
     for (const m of filtered) {
+      const zoneHref = TALENT_ZONE_ROUTES[m.member_key] || "";
       const activeVar = "default";
       const vObj = (m.variants && m.variants.default) || {};
       const palette = (mode === "dark" ? vObj.dark : vObj.light) || vObj.light || {};
@@ -169,7 +181,16 @@
 
       const names = el("div", "oshi-skin-names");
       names.appendChild(el("span", "oshi-skin-no", `#${m.no} · ${m.unit || m.branch}`));
-      names.appendChild(el("h3", "oshi-skin-title", m.name_jp));
+      if (zoneHref) {
+        const h3 = el("h3", "oshi-skin-title");
+        const titleA = el("a", "oshi-skin-title-link", m.name_jp);
+        titleA.href = zoneHref;
+        titleA.title = `前往 ${m.name_zh || m.name_jp} 推し專區`;
+        h3.appendChild(titleA);
+        names.appendChild(h3);
+      } else {
+        names.appendChild(el("h3", "oshi-skin-title", m.name_jp));
+      }
       names.appendChild(el("span", "oshi-skin-sub", `${m.name_zh || ""}${m.nickname_zh && m.nickname_zh !== m.name_zh ? " · " + m.nickname_zh : ""}`));
       head.appendChild(names);
 
@@ -255,6 +276,12 @@
         renderAll();
       });
       actions.appendChild(primaryBtn);
+      if (zoneHref) {
+        const zoneLink = el("a", "oshi-btn-zone", "進入專區 →");
+        zoneLink.href = zoneHref;
+        zoneLink.title = `前往 ${m.name_zh || m.name_jp} 推し專區`;
+        actions.appendChild(zoneLink);
+      }
       card.appendChild(actions);
 
       grid.appendChild(card);
