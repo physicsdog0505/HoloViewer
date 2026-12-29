@@ -742,7 +742,11 @@
         } catch (_) {}
       }
       if (edgePayload && edgePayload.days) {
-        const edgeItems = extractMatchedItemsFromMonth(edgePayload, matcher);
+        if (edgePayload.talent && opts.data && opts.data.talent && !opts.data.talent.name_zh) {
+          Object.assign(opts.data.talent, edgePayload.talent);
+        }
+        const edgeMatcher = buildMemberMatcher(edgePayload.talent ? { talent: edgePayload.talent, vods: opts.data && opts.data.vods } : opts.data);
+        const edgeItems = extractMatchedItemsFromMonth(edgePayload, edgeMatcher);
         return {
           items: edgeItems,
           totalMatched: edgeItems.length,

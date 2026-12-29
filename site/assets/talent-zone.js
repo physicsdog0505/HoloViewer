@@ -1326,7 +1326,7 @@
     }
     if (!document.querySelector('script[src*="/assets/talent-zone-news.js"]')) {
       const sc = document.createElement("script");
-      sc.src = "/assets/talent-zone-news.js?v=6090e19c";
+      sc.src = "/assets/talent-zone-news.js?v=8dc44d1d";
       sc.onload = () => {
         bulletinAssetsLoading = false;
         mountBulletinBoard();
@@ -1338,15 +1338,22 @@
     }
   }
 
-  function mountBulletinBoard() {
-    if (!state.data) return;
+  let bulletinMountedLang = null;
+  function mountBulletinBoard(forceRemount) {
+    const slug = (root && root.dataset && root.dataset.talent) || "";
+    const payload = state.data || (slug ? { talent: { slug }, vods: [] } : null);
+    if (!payload) return;
     if (!window.HoloTalentZoneNews) {
       ensureBulletinAssetsAndMount();
       return;
     }
+    const curLang = i18n.getLang();
     const hero = document.getElementById("tzHero");
     const newsStrip = document.getElementById("tzNewsStrip");
     let slot = document.getElementById("tzRecentNewsSection");
+    if (!forceRemount && bulletinMountedLang === curLang && slot && slot.classList.contains("is-ready")) {
+      return;
+    }
     const isNoArt = Boolean(hero && hero.classList.contains("tz-hero--no-art"));
     if (!slot) {
       slot = document.createElement("section");
@@ -1361,10 +1368,11 @@
       }
     }
     if (!slot) return;
+    bulletinMountedLang = curLang;
     window.HoloTalentZoneNews.mount({
       container: slot,
-      data: state.data,
-      lang: i18n.getLang(),
+      data: payload,
+      lang: curLang,
       onLoaded: (res) => {
         if (isNoArt && hero) {
           hero.classList.toggle("tz-hero--has-board", Boolean(res && res.items && res.items.length));
@@ -4101,8 +4109,9 @@
     readUrlState();
     bindEvents();
     setupTabsScrollHint();
+    mountBulletinBoard(false);
     try {
-      const res = await fetch(indexUrl, { cache: "no-cache" });
+      const res = await fetch(indexUrl, { cache: "default" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
       state.data = data;
@@ -4112,7 +4121,7 @@
       renderHero();
       setupHeroCarousel();
       renderNewsStrip();
-      mountBulletinBoard();
+      mountBulletinBoard(false);
       renderRecentStrip();
       renderActiveView();
       fetchLiveAndUpcoming();
@@ -4120,7 +4129,7 @@
         hintBtnLabelSync();
         renderHero();
         renderNewsStrip();
-        mountBulletinBoard();
+        mountBulletinBoard(true);
         renderLiveStrip();
         renderRecentStrip();
         renderActiveView();
