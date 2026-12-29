@@ -19,7 +19,7 @@
   "track_count": 22,
   "playable_track_count": 22,
   "talk_chapter_count": 4,
-  "clip_count": 2,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -415,6 +415,19 @@
       "channel_name": "ホロライブの森【ホロライブ切り抜き】",
       "published_at": null,
       "duration_seconds": 8,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iNEUM1Lx1Sw",
+      "title": "『可愛いくしゃみ』がクセになるホロメンまとめ【ホロライブ切り抜き/ホロライブ/大神ミオ/猫又おかゆ/儒烏風亭らでん/響咲リオナ 】#shorts",
+      "channel_name": "ホロまる【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 34,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,

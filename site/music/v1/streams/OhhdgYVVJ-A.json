@@ -24,7 +24,7 @@
   "track_count": 2,
   "playable_track_count": 2,
   "talk_chapter_count": 0,
-  "clip_count": 17,
+  "clip_count": 18,
   "tracks": [
     {
       "track_index": 1,
@@ -171,6 +171,19 @@
       "channel_name": "Fir3k0",
       "published_at": null,
       "duration_seconds": 287,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d8fUjXw3HQI",
+      "title": "【教訓吹雪隊】明明是打算教訓吹雪的 怎麼變成在獎勵她了w |【 hololive / 白上吹雪】",
+      "channel_name": "亥華です",
+      "published_at": null,
+      "duration_seconds": 616,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,
