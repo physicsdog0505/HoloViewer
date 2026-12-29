@@ -1,4 +1,5 @@
 'use strict';
+const HOME_TAIPEI_DAY_FORMATTER=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'});
 const config=window.HOLOVIEWER_CONFIG||{};
 const WATCHALONG_STATIC_BASE=String(config.watchalongStaticBase||'').replace(/\/$/,'');
 function watchalongStaticUrl(path){if(!/^https:\/\//.test(WATCHALONG_STATIC_BASE))throw new Error('Watchalong Static Assets 未設定');return WATCHALONG_STATIC_BASE+path}
@@ -925,7 +926,6 @@ function homeLifecycleBucket(item){
  if(lifecycle==='ended')return 'ended';
  return 'unknown';
 }
-const HOME_TAIPEI_DAY_FORMATTER=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'});
 function homeTaipeiDayForTimestamp(raw){
  const ms=Date.parse(String(raw||'').trim());
  if(!Number.isFinite(ms))return '';
@@ -955,7 +955,7 @@ function homeTodayLifecycleBucket(item,today=taipeiDay()){
  if(bucket!=='ended')return bucket;
  return homeEndedInTodayScope(item,today)?'ended':'unknown';
 }
-function homeCard(item,container,{collabMap=homeCollabByVideo,history=false}={}){
+function homeCard(item,container,{collabMap=homeCollabByVideo,history=false,account=null}={}){
  if(!item||! /^[A-Za-z0-9_-]{11}$/.test(item.video_id||''))return;
  if(history&&String(item.lifecycle_state||item.state||'').toLowerCase()!=='ended')return;
  const id=item.video_id;const lifecycle=String(item.lifecycle_state||'unknown').toLowerCase();
@@ -989,7 +989,7 @@ function homeCard(item,container,{collabMap=homeCollabByVideo,history=false}={})
  const bookmark=node('button',undefined,'card-bookmark-btn');bookmark.type='button';bookmark.dataset.bookmarkVideoId=id;bookmark.dataset.bookmarkIconOnly='1';
  const isSavedVid=Boolean(window.HoloUser?.isFavoriteVideo?.(id));
  bookmark.classList.toggle('is-saved',isSavedVid);bookmark.setAttribute('aria-pressed',String(isSavedVid));
- const bmLabel=isSavedVid?'已收藏（點擊取消收藏）':(window.HoloUser?.getState?.().authenticated?'收藏影片':'登入後可收藏影片');
+ const bmLabel=isSavedVid?'已收藏（點擊取消收藏）':((account||window.HoloUser?.getState?.())?.authenticated?'收藏影片':'登入後可收藏影片');
  bookmark.title=bmLabel;bookmark.setAttribute('aria-label',bmLabel);
  if(window.HoloUser?.makeBookmarkSvg)bookmark.append(window.HoloUser.makeBookmarkSvg(isSavedVid));
  bookmark.addEventListener('click',event=>{
@@ -1069,7 +1069,12 @@ function homeCard(item,container,{collabMap=homeCollabByVideo,history=false}={})
  card.addEventListener('keydown',event=>{if((event.key==='Enter'||event.key===' ')&&event.target.matches('[data-youtube-href]')){event.preventDefault();event.stopPropagation();window.open(event.target.dataset.youtubeHref,'_blank','noopener,noreferrer')}});
  if(!history&&isFavChannel)container.prepend(card);else container.append(card);
 }
-function homeRail(items){const box=$('live-channel-list');box.replaceChildren();const seen=new Set();
+let homeRailSignature=null;
+function homeRail(items){
+ const signature=JSON.stringify(items.map(item=>[item,homeAvatarUrl(item)]));
+ if(signature===homeRailSignature){applyHomeFilter();return}
+ homeRailSignature=signature;
+ const box=$('live-channel-list');box.replaceChildren();const seen=new Set();
  items.forEach(item=>{const id=item.video_id;if(!/^[A-Za-z0-9_-]{11}$/.test(id||''))return;const key=item.channel_id||item.channel_name||item.channel_title||id;if(seen.has(key))return;seen.add(key);
  const link=node('a',undefined,'live-channel-rail-item');link.href='#stream-'+id;link.dataset.liveVideoId=id;link.dataset.channelId=String(item.channel_id||'');link.dataset.group=String(item.group||item.channel_group||'other').toLowerCase();link.dataset.contentTypes=classifyHomeStreamContentTypes(item).join(' ');
  const avatar=node('span',undefined,'live-channel-avatar');const name=String(item.channel_title||item.channel_name||'頻道資訊待補');
@@ -1252,47 +1257,51 @@ async function ensureLiveRail(){
 window.hvEnsureLiveRail=ensureLiveRail;
 // Card identity is local to each bucket. Keep the original favorite-prepend
 // ordering and refresh event closures when their input changes.
-const homeCardState=new WeakMap();
-function reconcileHomeCards(container,items){
- const previous=new Map([...container.children].map(card=>[card.dataset.multiviewId,card]));
- const favorites=[],regular=[];
- for(const item of items){
-  const id=item.video_id;
-  if(!/^[A-Za-z0-9_-]{11}$/.test(id||''))continue;
-  const favorite=Boolean(item.channel_id&&window.HoloUser?.isFavoriteChannel?.(String(item.channel_id)));
-  const input=JSON.stringify([item,homeAvatarUrl(item),favorite,window.HoloUser?.isFavoriteVideo?.(id),
-   window.HoloUser?.getState?.().authenticated,Boolean(window.HoloUser?.makeBookmarkSvg)]);
-  const event=homeCollabByVideo.get(id);
-  const collab=JSON.stringify(event);
-  let card=previous.get(id);
-  previous.delete(id);
-  const state=homeCardState.get(card);
-  if(state?.input!==input){
-   const fragment=document.createDocumentFragment();
-   homeCard(item,fragment);
-   card=fragment.firstElementChild;
-  }else if(state.collab!==collab){
-   card.querySelector('.stream-collab-entry')?.remove();
-   const button=collabEntry(event);
-   if(button)card.append(button);
+function createHomeCardRenderer(){
+ const homeCardState=new WeakMap();
+ return function reconcile(container,items,account){
+  const previous=new Map([...container.children].map(card=>[card.dataset.multiviewId,card]));
+  const favorites=[],regular=[];
+  for(const item of items){
+   const id=item.video_id;
+   if(!/^[A-Za-z0-9_-]{11}$/.test(id||''))continue;
+   const favorite=Boolean(item.channel_id&&window.HoloUser?.isFavoriteChannel?.(String(item.channel_id)));
+   const input=JSON.stringify([item,homeAvatarUrl(item),favorite,window.HoloUser?.isFavoriteVideo?.(id),
+    account.authenticated,Boolean(window.HoloUser?.makeBookmarkSvg)]);
+   const event=homeCollabByVideo.get(id);
+   const collab=JSON.stringify(event);
+   let card=previous.get(id);
+   previous.delete(id);
+   const state=homeCardState.get(card);
+   if(state?.input!==input){
+    const fragment=document.createDocumentFragment();
+    homeCard(item,fragment,{account});
+    card=fragment.firstElementChild;
+   }else if(state.collab!==collab){
+    card.querySelector('.stream-collab-entry')?.remove();
+    const button=collabEntry(event);
+    if(button)card.append(button);
+   }
+   homeCardState.set(card,{input,collab});
+   (favorite?favorites:regular).push(card);
   }
-  homeCardState.set(card,{input,collab});
-  (favorite?favorites:regular).push(card);
- }
- const ordered=favorites.reverse().concat(regular);
- const keep=new Set(ordered);
- for(const old of [...container.children])if(!keep.has(old))old.remove();
- let cursor=container.firstElementChild;
- for(const card of ordered){
-  if(card===cursor)cursor=cursor.nextElementSibling;
-  else container.insertBefore(card,cursor);
- }
+  const ordered=favorites.reverse().concat(regular);
+  const keep=new Set(ordered);
+  for(const old of [...container.children])if(!keep.has(old))old.remove();
+  let cursor=container.firstElementChild;
+  for(const card of ordered){
+   if(card===cursor)cursor=cursor.nextElementSibling;
+   else container.insertBefore(card,cursor);
+  }
+ };
 }
+const reconcileHomeCards=createHomeCardRenderer();
 function renderHomeRows(rows){
  homeCatalogRows=rows;
  customCatalogCache=rows;
  window.hvCustomCatalog?.(rows);
  const buckets=homeBuckets(rows);
+ const account=window.HoloUser?.getState?.()||{};
  for(const key of Object.keys(buckets)){
   const el=$('home-'+key);
   if(key==='unknown'){
@@ -1300,7 +1309,7 @@ function renderHomeRows(rows){
    $('home-unknown-section').hidden=true;
    continue;
   }
-  reconcileHomeCards(el,buckets[key]);
+  reconcileHomeCards(el,buckets[key],account);
   $('home-'+key+'-section').hidden=!el.children.length;
  }
  const allowed=new Set(rows.map(item=>item.video_id));
@@ -1331,13 +1340,23 @@ function homeEndTimestamp(item){
  return obs!==null&&(start===null||obs>=start)?obs:null;
 }
 function homeStableId(item){return String(item?.video_id||'')}
+// Per-render projections only. Never cache a response or change fetch scheduling.
+function createRowIndex(project){
+ const values=new Map();
+ return row=>{
+  if(!values.has(row))values.set(row,project(row));
+  return values.get(row);
+ };
+}
 function homeBuckets(rows){
+ const today=taipeiDay();
+ const start=createRowIndex(homeStartTimestamp),end=createRowIndex(homeEndTimestamp);
  const buckets={live:[],upcoming:[],unknown:[],ended:[]};
  rows.forEach(item=>{
-  buckets[homeTodayLifecycleBucket(item)].push(item);
+  buckets[homeTodayLifecycleBucket(item,today)].push(item);
  });
  const chronological=(a,b)=>{
-  const at=homeStartTimestamp(a),bt=homeStartTimestamp(b);
+  const at=start(a),bt=start(b);
   if(at===null&&bt!==null)return 1;
   if(at!==null&&bt===null)return -1;
   if(at!==null&&bt!==null&&at!==bt)return at-bt;
@@ -1347,11 +1366,11 @@ function homeBuckets(rows){
  buckets.upcoming.sort(chronological);
  buckets.unknown.sort(chronological);
  buckets.ended.sort((a,b)=>{
-  const ae=homeEndTimestamp(a),be=homeEndTimestamp(b);
+  const ae=end(a),be=end(b);
   const aVerified=ae!==null,bVerified=be!==null;
   if(aVerified!==bVerified)return aVerified?-1:1;
-  const av=aVerified?ae:homeStartTimestamp(a);
-  const bv=bVerified?be:homeStartTimestamp(b);
+  const av=aVerified?ae:start(a);
+  const bv=bVerified?be:start(b);
   if(av===null&&bv!==null)return 1;
   if(av!==null&&bv===null)return -1;
   if(av!==null&&bv!==null&&av!==bv)return bv-av;
@@ -1400,7 +1419,7 @@ $('timeHubPrev').onclick=()=>{timeHubMonth=timeHubMonthShift(timeHubMonth,-1);ti
 $('timeHubNext').onclick=()=>{timeHubMonth=timeHubMonthShift(timeHubMonth,1);timeHubSelected='';renderTimeHub()};
 $('timeHub').addEventListener('click',event=>{if(event.target===$('timeHub'))$('timeHub').close()});
 
-function taipeiDay(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const o=Object.fromEntries(p.filter(x=>x.type!=='literal').map(x=>[x.type,x.value]));return o.year+'-'+o.month+'-'+o.day}
+function taipeiDay(){const p=HOME_TAIPEI_DAY_FORMATTER.formatToParts(new Date());const o=Object.fromEntries(p.filter(x=>x.type!=='literal').map(x=>[x.type,x.value]));return o.year+'-'+o.month+'-'+o.day}
 function shiftDay(day,delta){const date=new Date(day+'T00:00:00Z');date.setUTCDate(date.getUTCDate()+delta);return date.toISOString().slice(0,10)}
 function historyBounds(){const today=taipeiDay();return {latest:shiftDay(today,-1)}}
 function historyDateValid(day){const b=historyBounds();return /^\d{4}-\d{2}-\d{2}$/.test(day)&&day<=b.latest}
@@ -1644,11 +1663,15 @@ async function youtubeHistoryPayloadsForTaipeiMonth(month){
  }
  return payloads;
 }
+function historyStartIndex(){
+ return createRowIndex(item=>Date.parse(String(item.actual_start||item.scheduled_start||0)));
+}
 function uniqueSortedHistoryRows(rows){
+ const start=historyStartIndex();
  const seen=new Set();
  return rows.map(normalizeYoutubeHistoryVideo)
   .filter(row=>row&&!seen.has(row.video_id)&&seen.add(row.video_id))
-  .sort((a,b)=>Date.parse(String(b.actual_start||b.scheduled_start||0))-Date.parse(String(a.actual_start||a.scheduled_start||0))||String(b.video_id).localeCompare(String(a.video_id)));
+  .sort((a,b)=>start(b)-start(a)||String(b.video_id).localeCompare(String(a.video_id)));
 }
 let historyHubMonth='';
 let historyHubSelected='';
@@ -2117,16 +2140,18 @@ function historyContentAliasGroups(registry){
   .map(group=>group.map(value=>normalizeHistorySearchText(value)).filter(Boolean));
 }
 // The static dictionary is replaced as a unit. Do not retain discarded versions.
-const historyAliasIndexes=new WeakMap();
-function historyContentAliasIndex(registry){
- if(historyAliasIndexes.has(registry))return historyAliasIndexes.get(registry);
- const index=new Map();
- for(const group of historyContentAliasGroups(registry)){
-  for(const alias of group)index.set(alias.replace(/ /g,''),group);
- }
- if(registry&&typeof registry==="object")historyAliasIndexes.set(registry,index);
- return index;
-}
+const historyContentAliasIndex=(()=>{
+ const indexes=new WeakMap();
+ return registry=>{
+  if(indexes.has(registry))return indexes.get(registry);
+  const index=new Map();
+  for(const group of historyContentAliasGroups(registry)){
+   for(const alias of group)index.set(alias.replace(/ /g,''),group);
+  }
+  if(registry&&typeof registry==='object')indexes.set(registry,index);
+  return index;
+ };
+})();
 function historyContentAliasPhrases(registry){
  return historyContentAliasGroups(registry)
   .flatMap(group=>group.map(alias=>({alias,tokens:alias.split(' ').filter(Boolean),compact:alias.replace(/ /g,'')})))
@@ -2166,6 +2191,7 @@ function historySearchScore(item,parsed){
  return {matched,keywordMatched,weakHintMatched,allMembers,allKeywords,hostRequested};
 }
 function historySearchRows(items,parsed){
+ const start=historyStartIndex();
  const scored=items.map(item=>({item,score:historySearchScore(item,parsed)}));
  let filtered;
  if(parsed.members.length){
@@ -2179,7 +2205,7 @@ function historySearchRows(items,parsed){
   b.score.weakHintMatched-a.score.weakHintMatched||
   b.score.hostRequested-a.score.hostRequested||
   b.score.keywordMatched-a.score.keywordMatched||
-  Date.parse(String(b.item.actual_start||b.item.scheduled_start||0))-Date.parse(String(a.item.actual_start||a.item.scheduled_start||0))
+  start(b.item)-start(a.item)
  );
  return filtered;
 }

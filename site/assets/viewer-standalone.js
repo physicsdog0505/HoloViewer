@@ -1,4 +1,23 @@
 'use strict';
+// Instantiate each formatter on first use, then share it across timeline ticks.
+const viewerTime=(()=>{
+ const formats=new Map();
+ function format(key,options){
+  if(!formats.has(key))formats.set(key,new Intl.DateTimeFormat(key==='day'?'en-CA':'zh-TW',{timeZone:'Asia/Taipei',...options}));
+  return formats.get(key);
+ }
+ function day(date){
+  const parts=format('day',{year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(date);
+  const out=Object.fromEntries(parts.filter(part=>part.type!=='literal').map(part=>[part.type,part.value]));
+  return out.year+'-'+out.month+'-'+out.day;
+ }
+ function clock(date,seconds=false){
+  const options={hour:'2-digit',minute:'2-digit',hour12:false};
+  if(seconds)options.second='2-digit';
+  return format(seconds?'seconds':'minutes',options).format(date);
+ }
+ return {day,clock};
+})();
 
 const API_BASE=String(window.HOLOVIEWER_CONFIG?.apiBase||'').replace(/\/$/,'');
 const PTT_ARCHIVE_MONTHS=window.HOLOVIEWER_CONFIG?.pttArchiveMonths||{};
@@ -2767,17 +2786,10 @@ liveRefreshButton?.addEventListener('click',()=>{
  void loadCatalog({silent:true,force:true});
 });
 
-function taipeiDay(){
- const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
- const out=Object.fromEntries(parts.filter(part=>part.type!=='literal').map(part=>[part.type,part.value]));
- return out.year+'-'+out.month+'-'+out.day;
-}
+function taipeiDay(){return viewerTime.day(new Date())}
 function taipeiDayForDate(value){
  const date=value instanceof Date?value:new Date(value);
- if(!Number.isFinite(date.getTime()))return '';
- const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(date);
- const out=Object.fromEntries(parts.filter(part=>part.type!=='literal').map(part=>[part.type,part.value]));
- return out.year+'-'+out.month+'-'+out.day;
+ return Number.isFinite(date.getTime())?viewerTime.day(date):'';
 }
 function pttKey(row){
  const aid=String(row?.aid||'').trim().replace(/^#/,'');
@@ -2793,7 +2805,7 @@ function pttRow(row){
  const kindEl=node('span',kind,'ptt-kind'+(kind==='噓'?' boo':kind==='→'?' arrow':''));
  const when=new Date(String(row?.occurred_at||''));
  let clock='';
- if(Number.isFinite(when.getTime()))clock=new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',hour:'2-digit',minute:'2-digit',hour12:false}).format(when);
+ if(Number.isFinite(when.getTime()))clock=viewerTime.clock(when);
  const time=node('span',clock,'ptt-time');
  const floor=Number.isInteger(row?.floor)&&row.floor>0?row.floor:null;
  const floorEl=node('span',floor===null?'':floor+'樓','ptt-floor');
@@ -3044,7 +3056,7 @@ function pttVodMode(){return pttContext.mode==='vod'}
 function pttTimelineClock(ms){
  const date=new Date(ms);
  if(!Number.isFinite(date.getTime()))return '';
- return new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).format(date);
+ return viewerTime.clock(date,true);
 }
 function vodPttCutoffMs(context,seconds,hasPlayed){
  const startMs=Date.parse(String(context?.start||''));
@@ -3290,7 +3302,11 @@ function createVodPttWindow(feed,makeRow){
   else if(anchor?.parentNode===feed)feed.scrollTop+=anchor.getBoundingClientRect().top-offset;
  }
  function scroll(){
-  if(source&&before.parentNode===feed)draw(source,count,false);
+  if(!source||before.parentNode!==feed||!feed.clientHeight)return;
+  // A scrollbar jump into the bottom spacer precedes measurement of the
+  // final wrapped lines. Pin the actual last row once those rows exist.
+  const atEnd=feed.scrollHeight-feed.scrollTop-feed.clientHeight<=1;
+  draw(source,count,atEnd);
  }
  return {draw,scroll,reset};
 }
