@@ -255,6 +255,10 @@
       "name_zh": "方舟：生存進化 ARK",
       "genre": "survival"
     },
+    "arkheron": {
+      "name_zh": "Arkheron",
+      "genre": "action"
+    },
     "arknights-endfield": {
       "name_zh": "明日方舟：終末地 Arknights: Endfield",
       "genre": "rpg"
@@ -394,6 +398,10 @@
     "bloodborne": {
       "name_zh": "血源詛咒 Bloodborne",
       "genre": "action"
+    },
+    "blue-protocol": {
+      "name_zh": "蔚藍協議 Blue Protocol",
+      "genre": "rpg"
     },
     "boku-arubaito": {
       "name_zh": "我、打工啦！！",
@@ -611,6 +619,10 @@
       "name_zh": "Cut That Wire",
       "genre": "party"
     },
+    "cyberpunk-2077": {
+      "name_zh": "電馭叛客 2077 Cyberpunk 2077",
+      "genre": "rpg"
+    },
     "danchro": {
       "name_zh": "在地下城尋求邂逅是否搞錯了什麼 戰鬥編年史",
       "genre": "action"
@@ -690,6 +702,10 @@
     "deeeer-simulator": {
       "name_zh": "非常普通的鹿 DEEEER Simulator",
       "genre": "indie"
+    },
+    "delta-force": {
+      "name_zh": "三角洲行動 Delta Force",
+      "genre": "fps"
     },
     "demon-slayer-sweep-the-board": {
       "name_zh": "鬼滅之刃 成為最強隊士！",
@@ -827,12 +843,20 @@
       "name_zh": "eFootball",
       "genre": "other"
     },
+    "eggy-party": {
+      "name_zh": "蛋仔派對 Eggy Party",
+      "genre": "party"
+    },
     "eiyuden-chronicle-rising": {
       "name_zh": "百英雄傳 崛起",
       "genre": "rpg"
     },
     "elden-ring": {
       "name_zh": "艾爾登法環 Elden Ring",
+      "genre": "action"
+    },
+    "elden-ring-nightreign": {
+      "name_zh": "艾爾登法環：黑夜君臨 Elden Ring Nightreign",
       "genre": "action"
     },
     "elite-onmyoji-miko": {
@@ -866,6 +890,10 @@
     "escape-from-menhera-room": {
       "name_zh": "逃離病嬌女孩的家",
       "genre": "indie"
+    },
+    "escape-from-tarkov": {
+      "name_zh": "逃離塔科夫 Escape from Tarkov",
+      "genre": "fps"
     },
     "escape-the-backrooms": {
       "name_zh": "Escape the Backrooms",
@@ -942,6 +970,10 @@
     "fatal-fury-cotw": {
       "name_zh": "餓狼傳說 City of the Wolves",
       "genre": "action"
+    },
+    "fate-trigger": {
+      "name_zh": "命運扳機 Fate Trigger",
+      "genre": "fps"
     },
     "fear-tolerance-test": {
       "name_zh": "恐怖耐性診斷測試",
@@ -1167,9 +1199,17 @@
       "name_zh": "健身房模擬器 24 Gym Simulator 24",
       "genre": "sim"
     },
+    "hachinai": {
+      "name_zh": "八月的棒球甜心",
+      "genre": "sim"
+    },
     "hachishakusama": {
       "name_zh": "八尺大人陪伴的暑假",
       "genre": "horror"
+    },
+    "hacktag": {
+      "name_zh": "Hacktag",
+      "genre": "action"
     },
     "hair-removal-salon-sim": {
       "name_zh": "除毛沙龍模擬器",
@@ -1230,6 +1270,10 @@
     "headbangers": {
       "name_zh": "Headbangers: Rhythm Royale",
       "genre": "rhythm"
+    },
+    "heave-ho": {
+      "name_zh": "Heave Ho",
+      "genre": "party"
     },
     "heaven-burns-red": {
       "name_zh": "緋染天空 Heaven Burns Red",
@@ -1507,6 +1551,10 @@
       "name_zh": "雙人成行 It Takes Two",
       "genre": "action"
     },
+    "itadaki-street": {
+      "name_zh": "富豪街 Itadaki Street",
+      "genre": "party"
+    },
     "japan-map-quiz": {
       "name_zh": "日本地圖測驗",
       "genre": "party"
@@ -1683,6 +1731,10 @@
       "name_zh": "文字接龍猜詞遊戲",
       "genre": "party"
     },
+    "kunitsu-gami": {
+      "name_zh": "祇：女神之路",
+      "genre": "action"
+    },
     "kusodeka-bayashi": {
       "name_zh": "爆音囃子",
       "genre": "horror"
@@ -1831,6 +1883,10 @@
       "name_zh": "Manny's",
       "genre": "horror"
     },
+    "marathon": {
+      "name_zh": "Marathon",
+      "genre": "fps"
+    },
     "mario-kart": {
       "name_zh": "瑪利歐賽車 8DX / 世界",
       "genre": "nintendo"
@@ -1853,6 +1909,10 @@
     },
     "matching-app-game": {
       "name_zh": "交友軟體約會模擬",
+      "genre": "indie"
+    },
+    "meat-beating": {
+      "name_zh": "Meat Beating: No More Horny",
       "genre": "indie"
     },
     "meccha-chameleon": {
@@ -1958,6 +2018,10 @@
     "mongil-star-dive": {
       "name_zh": "魔靈召喚：STAR DIVE",
       "genre": "rpg"
+    },
+    "monopoly": {
+      "name_zh": "地產大亨 Monopoly",
+      "genre": "party"
     },
     "monster-hunter": {
       "name_zh": "魔物獵人 Monster Hunter",
@@ -2331,6 +2395,10 @@
       "name_zh": "劫薪日 3 PAYDAY 3",
       "genre": "fps"
     },
+    "pc-building-simulator": {
+      "name_zh": "裝機模擬器 PC Building Simulator",
+      "genre": "sim"
+    },
     "peak": {
       "name_zh": "PEAK",
       "genre": "party"
@@ -2479,8 +2547,20 @@
       "name_zh": "Pushing it! Together",
       "genre": "party"
     },
+    "puyo-puyo": {
+      "name_zh": "魔法氣泡 Puyo Puyo",
+      "genre": "party"
+    },
+    "puyo-puyo-tetris": {
+      "name_zh": "魔法氣泡特趣思俄羅斯方塊",
+      "genre": "party"
+    },
     "puyo-puyo-tetris-2": {
       "name_zh": "魔法氣泡特趣思俄羅斯方塊 2",
+      "genre": "party"
+    },
+    "puzzle-together": {
+      "name_zh": "Puzzle Together",
       "genre": "party"
     },
     "q-remastered": {
@@ -2871,6 +2951,14 @@
       "name_zh": "SPAGHET",
       "genre": "indie"
     },
+    "spellbreak": {
+      "name_zh": "Spellbreak 咒語破碎",
+      "genre": "action"
+    },
+    "spelunker": {
+      "name_zh": "大家一起來！地底探險家",
+      "genre": "action"
+    },
     "spider-man-miles-morales": {
       "name_zh": "漫威蜘蛛人：邁爾斯摩拉斯",
       "genre": "action"
@@ -3051,6 +3139,10 @@
       "name_zh": "TAITO 線上夾娃娃機",
       "genre": "other"
     },
+    "takopa-survival": {
+      "name_zh": "章魚燒派對生存戰",
+      "genre": "indie"
+    },
     "tales-of-arise": {
       "name_zh": "破曉傳奇 Tales of ARISE",
       "genre": "rpg"
@@ -3070,6 +3162,10 @@
     "team-fortress-2": {
       "name_zh": "絕地要塞 2 Team Fortress 2",
       "genre": "fps"
+    },
+    "teamfight-tactics": {
+      "name_zh": "聯盟戰棋 Teamfight Tactics",
+      "genre": "other"
     },
     "teketeke": {
       "name_zh": "TEKE TEKE",
@@ -3287,9 +3383,17 @@
       "name_zh": "翌日 Tsugunohi 系列",
       "genre": "horror"
     },
+    "tsuppari-oozumou": {
+      "name_zh": "突擊大相撲",
+      "genre": "party"
+    },
     "twelve-minutes": {
       "name_zh": "12 分鐘 Twelve Minutes",
       "genre": "indie"
+    },
+    "two-point-museum": {
+      "name_zh": "雙點博物館 Two Point Museum",
+      "genre": "sim"
     },
     "uchitore": {
       "name_zh": "居家健身",
@@ -3355,6 +3459,10 @@
       "name_zh": "讓外遇丈夫全盤托出",
       "genre": "indie"
     },
+    "valheim": {
+      "name_zh": "英靈神殿 Valheim",
+      "genre": "survival"
+    },
     "valkyrie-connect": {
       "name_zh": "神域召喚 Valkyrie Connect",
       "genre": "rpg"
@@ -3407,6 +3515,10 @@
       "name_zh": "超級舞動 瓦利歐製造",
       "genre": "nintendo"
     },
+    "warlander": {
+      "name_zh": "Warlander",
+      "genre": "action"
+    },
     "watch-dogs-legion": {
       "name_zh": "看門狗：自由軍團 Watch Dogs: Legion",
       "genre": "action"
@@ -3441,6 +3553,10 @@
     },
     "wild-hearts": {
       "name_zh": "狂野之心 WILD HEARTS",
+      "genre": "action"
+    },
+    "windjammers-2": {
+      "name_zh": "飛盤對決 2 Windjammers 2",
       "genre": "action"
     },
     "windrose": {
