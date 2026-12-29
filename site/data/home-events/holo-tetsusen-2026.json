@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "id": "holo-tetsusen-2026",
+  "enabled": true,
+  "priority": 100,
+  "title": "ホロ鉄千",
+  "subtitle": "Minecraft 團隊對抗賽・6 隊 18 人",
+  "source_url": "https://x.com/kazamairohach/status/2137165304031822245",
+  "timezone": "Asia/Taipei",
+  "show_at": "2026-12-29T00:00:00+08:00",
+  "start_at": "2026-12-30T20:00:00+08:00",
+  "archive_at": "2026-12-31T04:00:00+08:00",
+  "hide_at": "2027-01-06T00:00:00+08:00",
+  "force_phase": null,
+  "history_months": ["2026-12"],
+  "overview": {
+    "name": "風真いろは",
+    "member_key": "31_kazama_iroha",
+    "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+    "mascot": "/assets/oshi/mascots/mascot_31_pokobee.svg",
+    "video_id": "OAON9AIGCr4",
+    "vod_video_id": null,
+    "channel_name": "Iroha ch. 風真いろは - holoX -"
+  },
+  "match": {
+    "from": "2026-12-30T19:00:00+08:00",
+    "to": "2026-12-31T04:00:00+08:00",
+    "title_any": ["鉄千", "鐵千", "tetsusen"],
+    "title_exclude": [
+      "練習",
+      "練習配信",
+      "practice",
+      "切り抜き",
+      "メン限",
+      "メンバー限定",
+      "members only",
+      "members-only",
+      "🔒"
+    ]
+  },
+  "early_streams": [
+    {
+      "member_key": "35_kureiji_ollie",
+      "video_id": "7LjqpPH274o",
+      "start_at": "2026-12-30T15:00:00+08:00",
+      "label": "クレイジー・オリー 提前配信（是否涵蓋正式比賽未確認）"
+    }
+  ],
+  "layouts": {
+    "overview": "equal",
+    "team": "equal"
+  },
+  "limits": {
+    "desktop": 16,
+    "mobile": 2,
+    "team_page": 4
+  },
+  "labels": {
+    "main": "一鍵開神視點＋各隊代表",
+    "archive_main": "看回顧：神視點＋各隊代表",
+    "team": "{team} 三人視點",
+    "archive_team": "{team} 回顧"
+  },
+  "teams": [
+    {
+      "id": "team-1",
+      "name": "チーム壱",
+      "representative_member_key": "08_shirakami_fubuki",
+      "members": [
+        {
+          "name": "白上フブキ",
+          "member_key": "08_shirakami_fubuki",
+          "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+          "mascot": "/assets/oshi/mascots/mascot_08_sukonbu.svg",
+          "video_id": null,
+          "vod_video_id": null
+        },
+        {
+          "name": "アーニャ・メルフィッサ",
+          "member_key": "36_anya_melfissa",
+          "channel_id": "UC727SQYUvx5pDDGQpTICNWg",
+          "mascot": "/assets/oshi/mascots/mascot_36_toaster_kun.svg",
+          "video_id": null,
+          "vod_video_id": null
+        },
+        {
+          "name": "熱千めら",
+          "member_key": "65_achichi_mela",
+          "channel_id": "UC8eitCE9Z6EwUCs-VUi1blg",
+          "mascot": "/assets/oshi/mascots/mascot_65_achichi_mela_salamander.svg",
+          "video_id": null,
+          "vod_video_id": null
+        }
+      ]
+    },
+    {
+      "id": "team-2",
+      "name": "チーム弐",
+      "representative_member_key": "56_otonose_kanade",
+      "members": [
+        {
+          "name": "音乃瀬奏",
+          "member_key": "56_otonose_kanade",
+          "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+          "mascot": "/assets/oshi/mascots/mascot_56_kanade_chick.svg",
+          "video_id": null,
+          "vod_video_id": null
+        },
+        {
+          "name": "水宮枢",
+          "member_key": "62_mizumiya_su",
+          "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+          "mascot": "/assets/oshi/mascots/mascot_62_rekio.svg",
+          "video_id": null,
+          "vod_video_id": null
+        },
+        {
+          "name": "一条莉々華",
+          "member_key": "57_ichijou_ririka",
+          "channel_id": "UCtyWhCj3AqKh2dXctLkDtng",
+          "mascot": "/assets/oshi/mascots/mascot_57_uni.svg",
+          "video_id": "TMDk6YEYD2g",
+          "vod_video_id": null
+        }
+      ]
+    },
+    {
+      "id": "team-3",
+      "name": "チーム参",
+      "representative_member_key": "24_momosuzu_nene",
+      "members": [
+        {
+          "name": "桃鈴ねね",
+          "member_key": "24_momosuzu_nene",
+          "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+          "mascot": "/assets/oshi/mascots/mascot_24_nekko.svg",
+          "video_id": null,
+          "vod_video_id": null
+        },
+        {
+          "name": "響咲リオナ",
+          "member_key": "60_isaki_riona",
+          "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+          "mascot": "/assets/oshi/mascots/mascot_60_rengousan.svg",
+          "video_id": null,
+          "vod_video_id": null
+        },
+        {
+          "name": "宙科そぴあ",
+          "member_key": "66_sorashina_sopia",
+          "channel_id": "UCROQtXcp2loQEmvpe5rhJzQ",
+          "mascot": "/assets/oshi/mascots/mascot_66_sopia_pod.svg",
+          "video_id": null,
+          "vod_video_id": null
+        }
+      ]
+    },
+    {
+      "id": "team-4",
+      "name": "チーム肆",
+      "representative_member_key": "25_shishiro_botan",
+      "members": [
+        {
+          "name": "獅白ぼたん",
+          "member_key": "25_shishiro_botan",
+          "channel_id": "UCUKD-uaobj9jiqB-VXt71mA",
+          "mascot": "/assets/oshi/mascots/mascot_25_ssrb.svg",
+          "video_id": null,
+          "vod_video_id": null
+        },
+        {
+          "name": "輪堂千速",
+          "member_key": "63_rindo_chihaya",
+          "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+          "mascot": "/assets/oshi/mascots/mascot_63_fugutarou.svg",
+          "video_id": null,
+          "vod_video_id": null
+        },
+        {
+          "name": "鈴鳴つづり",
+          "member_key": "67_suzuna_tsuzuri",
+          "channel_id": "UCy9mgxB8pn2C4aNK_MPthDQ",
+          "mascot": "/assets/oshi/mascots/mascot_67_posu.svg",
+          "video_id": null,
+          "vod_video_id": null
+        }
+      ]
+    },
+    {
+      "id": "team-5",
+      "name": "チーム伍",
+      "representative_member_key": "33_moona_hoshinova",
+      "members": [
+        {
+          "name": "ムーナ・ホシノヴァ",
+          "member_key": "33_moona_hoshinova",
+          "channel_id": "UCP0BspO_AMEe3aQqqpo89Dg",
+          "mascot": "/assets/oshi/mascots/mascot_33_moonabito.svg",
+          "video_id": null,
+          "vod_video_id": null
+        },
+        {
+          "name": "一伊那尓栖",
+          "member_key": "43_ninomae_inanis",
+          "channel_id": "UCMwGHR0BTZuLsmjY_NT5Pwg",
+          "mascot": "/assets/oshi/mascots/mascot_43_takodachi.svg",
+          "video_id": null,
+          "vod_video_id": null
+        },
+        {
+          "name": "クレイジー・オリー",
+          "member_key": "35_kureiji_ollie",
+          "channel_id": "UCYz_5n-uDuChHtLo7My1HnQ",
+          "mascot": "/assets/oshi/mascots/mascot_35_udin.svg",
+          "video_id": null,
+          "vod_video_id": null
+        }
+      ]
+    },
+    {
+      "id": "team-6",
+      "name": "チーム陸",
+      "representative_member_key": "39_kaela_kovalskia",
+      "members": [
+        {
+          "name": "カエラ・コヴァルスキア",
+          "member_key": "39_kaela_kovalskia",
+          "channel_id": "UCZLZ8Jjx_RN2CXloOmgTHVg",
+          "mascot": "/assets/oshi/mascots/mascot_39_pemaloe.svg",
+          "video_id": null,
+          "vod_video_id": null
+        },
+        {
+          "name": "ハコス・ベールズ",
+          "member_key": "47_hakos_baelz",
+          "channel_id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+          "mascot": "/assets/oshi/mascots/mascot_47_mr_squeaks.svg",
+          "video_id": null,
+          "vod_video_id": null
+        },
+        {
+          "name": "百灯キョーコ",
+          "member_key": "68_hyakuto_kyoko",
+          "channel_id": "UCSjQDxud2HkAO2DVD3lwxmw",
+          "mascot": "/assets/oshi/mascots/mascot_68_kyoko_megaphone.svg",
+          "video_id": null,
+          "vod_video_id": null
+        }
+      ]
+    }
+  ]
+}

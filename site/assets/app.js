@@ -1244,6 +1244,7 @@ function renderHomeRows(rows){
  homeCatalogRows=rows;
  customCatalogCache=rows;
  window.hvCustomCatalog?.(rows);
+ window.dispatchEvent(new CustomEvent('hv:home-catalog',{detail:{rows}}));
  const buckets=homeBuckets(rows);
  for(const key of Object.keys(buckets)){
   const el=$('home-'+key);
