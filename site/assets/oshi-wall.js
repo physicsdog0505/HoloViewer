@@ -1,7 +1,3 @@
-/* HoloDocchi /oshi/ 68-Member Live Theme Try-On Wall
- * - Safe DOM APIs only, strictly CSP-compliant.
- * - Integrates HoloOshiEngine (136 variants, Layered / Blend / Live-Auto, multi-tray).
- */
 (function (global) {
   "use strict";
 
@@ -14,16 +10,22 @@
     { id: "hololive_asobi_mawari_tai", label: "アソビ★まわり隊！" },
   ];
 
-  const MODE_LABELS = [
-    { id: "layered", label: "Layered 分層" },
-    { id: "blend", label: "Blend 雙推混色" },
-    { id: "live-auto", label: "Live-Auto 開播接管" },
-  ];
+  const TALENT_ZONE_ROUTES = {
+    "01_tokino_sora": "/sora/",
+    "02_roboco_san": "/robocosan/",
+    "02_roboco": "/robocosan/",
+    "03_azki": "/azki/",
+    "04_sakura_miko": "/miko/",
+    "05_hoshimachi_suisei": "/suisei/",
+    "10_nakiri_ayame": "/ayame/",
+    "12_oozora_subaru": "/subaru/",
+    "16_usada_pekora": "/pekora/",
+  };
 
   let activeBranch = "all";
   let searchQuery = "";
   let avatarByChannel = new Map();
-  let cardPreviewVariants = {}; // member_key -> variantId
+  const cardsByMember = new WeakMap();
 
   const $ = (id) => document.getElementById(id);
 
@@ -121,7 +123,7 @@
     const engine = global.HoloOshiEngine;
     const st = engine.loadState();
     const grid = $("oshiWallGrid");
-    grid.replaceChildren();
+    const ordered = [];
 
     const q = searchQuery.trim().toLowerCase();
     const filtered = members.filter((m) => {
@@ -132,22 +134,11 @@
     });
 
     if (filtered.length === 0) {
-      grid.appendChild(el("p", "", "找不到符合條件的成員，請換個關鍵字試試。"));
+      grid.replaceChildren(el("p", "", "找不到符合條件的成員，請換個關鍵字試試。"));
       return;
     }
 
     const mode = getCurrentThemeMode();
-    const TALENT_ZONE_ROUTES = {
-      "01_tokino_sora": "/sora/",
-      "02_roboco_san": "/robocosan/",
-      "02_roboco": "/robocosan/",
-      "03_azki": "/azki/",
-      "04_sakura_miko": "/miko/",
-      "05_hoshimachi_suisei": "/suisei/",
-      "10_nakiri_ayame": "/ayame/",
-      "12_oozora_subaru": "/subaru/",
-      "16_usada_pekora": "/pekora/",
-    };
     for (const m of filtered) {
       const zoneHref = TALENT_ZONE_ROUTES[m.member_key] || "";
       const activeVar = "default";
@@ -157,6 +148,20 @@
       const isPrimary = st.primaryOshi === m.member_key;
       const inTray = st.selectedOshis.includes(m.member_key);
 
+      const activeMascot = typeof engine.getMascotVariant === "function"
+        ? engine.getMascotVariant(m.member_key)
+        : null;
+      const avUrl = avatarByChannel.get(m.channel_id);
+      const key = JSON.stringify([mode, isPrimary, inTray, activeMascot?.id, avUrl]);
+      const cached = cardsByMember.get(m);
+      if (cached?.key === key) {
+        // The global spotlight pass may have removed the preview scope.
+        if (cached.card.getAttribute("data-oshi-scope") !== m.member_key) {
+          cached.card.setAttribute("data-oshi-scope", m.member_key);
+        }
+        ordered.push(cached.card);
+        continue;
+      }
       const card = el("article", "oshi-skin-card");
       card.setAttribute("data-oshi-slot", "frame");
       card.setAttribute("data-oshi-scope", m.member_key);
@@ -164,10 +169,8 @@
       card.setAttribute("data-channel-id", m.channel_id || "");
       if (isPrimary || inTray) card.setAttribute("data-oshi-spotlight", "true");
 
-      // Header row
       const head = el("div", "oshi-skin-head");
       const avWrap = el("div", "oshi-skin-avatar-wrap");
-      const avUrl = avatarByChannel.get(m.channel_id);
       if (avUrl) {
         const img = document.createElement("img");
         img.src = avUrl;
@@ -201,16 +204,12 @@
         mascotBox.appendChild(crestEl);
         mascotBox.appendChild(el("span", "oshi-skin-mascot-sep"));
       }
-      const activeMascot = typeof engine.getMascotVariant === "function"
-        ? engine.getMascotVariant(m.member_key)
-        : null;
       const pixEl = engine.createIconElement(m.member_key, { size: 30, usePixelAsset: true });
       pixEl.title = `2D 像素吉祥物：${activeMascot?.label_zh || m.icon_slot?.pixel_mascot_available?.mascot_name || m.icon_slot?.pixel_mascot_available?.svg_file || ""}`;
       mascotBox.appendChild(pixEl);
       head.appendChild(mascotBox);
       card.appendChild(head);
 
-      // Meta + swatches
       const meta = el("div", "oshi-skin-meta");
       meta.appendChild(el("span", "", `${m.signature_emote || "✨"} ${m.fan_name || "粉絲"}`));
       const swatches = el("span", "oshi-swatch-row");
@@ -227,7 +226,6 @@
         card.appendChild(el("p", "oshi-greeting", m.greeting));
       }
 
-      // Optional selectable mascot pills (e.g. #09 Matsuri 2 choices, #51 FUWAMOCO 3 choices)
       const selectableMascots = Array.isArray(m.icon_slot?.selectable_mascots)
         ? m.icon_slot.selectable_mascots
         : [];
@@ -260,7 +258,6 @@
         card.appendChild(picker);
       }
 
-      // Single clean Primary Oshi action (1st default outfit)
       const actions = el("div", "oshi-card-actions");
       const primaryBtn = el("button", isPrimary ? "oshi-btn-primary" : "", isPrimary ? "✓ 目前主推（已套用全站）" : "設為主推並套用全站");
       primaryBtn.type = "button";
@@ -273,7 +270,6 @@
           mode: "single",
         });
         syncPrimaryWithUserSystem(m.member_key);
-        renderAll();
       });
       actions.appendChild(primaryBtn);
       if (zoneHref) {
@@ -284,7 +280,17 @@
       }
       card.appendChild(actions);
 
-      grid.appendChild(card);
+      cardsByMember.set(m, { key, card });
+      ordered.push(card);
+    }
+    const keep = new Set(ordered);
+    for (const child of Array.from(grid.children)) {
+      if (!keep.has(child)) child.remove();
+    }
+    let cursor = grid.firstElementChild;
+    for (const card of ordered) {
+      if (card === cursor) cursor = cursor.nextElementSibling;
+      else grid.insertBefore(card, cursor);
     }
   }
 
@@ -320,10 +326,10 @@
       resetBtn.addEventListener("click", () => {
         global.HoloOshiEngine.saveState({ primaryOshi: "none", selectedOshis: [] });
         syncPrimaryWithUserSystem("none");
-        renderAll();
       });
     }
 
+    // saveState and setMascotVariant both dispatch this synchronously.
     global.addEventListener("holodocchi:oshi-change", renderAll);
     renderAll();
   }

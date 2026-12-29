@@ -504,7 +504,6 @@
     return nowMs >= startMs - AUTO_EXPAND_BEFORE_START_MS;
   }
 
-  // --- Browser Runtime ---
 
   function readEventCache(eventId) {
     try {
@@ -606,8 +605,23 @@
     let historyMonthsRequested = new Set();
     let youtubeManifestPromise = null;
     let tickTimer = null;
+    let lastPhaseCheck = null;
+    let nextPhaseCheck = Infinity;
 
-    // Preserved per-event UI state (survives 30s catalog refreshes)
+    // Catalog and history updates already call renderAll. Between those updates,
+    // the clock can only affect phase at a configured boundary.
+    function schedulePhaseCheck(nowMs) {
+      lastPhaseCheck = nowMs;
+      nextPhaseCheck = Infinity;
+      for (const cfg of configs) {
+        for (const value of [cfg.show_at, cfg.start_at, cfg.archive_at, cfg.hide_at]) {
+          const ms = parseMs(value);
+          if (ms > nowMs && ms < nextPhaseCheck) nextPhaseCheck = ms;
+        }
+      }
+    }
+
+    // Keep user choices across catalog refreshes.
     // uiState[eventId] = { mobileOverviewTeamId: string|null, mobileTeamPicks: Map, expandedOverride: boolean|null }
     const uiState = new Map();
     function getUiState(eventId) {
@@ -669,6 +683,7 @@
               if (!payload || !Array.isArray(payload.videos)) return;
               const normalized = payload.videos.map(normalizeHistoryVideo).filter(Boolean);
               historyRowsByMonth.set(month, normalized);
+              lastPhaseCheck = null;
               loadedAny = true;
             } catch (_) {}
           })
@@ -742,7 +757,6 @@
         };
       }
 
-      // Desktop
       const ids = [];
       if (ovId) ids.push(ovId);
       availReps.forEach((r) => {
@@ -826,7 +840,6 @@
         renderAll();
       };
 
-      // Header
       const header = createEl("header", "hec-head");
       header.addEventListener("click", (e) => {
         if (e.target && e.target.closest("a, button, input, select, label")) return;
@@ -905,7 +918,6 @@
         return card;
       }
 
-      // Overview + Main CTA Bar
       const mainBar = createEl("div", "hec-main-bar");
 
       if (state.overview) {
@@ -1029,7 +1041,6 @@
 
       body.appendChild(mainBar);
 
-      // Teams Grid
       const teamsGrid = createEl("div", "hec-teams-grid");
       state.teams.forEach((team) => {
         const teamCard = createEl("section", "hec-team-card");
@@ -1101,7 +1112,6 @@
         });
         teamCard.appendChild(memberList);
 
-        // Team CTA button(s)
         const teamFoot = createEl("div", "hec-team-foot");
         const teamMissing = team.members.filter((m) => !m.resolved.videoId).map((m) => m.name);
 
@@ -1246,6 +1256,7 @@
     function renderAll() {
       const nowMs = Date.now();
       const allRows = getAllRows();
+      schedulePhaseCheck(nowMs);
       const activeEntries = [];
       let needsTick = false;
 
@@ -1302,7 +1313,10 @@
       tickTimer = setInterval(() => {
         const nowMs = Date.now();
         let phaseChanged = false;
-        const allRows = getAllRows();
+        const checkPhase = lastPhaseCheck === null || nowMs < lastPhaseCheck || nowMs >= nextPhaseCheck;
+        const allRows = checkPhase ? getAllRows() : null;
+        if (checkPhase) schedulePhaseCheck(nowMs);
+        lastPhaseCheck = nowMs;
 
         configs.forEach((cfg) => {
           const cardEl = container.querySelector(`[data-hec-event-id="${CSS.escape(cfg.id)}"]`);
@@ -1315,7 +1329,9 @@
               ? "archive"
               : "hidden"
             : "hidden";
-          const nextState = resolveEventState(cfg, allRows, nowMs, readEventCache(cfg.id));
+          const nextState = checkPhase
+            ? resolveEventState(cfg, allRows, nowMs, readEventCache(cfg.id))
+            : { phase: prevPhase };
           const uState = getUiState(cfg.id);
           const wasExpanded = cardEl ? !cardEl.classList.contains("is-collapsed") : false;
           const autoExpandChanged =
@@ -1327,7 +1343,8 @@
           } else if (nextState.phase === "pre") {
             const cdEl = container.querySelector(`[data-hec-countdown="${CSS.escape(cfg.id)}"]`);
             if (cdEl) {
-              cdEl.textContent = formatCountdown(parseMs(cfg.start_at), nowMs);
+              const label = formatCountdown(parseMs(cfg.start_at), nowMs);
+              if (cdEl.textContent !== label) cdEl.textContent = label;
             }
           }
         });
