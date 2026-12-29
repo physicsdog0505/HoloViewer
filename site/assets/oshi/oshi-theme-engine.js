@@ -8,7 +8,7 @@
 
   const STORAGE_KEY = "holodocchi.oshi.v2";
   const MASCOT_VARIANT_STORAGE_KEY = "holodocchi_oshi_mascot_variant";
-  const MASCOT_ASSET_VERSION = "20261226";
+  const MASCOT_ASSET_VERSION = "20261229";
   const DEFAULT_STATE = {
     mode: "layered",          // "single" | "layered" | "blend" | "live-auto"
     primaryOshi: "none",      // e.g. "02_roboco" or "none"
