@@ -416,15 +416,66 @@
     return radioState.publicRooms;
   }
 
+  function renderRadioLiveStrip() {
+    const section = $("mzRadioLiveStripSection");
+    const list = $("mzRadioLiveStripList");
+    if (!section || !list) return;
+    const rooms = Array.isArray(radioState.publicRooms) ? radioState.publicRooms : [];
+    if (!rooms.length) {
+      section.hidden = true;
+      list.replaceChildren();
+      return;
+    }
+    list.replaceChildren();
+    rooms.slice(0, 8).forEach((room) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "mz-radio-pill";
+      const dot = document.createElement("span");
+      dot.className = "mz-radio-pill-dot";
+      dot.setAttribute("aria-hidden", "true");
+      const title = document.createElement("span");
+      title.className = "mz-radio-pill-title";
+      title.textContent = room.title || "同步電台";
+      const meta = document.createElement("span");
+      meta.className = "mz-radio-pill-meta";
+      const listeners = Number(room.listener_count || 0);
+      meta.textContent = listeners > 0 ? `${listeners}人在線 · 加入` : "加入";
+      btn.append(dot, title, meta);
+      btn.onclick = () => joinRadioRoom(room.id, { pushHistory: true });
+      list.appendChild(btn);
+    });
+    const allBtn = $("mzRadioLiveStripAll");
+    if (allBtn) {
+      allBtn.onclick = () => openRadioTab();
+    }
+    section.hidden = false;
+  }
+
   function updateRadioCountBadges() {
+    const liveCount = Array.isArray(radioState.publicRooms) ? radioState.publicRooms.length : 0;
     const cntEl = $("mzTabRadioCount");
     if (cntEl) {
-      cntEl.textContent = String(radioState.publicRooms.length);
+      cntEl.textContent = String(liveCount);
     }
     const topBtn = $("mzRadioTrigger");
     if (topBtn) {
       topBtn.classList.toggle("is-on-air", Boolean(radioState.activeRoom));
+      topBtn.classList.toggle("has-live-rooms", liveCount > 0);
     }
+    document.querySelectorAll(".mz-dock-radio-count").forEach((el) => {
+      if (liveCount > 0) {
+        el.textContent = String(liveCount);
+        el.hidden = false;
+      } else {
+        el.textContent = "";
+        el.hidden = true;
+      }
+    });
+    document.querySelectorAll(".mz-dock-live-dot").forEach((dot) => {
+      dot.hidden = liveCount === 0;
+    });
+    renderRadioLiveStrip();
   }
 
   function openRadioTab() {

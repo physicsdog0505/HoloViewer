@@ -30,6 +30,7 @@
   // Cache original nav icon children so resetting to "none" restores them losslessly
   const originalMobileHomeNodes = new WeakMap();
   const originalRailOshiText = new WeakMap();
+  const originalMusicHomeNodes = new WeakMap();
 
   function el(tag, cls, text) {
     const node = document.createElement(tag);
@@ -125,6 +126,24 @@
     });
   }
 
+  function renderMusicDockHomeMascot(engine, memberKey) {
+    const homeIcons = document.querySelectorAll('.mz-bottom-dock a[data-music-dock-home="1"] .mz-dock-home-icon');
+    homeIcons.forEach((iconEl) => {
+      if (!originalMusicHomeNodes.has(iconEl)) {
+        const snapshot = Array.from(iconEl.childNodes).map((n) => n.cloneNode(true));
+        originalMusicHomeNodes.set(iconEl, snapshot);
+      }
+      if (!memberKey || memberKey === "none" || !engine.getMember(memberKey)) {
+        const restored = originalMusicHomeNodes.get(iconEl).map((n) => n.cloneNode(true));
+        iconEl.replaceChildren(...restored);
+        return;
+      }
+      const mascot = engine.createIconElement(memberKey, { size: 20, usePixelAsset: true });
+      mascot.classList.add("oshi-dock-mascot");
+      iconEl.replaceChildren(mascot);
+    });
+  }
+
   function refreshPresence() {
     const engine = global.HoloOshiEngine;
     if (!engine || !engine.getRegistry()) return;
@@ -133,6 +152,7 @@
     renderAmbientWatermark(engine, st.primaryOshi);
     renderDesktopRailOshiIcon(engine, st.primaryOshi);
     renderMobileDockHomeMascot(engine, st.primaryOshi);
+    renderMusicDockHomeMascot(engine, st.primaryOshi);
   }
 
   async function boot() {

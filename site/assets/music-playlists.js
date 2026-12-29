@@ -508,34 +508,79 @@
 
   function updatePlaylistCountsUI() {
     const cntEl = $("mzTabPlaylistsCount");
+    const count = isAuthenticated() ? uiState.myPlaylists.length : null;
     if (cntEl) {
-      cntEl.textContent = isAuthenticated() ? String(uiState.myPlaylists.length) : "—";
+      cntEl.textContent = count !== null ? String(count) : "—";
     }
+    document.querySelectorAll(".mz-dock-playlists-count").forEach((el) => {
+      if (count !== null && count > 0) {
+        el.textContent = String(count);
+        el.hidden = false;
+      } else {
+        el.textContent = "";
+        el.hidden = true;
+      }
+    });
   }
 
   /* ---------------- Topbar Auth & Quick Playlists Button ---------------- */
 
+  function resolveActiveOshiMascot() {
+    const engine = root.HoloOshiEngine;
+    if (!engine || typeof engine.loadState !== "function" || typeof engine.getMember !== "function") {
+      return null;
+    }
+    const key = engine.loadState().primaryOshi;
+    if (!key || key === "none") return null;
+    const member = engine.getMember(key);
+    if (!member || typeof engine.createIconElement !== "function") return null;
+    return {
+      key,
+      name: member.name_zh || member.name_jp || key,
+      el: () => {
+        const m = engine.createIconElement(key, { size: 24, usePixelAsset: true });
+        m.classList.add("hv-user-mascot");
+        return m;
+      },
+    };
+  }
+
+  let oshiAuthBound = false;
+  function ensureOshiAuthListener() {
+    if (oshiAuthBound || typeof window === "undefined") return;
+    oshiAuthBound = true;
+    window.addEventListener("holodocchi:oshi-ready", () => renderTopbarAuth());
+    window.addEventListener("holodocchi:oshi-change", () => renderTopbarAuth());
+  }
+
   function renderTopbarAuth() {
+    ensureOshiAuthListener();
     const host = $("mzUserAuthSlot");
     if (!host) return;
     host.replaceChildren();
 
     const uState = root.HoloUser ? root.HoloUser.getState() : { loaded: true, authenticated: false, user: null };
     if (!uState.loaded) return;
+    const oshi = resolveActiveOshiMascot();
 
     if (!uState.authenticated) {
-      const meGuestLink = el("a", "mz-auth-btn mz-auth-avatar-only");
+      const meGuestLink = el("a", oshi ? "mz-auth-btn mz-auth-avatar-only has-oshi" : "mz-auth-btn mz-auth-avatar-only");
       meGuestLink.href = "/me/";
-      meGuestLink.title = "我的觀看儀表板";
-      meGuestLink.setAttribute("aria-label", "我的觀看儀表板");
-      meGuestLink.appendChild(
-        svgIcon(
-          [
-            { d: "M4 17V9M9.5 17V5M15 17v-7", fill: "none", stroke: "currentColor", "stroke-width": "1.9", "stroke-linecap": "round" },
-          ],
-          "mz-auth-ico"
-        )
-      );
+      const guestTitle = oshi ? `我的主推：${oshi.name}（前往個人專區）` : "我的觀看儀表板";
+      meGuestLink.title = guestTitle;
+      meGuestLink.setAttribute("aria-label", guestTitle);
+      if (oshi) {
+        meGuestLink.appendChild(oshi.el());
+      } else {
+        meGuestLink.appendChild(
+          svgIcon(
+            [
+              { d: "M4 17V9M9.5 17V5M15 17v-7", fill: "none", stroke: "currentColor", "stroke-width": "1.9", "stroke-linecap": "round" },
+            ],
+            "mz-auth-ico"
+          )
+        );
+      }
       host.appendChild(meGuestLink);
 
       const loginBtn = el("button", "mz-auth-btn");
@@ -559,17 +604,20 @@
       root.HoloUser && typeof root.HoloUser.getUnreadSubtitleNotifs === "function"
         ? root.HoloUser.getUnreadSubtitleNotifs().length
         : 0;
-    const userLink = el("a", "mz-auth-btn mz-auth-avatar-only");
+    const userLink = el("a", oshi ? "mz-auth-btn mz-auth-avatar-only has-oshi" : "mz-auth-btn mz-auth-avatar-only");
     userLink.style.position = "relative";
     userLink.href = unreadCount > 0 ? "/me/?tab=saved" : "/me/";
     const displayName = (uState.user && uState.user.name) || "我的帳號";
+    const oshiSuffix = oshi ? ` · 主推：${oshi.name}` : "";
     const labelText =
       unreadCount > 0
-        ? `${displayName}（${unreadCount} 支收藏影片已完成中文字幕）`
-        : `${displayName}（前往我的專區）`;
+        ? `${displayName}${oshiSuffix}（${unreadCount} 支收藏影片已完成中文字幕）`
+        : `${displayName}${oshiSuffix}（前往我的專區）`;
     userLink.title = labelText;
     userLink.setAttribute("aria-label", labelText);
-    if (uState.user && uState.user.avatar) {
+    if (oshi) {
+      userLink.appendChild(oshi.el());
+    } else if (uState.user && uState.user.avatar) {
       const img = el("img", "mz-auth-avatar");
       img.src = uState.user.avatar;
       img.alt = "";

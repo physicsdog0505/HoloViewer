@@ -23,13 +23,19 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <script src="/assets/music-theme-init.js"></script>
-  <link rel="stylesheet" href="/assets/music-zone.css?v=c655b829">
+  <link rel="stylesheet" href="/assets/music-zone.css?v=e25f4400">
   <link rel="stylesheet" href="/assets/music-playlists.css?v=ddfa8888">
   <link rel="stylesheet" href="/assets/music-radio.css?v=c3a6e236">
   <link rel="stylesheet" href="/assets/user-system.css?v=3ab8cfe2">
+  <link rel="stylesheet" href="/assets/oshi/oshi-ui-base.css?v=edd9ac5b">
+  <link rel="stylesheet" href="/assets/oshi/oshi-skins-all-68.css?v=ddf68d87">
+  <link rel="stylesheet" href="/assets/oshi/oshi-presence.css?v=a1008e24">
+  <script src="/assets/oshi/oshi-theme-engine.js?v=57acfc24"></script>
+  <script src="/assets/oshi/oshi-presence.js?v=4b7d215d" defer></script>
 <link rel="alternate" type="text/markdown" href="/llms.txt" title="HoloDocchi AI Reference"><link rel="stylesheet" href="/assets/ai-help.css"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=2"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#faf7f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141418" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="HoloDocchi">  <link rel="stylesheet" href="/assets/music-studio.css?v=692e4803">
 </head>
 <body>
+  <div data-oshi-slot="ambient" aria-hidden="true"></div>
   <header class="mz-topbar">
     <div class="mz-topbar-inner">
       <a class="mz-brand" href="/m" id="mzBrandLink">
@@ -48,11 +54,11 @@
           <svg class="mz-topbar-pl-ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 5.5h9M3.5 10h9M3.5 14.5h6M14.8 8.2v6.2a1.6 1.6 0 1 1-1.3-1.57V7.8l3.5-.9v1.9l-2.2.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span class="mz-topbar-pl-text" data-i18n="tabPlaylists">我的歌單</span>
         </button>
-        <div id="mzUserAuthSlot" class="mz-auth-wrap"></div>
         <button id="mzThemeToggle" class="mz-theme-toggle" type="button" aria-label="切換深色模式" title="切換深色模式">
           <svg class="mz-theme-ico mz-ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <svg class="mz-theme-ico mz-ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
         </button>
+        <div id="mzUserAuthSlot" class="mz-auth-wrap"></div>
         <a class="mz-home-brand" href="/" aria-label="前往 HoloDocchi 首頁" title="前往 HoloDocchi 首頁">H</a>
       </div>
     </div>
@@ -119,6 +125,15 @@
           </div>
           <div id="mzMemberChips" class="mz-member-chips" aria-label="成員清單"></div>
         </div>
+      </section>
+
+      <!-- Live Sync Radio Strip (shown only when rooms are live) -->
+      <section id="mzRadioLiveStripSection" class="mz-radio-live-section" aria-label="同步電台開播中" hidden>
+        <div class="mz-section-head">
+          <h2><span class="mz-radio-live-title-dot" aria-hidden="true"></span>同步電台開播中</h2>
+          <button id="mzRadioLiveStripAll" class="mz-link-btn" type="button">查看全部</button>
+        </div>
+        <div id="mzRadioLiveStripList" class="mz-radio-live-strip"></div>
       </section>
 
       <!-- Recent local history -->
@@ -452,8 +467,8 @@
   <script src="/assets/music-i18n.js?v=e4e66f74"></script>
   <script src="/assets/vod-chapters.js"></script>
   <script src="/assets/youtube-embed-policy.js?v=26812d4c"></script>
-  <script src="/assets/music-playlists.js?v=d58625a0"></script>
-  <script src="/assets/music-radio.js?v=fdf64fe2"></script>
+  <script src="/assets/music-playlists.js?v=1a9b5e04"></script>
+  <script src="/assets/music-radio.js?v=b5474a06"></script>
 <dialog id="songLab" aria-labelledby="labTitle">
  <div class="labLine"><strong id="labTitle">歌單工作室</strong><button id="labClose">關閉</button></div>
  <p class="labHint"><span id="labStorage"></span> 關閉分頁前請另存私人歌單。</p>
@@ -499,8 +514,27 @@
  <div id="labStatus" role="status"></div>
  <div class="labLine"><button id="labPlay">從選取曲目連播</button><button id="labSave">建立私人歌單</button></div>
 </dialog>
+  <nav id="mzBottomDock" class="mz-bottom-dock" role="tablist" aria-label="音樂專區主要導覽">
+    <a class="mz-dock-tab" href="/" data-music-dock-home="1" title="回到 HoloDocchi 主頁" aria-label="回到 HoloDocchi 主頁">
+      <span class="mz-dock-home-icon" aria-hidden="true"><svg class="mz-dock-svg" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6.5h-5V21H4a1 1 0 0 1-1-1v-9.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span>回主站</span>
+    </a>
+    <button type="button" role="tab" class="mz-dock-tab" data-view-tab="playlists" aria-selected="false">
+      <svg class="mz-dock-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 3.5h9M5 6.5h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><rect x="4" y="9.5" width="16" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.4 12.5 15 15l-4.6 2.5v-5Z" fill="currentColor"/></svg>
+      <span>歌單 <span class="mz-dock-count mz-dock-playlists-count" hidden></span></span>
+    </button>
+    <button type="button" role="tab" class="mz-dock-tab active" data-view-tab="streams" data-dock-explore="1" aria-selected="true">
+      <svg class="mz-dock-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5.5l11-2V16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="17.5" cy="16" r="2.5" fill="none" stroke="currentColor" stroke-width="1.9"/></svg>
+      <span>探索</span>
+    </button>
+    <button type="button" role="tab" class="mz-dock-tab" data-view-tab="radio" aria-selected="false">
+      <span class="mz-dock-live-dot" hidden aria-hidden="true"></span>
+      <svg class="mz-dock-svg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2.2" fill="currentColor"/><path d="M8.5 8.5a5 5 0 0 0 0 7M15.5 8.5a5 5 0 0 1 0 7M5.5 5.5a9.2 9.2 0 0 0 0 13M18.5 5.5a9.2 9.2 0 0 1 0 13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span>電台 <span class="mz-dock-count mz-dock-radio-count" hidden></span></span>
+    </button>
+  </nav>
   <script src="/assets/music-studio.js?v=bc3edaac" defer></script>
-  <script src="/assets/music-zone.js?v=03c9e685"></script>
+  <script src="/assets/music-zone.js?v=3eb4c205"></script>
 <script src="/assets/ai-help.js" defer></script><script src="/assets/talent-origin.js" defer></script>
 <script src="/assets/playback-tabs.js?v=bf9cd014" data-page="music" defer></script>
 <script src="/assets/agent-session.js?v=373284c8" defer></script>

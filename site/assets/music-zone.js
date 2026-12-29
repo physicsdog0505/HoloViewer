@@ -1216,11 +1216,7 @@
     if (clearBtn) clearBtn.hidden = !state.query;
     const sortSelect = $("mzSortSelect");
     if (sortSelect) sortSelect.value = state.sortBy;
-    document.querySelectorAll("[data-view-tab]").forEach((b) => {
-      const act = b.dataset.viewTab === state.viewTab;
-      b.classList.toggle("active", act);
-      b.setAttribute("aria-selected", String(act));
-    });
+    syncViewTabButtons();
     document.querySelectorAll("[data-type-filter]").forEach((b) => {
       const act = state.selectedTypes.has(b.dataset.typeFilter);
       b.classList.toggle("active", act);
@@ -3633,17 +3629,24 @@
 
   /* ---- Event Wiring ---- */
 
+  function syncViewTabButtons() {
+    document.querySelectorAll("[data-view-tab]").forEach((b) => {
+      const isExploreDock = b.dataset.dockExplore === "1";
+      const act = isExploreDock
+        ? state.viewTab === "streams" || state.viewTab === "songs"
+        : b.dataset.viewTab === state.viewTab;
+      b.classList.toggle("active", act);
+      b.setAttribute("aria-selected", String(act));
+    });
+  }
+
   function wireEvents() {
     $("mzBrandLink").onclick = (e) => {
       e.preventDefault();
       const wasPlayer = state.activeView === "player";
       const prevTab = state.viewTab;
       state.viewTab = "streams";
-      document.querySelectorAll("[data-view-tab]").forEach((b) => {
-        const active = b.dataset.viewTab === "streams";
-        b.classList.toggle("active", active);
-        b.setAttribute("aria-selected", String(active));
-      });
+      syncViewTabButtons();
       if (wasPlayer) {
         openBrowseRoute(true, { minimize: true });
       } else {
@@ -3904,15 +3907,16 @@
 
     document.querySelectorAll("[data-view-tab]").forEach((btn) => {
       btn.onclick = () => {
+        const wasPlayer = state.activeView === "player";
         const nextTab = btn.dataset.viewTab;
         const changed = state.viewTab !== nextTab;
         state.viewTab = nextTab;
-        document.querySelectorAll("[data-view-tab]").forEach((b) => {
-          const active = b.dataset.viewTab === state.viewTab;
-          b.classList.toggle("active", active);
-          b.setAttribute("aria-selected", String(active));
-        });
-        if (changed) syncBrowseUrl(true);
+        syncViewTabButtons();
+        if (wasPlayer) {
+          openBrowseRoute(true, { minimize: true });
+        } else if (changed) {
+          syncBrowseUrl(true);
+        }
         renderBrowseResults();
       };
     });
@@ -4300,11 +4304,7 @@
     const wasPlayer = state.activeView === "player";
     const changed = state.viewTab !== "playlists";
     state.viewTab = "playlists";
-    document.querySelectorAll("[data-view-tab]").forEach((b) => {
-      const act = b.dataset.viewTab === "playlists";
-      b.classList.toggle("active", act);
-      b.setAttribute("aria-selected", String(act));
-    });
+    syncViewTabButtons();
     if (wasPlayer) {
       openBrowseRoute(true, { minimize: true });
     } else if (changed) {
@@ -4317,11 +4317,7 @@
     const wasPlayer = state.activeView === "player";
     const changed = state.viewTab !== "radio";
     state.viewTab = "radio";
-    document.querySelectorAll("[data-view-tab]").forEach((b) => {
-      const act = b.dataset.viewTab === "radio";
-      b.classList.toggle("active", act);
-      b.setAttribute("aria-selected", String(act));
-    });
+    syncViewTabButtons();
     if (wasPlayer) {
       openBrowseRoute(true, { minimize: true });
     } else if (changed) {
