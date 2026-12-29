@@ -117,5 +117,95 @@
   return container;
  }
 
- window.HOLOVIEWER_PTT_LINKS=Object.freeze({appendLinkedContent,isImageUrl});
+// Keep the full timeline in memory. Only rows around the viewport enter
+// the DOM. Offscreen heights are estimates; anchor to an actual visible
+// row across window shifts so wrapped messages never accumulate drift.
+function createVodPttWindow(feed,makeRow){
+ const before=document.createElement('div'),after=document.createElement('div');
+ for(const spacer of [before,after])spacer.setAttribute('aria-hidden','true');
+ function rowEstimate(){
+  const raw=typeof getComputedStyle==='function'
+   ?parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--ptt-font-size'))
+   :NaN;
+  const fs=Number.isFinite(raw)&&raw>0?raw:14;
+  return Math.max(24,Math.round(fs*2.3));
+ }
+ let start=0,end=0,source=null,count=0,scrollRaf=0;
+ function reset(){
+  if(scrollRaf){cancelAnimationFrame(scrollRaf);scrollRaf=0}
+  source=null;
+  start=end=count=0;
+  feed.style.removeProperty('overflow-anchor');
+ }
+ function draw(rows,visible,tail){
+  if(!visible){
+   reset();
+   feed.replaceChildren();
+   return;
+  }
+  const estimate=rowEstimate();
+  const capacity=Math.max(120,Math.ceil(feed.clientHeight/18)+60);
+  const same=source===rows&&before.parentNode===feed;
+  let first=0,anchor=null,offset=0;
+  if(tail)first=Math.max(0,visible-capacity);
+  else if(same){
+   const y=feed.getBoundingClientRect().top;
+   const top=before.getBoundingClientRect().bottom;
+   const bottom=after.getBoundingClientRect().top;
+   if(y<top-1)first=Math.max(0,start-Math.ceil((top-y)/estimate)-30);
+   else if(y>=bottom)first=end+Math.floor((y-bottom)/estimate)-30;
+   else{
+    let i=start;
+    anchor=before.nextElementSibling;
+    while(anchor!==after&&anchor.getBoundingClientRect().bottom<=y){
+     anchor=anchor.nextElementSibling;
+     i++;
+    }
+    if(anchor===after)anchor=null;
+    if(anchor)offset=anchor.getBoundingClientRect().top;
+    first=(i-start>=15&&bottom-y>=feed.clientHeight+300)?start:i-30;
+   }
+  }
+  first=Math.max(0,Math.min(first,visible-capacity));
+  const last=Math.min(first+capacity,visible);
+  if(same&&first===start&&last===end&&visible===count){
+   before.style.height=(start*estimate)+'px';
+   after.style.height=((visible-end)*estimate)+'px';
+   return;
+  }
+  if(!same){
+   feed.style.overflowAnchor='none';
+   feed.replaceChildren(before,after);
+   start=end=first;
+  }
+  // Keep overlapping nodes and their link handlers intact.
+  while(start<end&&start<first){before.nextElementSibling.remove();start++}
+  while(end>start&&end>last){after.previousElementSibling.remove();end--}
+  if(start===end)start=end=first;
+  while(start>first)before.after(makeRow(rows[--start]));
+  while(end<last)after.before(makeRow(rows[end++]));
+  before.style.height=(start*estimate)+'px';
+  after.style.height=((visible-end)*estimate)+'px';
+  source=rows;
+  count=visible;
+  if(tail)feed.scrollTop=feed.scrollHeight;
+  else if(anchor?.parentNode===feed)feed.scrollTop+=anchor.getBoundingClientRect().top-offset;
+ }
+ function scroll(){
+  if(!source||before.parentNode!==feed||!feed.clientHeight)return;
+  // A scrollbar jump into the bottom spacer precedes measurement of the
+  // final wrapped lines. Pin the actual last row once those rows exist.
+  const atEnd=feed.scrollHeight-feed.scrollTop-feed.clientHeight<=1;
+  draw(source,count,atEnd);
+ }
+ function scrollDeferred(){
+  if(scrollRaf)return;
+  scrollRaf=requestAnimationFrame(()=>{
+   scrollRaf=0;
+   scroll();
+  });
+ }
+ return {draw,scroll,scrollDeferred,reset};
+}
+ window.HOLOVIEWER_PTT_LINKS=Object.freeze({appendLinkedContent,isImageUrl,createVodPttWindow});
 })();

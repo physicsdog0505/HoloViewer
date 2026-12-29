@@ -678,7 +678,10 @@
     }, 6500);
   }
 
+  const bookmarkTemplates = new Map();
   function makeBookmarkSvg(filled) {
+    const key = Boolean(filled);
+    if (bookmarkTemplates.has(key)) return bookmarkTemplates.get(key).cloneNode(true);
     const NS = "http://www.w3.org/2000/svg";
     const svg = document.createElementNS(NS, "svg");
     svg.setAttribute("viewBox", "0 0 24 24");
@@ -691,7 +694,8 @@
     p.setAttribute("stroke-width", "1.9");
     p.setAttribute("stroke-linejoin", "round");
     svg.appendChild(p);
-    return svg;
+    bookmarkTemplates.set(key, svg);
+    return svg.cloneNode(true);
   }
 
   function syncBookmarkButtons(root = document) {
@@ -701,12 +705,15 @@
       if (!VIDEO_ID_RE.test(vid)) continue;
       const saved = userState.authenticated && userState.favoriteVideos.has(vid);
       btn.classList.toggle("is-saved", saved);
-      btn.setAttribute("aria-pressed", String(saved));
+      if (btn.getAttribute("aria-pressed") !== String(saved)) btn.setAttribute("aria-pressed", String(saved));
       const label = saved ? "已收藏（點擊取消收藏）" : userState.authenticated ? "收藏影片" : "登入後可收藏影片";
-      btn.title = label;
-      btn.setAttribute("aria-label", label);
+      if (btn.title !== label) btn.title = label;
+      if (btn.getAttribute("aria-label") !== label) btn.setAttribute("aria-label", label);
       if (btn.dataset.bookmarkIconOnly === "1") {
-        btn.replaceChildren(makeBookmarkSvg(saved));
+        const icon = btn.querySelector("svg.hv-bookmark-svg path");
+        const fill = saved ? "currentColor" : "none";
+        if (!icon) btn.replaceChildren(makeBookmarkSvg(saved));
+        else if (icon.getAttribute("fill") !== fill) icon.setAttribute("fill", fill);
       }
     }
   }
@@ -1005,7 +1012,8 @@
       card.classList.toggle("hv-fav-card-highlight", isFav);
       const btn = card.querySelector(".hv-fav-star");
       if (btn) {
-        btn.textContent = isFav ? "★" : "☆";
+        const star = isFav ? "★" : "☆";
+        if (btn.textContent !== star) btn.textContent = star;
         btn.setAttribute("aria-pressed", String(isFav));
       }
       const chName = card.querySelector(".channel-name");
@@ -1273,14 +1281,27 @@
           renderTopbarSlot();
           const homeRoot = document.getElementById("home") || document.getElementById("history");
           if (homeRoot && typeof MutationObserver !== "undefined") {
+            const dirty = new Set();
             let pending = 0;
-            new MutationObserver(() => {
-              if (pending) return;
+            new MutationObserver((records) => {
+              for (const record of records) {
+                if (record.type === "attributes") dirty.add(record.target);
+                for (const root of record.addedNodes) {
+                  if (root.nodeType !== 1) continue;
+                  if (root.hasAttribute("data-channel-id")) dirty.add(root);
+                  root.querySelectorAll("[data-channel-id]").forEach(card => dirty.add(card));
+                }
+              }
+              if (!dirty.size || pending) return;
               pending = global.requestAnimationFrame(() => {
                 pending = 0;
-                global.HoloOshiEngine.highlightCardsByChannel(document);
+                const cards = Array.from(dirty).filter(card => card.isConnected);
+                dirty.clear();
+                const engine = global.HoloOshiEngine;
+                if (engine.highlightChannelCards) engine.highlightChannelCards(cards);
+                else engine.highlightCardsByChannel(document);
               });
-            }).observe(document.body, { childList: true, subtree: true });
+            }).observe(document.body, { childList: true, subtree: true, attributeFilter: ["data-channel-id"] });
           }
         })
         .catch(() => {});

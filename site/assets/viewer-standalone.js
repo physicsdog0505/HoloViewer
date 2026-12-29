@@ -2327,15 +2327,20 @@ function reconcileViewingTimeline({sampleClock=true}={}){
  viewingReconciling=true;
  try{
   if(sampleClock)sampleViewingMasterClock();
-  const current={};streams.forEach(stream=>{if(stream?.povId)current[stream.povId]=stream.videoId});
+  const current={},indexByPov=new Map();
+  streams.forEach((stream,index)=>{
+   const key=String(stream?.povId||'');
+   if(!indexByPov.has(key))indexByPov.set(key,index);
+   if(stream?.povId)current[stream.povId]=stream.videoId;
+  });
   const plan=viewingAdapter.plan(current);
   applyViewingCoverage(plan);
   const resyncOthers=viewingResyncPending;
   viewingResyncPending=false;
   for(const resolved of plan){
    const povId=String(resolved.pov_id);
-   const index=streams.findIndex(stream=>String(stream?.povId||'')===povId);
-   if(index<0)continue;
+   const index=indexByPov.get(povId);
+   if(index===undefined)continue;
    if(resolved.status!=='READY'){
     timelineGapPovs.add(povId);
     const player=players[index];
@@ -2605,6 +2610,7 @@ function supportStyle(button,row){
   button.style.setProperty('--member-accent-dual','linear-gradient(135deg,'+dual[0]+' 0 50%,'+dual[1]+' 50% 100%)');
  }
 }
+let renderedRailKey=null;
 function renderLiveRail(rows){
  const activeIds=new Set(streams.map(stream=>stream.videoId));
  const filter=homeLiveFilter();
@@ -2614,6 +2620,11 @@ function renderLiveRail(rows){
   if(filter!=='all'&&catalogGroup(row)!==filter)return false;
   return watchMode!=='multi'||!activeIds.has(id);
  });
+ const key=JSON.stringify([live,live.map(row=>activeIds.has(row.video_id))]);
+ if(renderedRailKey===key){
+  liveRail.hidden=!liveList.childElementCount;
+  return;
+ }
  liveList.replaceChildren();
  live.forEach(row=>{
   const button=node('button',undefined,'viewer-live-item');
@@ -2622,7 +2633,7 @@ function renderLiveRail(rows){
   button.dataset.videoId=String(row.video_id);
   button.title=catalogName(row);
   supportStyle(button,row);
-  button.classList.toggle('is-active',streams.some(stream=>stream.videoId===row.video_id));
+  button.classList.toggle('is-active',activeIds.has(row.video_id));
   const avatar=node('span',undefined,'viewer-live-avatar');
   const url=safeAvatar(row.avatar_url);
   if(url){
@@ -2651,6 +2662,7 @@ function renderLiveRail(rows){
   });
   liveList.append(button);
  });
+ renderedRailKey=key;
  liveRail.hidden=!liveList.childElementCount;
 }
 window.addEventListener('storage',event=>{if(event.key===HOME_FILTER_KEY)renderLiveRail(catalogRows)});
@@ -3239,97 +3251,11 @@ function vodPttVisibleCountAt(rows,absoluteMs,presentationTimes=null){
  }
  return low;
 }
-// Keep the full timeline in memory. Only rows around the viewport enter
-// the DOM. Offscreen heights are estimates; anchor to an actual visible
-// row across window shifts so wrapped messages never accumulate drift.
-function createVodPttWindow(feed,makeRow){
- const before=document.createElement('div'),after=document.createElement('div');
- for(const spacer of [before,after])spacer.setAttribute('aria-hidden','true');
- function rowEstimate(){
-  const raw=typeof getComputedStyle==='function'
-   ?parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--ptt-font-size'))
-   :NaN;
-  const fs=Number.isFinite(raw)&&raw>0?raw:14;
-  return Math.max(24,Math.round(fs*2.3));
- }
- let start=0,end=0,source=null,count=0,scrollRaf=0;
- function reset(){
-  if(scrollRaf){cancelAnimationFrame(scrollRaf);scrollRaf=0}
-  source=null;
-  start=end=count=0;
-  feed.style.removeProperty('overflow-anchor');
- }
- function draw(rows,visible,tail){
-  if(!visible){
-   reset();
-   feed.replaceChildren();
-   return;
-  }
-  const estimate=rowEstimate();
-  const capacity=Math.max(120,Math.ceil(feed.clientHeight/18)+60);
-  const same=source===rows&&before.parentNode===feed;
-  let first=0,anchor=null,offset=0;
-  if(tail)first=Math.max(0,visible-capacity);
-  else if(same){
-   const y=feed.getBoundingClientRect().top;
-   const top=before.getBoundingClientRect().bottom;
-   const bottom=after.getBoundingClientRect().top;
-   if(y<top-1)first=Math.max(0,start-Math.ceil((top-y)/estimate)-30);
-   else if(y>=bottom)first=end+Math.floor((y-bottom)/estimate)-30;
-   else{
-    let i=start;
-    anchor=before.nextElementSibling;
-    while(anchor!==after&&anchor.getBoundingClientRect().bottom<=y){
-     anchor=anchor.nextElementSibling;
-     i++;
-    }
-    if(anchor===after)anchor=null;
-    if(anchor)offset=anchor.getBoundingClientRect().top;
-    first=(i-start>=15&&bottom-y>=feed.clientHeight+300)?start:i-30;
-   }
-  }
-  first=Math.max(0,Math.min(first,visible-capacity));
-  const last=Math.min(first+capacity,visible);
-  if(same&&first===start&&last===end&&visible===count){
-   before.style.height=(start*estimate)+'px';
-   after.style.height=((visible-end)*estimate)+'px';
-   return;
-  }
-  if(!same){
-   feed.style.overflowAnchor='none';
-   feed.replaceChildren(before,after);
-   start=end=first;
-  }
-  // Keep overlapping nodes and their link handlers intact.
-  while(start<end&&start<first){before.nextElementSibling.remove();start++}
-  while(end>start&&end>last){after.previousElementSibling.remove();end--}
-  if(start===end)start=end=first;
-  while(start>first)before.after(makeRow(rows[--start]));
-  while(end<last)after.before(makeRow(rows[end++]));
-  before.style.height=(start*estimate)+'px';
-  after.style.height=((visible-end)*estimate)+'px';
-  source=rows;
-  count=visible;
-  if(tail)feed.scrollTop=feed.scrollHeight;
-  else if(anchor?.parentNode===feed)feed.scrollTop+=anchor.getBoundingClientRect().top-offset;
- }
- function scroll(){
-  if(!source||before.parentNode!==feed||!feed.clientHeight)return;
-  // A scrollbar jump into the bottom spacer precedes measurement of the
-  // final wrapped lines. Pin the actual last row once those rows exist.
-  const atEnd=feed.scrollHeight-feed.scrollTop-feed.clientHeight<=1;
-  draw(source,count,atEnd);
- }
- function scrollDeferred(){
-  if(scrollRaf)return;
-  scrollRaf=requestAnimationFrame(()=>{
-   scrollRaf=0;
-   scroll();
-  });
- }
- return {draw,scroll,scrollDeferred,reset};
-}
-const vodPttWindow=createVodPttWindow(pttFeed,pttRow);
+// A missing optional link script must not block player startup.
+const vodPttWindow=window.HOLOVIEWER_PTT_LINKS?.createVodPttWindow?.(pttFeed,pttRow)??{
+ reset(){},scroll(){},scrollDeferred(){},
+ draw(rows,count){pttFeed.replaceChildren(...rows.slice(0,count).map(pttRow))}
+};
 function setVodPttRows(rows){
  vodPttWindow.reset();
  const entries=[];
@@ -3350,16 +3276,15 @@ function syncVodPttTimeline({forceFollow=false}={}){
  const absoluteMs=pttVodPlaybackMs();
  if(!Number.isFinite(absoluteMs))return;
  const now=performance.now();
+ const currentSeconds=Math.max(0,(absoluteMs-Date.parse(pttContext.start))/1000);
  let seeked=forceFollow;
  if(pttVodLastSample){
   const elapsed=Math.max(0,now-pttVodLastSample.wallMs)/1000;
   const expected=pttVodLastSample.seconds+(pttVodLastSample.playing?elapsed:0);
-  const currentSeconds=Math.max(0,(absoluteMs-Date.parse(pttContext.start))/1000);
   if(currentSeconds<pttVodLastSample.seconds-.75||Math.abs(currentSeconds-expected)>2.5)seeked=true;
  }
  let playing=false;
  try{playing=players[primaryIndex]?.getPlayerState?.()===YT.PlayerState.PLAYING}catch{}
- const currentSeconds=Math.max(0,(absoluteMs-Date.parse(pttContext.start))/1000);
  pttVodLastSample={seconds:currentSeconds,wallMs:now,playing};
 
  const visible=vodPttVisibleCountAt(pttVodRows,absoluteMs,pttVodPresentationTimes);
@@ -3371,7 +3296,8 @@ function syncVodPttTimeline({forceFollow=false}={}){
   pttFeed.replaceChildren(node('div','目前播放位置之前尚無 PTT 推文。','ptt-empty'));
  }
  const clock=pttTimelineClock(absoluteMs);
- pttNewest.textContent=clock?'最新 · '+clock:'最新';
+ const label=clock?'最新 · '+clock:'最新';
+ if(pttNewest.textContent!==label)pttNewest.textContent=label;
  if(seeked){
   pttFollowing=true;
   requestAnimationFrame(()=>{
@@ -4355,6 +4281,7 @@ function findCueIndexAt(cues,currentSeconds){
 function syncTranscriptActiveLine(currentSeconds,forceScroll=false){
  if(!transcriptMode||!transcriptRenderedCues.length)return;
  const nextIdx=findCueIndexAt(transcriptRenderedCues,currentSeconds);
+ if(!forceScroll&&nextIdx===transcriptActiveIndex)return;
  const shouldScroll=Boolean((forceScroll||(transcriptAutoFollow&&!transcriptSearchQuery))&&nextIdx>=0);
  highlightTranscriptIndex(nextIdx,shouldScroll);
 }
@@ -4755,12 +4682,13 @@ settingsButton.addEventListener('click',()=>{
 function updateFocusScrollButtons(){
  if(!focusChoices||!focusChoicesPrev||!focusChoicesNext)return;
  const focusGroup=document.getElementById('focusGroup');
- const overflow=!focusGroup?.hidden&&!controls.hidden&&(focusChoices.scrollWidth-focusChoices.clientWidth>2);
- focusChoicesPrev.hidden=!overflow;
- focusChoicesNext.hidden=!overflow;
+ const width=focusChoices.clientWidth,total=focusChoices.scrollWidth,left=focusChoices.scrollLeft;
+ const overflow=!focusGroup?.hidden&&!controls.hidden&&total-width>2;
+ if(focusChoicesPrev.hidden===overflow)focusChoicesPrev.hidden=!overflow;
+ if(focusChoicesNext.hidden===overflow)focusChoicesNext.hidden=!overflow;
  if(!overflow)return;
- focusChoicesPrev.disabled=focusChoices.scrollLeft<=2;
- focusChoicesNext.disabled=focusChoices.scrollLeft+focusChoices.clientWidth>=focusChoices.scrollWidth-2;
+ focusChoicesPrev.disabled=left<=2;
+ focusChoicesNext.disabled=left+width>=total-2;
 }
 focusChoicesPrev?.addEventListener('click',()=>{
  focusChoices.scrollBy({left:-240,behavior:'smooth'});
@@ -4768,13 +4696,21 @@ focusChoicesPrev?.addEventListener('click',()=>{
 focusChoicesNext?.addEventListener('click',()=>{
  focusChoices.scrollBy({left:240,behavior:'smooth'});
 });
-focusChoices?.addEventListener('scroll',updateFocusScrollButtons,{passive:true});
+let focusScrollFrame=0;
+function queueFocusScrollButtons(){
+ if(focusScrollFrame)return;
+ focusScrollFrame=requestAnimationFrame(()=>{
+  focusScrollFrame=0;
+  updateFocusScrollButtons();
+ });
+}
+focusChoices?.addEventListener('scroll',queueFocusScrollButtons,{passive:true});
 focusChoices?.addEventListener('wheel',event=>{
  if(Math.abs(event.deltaY)<=Math.abs(event.deltaX))return;
  if(focusChoices.scrollWidth<=focusChoices.clientWidth)return;
  event.preventDefault();
  focusChoices.scrollLeft+=event.deltaY;
- updateFocusScrollButtons();
+ queueFocusScrollButtons();
 },{passive:false});
 multiModeSwitch.addEventListener('change',()=>switchWatchMode(multiModeSwitch.checked?'multi':'single'));
 syncPlayback.addEventListener('change',()=>{

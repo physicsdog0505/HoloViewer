@@ -278,12 +278,15 @@
   }
 
   function highlightCardsByChannel(rootEl) {
-    const container = rootEl || document;
+    highlightChannelCards((rootEl || document).querySelectorAll("[data-channel-id]"));
+  }
+
+  function highlightChannelCards(cards) {
     const st = loadState();
     const oshiSet = new Set(st.selectedOshis);
     if (st.primaryOshi && st.primaryOshi !== "none") oshiSet.add(st.primaryOshi);
 
-    container.querySelectorAll("[data-channel-id]").forEach((card) => {
+    cards.forEach((card) => {
       const cid = card.getAttribute("data-channel-id");
       const mKey = channelToKey[cid];
       card.setAttribute("data-oshi-slot", "frame");
@@ -319,6 +322,7 @@
     createIconElement,
     renderIconHTML,
     highlightCardsByChannel,
+    highlightChannelCards,
     getRegistry: () => registry,
     getMember: (key) => membersByKey[key] || null,
     getMemberByChannel: (cid) => membersByKey[channelToKey[cid]] || null

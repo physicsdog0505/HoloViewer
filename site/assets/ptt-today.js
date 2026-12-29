@@ -61,6 +61,7 @@ async function loadPttRecentPayload(today){
  }
 }
 function pushKey(row){return String(row.push_id||String(row.aid||'')+':'+String(row.source_line||''))}
+const pttClock=new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',hour:'2-digit',minute:'2-digit',hour12:false});
 function pttRow(row){
  const push=node('div',undefined,'push');
  push.dataset.pushId=pushKey(row);
@@ -69,9 +70,7 @@ function pttRow(row){
  const when=new Date(String(row.occurred_at||''));
  const timeEl=node('time','--:--','ptt-push-time');
  if(Number.isFinite(when.getTime())){
-  timeEl.textContent=new Intl.DateTimeFormat('zh-TW',{
-   timeZone:'Asia/Taipei',hour:'2-digit',minute:'2-digit',hour12:false
-  }).format(when);
+  timeEl.textContent=pttClock.format(when);
  }
  const floorValue=Number.isInteger(row.floor)&&row.floor>0?row.floor:null;
  const floorEl=node('span',floorValue===null?'':floorValue+'樓','ptt-push-floor');

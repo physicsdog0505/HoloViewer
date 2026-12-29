@@ -489,13 +489,13 @@ function syncHomeContentFilterBar(groupValue,contentValue){
   btn.setAttribute('aria-pressed',String(isSelected));
   btn.dataset.hasCount=count>0?'1':'0';
   const badge=btn.querySelector('[data-content-count]');
-  if(badge)badge.textContent=String(count);
+  if(badge&&badge.textContent!==String(count))badge.textContent=String(count);
  });
  const bar=$('homeContentFilter');
  if(bar)bar.hidden=counts.all===0||visibleCategoryCount===0;
  return counts;
 }
-function applyHomeFilter(value=homeFilter(),contentValue=homeContentFilter()){
+function applyHomeFilter(value=homeFilter(),contentValue=homeContentFilter(),catalog=null){
  const counts=syncHomeContentFilterBar(value,contentValue);
  if(contentValue!=='all'&&!(counts[contentValue]>0)){
   activeHomeContentFilter='all';
@@ -505,7 +505,8 @@ function applyHomeFilter(value=homeFilter(),contentValue=homeContentFilter()){
  document.querySelectorAll('#homeDynamic .stream-card').forEach(card=>{
   const groupOk=value==='all'||card.dataset.group===value;
   const contentOk=contentValue==='all'||hasContentTypeToken(card.dataset.contentTypes,contentValue);
-  card.hidden=!(groupOk&&contentOk);
+  const hidden=!(groupOk&&contentOk);
+  if(card.hidden!==hidden)card.hidden=hidden;
  });
  let anySectionVisible=false;
  for(const key of ['live','upcoming','ended']){
@@ -520,13 +521,14 @@ function applyHomeFilter(value=homeFilter(),contentValue=homeContentFilter()){
  railItems.forEach(card=>{
   const groupOk=value==='all'||card.dataset.group===value;
   const contentOk=contentValue==='all'||hasContentTypeToken(card.dataset.contentTypes,contentValue);
-  card.hidden=!(groupOk&&contentOk);
+  const hidden=!(groupOk&&contentOk);
+  if(card.hidden!==hidden)card.hidden=hidden;
  });
  if($('live-channel-rail'))$('live-channel-rail').hidden=!railItems.some(card=>!card.hidden);
  document.querySelectorAll('#homeDynamic .stream-filter-button').forEach(button=>button.classList.toggle('active',button.dataset.filter===value));
- syncHomeContentFilterBar(value,contentValue);
  renderHomeHighlights(homeCatalogRows,value,contentValue);
- window.HoloViewerHomeRelay?.onFilterChange?.(value,contentValue);
+ if(catalog)window.HoloViewerHomeRelay?.onCatalogRows?.(catalog,value,contentValue);
+ else window.HoloViewerHomeRelay?.onFilterChange?.(value,contentValue);
  if(homeCatalogRows.length&&$('home-empty')){
   const relaySec=$('home-relay-section');
   const relayVisible=Boolean(relaySec&&!relaySec.hidden);
@@ -1070,9 +1072,9 @@ function homeCard(item,container,{collabMap=homeCollabByVideo,history=false,acco
  if(!history&&isFavChannel)container.prepend(card);else container.append(card);
 }
 let homeRailSignature=null;
-function homeRail(items){
+function homeRail(items,{filter=true}={}){
  const signature=JSON.stringify(items.map(item=>[item,homeAvatarUrl(item)]));
- if(signature===homeRailSignature){applyHomeFilter();return}
+ if(signature===homeRailSignature){if(filter)applyHomeFilter();return}
  homeRailSignature=signature;
  const box=$('live-channel-list');box.replaceChildren();const seen=new Set();
  items.forEach(item=>{const id=item.video_id;if(!/^[A-Za-z0-9_-]{11}$/.test(id||''))return;const key=item.channel_id||item.channel_name||item.channel_title||id;if(seen.has(key))return;seen.add(key);
@@ -1082,7 +1084,7 @@ function homeRail(items){
  const avatarNode=homeAvatarChild(item,name);if(!avatarNode.matches('img'))avatarNode.className='';avatar.append(avatarNode);avatar.append(node('i'));link.append(avatar);link.append(node('strong',name));
  link.onclick=event=>{event.preventDefault();const card=$('stream-'+id);if(card&&$('home').classList.contains('active'))card.scrollIntoView({block:'center',behavior:'smooth'});else openStandaloneViewer([id],{pttMode:'live'})};box.append(link)});
  $('live-channel-rail').hidden=!box.children.length;
- applyHomeFilter();
+ if(filter)applyHomeFilter();
 }
 
 /* Accepted 4174 high-signal carousel selection rules from pinned client_home.py. */
@@ -1315,9 +1317,8 @@ function renderHomeRows(rows){
  const allowed=new Set(rows.map(item=>item.video_id));
  for(const id of selectedHomeVideos){if(!allowed.has(id))selectedHomeVideos.delete(id)}
  homeSelection();
- homeRail(buckets.live);
- window.HoloViewerHomeRelay?.onCatalogRows?.(rows,homeFilter(),homeContentFilter());
- applyHomeFilter();
+ homeRail(buckets.live,{filter:false});
+ applyHomeFilter(homeFilter(),homeContentFilter(),rows);
  if(!rows.length)$('home-empty').textContent='目前沒有今天的直播資料。';
  document.documentElement.classList.add('home-hydrated');
  if($('timeHub')?.open)renderTimeHub();
