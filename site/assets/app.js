@@ -1165,7 +1165,7 @@ function renderHomeHighlights(rows,filter=homeFilter(),contentFilter=homeContent
   card.onclick=e=>{if(e.target.closest('[data-youtube-href]'))return;e.preventDefault();openStandaloneViewer([id],{pttMode:'video'})};
   const thumb=node('div',undefined,'highlight-thumb');const img=node('img');
   img.decoding='async';
-  img.loading='lazy';
+  img.loading=i===0?'eager':'lazy';
   if(i===0)img.fetchPriority='high';
   img.src='https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';img.alt='';thumb.append(img);
   const source=node('span','YouTube ↗','youtube-source-link');source.dataset.youtubeHref='https://www.youtube.com/watch?v='+id;source.setAttribute('role','link');source.tabIndex=0;
@@ -1266,7 +1266,7 @@ function createHomeCardRenderer(){
    const id=item.video_id;
    if(!/^[A-Za-z0-9_-]{11}$/.test(id||''))continue;
    const favorite=Boolean(item.channel_id&&window.HoloUser?.isFavoriteChannel?.(String(item.channel_id)));
-   const input=JSON.stringify([item,homeAvatarUrl(item),favorite,window.HoloUser?.isFavoriteVideo?.(id),
+   const input=JSON.stringify([item,homeAvatarUrl(item),homeChannelAccent(item),favorite,window.HoloUser?.isFavoriteVideo?.(id),
     account.authenticated,Boolean(window.HoloUser?.makeBookmarkSvg)]);
    const event=homeCollabByVideo.get(id);
    const collab=JSON.stringify(event);

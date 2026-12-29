@@ -3245,9 +3245,16 @@ function vodPttVisibleCountAt(rows,absoluteMs,presentationTimes=null){
 function createVodPttWindow(feed,makeRow){
  const before=document.createElement('div'),after=document.createElement('div');
  for(const spacer of [before,after])spacer.setAttribute('aria-hidden','true');
- const estimate=34;
- let start=0,end=0,source=null,count=0;
+ function rowEstimate(){
+  const raw=typeof getComputedStyle==='function'
+   ?parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--ptt-font-size'))
+   :NaN;
+  const fs=Number.isFinite(raw)&&raw>0?raw:14;
+  return Math.max(24,Math.round(fs*2.3));
+ }
+ let start=0,end=0,source=null,count=0,scrollRaf=0;
  function reset(){
+  if(scrollRaf){cancelAnimationFrame(scrollRaf);scrollRaf=0}
   source=null;
   start=end=count=0;
   feed.style.removeProperty('overflow-anchor');
@@ -3258,6 +3265,7 @@ function createVodPttWindow(feed,makeRow){
    feed.replaceChildren();
    return;
   }
+  const estimate=rowEstimate();
   const capacity=Math.max(120,Math.ceil(feed.clientHeight/18)+60);
   const same=source===rows&&before.parentNode===feed;
   let first=0,anchor=null,offset=0;
@@ -3282,7 +3290,11 @@ function createVodPttWindow(feed,makeRow){
   }
   first=Math.max(0,Math.min(first,visible-capacity));
   const last=Math.min(first+capacity,visible);
-  if(same&&first===start&&last===end&&visible===count)return;
+  if(same&&first===start&&last===end&&visible===count){
+   before.style.height=(start*estimate)+'px';
+   after.style.height=((visible-end)*estimate)+'px';
+   return;
+  }
   if(!same){
    feed.style.overflowAnchor='none';
    feed.replaceChildren(before,after);
@@ -3308,7 +3320,14 @@ function createVodPttWindow(feed,makeRow){
   const atEnd=feed.scrollHeight-feed.scrollTop-feed.clientHeight<=1;
   draw(source,count,atEnd);
  }
- return {draw,scroll,reset};
+ function scrollDeferred(){
+  if(scrollRaf)return;
+  scrollRaf=requestAnimationFrame(()=>{
+   scrollRaf=0;
+   scroll();
+  });
+ }
+ return {draw,scroll,scrollDeferred,reset};
 }
 const vodPttWindow=createVodPttWindow(pttFeed,pttRow);
 function setVodPttRows(rows){
@@ -4537,7 +4556,10 @@ function renderViewerLocalSubtitle(){
  const comparison=overlay.querySelector('.viewer-local-subtitle-comparison');
  if(viewerLocalSubtitleMode==='A-B'){
   const a=viewerLocalSubtitleSlots.A,b=viewerLocalSubtitleSlots.B;
-  if(!a||!b||a.videoId!==videoId||b.videoId!==videoId)return;
+  if(!a||!b||a.videoId!==videoId||b.videoId!==videoId){
+   if(paintedSubtitleOverlay)clearViewerLocalSubtitleOverlays();
+   return;
+  }
   const aCue=viewerLocalSubtitleCue(a,current),bCue=viewerLocalSubtitleCue(b,current);
   const aiMeta=overlay.closest('.player-card')?.querySelector('.viewer-subtitle-ai-meta');
   if(aiMeta&&!aiMeta.hidden)setSubtitleHidden(aiMeta,true);
@@ -4550,7 +4572,10 @@ function renderViewerLocalSubtitle(){
   return;
  }
  const slot=viewerLocalSubtitleMode==='holodocchi'?viewerVodSubtitle:viewerLocalSubtitleSlots[viewerLocalSubtitleMode];
- if(!slot||slot.videoId!==videoId)return;
+ if(!slot||slot.videoId!==videoId){
+  if(paintedSubtitleOverlay)clearViewerLocalSubtitleOverlays();
+  return;
+ }
  const cue=viewerLocalSubtitleCue(
   slot,
   current,
@@ -4807,9 +4832,11 @@ pttFontSize.addEventListener('input',()=>{
  pttFontValue.textContent=size+'px';
  document.documentElement.style.setProperty('--ptt-font-size',size+'px');
  try{localStorage.setItem('holoviewer-viewer-ptt-font',String(size))}catch{}
+ vodPttWindow.scroll();
+ if(pttFollowing)repinPttAfterLayout({force:true});
 });
 pttFeed.addEventListener('scroll',()=>{
- vodPttWindow.scroll();
+ vodPttWindow.scrollDeferred();
  // Layout/fullscreen/ResizeObserver can change scrollTop without user intent.
  // Only explicit user scroll gestures are allowed to change follow state.
  if(pttLayoutTransitionDepth>0||!hasPttUserScrollIntent())return;
