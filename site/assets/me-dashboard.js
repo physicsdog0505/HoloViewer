@@ -444,7 +444,47 @@
     return `M${pts.join(" L")} Z`;
   }
 
+  let activeConstellationInstance = null;
+
   function renderConstellation(channels, state) {
+    const container = $("meConstellation");
+    if (container && global.HoloMeConstellation && typeof global.HoloMeConstellation.render === "function") {
+      if (activeConstellationInstance && typeof activeConstellationInstance.destroy === "function") {
+        activeConstellationInstance.destroy();
+        activeConstellationInstance = null;
+      }
+      const statByCh = new Map(channels.map((c) => [c.channel_id, c]));
+      activeConstellationInstance = global.HoloMeConstellation.render(container, {
+        allMembers: memberDirectory,
+        channels,
+        favorites: state.favorites,
+        selectedChannelIds,
+        formatValue: (val) => formatMetricValue(val, currentMetric),
+        onSelectMember: (memberInfo, stat) => {
+          if (stat) {
+            if (selectedChannelIds.has(memberInfo.channel_id)) selectedChannelIds.delete(memberInfo.channel_id);
+            else selectedChannelIds.add(memberInfo.channel_id);
+            renderBubbleInspector(memberInfo, stat, state);
+            loadDashboard();
+            return;
+          }
+          renderBubbleInspector(memberInfo, null, state);
+        },
+      });
+      if (channels.length > 0) {
+        const topStat = channels[0];
+        const topMember = memberById.get(topStat.channel_id) || {
+          channel_id: topStat.channel_id,
+          name: topStat.channel_name || topStat.channel_id,
+        };
+        renderBubbleInspector(topMember, statByCh.get(topStat.channel_id), state);
+      }
+      return;
+    }
+    return renderConstellationLegacy(channels, state);
+  }
+
+  function renderConstellationLegacy(channels, state) {
     const container = $("meConstellation");
     container.replaceChildren();
     const size = 640;
@@ -2718,24 +2758,55 @@
     }
     section.hidden = false;
 
+    const updateHeadCount = (count) => {
+      const heading = section.querySelector(".me-panel-head-row h2");
+      if (!heading) return;
+      let badge = heading.querySelector(".me-pl-head-count");
+      if (count > 0) {
+        if (!badge) {
+          badge = el("span", "me-pl-head-count");
+          heading.appendChild(badge);
+        }
+        badge.textContent = String(count);
+      } else if (badge) {
+        badge.remove();
+      }
+    };
+
     const renderList = (playlists) => {
       grid.replaceChildren();
       if (!Array.isArray(playlists) || playlists.length === 0) {
+        section.classList.add("is-empty");
+        updateHeadCount(0);
         const emptyWrap = el("div", "me-empty");
-        emptyWrap.appendChild(el("div", "me-empty-text", "尚未建立任何自訂歌單，去 HoloDocchi Music 收藏喜歡的歌曲就能在這裡快速開啟。"));
-        const cta = el("a", "me-empty-cta is-music", "♪ 前往 HoloDocchi Music 建立歌單");
+        const lead = el("div", "me-pl-empty-lead");
+        const ico = el("span", "me-pl-empty-ico", "♪");
+        ico.setAttribute("aria-hidden", "true");
+        lead.appendChild(ico);
+        const copy = el("div", "me-pl-empty-copy");
+        copy.appendChild(el("div", "me-pl-empty-title", "還沒有建立歌回歌單"));
+        copy.appendChild(el("div", "me-empty-text", "到 HoloDocchi Music 收藏喜歡的歌曲，就能在這裡一鍵純聽歌開播。"));
+        lead.appendChild(copy);
+        emptyWrap.appendChild(lead);
+        const cta = el("a", "me-empty-cta is-music", "♪ 建立第一個歌單");
         cta.href = "/m/?tab=playlists";
         emptyWrap.appendChild(cta);
         grid.appendChild(emptyWrap);
         return;
       }
 
+      section.classList.remove("is-empty");
+      updateHeadCount(playlists.length);
+
       const visLabel = (v) => (v === "public" ? "公開" : v === "unlisted" ? "不公開連結" : "私人");
+      const visKey = (v) => (v === "public" || v === "unlisted" ? v : "private");
+
       for (const pl of playlists) {
         const card = el("article", "me-pl-card");
+        const itemCount = Number(pl.item_count || 0);
 
         const coverLink = el("a", "me-pl-cover");
-        coverLink.href = Number(pl.item_count || 0) > 0
+        coverLink.href = itemCount > 0
           ? `/m/playlist/${encodeURIComponent(pl.id)}`
           : "/m/?tab=playlists";
         if (pl.cover_video_id) {
@@ -2758,8 +2829,12 @@
         } else {
           coverLink.appendChild(el("div", "me-pl-cover-empty", "♪"));
         }
-        coverLink.appendChild(el("span", "me-pl-vis-badge", visLabel(pl.visibility)));
-        const countText = `${Number(pl.item_count || 0)} 首` + (pl.total_duration_seconds ? ` · ${formatDuration(pl.total_duration_seconds)}` : "");
+
+        const visBadge = el("span", "me-pl-vis-badge", visLabel(pl.visibility));
+        visBadge.dataset.vis = visKey(pl.visibility);
+        coverLink.appendChild(visBadge);
+
+        const countText = `${itemCount} 首` + (pl.total_duration_seconds ? ` · ${formatDuration(pl.total_duration_seconds)}` : "");
         coverLink.appendChild(el("span", "me-pl-count-badge", countText));
         card.appendChild(coverLink);
 
@@ -2772,7 +2847,7 @@
         }
 
         const actions = el("div", "me-pl-actions");
-        if (Number(pl.item_count || 0) > 0) {
+        if (itemCount > 0) {
           const playLink = el("a", "me-primary-btn me-pl-btn", "▶ 純聽歌開播");
           playLink.href = `/m/playlist/${encodeURIComponent(pl.id)}`;
           actions.appendChild(playLink);
@@ -2794,7 +2869,8 @@
 
     if (window.__meMusicPlaylistsLoading) return;
     window.__meMusicPlaylistsLoading = true;
-    grid.replaceChildren(el("div", "me-empty", "載入歌回歌單中…"));
+    section.classList.remove("is-empty");
+    grid.replaceChildren(el("div", "me-empty is-status", "載入歌回歌單中…"));
     fetch("/api/user/playlists", { credentials: "same-origin" })
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => {
@@ -2803,7 +2879,7 @@
         renderList(list);
       })
       .catch(() => {
-        grid.replaceChildren(el("div", "me-empty", "暫時無法載入歌回歌單。"));
+        grid.replaceChildren(el("div", "me-empty is-status", "暫時無法載入歌回歌單。"));
       })
       .finally(() => {
         window.__meMusicPlaylistsLoading = false;
