@@ -1764,13 +1764,22 @@ html{scroll-behavior:smooth}
   border-radius: 999px;
   border: 1px solid rgba(127, 127, 127, 0.25);
   background: rgba(127, 127, 127, 0.08);
-  margin-top: 10px;
-  align-self: flex-end;
+  margin-top: 0;
+  margin-left: auto;
+  align-self: center;
   flex-shrink: 0;
 }
 .daily-digest-page-head {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 12px;
+}
+.daily-digest-page-head > .daily-digest-title-row {
+  flex: 1 0 100%;
+  width: 100%;
 }
 .daily-lang-btn {
   border: 0;
@@ -1814,7 +1823,7 @@ html{scroll-behavior:smooth}
   flex-wrap:wrap;
   align-items:center;
   gap:8px 10px;
-  margin-top:10px;
+  margin-top:0;
 }
 .daily-feed-copy-btn{
   display:inline-flex;
