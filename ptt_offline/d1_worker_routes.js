@@ -55,31 +55,26 @@ async function readSharedTailHead(db, cache, days) {
       const ceiling = await db.prepare('SELECT rowid AS top_id FROM ptt_pushes ORDER BY rowid DESC LIMIT 1').first();
       const top = ceiling?.top_id ?? 0;
       if (!Number.isSafeInteger(top) || top < 0) return null;
-      const byDay = tailHeadMem.get(db) || new Map();
-      const prev = byDay.get(days[0]);
-      let payload;
-      if (prev && prev.top === top) {
-        payload = prev;
-      } else if (prev && top > prev.top && top - prev.top <= TAIL_DELTA_CAP) {
-        const sql = 'SELECT rowid AS _rowid,day,' + select + ' FROM ptt_pushes NOT INDEXED WHERE rowid>? AND rowid<=? AND day IN (?,?)';
-        const res = await db.prepare(sql).bind(prev.top, top, days[0], previous).all();
-        const added = Array.isArray(res?.results) ? res.results : [];
+      const day = days[0];
+      const previousHead = tailHeadMem.get(db);
+      const prev = previousHead?.day === day ? previousHead.payload : null;
+      let payload = prev;
+      if (!prev || prev.top !== top) {
         const minRowid = Math.max(0, top - TAIL_DELTA_CAP);
-        const merged = [...prev.rows, ...added].filter(r => r._rowid > minRowid);
-        payload = { top, minRowid, rows: merged };
-      } else {
-        const minRowid = Math.max(0, top - TAIL_DELTA_CAP);
+        const extend = prev && prev.top < top && prev.top >= minRowid;
+        const from = extend ? prev.top : minRowid;
         let rows = [];
-        if (top > 0) {
+        if (top > from) {
           const sql = 'SELECT rowid AS _rowid,day,' + select + ' FROM ptt_pushes NOT INDEXED WHERE rowid>? AND rowid<=? AND day IN (?,?)';
-          const res = await db.prepare(sql).bind(minRowid, top, days[0], previous).all();
-          rows = Array.isArray(res?.results) ? res.results : [];
+          const res = await db.prepare(sql).bind(from, top, day, previous).all();
+          // A missing result must never advance a reader past unseen pushes.
+          if (!Array.isArray(res?.results)) throw Error('Missing tail results');
+          rows = res.results;
         }
+        if (extend) rows = prev.rows.filter(r => r._rowid > minRowid).concat(rows);
         payload = { top, minRowid, rows };
+        tailHeadMem.set(db, { day, payload });
       }
-      byDay.clear();
-      byDay.set(days[0], payload);
-      tailHeadMem.set(db, byDay);
       if (typeof cache.put === 'function') {
         try {
           await cache.put(cacheReq, new Response(JSON.stringify(payload), {
@@ -95,6 +90,12 @@ async function readSharedTailHead(db, cache, days) {
   });
 }
 
+async function readTodayScope(db, day) {
+  const scope = await db.prepare('SELECT aid,last_success_at,has_gap FROM ptt_provider_state WHERE day=? ORDER BY aid').bind(day).all();
+  const threads = await db.prepare('SELECT aid FROM ptt_threads WHERE day=? ORDER BY aid').bind(day).all();
+  return { scope: scope.results || [], threads: threads.results || [] };
+}
+
 async function readTodayScopeCached(db, day, cache) {
   if (cache && typeof cache.match === 'function') {
     const cacheKey = `${TAIL_HEAD_CACHE_HOST}/v1/ptt/_today-scope?day=${day}`;
@@ -107,9 +108,7 @@ async function readTodayScopeCached(db, day, cache) {
       }
     } catch {}
     return shareRead(scopeInFlight, db, cacheKey, async () => {
-      const scope = await db.prepare('SELECT aid,last_success_at,has_gap FROM ptt_provider_state WHERE day=? ORDER BY aid').bind(day).all();
-      const threads = await db.prepare('SELECT aid FROM ptt_threads WHERE day=? ORDER BY aid').bind(day).all();
-      const payload = { scope: scope.results || [], threads: threads.results || [] };
+      const payload = await readTodayScope(db, day);
       if (payload.threads.length && typeof cache.put === 'function') {
         try {
           await cache.put(cacheReq, new Response(JSON.stringify(payload), {
@@ -124,9 +123,7 @@ async function readTodayScopeCached(db, day, cache) {
       return payload;
     });
   }
-  const scope = await db.prepare('SELECT aid,last_success_at,has_gap FROM ptt_provider_state WHERE day=? ORDER BY aid').bind(day).all();
-  const threads = await db.prepare('SELECT aid FROM ptt_threads WHERE day=? ORDER BY aid').bind(day).all();
-  return { scope: scope.results || [], threads: threads.results || [] };
+  return readTodayScope(db, day);
 }
 
 export function publicPttFreshness(lastSuccess, nowMs = Date.now()) {
