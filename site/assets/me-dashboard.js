@@ -1347,12 +1347,15 @@
     }
     box.appendChild(legend);
 
-    const W = 920;
-    const H = 184;
-    const padL = 48;
-    const padR = 24;
-    const padT = 24;
-    const padB = 28;
+    const isCompactChart = global.innerWidth <= 640;
+    const W = isCompactChart ? 460 : 920;
+    const H = isCompactChart ? 268 : 252;
+    const padL = isCompactChart ? 54 : 62;
+    const padR = isCompactChart ? 14 : 24;
+    const padT = 32;
+    const padB = 44;
+    const axisFontSize = isCompactChart ? "12" : "12.5";
+    const axisTitleSize = isCompactChart ? "11.5" : "12";
     const plotW = W - padL - padR;
     const plotH = H - padT - padB;
     const baseY = padT + plotH;
@@ -1386,20 +1389,69 @@
     });
     svg.appendChild(defs);
 
+    // Y-axis unit title (top-left)
+    const yUnitText = metric === "views"
+      ? "縱軸：點擊（次）"
+      : metric === "videos"
+        ? "縱軸：影片（支）"
+        : (isHourlyView && bucketHours > 0 ? `縱軸：每 ${bucketHours}h 時長` : "縱軸：觀看時長");
+    const yTitleEl = svgEl("text", {
+      x: "4",
+      y: "16",
+      "text-anchor": "start",
+      fill: "currentColor",
+      "fill-opacity": "0.68",
+      "font-size": axisTitleSize,
+      "font-weight": "700",
+    });
+    yTitleEl.textContent = yUnitText;
+    svg.appendChild(yTitleEl);
+
     // Reference gridlines
     for (const frac of [0, 0.5, 1]) {
       const y = padT + plotH * (1 - frac);
       svg.appendChild(svgEl("line", {
         x1: padL, y1: y.toFixed(1), x2: W - padR, y2: y.toFixed(1),
-        stroke: "currentColor", "stroke-opacity": frac === 0 ? "0.2" : "0.1",
+        stroke: "currentColor", "stroke-opacity": frac === 0 ? "0.24" : "0.12",
         "stroke-dasharray": frac === 0 ? "none" : "3 4",
       }));
       const lbl = svgEl("text", {
-        x: padL - 8, y: (y + 3.5).toFixed(1),
-        "text-anchor": "end", fill: "currentColor", "fill-opacity": "0.55", "font-size": "10.5",
+        x: padL - 8, y: (y + 4).toFixed(1),
+        "text-anchor": "end", fill: "currentColor", "fill-opacity": "0.72", "font-size": axisFontSize, "font-weight": "600",
       });
       lbl.textContent = frac === 0 ? "0" : formatShortMetricValue(maxSec * frac, metric);
       svg.appendChild(lbl);
+    }
+
+    // Active-slot average reference line
+    const nonZeroVals = keys.map((k) => Number(k.totalSec || 0)).filter((v) => v > 0);
+    if (!hasOverlay && nonZeroVals.length >= 2) {
+      const avgVal = nonZeroVals.reduce((a, b) => a + b, 0) / nonZeroVals.length;
+      if (avgVal > 0 && avgVal < maxSec * 0.92) {
+        const avgY = padT + plotH * (1 - avgVal / maxSec);
+        svg.appendChild(svgEl("line", {
+          x1: padL,
+          y1: avgY.toFixed(1),
+          x2: W - padR,
+          y2: avgY.toFixed(1),
+          stroke: "#d97706",
+          "stroke-opacity": "0.65",
+          "stroke-width": "1.4",
+          "stroke-dasharray": "5 4",
+          "pointer-events": "none",
+        }));
+        const avgLbl = svgEl("text", {
+          x: (W - padR).toFixed(1),
+          y: Math.max(padT + 12, avgY - 5).toFixed(1),
+          "text-anchor": "end",
+          fill: "#d97706",
+          "font-size": axisTitleSize,
+          "font-weight": "700",
+          "pointer-events": "none",
+        });
+        avgLbl.textContent = `活躍均 ${formatShortMetricValue(avgVal, metric)}`;
+        svg.appendChild(avgLbl);
+      }
     }
 
     const slotW = plotW / Math.max(1, keys.length);
@@ -1621,20 +1673,40 @@
 
     // X-axis labels
     const showLastTick = !(isHourlyView && keys.length > 48);
+    const effectiveLabelStep = isCompactChart && isHourlyView && keys.length > 48
+      ? Math.max(labelStep, slotsPerDay * 2)
+      : labelStep;
     totalPts.forEach((pt, i) => {
-      if (i % labelStep === 0 || (showLastTick && i === totalPts.length - 1)) {
+      if (i % effectiveLabelStep === 0 || (showLastTick && i === totalPts.length - 1)) {
         const xLbl = svgEl("text", {
           x: pt.x.toFixed(1),
-          y: (H - 8).toFixed(1),
+          y: (H - 22).toFixed(1),
           "text-anchor": "middle",
           fill: "currentColor",
-          "fill-opacity": "0.65",
-          "font-size": "11",
+          "fill-opacity": "0.75",
+          "font-size": axisFontSize,
+          "font-weight": "600",
         });
         xLbl.textContent = pt.label;
         svg.appendChild(xLbl);
       }
     });
+
+    // X-axis meaning title (bottom-center)
+    const xAxisText = isHourlyView
+      ? (bucketHours === 1 ? "橫軸：日期與時段（每 1 小時一格）" : `橫軸：日期與時段（每 ${bucketHours} 小時一格）`)
+      : (keys[0]?.drillMonth ? "橫軸：月份（點擊直條切換至該月）" : "橫軸：日期");
+    const xTitleEl = svgEl("text", {
+      x: (padL + plotW / 2).toFixed(1),
+      y: (H - 4).toFixed(1),
+      "text-anchor": "middle",
+      fill: "currentColor",
+      "fill-opacity": "0.62",
+      "font-size": axisTitleSize,
+      "font-weight": "600",
+    });
+    xTitleEl.textContent = xAxisText;
+    svg.appendChild(xTitleEl);
 
     box.appendChild(svg);
   }
