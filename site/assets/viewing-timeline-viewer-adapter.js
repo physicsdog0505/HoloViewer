@@ -27,9 +27,11 @@
   function resolution(povId){return timeline.resolvePov(session,String(povId),masterTimeMs)}
   function absoluteTimeMs(){return timeline.sessionAbsoluteTime(session,masterTimeMs)}
   function plan(currentSources={}){
-   return session.povs.map(pov=>{
-    const resolved=resolution(pov.pov_id);
-    const current=String(currentSources[pov.pov_id]||'');
+   const results=typeof timeline.resolveAll==='function'
+    ?timeline.resolveAll(session,masterTimeMs)
+    :session.povs.map(pov=>resolution(pov.pov_id));
+   return results.map(resolved=>{
+    const current=String(currentSources[resolved.pov_id]||'');
     if(resolved.status!=='READY')return {...resolved,replace:false,current_video_id:current};
     return {...resolved,replace:Boolean(current&&current!==resolved.video_id),current_video_id:current};
    });
@@ -39,7 +41,7 @@
    if(!Number.isFinite(source)||source<0)return null;
    const pov=session.povs.find(item=>String(item.pov_id)===id);
    if(!pov)return null;
-   const candidates=[];
+   let best=null,bestDistance=Infinity;
    for(const segment of pov.segments){
     if(String(segment.video_id)!==video)continue;
     const duration=segment.master_end_ms-segment.master_start_ms;
@@ -53,11 +55,15 @@
     }else if(source<localStart&&masterTimeMs>=segment.master_start_ms&&masterTimeMs<segment.master_end_ms){
      candidate=segment.master_start_ms;
     }
-    if(candidate!==null)candidates.push(Math.max(0,Math.min(session.master_end_ms-1,Math.trunc(candidate))));
+    if(candidate===null)continue;
+    const time=clampMaster(candidate);
+    const distance=Math.abs(time-masterTimeMs);
+    if(distance<bestDistance||(distance===bestDistance&&time<best)){
+     best=time;
+     bestDistance=distance;
+    }
    }
-   if(!candidates.length)return null;
-   candidates.sort((a,b)=>Math.abs(a-masterTimeMs)-Math.abs(b-masterTimeMs)||a-b);
-   return candidates[0];
+   return best;
   }
 
   setMasterTimeMs(initialMasterTimeMs);
