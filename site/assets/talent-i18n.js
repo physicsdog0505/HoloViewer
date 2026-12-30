@@ -84,7 +84,7 @@
       secUpcoming: "即將開播",
       secLatestStreams: "最新直播",
       sec3dLive: "3D Live 演唱會",
-      secOverviewOriginals: "個人原創曲 MV",
+      secOverviewOriginals: "原創曲 MV",
       secPopularGames: "熱門遊戲系列",
       secVoicePacks: "語音一覽 ({n})",
 

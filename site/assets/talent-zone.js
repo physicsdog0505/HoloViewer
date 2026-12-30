@@ -1853,11 +1853,21 @@
     `;
   }
 
+  const WATCHALONG_TITLE_RE = /同時視聴|同時視聽|watch[\s-]?along/i;
+  const KUROKAMI_TITLE_RE = /黒上|黑上|くろかみ|kurokami/i;
+  function isWatchalongVod(v) {
+    if (!v) return false;
+    if (WATCHALONG_TITLE_RE.test(String(v.title || ""))) return true;
+    return Array.isArray(v.sub_tags) && v.sub_tags.some((tg) => WATCHALONG_TITLE_RE.test(String(tg || "")));
+  }
+
   function renderMusicTab() {
     const { music_videos, vods, stats } = state.data;
     const originals = music_videos.filter((m) => m.kind === "original");
     const covers = music_videos.filter((m) => m.kind === "cover");
-    const singingVods = vods.filter((v) => v.category === "singing" || (v.tracks && v.tracks.length));
+    const singingVods = vods.filter(
+      (v) => !isWatchalongVod(v) && (v.category === "singing" || (v.tracks && v.tracks.length))
+    );
 
     // Song quick search inside Music tab
     const sq = state.songQuery.trim().toLowerCase();
@@ -2129,7 +2139,32 @@
         ];
 
     const kindRank = (k) => (k === "zatsudan" ? 0 : k === "event" ? 1 : k === "collab" ? 2 : 3);
-    const subTabs = [...rawSubTabs].sort((a, b) => kindRank(a.kind) - kindRank(b.kind));
+    const extraCustomTabs = [];
+    if (!rawSubTabs.some((s) => s.id === "watchalong")) {
+      const waIds = vods.filter(isWatchalongVod).map((v) => v.id);
+      if (waIds.length > 0) {
+        const waLabel = i18n.getLang() === "ja" ? "🎬 同時視聴" : i18n.getLang() === "en" ? "🎬 Watchalong" : "🎬 同時視聽";
+        extraCustomTabs.push({
+          id: "watchalong",
+          kind: "custom",
+          label: `${waLabel} (${waIds.length})`,
+          cfg: { id: "watchalong", kind: "custom", label: waLabel, video_ids: waIds },
+        });
+      }
+    }
+    if (talent?.slug === "fubuki" && !rawSubTabs.some((s) => s.id === "kurokami")) {
+      const kuroIds = vods.filter((v) => KUROKAMI_TITLE_RE.test(String(v?.title || ""))).map((v) => v.id);
+      if (kuroIds.length > 0) {
+        const kuroLabel = i18n.getLang() === "ja" ? "🖤 黒上フブキ" : i18n.getLang() === "en" ? "🖤 Kurokami" : "🖤 黑上（黒上フブキ）";
+        extraCustomTabs.push({
+          id: "kurokami",
+          kind: "custom",
+          label: `${kuroLabel} (${kuroIds.length})`,
+          cfg: { id: "kurokami", kind: "custom", label: kuroLabel, video_ids: kuroIds },
+        });
+      }
+    }
+    const subTabs = [...rawSubTabs, ...extraCustomTabs].sort((a, b) => kindRank(a.kind) - kindRank(b.kind));
 
     const activeTabObj = subTabs.find((s) => s.id === state.programSub) || subTabs[0];
     if (activeTabObj && activeTabObj.id !== state.programSub) {
