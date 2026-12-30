@@ -1395,9 +1395,9 @@ function setPttRows(rows,live=false){
  for(const row of Array.isArray(rows)?rows:[]){
   if(typeof row?.content!=='string')continue;
   const time=Date.parse(String(row.occurred_at||''));
-  if(Number.isFinite(time))entries.push({row,time});
+  if(Number.isFinite(time))entries.push({row,time,key:pttKey(row)});
  }
- entries.sort((a,b)=>a.time-b.time||pttKey(a.row).localeCompare(pttKey(b.row)));
+ entries.sort((a,b)=>a.time-b.time||a.key.localeCompare(b.key));
  pttRows=entries.map(entry=>entry.row);
  pttEpochs=entries.map(entry=>entry.time);
  pttVisible=0;
@@ -1442,7 +1442,9 @@ async function loadTodayPtt(day,windowInfo=null){
  try{
   let data;try{data=await api('/v1/ptt/today?day='+encodeURIComponent(day)+'&limit=1000')}catch{data=await api('/v1/ptt/today?day='+encodeURIComponent(day)+'&limit=300')}
   if(!Array.isArray(data?.pushes))throw new Error('資料格式錯誤');
-  const rows=windowInfo?data.pushes.filter(row=>{const t=Date.parse(String(row?.occurred_at||''));return Number.isFinite(t)&&t>=Date.parse(windowInfo.start)-3600000&&t<Date.parse(windowInfo.end)}):data.pushes;
+  const start=windowInfo&&Date.parse(windowInfo.start)-3600000;
+  const end=windowInfo&&Date.parse(windowInfo.end);
+  const rows=windowInfo?data.pushes.filter(row=>{const t=Date.parse(String(row?.occurred_at||''));return Number.isFinite(t)&&t>=start&&t<end}):data.pushes;
   setPttRows(rows,!windowInfo);pttMeta.textContent=day.replaceAll('-','/')+' · '+rows.length+' 則'+(windowInfo?' · 對齊播放時間':' · 即時');
   if(windowInfo)primePttToHost();
   if(!windowInfo){renderLivePtt();pttFollowing=true;requestAnimationFrame(()=>{pttFeed.scrollTop=pttFeed.scrollHeight})}
@@ -1558,13 +1560,13 @@ function archiveRowIdentity(row){
  return String(row?.occurred_at||'')+'|'+String(row?.author||row?.user||'')+'|'+String(row?.content||row?.text||'');
 }
 function dedupeArchiveRows(rows){
- const sorted=(Array.isArray(rows)?rows:[]).slice().sort((a,b)=>
-  Date.parse(String(a?.occurred_at||''))-Date.parse(String(b?.occurred_at||''))||
+ const sorted=(Array.isArray(rows)?rows:[]).map(row=>({row,time:Date.parse(String(row?.occurred_at||''))}));
+ sorted.sort(({row:a,time:ta},{row:b,time:tb})=>ta-tb||
   String(a?.aid||'').trim().replace(/^#/,'').localeCompare(String(b?.aid||'').trim().replace(/^#/,''))||
   (Number(a?.source_line)||0)-(Number(b?.source_line)||0)||
   String(a?.push_id||'').localeCompare(String(b?.push_id||'')));
  const seen=new Set(),out=[];
- for(const row of sorted){const key=archiveRowIdentity(row);if(!key||seen.has(key))continue;seen.add(key);out.push(row)}
+ for(const {row} of sorted){const key=archiveRowIdentity(row);if(!key||seen.has(key))continue;seen.add(key);out.push(row)}
  return out;
 }
 function archiveObjectPlan(source,manifest,startMs,endMs){

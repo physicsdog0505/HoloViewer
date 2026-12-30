@@ -131,10 +131,18 @@ function timeHubMonthLabel(monthKey){
  const [year,month]=monthKey.split('-').map(Number);
  return new Intl.DateTimeFormat('en-US',{timeZone:'UTC',month:'long',year:'numeric'}).format(new Date(Date.UTC(year,month-1,1))).toUpperCase();
 }
+const timeHubMembersByDay=new Map();
+for(const member of TIME_HUB_MEMBERS){
+ for(const day of new Set([member.birthday,member.debut?.slice(5)])){
+  if(!day)continue;
+  if(!timeHubMembersByDay.has(day))timeHubMembersByDay.set(day,[]);
+  timeHubMembersByDay.get(day).push(member);
+ }
+}
 function timeHubRecurringEvents(day){
  const {year,monthDay}=timeHubDayParts(day);
  const events=[];
- for(const member of TIME_HUB_MEMBERS){
+ for(const member of timeHubMembersByDay.get(monthDay)||[]){
   if(member.birthday===monthDay)events.push({type:'birthday',channelId:member.channelId,name:member.name,label:'BIRTHDAY'});
   if(member.debut&&member.debut.slice(5)===monthDay){
    const years=year-Number(member.debut.slice(0,4));
@@ -175,12 +183,13 @@ function renderTimeHubAgenda(){
  if(!timeHubSelected){
   $('timeHubSelectedLabel').textContent=timeHubMonthLabel(timeHubMonth);
   const monthly=timeHubMonthEvents(timeHubMonth);
+  const dayFormatter=new Intl.DateTimeFormat('en-US',{timeZone:'UTC',month:'short',day:'2-digit'});
   monthly.forEach(event=>{
    const item=node('div',undefined,'time-hub-special '+event.type);
    const avatar=timeHubAvatar(event);avatar.classList.add('is-'+event.type);
    const copy=node('div',undefined,'time-hub-special-copy');
    const date=new Date(event.day+'T12:00:00Z');
-   const dayLabel=new Intl.DateTimeFormat('en-US',{timeZone:'UTC',month:'short',day:'2-digit'}).format(date).toUpperCase();
+   const dayLabel=dayFormatter.format(date).toUpperCase();
    copy.append(node('span',dayLabel+' · '+event.label,'time-hub-special-type'),node('strong',event.name));
    item.append(avatar,copy);specials.append(item);
   });
@@ -1701,10 +1710,9 @@ function historyHubImportantLabels(rows){
  return labels.slice(0,2);
 }
 function historyHubAgendaRows(rows){
- return rows.slice().sort((a,b)=>
-  Date.parse(String(a.actual_start||a.scheduled_start||0))-Date.parse(String(b.actual_start||b.scheduled_start||0))
-  ||String(a.video_id||'').localeCompare(String(b.video_id||''))
- );
+ return rows.map(row=>({row,time:Date.parse(String(row.actual_start||row.scheduled_start||0))}))
+  .sort((a,b)=>a.time-b.time||String(a.row.video_id||'').localeCompare(String(b.row.video_id||'')))
+  .map(entry=>entry.row);
 }
 function historyHubMemberFilterState(rows,query,memberRegistry,contentRegistry){
  const raw=String(query||'').trim();

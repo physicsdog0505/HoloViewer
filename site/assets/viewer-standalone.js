@@ -3533,13 +3533,14 @@ function archiveRowIdentity(row){
  return occurred+'|'+author+'|'+body;
 }
 function dedupeArchiveRows(rows){
- const sorted=rows.slice().sort((a,b)=>Date.parse(String(a.occurred_at||''))-Date.parse(String(b.occurred_at||''))||
+ const sorted=rows.map(row=>({row,time:Date.parse(String(row.occurred_at||''))}));
+ sorted.sort(({row:a,time:ta},{row:b,time:tb})=>ta-tb||
   String(a.aid||'').trim().replace(/^#/,'').localeCompare(String(b.aid||'').trim().replace(/^#/,''))||
   (Number(a.source_line)||0)-(Number(b.source_line)||0)||
   String(a.push_id||'').localeCompare(String(b.push_id||''))||
   (Number(a.floor)||0)-(Number(b.floor)||0));
  const seen=new Set(),deduped=[];
- for(const row of sorted){
+ for(const {row} of sorted){
   const key=archiveRowIdentity(row);
   if(!key||seen.has(key))continue;
   seen.add(key);deduped.push(row);
@@ -4085,6 +4086,16 @@ function makeBigrams(text){
  return [...out];
 }
 
+const transcriptTextCache=new WeakMap();
+function transcriptCueText(cue){
+ const raw=cue.translation||'';
+ const cached=transcriptTextCache.get(cue);
+ if(cached&&cached.raw===raw)return cached.text;
+ const text=normTranscriptText(raw);
+ transcriptTextCache.set(cue,{raw,text});
+ return text;
+}
+
 function filterTranscriptCues(cues,query){
  const tokenGroups=expandTranscriptTokenGroups(query);
  if(!tokenGroups.length)return {items:cues,fuzzy:false,highlightTerms:[]};
@@ -4093,11 +4104,11 @@ function filterTranscriptCues(cues,query){
  // 1. Multi-token + alias match on same cue OR adjacent window (+/- 1 cue for split sentences)
  const exactHits=[];
  for(let i=0;i<cues.length;i++){
-  const selfText=normTranscriptText(cues[i].translation||'');
+  const selfText=transcriptCueText(cues[i]);
   if(!selfText)continue;
   const selfAll=tokenGroups.every(aliases=>aliases.some(a=>selfText.includes(a)));
   if(selfAll){
-   exactHits.push({cue:cues[i],score:3});
+   exactHits.push(cues[i]);
    continue;
   }
   if(tokenGroups.length>1){
@@ -4107,13 +4118,13 @@ function filterTranscriptCues(cues,query){
      `${cues[i-1]?.translation||''} ${cues[i].translation||''} ${cues[i+1]?.translation||''}`
     );
     if(tokenGroups.every(aliases=>aliases.some(a=>winText.includes(a)))){
-     exactHits.push({cue:cues[i],score:2});
+     exactHits.push(cues[i]);
     }
    }
   }
  }
  if(exactHits.length){
-  return {items:exactHits.map(h=>h.cue),fuzzy:false,highlightTerms};
+  return {items:exactHits,fuzzy:false,highlightTerms};
  }
 
  // 2. Fuzzy bigram fallback when memory is approximate / wording differs slightly
@@ -4127,7 +4138,7 @@ function filterTranscriptCues(cues,query){
  if(!bgList.length)return {items:[],fuzzy:true,highlightTerms};
  const fuzzyHits=[];
  for(let i=0;i<cues.length;i++){
-  const text=normTranscriptText(cues[i].translation||'');
+  const text=transcriptCueText(cues[i]);
   if(!text)continue;
   let hits=0;
   for(const bg of bgList){
@@ -4146,10 +4157,8 @@ function appendHighlightedText(container,text,terms){
   return;
  }
  const lower=raw.normalize('NFKC').toLowerCase();
- // Find first matching term (longest first) for clean, non-noisy highlighting
- const sorted=[...terms].filter(t=>t.length>=1).sort((a,b)=>b.length-a.length);
  const spans=[];
- for(const term of sorted){
+ for(const term of terms){
   let pos=0;
   while(pos<lower.length){
    const idx=lower.indexOf(term,pos);
@@ -4212,6 +4221,7 @@ function renderTranscriptRows(){
  const q=transcriptSearchQuery.trim();
  const matched=q?filterTranscriptCues(src.cues,q):{items:src.cues,fuzzy:false,highlightTerms:[]};
  const filtered=matched.items;
+ const highlightTerms=matched.highlightTerms.filter(t=>t.length>=1).sort((a,b)=>b.length-a.length);
  if(vodTranscriptCount){
   vodTranscriptCount.textContent=q
    ?(matched.fuzzy?`相近 ${filtered.length} 句`:`${filtered.length} / ${src.cues.length}`)
@@ -4229,7 +4239,7 @@ function renderTranscriptRows(){
   const sec=Math.max(0,Math.floor(Number(cue.start)||0));
   const timeEl=node('span',formatTranscriptTime(sec),'vod-transcript-time');
   const textEl=node('span','','vod-transcript-text');
-  appendHighlightedText(textEl,String(cue.translation||''),matched.highlightTerms);
+  appendHighlightedText(textEl,String(cue.translation||''),highlightTerms);
   row.addEventListener('click',()=>{
    const p=players[primaryIndex]||players[0]||null;
    try{
