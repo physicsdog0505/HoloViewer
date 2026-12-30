@@ -1360,7 +1360,7 @@
     const maxSec = metric === "seconds"
       ? Math.max(600, rawMaxVal)
       : Math.max(2, Math.ceil(rawMaxVal / 2) * 2);
-    const useBarChart = isHourlyView || keys.length <= 7;
+    const useBarChart = isHourlyView || keys.length <= 45;
 
     const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `${metricNoun}趨勢圖` });
     const defs = svgEl("defs");
