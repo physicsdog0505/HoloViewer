@@ -24,6 +24,15 @@ for(const route of ["","viewer","watchalong-viewer"]) {
   const old = execFileSync("git",["show",base+":"+path],{encoding:"utf8"});
   const html = fs.readFileSync(path,"utf8");
   const a=graph(old), b=graph(html);
+  if (!route) {
+    for (const [ext,tags] of [["js",a.scripts],["css",a.styles]]) {
+      const path="/assets/home-digest."+ext;
+      const hash=require("node:crypto").createHash("sha256").update(fs.readFileSync("site"+path)).digest("hex").slice(0,8);
+      const i=tags.findIndex(t=>url(t).split("?")[0]==="/assets/daily-digest."+ext);
+      assert.ok(i>=0);
+      tags[i]=tags[i].replace(url(tags[i]),path+"?v="+hash);
+    }
+  }
   const retain = tag => !route || !optional.has(url(tag).split("?")[0]);
   assert.deepEqual(b.scripts,a.scripts.filter(retain),path+" script order and attributes");
   assert.deepEqual(b.styles,a.styles.filter(retain),path+" stylesheet cascade");
