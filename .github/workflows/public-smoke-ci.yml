@@ -11,6 +11,9 @@ on:
       - '.github/workflows/**'
 permissions:
   contents: read
+concurrency:
+  group: public-smoke-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   safety:
     runs-on: ubuntu-latest

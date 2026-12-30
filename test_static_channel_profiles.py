@@ -41,7 +41,9 @@ class StaticChannelProfilesTests(unittest.TestCase):
         self.assertIn("const STATIC_CHANNEL_PROFILES_PATH='/data/channels/profiles.v1.json';", app_js)
         self.assertIn("await loadStaticChannelProfiles();", app_js)
         self.assertIn("const staticUrl=cid?String(canonicalChannelProfileCache.get(cid)?.avatar_url||''):'';", app_js)
-        self.assertIn("Promise.all([api('/v1/catalog/today'),loadStaticChannelProfiles()])", app_js)
+        self.assertIn("loadStaticChannelProfiles()", app_js)
+        self.assertIn("api('/v1/catalog/today'", app_js)
+        self.assertIn("Promise.all([api('/v1/catalog/today',{noCache:Boolean(force)}),loadStaticChannelProfiles()])", app_js)
         self.assertIn("Promise.all([api('/v1/collab/live'),loadStaticChannelProfiles()])", app_js)
         self.assertIn("if(hasCanonicalProfilePresentation(profile))canonicalChannelProfileCache.set(profile.channel_id,profile);", app_js)
 

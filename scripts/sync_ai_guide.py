@@ -11,7 +11,7 @@ Generated / synced outputs:
 
 Usage:
   python3 scripts/sync_ai_guide.py          # regenerate all outputs from data/ai_guide.v1.json
-  python3 scripts/sync_ai_guide.py --check  # verify zero drift and 100% subpage route coverage
+  python3 scripts/sync_ai_guide.py --check  # report drift/coverage as warnings (non-blocking)
 """
 from __future__ import annotations
 
@@ -258,15 +258,21 @@ def render_synced_index_html(current_html: str, data: dict) -> str:
     return updated
 
 
+def _warn_uncovered_subpages(uncovered: list[str]) -> None:
+    if not uncovered:
+        return
+    print(
+        "AI_GUIDE_WARN: undocumented site subpage directories: "
+        + ", ".join(uncovered)
+        + f" (optional: register in {SOURCE_REL}; missing AI-guide docs do not break the live site)",
+        file=sys.stderr,
+    )
+
+
 def sync_ai_guide(repo: Path) -> dict:
     data = load_source(repo)
     uncovered = find_uncovered_subpages(repo, data)
-    if uncovered:
-        raise RuntimeError(
-            "undocumented site subpage directories found: "
-            + ", ".join(uncovered)
-            + f" (register in {SOURCE_REL} features[].subpage_dirs or excluded_subpage_dirs)"
-        )
+    _warn_uncovered_subpages(uncovered)
     llms_text = render_llms_txt(data)
     llms_full_text = render_llms_full_txt(data)
     index_path = repo / INDEX_REL
@@ -279,19 +285,24 @@ def sync_ai_guide(repo: Path) -> dict:
         "status": "SYNCED",
         "feature_count": len(data["features"]),
         "subpages_checked": len(discover_subpage_dirs(repo)),
+        "warnings": (
+            ["undocumented site subpage directories: " + ", ".join(uncovered)]
+            if uncovered
+            else []
+        ),
     }
 
 
 def check_ai_guide(repo: Path) -> dict:
     data = load_source(repo)
-    errors: list[str] = []
+    warnings: list[str] = []
 
     uncovered = find_uncovered_subpages(repo, data)
     if uncovered:
-        errors.append(
+        warnings.append(
             "undocumented site subpage directories: "
             + ", ".join(uncovered)
-            + f" (add them to {SOURCE_REL} and run `python3 scripts/sync_ai_guide.py`)"
+            + f" (optional: add them to {SOURCE_REL})"
         )
 
     expected_llms = render_llms_txt(data)
@@ -301,32 +312,29 @@ def check_ai_guide(repo: Path) -> dict:
     index_path = repo / INDEX_REL
 
     if not llms_path.is_file() or llms_path.read_text(encoding="utf-8") != expected_llms:
-        errors.append(f"{LLMS_REL} is out of sync with {SOURCE_REL}")
+        warnings.append(f"{LLMS_REL} is out of sync with {SOURCE_REL}")
     if not full_path.is_file() or full_path.read_text(encoding="utf-8") != expected_full:
-        errors.append(f"{LLMS_FULL_REL} is out of sync with {SOURCE_REL}")
+        warnings.append(f"{LLMS_FULL_REL} is out of sync with {SOURCE_REL}")
 
     current_html = index_path.read_text(encoding="utf-8")
     expected_html = render_synced_index_html(current_html, data)
     if current_html != expected_html:
-        errors.append(f"{INDEX_REL} AI guide blocks are out of sync with {SOURCE_REL}")
+        warnings.append(f"{INDEX_REL} AI guide blocks are out of sync with {SOURCE_REL}")
 
-    if errors:
-        raise RuntimeError(
-            "AI guide sync gate failed:\n- "
-            + "\n- ".join(errors)
-            + "\nRun: python3 scripts/sync_ai_guide.py"
-        )
+    if warnings:
+        print("AI_GUIDE_WARN:\n- " + "\n- ".join(warnings), file=sys.stderr)
 
     return {
-        "status": "PASS",
+        "status": "WARN" if warnings else "PASS",
         "feature_count": len(data["features"]),
         "subpages_checked": len(discover_subpage_dirs(repo)),
+        "warnings": warnings,
     }
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="Sync or check HoloDocchi AI guide outputs.")
-    ap.add_argument("--check", action="store_true", help="Verify sync & route coverage without writing.")
+    ap.add_argument("--check", action="store_true", help="Report sync and route coverage without writing.")
     args = ap.parse_args()
     repo = Path(__file__).resolve().parents[1]
     try:

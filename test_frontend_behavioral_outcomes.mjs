@@ -111,13 +111,15 @@ async function runBehavioralAudit() {
   const waHtml = read("site/watchalong-viewer/index.html");
   assert.ok(waHtml.includes('href="/m"') && waHtml.includes('href="/daily/"'), "[CP-SHELL-01] /watchalong-viewer/ rail must include Music & Docchi News");
 
-  // 2. CP-LRN-01 & Mobile Reachability: /textbook/, /oshi/, /robocosan/, /collab, /watchalong reachable in UI
+  // 2. CP-LRN-01 & Mobile Reachability: textbook via /learn/; oshi hub and core routes from /
   const homeHtml = read("site/index.html");
   const learnHtml = read("site/learn/index.html");
-  assert.ok(homeHtml.includes('href="/textbook/"') && learnHtml.includes('href="/textbook/"'), "[DEF-P1-03] /textbook/ must be reachable from both / and /learn/");
-  for (const mobileTarget of ['href="/oshi/"', 'href="/robocosan/"', 'href="/collab"', 'href="/watchalong"']) {
+  const oshiHtml = read("site/oshi/index.html");
+  assert.ok(homeHtml.includes('href="/learn/"') && learnHtml.includes('href="/textbook/"'), "[DEF-P1-03] /textbook/ must be reachable from /learn/, and /learn/ from /");
+  for (const mobileTarget of ['href="/oshi/"', 'href="/collab"', 'href="/watchalong"']) {
     assert.ok(homeHtml.includes(mobileTarget), `[DEF-P1-02] Homepage must expose mobile-accessible entry ${mobileTarget}`);
   }
+  assert.ok(oshiHtml.includes('href="/robocosan/"'), "[DEF-P1-02] /oshi/ must expose /robocosan/ after the homepage hub change");
   const learnCss = read("site/assets/learn.css");
   assert.ok(/body\.learn-lesson-active\s+\.feedback-fab\b/.test(learnCss), "[DEF-P1-07] learn.css must hide .feedback-fab in active lesson view");
 

@@ -132,17 +132,29 @@ class PublicFrontendReleaseGateTests(unittest.TestCase):
 
     def test_legacy_youtube_inventory_treats_spa_fallback_as_absent(self):
         import scripts.run_public_frontend_owner_release as release
-        original_fetch=release.fetch
-        original_parse=release.parse_frontend_config
+
+        # Dedicated worker inventory is no longer fetched by the frontend gate.
+        self.assertFalse(hasattr(release, "enumerate_first_run_foreign"))
+        original_fetch = release.fetch
+        original_parse = release.parse_frontend_config
         try:
-            release.fetch=lambda origin,path,allow_404=False: b'<!doctype html><html><body>app</body></html>' if path=='/youtube/v1/manifest.json' else None
-            release.parse_frontend_config=lambda repo: ('https://holoviewer-youtube-static-assets.singlebagel.workers.dev','https://holoviewer-watchalong-static-assets.singlebagel.workers.dev',[])
-            result=release.enumerate_first_run_foreign(Path('.'))
-            self.assertEqual(result['youtube_count'],0)
-            self.assertEqual(result['youtube_paths'],[])
+            release.fetch = lambda *args, **kwargs: (_ for _ in ()).throw(
+                AssertionError("frontend gate must not fetch dedicated YouTube inventory")
+            )
+            release.parse_frontend_config = lambda repo: (
+                "https://holoviewer-youtube-static-assets.singlebagel.workers.dev",
+                "https://holoviewer-watchalong-static-assets.singlebagel.workers.dev",
+                [],
+            )
+            result = release.dedicated_boundary(Path("."))
+            self.assertEqual(result["status"], "PASS")
+            self.assertEqual(
+                result["youtube"],
+                "https://holoviewer-youtube-static-assets.singlebagel.workers.dev",
+            )
         finally:
-            release.fetch=original_fetch
-            release.parse_frontend_config=original_parse
+            release.fetch = original_fetch
+            release.parse_frontend_config = original_parse
 
     def test_dedicated_boundary_does_not_fetch_other_workers(self):
         import scripts.run_public_frontend_owner_release as release

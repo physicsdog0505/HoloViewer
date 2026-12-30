@@ -6,10 +6,14 @@ on:
       - 'test_viewer_focus_playback.js'
       - 'test_viewing_timeline_viewer_integration.py'
       - 'test_discussion_frontend.py'
+      - 'test_frontend_behavioral_outcomes.mjs'
       - '.github/workflows/viewer-playback-ci.yml'
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: viewer-playback-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   regression:
     runs-on: ubuntu-latest

@@ -29,7 +29,7 @@ require_hex() {
 }
 
 current_version() {
-  tmp="$(mktemp /private/tmp/watchalong-static-status.XXXXXX)"
+  tmp="$(mktemp ${TMPDIR:-/tmp}/watchalong-static-status.XXXXXX)"
   if npx --yes wrangler deployments status --config "$WRANGLER_CONFIG" --name "$WORKER_NAME" >"$tmp" 2>&1; then
     awk '/Version\(s\):/{print $3; exit}' "$tmp"
   else
@@ -65,7 +65,7 @@ verify_candidate() {
 readback() {
   expected_manifest_sha="$1"
   nonce="$(date -u +%Y%m%dT%H%M%SZ)"
-  tmp="$(mktemp -d /private/tmp/watchalong-static-readback.XXXXXX)"
+  tmp="$(mktemp -d ${TMPDIR:-/tmp}/watchalong-static-readback.XXXXXX)"
   curl -fsS --max-time 30 "$LIVE_ORIGIN/$MANIFEST_REL?release=$nonce" -o "$tmp/manifest.json"
   [ "$(sha256_file "$tmp/manifest.json")" = "$expected_manifest_sha" ] || fail "production manifest hash mismatch"
   jq -r '.events[] | [.path,.sha256] | @tsv' "$tmp/manifest.json" | while IFS="$(printf '\t')" read -r path expected; do

@@ -28,7 +28,7 @@ cd "$repo_root"
 STAMP="$(date -u +%Y%m%dT%H%M%SZ)"
 ALIAS_STAMP="$(printf '%s' "$STAMP" | tr '[:upper:]' '[:lower:]')"
 ALIAS="issue448-$ALIAS_STAMP"
-TMP="$(mktemp -d /private/tmp/holoviewer-issue448.XXXXXX)"
+TMP="$(mktemp -d ${TMPDIR:-/tmp}/holoviewer-issue448.XXXXXX)"
 OUT="/tmp/holoviewer-issue448-$STAMP"
 mkdir -p "$OUT"
 

@@ -48,7 +48,7 @@ class PublicSmokeTests(unittest.TestCase):
         self.assertIn("if(lifecycle==='upcoming'||lifecycle==='waiting')return 'upcoming';", js)
         self.assertIn("if(lifecycle==='ended')return 'ended';", js)
         self.assertIn("function homeBuckets(rows)", js)
-        self.assertIn("buckets[homeTodayLifecycleBucket(item)].push(item);", js)
+        self.assertIn("buckets[homeTodayLifecycleBucket(item,today)].push(item);", js)
         self.assertNotIn("state==='ended'?'ended':'unknown'", js)
         self.assertIn("const customHistoryCache=new Map();", js)
         self.assertIn("function customHistoryBounds()", js)
@@ -87,7 +87,7 @@ class PublicSmokeTests(unittest.TestCase):
         self.assertIn("const data=await api('/v1/catalog/today');", js)
         # Home must render Today before optional Collab enrichment; History may
         # fetch its date-scoped archive and Collab metadata in parallel.
-        home_start = js.index("async function loadHome(){")
+        home_start = js.index("async function loadHome({force=false}={}){")
         home_end = js.index("function taipeiDay()", home_start)
         home_source = js[home_start:home_end]
         self.assertNotIn("Promise.all", home_source)
@@ -356,7 +356,7 @@ class PublicSmokeTests(unittest.TestCase):
         self.assertIn('href="/assets/shared-shell.css"', html)
         self.assertIn('href="/assets/watchalong-standalone.css"', html)
         self.assertIn('src="/assets/video-metadata-resolver.js"', html)
-        self.assertIn('src="/assets/watchalong-standalone.js"', html)
+        self.assertRegex(html, r'src="/assets/watchalong-standalone\.js(?:\?v=[0-9a-f]+)?"')
         self.assertIn('data-watch-layout="equal"', html)
         self.assertIn('data-watch-layout="source"', html)
         self.assertIn('id="hostPlayer"', html)

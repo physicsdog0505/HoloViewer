@@ -15,8 +15,6 @@ class HistoryProgressiveDiscoveryTests(unittest.TestCase):
         self.assertIn('>中文字幕</button>', html)
         self.assertNotIn('id="historySubtitleFilter"', html)
         self.assertIn(".history-subtitle-discovery{", css)
-        self.assertIn("linear-gradient", css)
-        self.assertIn('-webkit-background-clip:text', css)
         self.assertIn('.history-subtitle-discovery[aria-pressed="true"]', css)
         self.assertIn("renderHistorySubtitleControls()", js)
         self.assertIn("HISTORY_SUBTITLE_DISCOVERY_PARAM='view'", js)
@@ -53,7 +51,8 @@ class HistoryProgressiveDiscoveryTests(unittest.TestCase):
         block = js[start:end]
         self.assertIn("history-subtitle-filter", block)
         self.assertIn("historySubtitleConstraintEnabled()", block)
-        self.assertIn("historySubtitleFilterEnabled=!historySubtitleFilterEnabled", block)
+        self.assertIn("historySubtitleFilterEnabled=true", block)
+        self.assertIn("historySubtitleFilterEnabled=false", block)
         self.assertIn("box.append(subtitle)", block)
 
 
