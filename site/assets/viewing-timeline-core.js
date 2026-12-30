@@ -57,19 +57,29 @@
  }
 
  function resolvePov(session,povId,masterTimeMs){
-  validateSession(session);
-  invariant(integer(masterTimeMs),'master time invalid');
-  const absoluteTimeMs=masterTimeMs>=0&&masterTimeMs<session.master_end_ms
-   ?session.absolute_start_ms+masterTimeMs:null;
+  const absoluteTimeMs=sessionAbsoluteTime(session,masterTimeMs);
   const pov=findPov(session,povId);
   invariant(pov,'unknown pov_id');
-  if(absoluteTimeMs===null){
-   return {status:'NO_COVERAGE',pov_id:String(povId),master_time_ms:masterTimeMs,absolute_time_ms:null};
+  return resolveAt(pov,masterTimeMs,absoluteTimeMs);
+ }
+
+ function resolveAll(session,masterTimeMs){
+  const absoluteTimeMs=sessionAbsoluteTime(session,masterTimeMs);
+  return session.povs.map(pov=>resolveAt(pov,masterTimeMs,absoluteTimeMs));
+ }
+
+ function resolveAt(pov,masterTimeMs,absoluteTimeMs){
+  const povId=pov.pov_id;
+  // Validated segments are ordered and non-overlapping, with exclusive ends.
+  const segments=pov.segments;
+  let lo=0,hi=segments.length;
+  while(lo<hi){
+   const mid=(lo+hi)>>>1;
+   if(segments[mid].master_end_ms<=masterTimeMs)lo=mid+1;
+   else hi=mid;
   }
-  const segment=pov.segments.find(item=>
-   masterTimeMs>=item.master_start_ms&&masterTimeMs<item.master_end_ms
-  );
-  if(!segment){
+  const segment=segments[lo];
+  if(absoluteTimeMs===null||!segment||segment.master_start_ms>masterTimeMs){
    return {status:'NO_COVERAGE',pov_id:String(povId),master_time_ms:masterTimeMs,absolute_time_ms:absoluteTimeMs};
   }
   return {
@@ -90,5 +100,5 @@
   return pov.segments.slice(1).map(segment=>segment.master_start_ms);
  }
 
- return Object.freeze({SCHEMA,validateSession,sessionAbsoluteTime,resolvePov,breakpointsForPov});
+ return Object.freeze({SCHEMA,validateSession,sessionAbsoluteTime,resolvePov,resolveAll,breakpointsForPov});
 });

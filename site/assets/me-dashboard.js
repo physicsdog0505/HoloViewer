@@ -1086,12 +1086,16 @@
     };
     const nowLocal = new Date();
     const todayStr = `${nowLocal.getFullYear()}-${String(nowLocal.getMonth() + 1).padStart(2, "0")}-${String(nowLocal.getDate()).padStart(2, "0")}`;
-    const activeDates = Array.from(totalMap.entries())
-      .filter(([, sec]) => sec > 0)
-      .map(([dStr]) => dStr)
-      .sort();
-    const earliestDateStr = activeDates.length ? activeDates[0] : todayStr;
-    const latestDateStr = activeDates.length ? activeDates[activeDates.length - 1] : todayStr;
+    const targetYear = currentRange === "year" ? selectedYear || String(nowLocal.getFullYear()) : "";
+    const yearPrefix = targetYear ? targetYear + "-" : "";
+    let firstDay, lastDay;
+    for (const [day, value] of totalMap) {
+      if (!(value > 0) || (yearPrefix && !day.startsWith(yearPrefix))) continue;
+      if (firstDay === undefined || day < firstDay) firstDay = day;
+      if (lastDay === undefined || day > lastDay) lastDay = day;
+    }
+    const earliestDateStr = firstDay ?? todayStr;
+    const latestDateStr = lastDay ?? todayStr;
 
     const pushDailySpan = (startStr, endStr, labelStyle) => {
       const sMs = parseDayMs(startStr);
@@ -1161,12 +1165,10 @@
         pushMonthlySpan(earliestDateStr.slice(0, 7), endStr.slice(0, 7), "");
       }
     } else if (currentRange === "year") {
-      const targetYear = selectedYear || String(nowLocal.getFullYear());
-      const yearDates = activeDates.filter((d) => d.startsWith(`${targetYear}-`));
       const yearEndCap = targetYear === String(nowLocal.getFullYear()) ? todayStr : `${targetYear}-12-31`;
-      if (yearDates.length > 0) {
-        const yStart = yearDates[0];
-        const yEnd = yearDates[yearDates.length - 1] > yearEndCap ? yearDates[yearDates.length - 1] : yearEndCap;
+      if (firstDay !== undefined) {
+        const yStart = firstDay;
+        const yEnd = lastDay > yearEndCap ? lastDay : yearEndCap;
         const spanDays = Math.round((parseDayMs(yEnd) - parseDayMs(yStart)) / (86400 * 1000)) + 1;
         if (spanDays <= 31) {
           pushDailySpan(yStart, yEnd, "md");
@@ -2724,11 +2726,13 @@
     }
   }
 
-  function updateSavedSelectionBar() {
+  function updateSavedSelectionBar(changedCard) {
     const grid = $("meSavedGrid");
     if (grid) {
-      grid.querySelectorAll(".me-saved-card[data-video-id]").forEach((card) => {
+      const cards = changedCard ? [changedCard] : grid.querySelectorAll(".me-saved-card[data-video-id]");
+      cards.forEach((card) => {
         const on = selectedSavedVideos.has(card.dataset.videoId);
+        if (card.getAttribute("aria-selected") === String(on)) return;
         card.classList.toggle("is-selected", on);
         card.setAttribute("aria-selected", String(on));
         const pickBtn = card.querySelector(".me-saved-pick-btn");
@@ -2748,11 +2752,13 @@
     if (watchBtn) watchBtn.textContent = n > 1 ? "開始多視角觀看" : "觀看選取影片";
   }
 
+  const renderedPlaylists = new WeakMap();
   function renderSavedMusicPlaylistsSection(state) {
     const section = $("meSavedPlaylistsSection");
     const grid = $("meSavedPlaylistsGrid");
     if (!section || !grid) return;
     if (!state.authenticated) {
+      renderedPlaylists.delete(grid);
       section.hidden = true;
       return;
     }
@@ -2774,6 +2780,7 @@
     };
 
     const renderList = (playlists) => {
+      if (renderedPlaylists.get(grid) === playlists && grid.firstElementChild) return;
       grid.replaceChildren();
       if (!Array.isArray(playlists) || playlists.length === 0) {
         section.classList.add("is-empty");
@@ -2792,6 +2799,7 @@
         cta.href = "/m/?tab=playlists";
         emptyWrap.appendChild(cta);
         grid.appendChild(emptyWrap);
+        renderedPlaylists.set(grid, playlists);
         return;
       }
 
@@ -2860,6 +2868,7 @@
         card.appendChild(body);
         grid.appendChild(card);
       }
+      renderedPlaylists.set(grid, playlists);
     };
 
     if (Array.isArray(window.__meMusicPlaylistsCache)) {
@@ -2868,6 +2877,7 @@
     }
 
     if (window.__meMusicPlaylistsLoading) return;
+    renderedPlaylists.delete(grid);
     window.__meMusicPlaylistsLoading = true;
     section.classList.remove("is-empty");
     grid.replaceChildren(el("div", "me-empty is-status", "載入歌回歌單中…"));
@@ -2886,6 +2896,7 @@
       });
   }
 
+  const savedCardInputs = new WeakMap();
   function renderSavedVideosTab(favVideos, recent, state) {
     const badge = $("meSavedTabCount");
     const workspace = $("meSavedWorkspace");
@@ -3034,20 +3045,34 @@
       return true;
     });
 
-    grid.replaceChildren();
     if (enriched.length === 0) {
-      grid.appendChild(el("div", "me-empty", "尚未收藏任何影片。你可以在「今日直播」、「歷史直播」卡片左上角，或播放器右上角點擊書籤圖示加入收藏！"));
+      grid.replaceChildren(el("div", "me-empty", "尚未收藏任何影片。你可以在「今日直播」、「歷史直播」卡片左上角，或播放器右上角點擊書籤圖示加入收藏！"));
       updateSavedSelectionBar();
       return;
     }
     if (filtered.length === 0) {
-      grid.appendChild(el("div", "me-empty", "沒有符合篩選條件的收藏影片。"));
+      grid.replaceChildren(el("div", "me-empty", "沒有符合篩選條件的收藏影片。"));
       updateSavedSelectionBar();
       return;
     }
 
+    // Reuse only visible cards. Subtitle status, progress and NEW can change independently.
+    const previous = new Map();
+    for (const card of grid.children) {
+      if (card.dataset.videoId) previous.set(card.dataset.videoId, card);
+    }
+    const ordered = [];
     for (const item of filtered) {
+      const savedDate = formatDate(item.created_at);
+      const signature = JSON.stringify([item, justArrivedSubIds.has(item.video_id), savedDate]);
+      const existing = previous.get(item.video_id);
+      if (existing && savedCardInputs.get(existing) === signature) {
+        previous.delete(item.video_id);
+        ordered.push(existing);
+        continue;
+      }
       const card = el("article", "me-saved-card");
+      savedCardInputs.set(card, signature);
       card.dataset.videoId = item.video_id;
       if (item.accent) card.style.setProperty("--me-saved-accent", item.accent);
       const posParam = item.last_position > 10 ? `&t=${Math.floor(item.last_position)}` : "";
@@ -3116,7 +3141,7 @@
       }
       const metaParts = [];
       if (item.channel_name) metaParts.push(item.channel_name);
-      if (item.created_at) metaParts.push(`收藏於 ${formatDate(item.created_at)}`);
+      if (item.created_at) metaParts.push(`收藏於 ${savedDate}`);
       metaRow.appendChild(el("span", "", metaParts.join(" · ") || item.video_id));
       body.appendChild(metaRow);
 
@@ -3132,7 +3157,7 @@
         ev.stopPropagation();
         if (selectedSavedVideos.has(item.video_id)) selectedSavedVideos.delete(item.video_id);
         else selectedSavedVideos.add(item.video_id);
-        updateSavedSelectionBar();
+        updateSavedSelectionBar(card);
       });
       actions.appendChild(pickBtn);
       body.appendChild(actions);
@@ -3141,7 +3166,7 @@
       card.addEventListener("click", () => {
         if (selectedSavedVideos.has(item.video_id)) selectedSavedVideos.delete(item.video_id);
         else selectedSavedVideos.add(item.video_id);
-        updateSavedSelectionBar();
+        updateSavedSelectionBar(card);
       });
       card.addEventListener("dblclick", (ev) => {
         if (global.matchMedia("(max-width:760px)").matches) return;
@@ -3149,9 +3174,25 @@
         global.location.href = singleHref;
       });
 
-      grid.appendChild(card);
+      ordered.push(card);
     }
 
+    if (!grid.firstElementChild) {
+      const fragment = document.createDocumentFragment();
+      for (const card of ordered) fragment.appendChild(card);
+      grid.appendChild(fragment);
+      updateSavedSelectionBar();
+      return;
+    }
+    const keep = new Set(ordered);
+    for (const child of Array.from(grid.children)) {
+      if (!keep.has(child)) child.remove();
+    }
+    let cursor = grid.firstElementChild;
+    for (const card of ordered) {
+      if (cursor === card) cursor = cursor.nextElementSibling;
+      else grid.insertBefore(card, cursor);
+    }
     updateSavedSelectionBar();
   }
 

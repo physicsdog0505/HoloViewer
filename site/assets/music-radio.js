@@ -1564,11 +1564,13 @@
     }
   }
 
+  const identityViews = new WeakMap();
   function renderRadioChatIdentityBar() {
     const idBar = $("mzRadioChatIdentityBar");
     if (!idBar) return;
-    idBar.replaceChildren();
     if (!isAuthenticated()) {
+      identityViews.delete(idBar);
+      idBar.replaceChildren();
       idBar.hidden = true;
       return;
     }
@@ -1584,6 +1586,16 @@
       savedCustom ||
       (uState && uState.user && uState.user.name) ||
       "聽眾";
+
+    // Incoming messages must not interrupt an in-progress nickname edit.
+    const userId = uState?.user?.id;
+    const roomId = radioState.activeRoom?.id;
+    const editing = radioState.chatEditingName;
+    const previous = identityViews.get(idBar);
+    if (previous && userId && previous.userId === userId && previous.roomId === roomId &&
+        previous.editing === editing && previous.name === curName && previous.accountName === uState.user.name) return;
+    idBar.replaceChildren();
+    identityViews.set(idBar, { userId, roomId, editing, name: curName, accountName: uState?.user?.name });
 
     if (!radioState.chatEditingName) {
       const label = el("span", "mz-radio-chat-id-label", `以「${curName}」發言`);
@@ -1656,6 +1668,73 @@
     idBar.append(inp, saveBtn, cancelBtn);
   }
 
+  function createChatRow(m, isRoomHost, time) {
+    const item = el("div", "mz-radio-chat-msg" + (m.role === "host" ? " is-host" : ""));
+
+    if (m.avatar) {
+      const av = el("img", "mz-radio-chat-avatar");
+      av.src = m.avatar;
+      av.alt = "";
+      av.loading = "lazy";
+      av.referrerPolicy = "no-referrer";
+      item.appendChild(av);
+    } else {
+      const initial = String(m.author || "聽").trim().slice(0, 1).toUpperCase() || "♪";
+      item.appendChild(el("span", "mz-radio-chat-avatar-fallback", initial));
+    }
+
+    const content = el("div", "mz-radio-chat-content");
+    content.appendChild(el("span", "mz-radio-chat-time", time));
+    const authorEl = el(
+      "span",
+      "mz-radio-chat-author" + (m.role === "host" ? " is-host-badge" : ""),
+      m.author || "聽眾"
+    );
+    content.appendChild(authorEl);
+    content.appendChild(el("span", "mz-radio-chat-text", m.text || ""));
+    item.appendChild(content);
+
+    if (isRoomHost && m.id) {
+      const delBtn = el("button", "mz-radio-chat-del", "×");
+      delBtn.type = "button";
+      delBtn.title = "刪除訊息";
+      delBtn.onclick = () => sendWsJson({ type: "chat_delete", id: m.id });
+      item.appendChild(delBtn);
+    }
+
+    return item;
+  }
+
+  // A history snapshot supplies fresh objects, even when message IDs repeat.
+  const chatRows = new WeakMap();
+  function syncChatRows(listEl, messages, isRoomHost) {
+    if (!messages.length) {
+      const empty = el("div", "mz-radio-chat-empty");
+      empty.appendChild(el("div", "mz-radio-chat-empty-title", "還沒有人說話"));
+      empty.appendChild(el("div", "mz-radio-chat-empty-sub", "邊聽歌邊跟同房聽眾打個招呼吧"));
+      listEl.replaceChildren(empty);
+      return;
+    }
+
+    const ordered = messages.map(m => {
+      const time = formatChatTime(m.ts);
+      const prev = chatRows.get(m);
+      if (prev && prev.host === isRoomHost && prev.time === time) return prev.node;
+      const node = createChatRow(m, isRoomHost, time);
+      if (typeof m === "object") chatRows.set(m, { node, host: isRoomHost, time });
+      return node;
+    });
+    const keep = new Set(ordered);
+    for (const row of Array.from(listEl.children)) {
+      if (!keep.has(row)) row.remove();
+    }
+    let cursor = listEl.firstElementChild;
+    for (const node of ordered) {
+      if (cursor === node) cursor = cursor.nextElementSibling;
+      else listEl.insertBefore(node, cursor);
+    }
+  }
+
   function renderRadioChatPanel(forceScrollBottom) {
     const panel = $("mzRadioChatPanel");
     if (!panel || !radioState.activeRoom) return;
@@ -1679,52 +1758,7 @@
       panel.append(listEl, idBarEl, composeEl);
     }
 
-    // Render message list
-    listEl.replaceChildren();
-    if (radioState.chatMessages.length === 0) {
-      const empty = el("div", "mz-radio-chat-empty");
-      empty.appendChild(el("div", "mz-radio-chat-empty-title", "還沒有人說話"));
-      empty.appendChild(el("div", "mz-radio-chat-empty-sub", "邊聽歌邊跟同房聽眾打個招呼吧"));
-      listEl.appendChild(empty);
-    } else {
-      const isRoomHost = Boolean(radioState.activeRoom && radioState.activeRoom.is_host);
-      for (const m of radioState.chatMessages) {
-        const item = el("div", "mz-radio-chat-msg" + (m.role === "host" ? " is-host" : ""));
-
-        if (m.avatar) {
-          const av = el("img", "mz-radio-chat-avatar");
-          av.src = m.avatar;
-          av.alt = "";
-          av.loading = "lazy";
-          av.referrerPolicy = "no-referrer";
-          item.appendChild(av);
-        } else {
-          const initial = String(m.author || "聽").trim().slice(0, 1).toUpperCase() || "♪";
-          item.appendChild(el("span", "mz-radio-chat-avatar-fallback", initial));
-        }
-
-        const content = el("div", "mz-radio-chat-content");
-        content.appendChild(el("span", "mz-radio-chat-time", formatChatTime(m.ts)));
-        const authorEl = el(
-          "span",
-          "mz-radio-chat-author" + (m.role === "host" ? " is-host-badge" : ""),
-          m.author || "聽眾"
-        );
-        content.appendChild(authorEl);
-        content.appendChild(el("span", "mz-radio-chat-text", m.text || ""));
-        item.appendChild(content);
-
-        if (isRoomHost && m.id) {
-          const delBtn = el("button", "mz-radio-chat-del", "×");
-          delBtn.type = "button";
-          delBtn.title = "刪除訊息";
-          delBtn.onclick = () => sendWsJson({ type: "chat_delete", id: m.id });
-          item.appendChild(delBtn);
-        }
-
-        listEl.appendChild(item);
-      }
-    }
+    syncChatRows(listEl, radioState.chatMessages, Boolean(radioState.activeRoom.is_host));
 
     if (wasNearBottom) {
       listEl.scrollTop = listEl.scrollHeight;

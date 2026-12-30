@@ -264,51 +264,54 @@
     if (jumpLatestBtn) jumpLatestBtn.hidden = true;
   }
 
+  function insertMessageRow(id) {
+    var message = messagesById.get(id);
+    var node = createPushNode(message);
+    var previous = messageRows.get(id);
+    if (previous) {
+      previous.replaceWith(node);
+    } else {
+      var low = 0, high = orderedIds.length;
+      if (high && orderedIds[high - 1] < id) low = high;
+      while (low < high) {
+        var mid = (low + high) >>> 1;
+        if (orderedIds[mid] < id) low = mid + 1;
+        else high = mid;
+      }
+      var next = messageRows.get(orderedIds[low]);
+      orderedIds.splice(low, 0, id);
+      listEl.insertBefore(node, next || null);
+    }
+    messageRows.set(id, node);
+  }
+
   function mergeAndRender(incomingMessages, mode) {
     if (!Array.isArray(incomingMessages)) return 0;
     var added = 0;
-    var changed = false;
-    var prevScrollHeight = listEl ? listEl.scrollHeight : 0;
-    var prevScrollTop = listEl ? listEl.scrollTop : 0;
-    var wasNearBottom = isNearBottom();
-
+    var dirty = new Set();
     for (var i = 0; i < incomingMessages.length; i += 1) {
       var msg = incomingMessages[i];
       if (!msg || typeof msg.id !== "number") continue;
       if (!messagesById.has(msg.id)) {
-        messagesById.set(msg.id, msg);
-        orderedIds.push(msg.id);
         added += 1;
-      } else if (JSON.stringify(messagesById.get(msg.id)) !== JSON.stringify(msg)) {
-        changed = true;
-        messagesById.set(msg.id, msg);
+      } else if (JSON.stringify(messagesById.get(msg.id)) === JSON.stringify(msg)) {
+        continue;
       }
-      if (latestKnownId === null || msg.id > latestKnownId) {
-        latestKnownId = msg.id;
-      }
+      messagesById.set(msg.id, msg);
+      dirty.add(msg.id);
+      if (latestKnownId === null || msg.id > latestKnownId) latestKnownId = msg.id;
     }
 
-    if (added || changed || mode === "initial") {
-      if (added) orderedIds.sort(function (a, b) { return a - b; });
-      if (mode === "initial") {
-        listEl.textContent = "";
-        messageRows.clear();
-      }
-      var cursor = listEl.firstElementChild;
-      for (var j = 0; j < orderedIds.length; j += 1) {
-        var id = orderedIds[j];
-        var message = messagesById.get(id);
-        var entry = messageRows.get(id);
-        if (!entry || entry.message !== message) {
-          var row = createPushNode(message);
-          if (entry && entry.row === cursor) cursor = cursor.nextElementSibling;
-          if (entry) entry.row.remove();
-          listEl.insertBefore(row, cursor);
-          messageRows.set(id, { message: message, row: row });
-        } else {
-          cursor = entry.row.nextElementSibling;
-        }
-      }
+    var prevScrollHeight = mode === "older" ? listEl.scrollHeight : 0;
+    var prevScrollTop = mode === "older" ? listEl.scrollTop : 0;
+    var wasNearBottom = mode === "poll" && added > 0 && isNearBottom();
+    if (mode === "initial") {
+      listEl.textContent = "";
+      messageRows.clear();
+      orderedIds.length = 0;
+      Array.from(messagesById.keys()).sort(function (a, b) { return a - b; }).forEach(insertMessageRow);
+    } else {
+      dirty.forEach(insertMessageRow);
     }
 
     if (orderedIds.length === 0) {
