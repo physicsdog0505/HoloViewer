@@ -31,7 +31,7 @@ function test(name, fn) {
 
 test("1. Event index and mascot assets exist for all 19 members", () => {
   assert.strictEqual(INDEX_JSON.schema_version, 1);
-  assert.ok(INDEX_JSON.events.includes("/data/home-events/holo-tetsusen-2026.json"));
+  assert.ok(INDEX_JSON.events.includes("/data/home-events/holo-countdown-2026-2027.json"));
   assert.ok(INDEX_JSON.events.includes("/data/home-events/holo-newyear-gamefes-2027.json"));
   assert.strictEqual(hec.validateEventConfig(TETSUSEN_CFG), true);
   assert.strictEqual(hec.validateEventConfig(NEWYEAR_CFG), false);
