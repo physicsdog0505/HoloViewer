@@ -81,7 +81,7 @@ class RecurringPublisherTests(unittest.TestCase):
         source="8"*64
         with patch("ptt_offline.recurring_publisher.open_source",return_value=nullcontext(object())), \
              patch("ptt_offline.recurring_publisher.active_article_ids",return_value=[1]), \
-             patch("ptt_offline.recurring_publisher.inspect_latest_article",return_value={"status":"READY","source_identity":source}), \
+             patch("ptt_offline.recurring_publisher.inspect_article_identity",return_value={"status":"READY","source_identity":source}), \
              patch("ptt_offline.recurring_publisher.run_live_once",return_value={
                  "status":"DAILY_BUDGET_BLOCKED","sent":0,"eligible":5,
                  "fresh_eligible":0,"retained_recovery_candidates":5,
@@ -113,7 +113,7 @@ class RecurringPublisherTests(unittest.TestCase):
         source="6"*64
         with patch("ptt_offline.recurring_publisher.open_source",return_value=nullcontext(object())), \
              patch("ptt_offline.recurring_publisher.active_article_ids",return_value=[1]), \
-             patch("ptt_offline.recurring_publisher.inspect_latest_article",return_value={"status":"READY","source_identity":source}), \
+             patch("ptt_offline.recurring_publisher.inspect_article_identity",return_value={"status":"READY","source_identity":source}), \
              patch("ptt_offline.recurring_publisher.run_live_once",return_value={
                  "status":"ACK","sent":10,"eligible":30,"fresh_eligible":8,
                  "retained_recovery_candidates":30,"burst_safe_candidates":30,
@@ -144,7 +144,7 @@ class RecurringPublisherTests(unittest.TestCase):
         with patch("ptt_offline.recurring_publisher.open_source",return_value=nullcontext(object())), \
              patch("ptt_offline.recurring_publisher.active_article_ids",return_value=[1]), \
              patch("ptt_offline.recurring_publisher.active_article_ids",return_value=[1]), \
-             patch("ptt_offline.recurring_publisher.inspect_latest_article",return_value={"status":"READY","source_identity":source}), \
+             patch("ptt_offline.recurring_publisher.inspect_article_identity",return_value={"status":"READY","source_identity":source}), \
              patch("ptt_offline.recurring_publisher.run_live_once",side_effect=responses) as publisher:
             result=run_snapshot(source="unused",state_dir="/tmp/ptt48-test",
                                 send=True,executor=lambda x:x,batch_cap=25,max_batches=8)
@@ -157,7 +157,7 @@ class RecurringPublisherTests(unittest.TestCase):
         source="c"*64
         with patch("ptt_offline.recurring_publisher.open_source",return_value=nullcontext(object())), \
              patch("ptt_offline.recurring_publisher.active_article_ids",return_value=[1]), \
-             patch("ptt_offline.recurring_publisher.inspect_latest_article",return_value={"status":"READY","source_identity":source}), \
+             patch("ptt_offline.recurring_publisher.inspect_article_identity",return_value={"status":"READY","source_identity":source}), \
              patch("ptt_offline.recurring_publisher.run_live_once",return_value={"status":"ACK","sent":25}) as publisher:
             result=run_snapshot(source="unused",state_dir="/tmp/ptt48-test",
                                 send=True,batch_cap=25,max_batches=8)
@@ -175,7 +175,7 @@ class RecurringPublisherTests(unittest.TestCase):
             return {"status":"ACK","sent":25} if per_article.count(kwargs["article_id"])==1 else {"status":"NO_NEW_ROWS","sent":0}
         with patch("ptt_offline.recurring_publisher.open_source",return_value=nullcontext(object())), \
              patch("ptt_offline.recurring_publisher.active_article_ids",return_value=[1,2]), \
-             patch("ptt_offline.recurring_publisher.inspect_latest_article",side_effect=plan), \
+             patch("ptt_offline.recurring_publisher.inspect_article_identity",side_effect=plan), \
              patch("ptt_offline.recurring_publisher.run_live_once",side_effect=publish):
             result=run_snapshot(source="unused",state_dir="/tmp/ptt48-test",
                                 send=True,batch_cap=25,max_batches=8,clock=lambda:0)
@@ -195,7 +195,7 @@ class RecurringPublisherTests(unittest.TestCase):
                 return {"status":"ACK","sent":10}
             with patch("ptt_offline.recurring_publisher.open_source",return_value=nullcontext(object())), \
                  patch("ptt_offline.recurring_publisher.active_article_ids",return_value=[1,2,3,4]), \
-                 patch("ptt_offline.recurring_publisher.inspect_latest_article",side_effect=plan), \
+                 patch("ptt_offline.recurring_publisher.inspect_article_identity",side_effect=plan), \
                  patch("ptt_offline.recurring_publisher.run_live_once",side_effect=publish):
                 result=run_snapshot(source="unused",state_dir="/tmp/ptt48-test",
                                     send=True,batch_cap=10,max_batches=1,
@@ -209,7 +209,7 @@ class RecurringPublisherTests(unittest.TestCase):
 
     def test_read_only_recovery_keeps_live_pressure(self):
         source="6"*64
-        with patch("ptt_offline.recurring_publisher.open_source",return_value=nullcontext(object())), patch("ptt_offline.recurring_publisher.active_article_ids",return_value=[1]), patch("ptt_offline.recurring_publisher.inspect_latest_article",return_value={"status":"READY","source_identity":source}), patch("ptt_offline.recurring_publisher.run_live_once",return_value={"status":"READ_ONLY","eligible":12,"fresh_eligible":0,"retained_recovery_candidates":12}):
+        with patch("ptt_offline.recurring_publisher.open_source",return_value=nullcontext(object())), patch("ptt_offline.recurring_publisher.active_article_ids",return_value=[1]), patch("ptt_offline.recurring_publisher.inspect_article_identity",return_value={"status":"READY","source_identity":source}), patch("ptt_offline.recurring_publisher.run_live_once",return_value={"status":"READ_ONLY","eligible":12,"fresh_eligible":0,"retained_recovery_candidates":12}):
             result=run_snapshot(source="unused",state_dir="/tmp/ptt48-test",send=False,batch_cap=10,max_batches=1)
         self.assertEqual(result["http_posts"],0)
         self.assertTrue(result["backlog_may_remain"])
@@ -227,7 +227,7 @@ class RecurringPublisherTests(unittest.TestCase):
                         "retained_recovery_candidates":20,"burst_safe_candidates":20}
             with patch("ptt_offline.recurring_publisher.open_source",return_value=nullcontext(object())), \
                  patch("ptt_offline.recurring_publisher.active_article_ids",return_value=[1,2]), \
-                 patch("ptt_offline.recurring_publisher.inspect_latest_article",side_effect=plan), \
+                 patch("ptt_offline.recurring_publisher.inspect_article_identity",side_effect=plan), \
                  patch("ptt_offline.recurring_publisher.run_live_once",side_effect=publish):
                 result=run_snapshot(source="unused",state_dir="/tmp/ptt48-test",
                     send=True,batch_cap=10,max_batches=1,burst_max_batches=1,
@@ -245,7 +245,7 @@ class RecurringPublisherTests(unittest.TestCase):
             with self.subTest(sent=sent), \
                  patch("ptt_offline.recurring_publisher.open_source",return_value=nullcontext(object())), \
                  patch("ptt_offline.recurring_publisher.active_article_ids",return_value=[1]), \
-                 patch("ptt_offline.recurring_publisher.inspect_latest_article",
+                 patch("ptt_offline.recurring_publisher.inspect_article_identity",
                        return_value={"status":"READY","source_identity":source}), \
                  patch("ptt_offline.recurring_publisher.run_live_once",
                        return_value={"status":"ACK","sent":sent}) as publisher:
@@ -264,7 +264,7 @@ class RecurringPublisherTests(unittest.TestCase):
         ]
         with patch("ptt_offline.recurring_publisher.open_source",return_value=nullcontext(object())), \
              patch("ptt_offline.recurring_publisher.active_article_ids",return_value=[1]), \
-             patch("ptt_offline.recurring_publisher.inspect_latest_article",return_value={"status":"READY","source_identity":source}), \
+             patch("ptt_offline.recurring_publisher.inspect_article_identity",return_value={"status":"READY","source_identity":source}), \
              patch("ptt_offline.recurring_publisher.run_live_once",side_effect=responses) as publisher:
             result=run_snapshot(source="unused",state_dir="/tmp/ptt48-test",
                                 send=True,batch_cap=10,max_batches=1,burst_max_batches=3)
@@ -286,7 +286,7 @@ class RecurringPublisherTests(unittest.TestCase):
         ]
         with patch("ptt_offline.recurring_publisher.open_source",return_value=nullcontext(object())), \
              patch("ptt_offline.recurring_publisher.active_article_ids",return_value=[1]), \
-             patch("ptt_offline.recurring_publisher.inspect_latest_article",return_value={"status":"READY","source_identity":source}), \
+             patch("ptt_offline.recurring_publisher.inspect_article_identity",return_value={"status":"READY","source_identity":source}), \
              patch("ptt_offline.recurring_publisher.run_live_once",side_effect=responses) as publisher:
             result=run_snapshot(source="unused",state_dir="/tmp/ptt48-test",
                                 send=True,batch_cap=10,max_batches=1,burst_max_batches=3)
@@ -300,7 +300,7 @@ class RecurringPublisherTests(unittest.TestCase):
         source="7"*64
         with patch("ptt_offline.recurring_publisher.open_source",return_value=nullcontext(object())), \
              patch("ptt_offline.recurring_publisher.active_article_ids",return_value=[1]), \
-             patch("ptt_offline.recurring_publisher.inspect_latest_article",return_value={"status":"READY","source_identity":source}), \
+             patch("ptt_offline.recurring_publisher.inspect_article_identity",return_value={"status":"READY","source_identity":source}), \
              patch("ptt_offline.recurring_publisher.run_live_once",
                    return_value={"status":"ACK","sent":10,"eligible":30,"fresh_eligible":20,"burst_safe_candidates":29}) as publisher:
             result=run_snapshot(source="unused",state_dir="/tmp/ptt48-test",
@@ -324,7 +324,7 @@ class RecurringPublisherTests(unittest.TestCase):
             return {"status":"READY","source_identity":str(article_id)*64}
         with patch("ptt_offline.recurring_publisher.open_source",return_value=nullcontext(object())), \
              patch("ptt_offline.recurring_publisher.active_article_ids",return_value=[1,2]), \
-             patch("ptt_offline.recurring_publisher.inspect_latest_article",side_effect=plan), \
+             patch("ptt_offline.recurring_publisher.inspect_article_identity",side_effect=plan), \
              patch("ptt_offline.recurring_publisher.run_live_once",side_effect=responses):
             result=run_snapshot(source="unused",state_dir="/tmp/ptt48-test",
                                 send=False,batch_cap=10,max_batches=1,
@@ -342,7 +342,7 @@ class RecurringPublisherTests(unittest.TestCase):
         source="d"*64
         with patch("ptt_offline.recurring_publisher.open_source",return_value=nullcontext(object())), \
              patch("ptt_offline.recurring_publisher.active_article_ids",return_value=[1]), \
-             patch("ptt_offline.recurring_publisher.inspect_latest_article",return_value={"status":"READY","source_identity":source}), \
+             patch("ptt_offline.recurring_publisher.inspect_article_identity",return_value={"status":"READY","source_identity":source}), \
              patch("ptt_offline.recurring_publisher.run_live_once",return_value={"status":"BASELINED","sent":0,"eligible":0}) as publisher:
             result=run_snapshot(source="unused",state_dir="/tmp/ptt48-test",
                                 send=True,batch_cap=10,max_batches=1,clock=lambda:0)
@@ -356,7 +356,7 @@ class RecurringPublisherTests(unittest.TestCase):
     def test_empty_collector_never_posts(self):
         with patch("ptt_offline.recurring_publisher.open_source",return_value=nullcontext(object())), \
              patch("ptt_offline.recurring_publisher.active_article_ids",return_value=[]), \
-             patch("ptt_offline.recurring_publisher.inspect_latest_article",return_value={"status":"NO_REAL_COLLECTOR_ROWS","candidate_rows":[]}), \
+             patch("ptt_offline.recurring_publisher.inspect_article_identity",return_value={"status":"NO_REAL_COLLECTOR_ROWS","candidate_rows":[]}), \
              patch("ptt_offline.recurring_publisher.run_live_once",side_effect=AssertionError("must not publish")):
             result=run_snapshot(source="unused",state_dir="/tmp/unused")
         self.assertEqual(result["http_posts"],0)
@@ -365,7 +365,7 @@ class RecurringPublisherTests(unittest.TestCase):
         source="a"*64
         with patch("ptt_offline.recurring_publisher.open_source",return_value=nullcontext(object())), \
              patch("ptt_offline.recurring_publisher.active_article_ids",return_value=[1]), \
-             patch("ptt_offline.recurring_publisher.inspect_latest_article",return_value={"status":"READY","source_identity":source}), \
+             patch("ptt_offline.recurring_publisher.inspect_article_identity",return_value={"status":"READY","source_identity":source}), \
              patch("ptt_offline.recurring_publisher.run_live_once",return_value={"status":"READ_ONLY","eligible":4,"sent":0}) as runner:
             result=run_snapshot(source="unused",state_dir="/tmp/ptt48-test")
         self.assertEqual(result["http_posts"],0)
@@ -382,7 +382,7 @@ class RecurringPublisherTests(unittest.TestCase):
         ]
         with patch("ptt_offline.recurring_publisher.open_source",return_value=nullcontext(object())), \
              patch("ptt_offline.recurring_publisher.active_article_ids",return_value=[1,2]), \
-             patch("ptt_offline.recurring_publisher.inspect_latest_article",side_effect=plan), \
+             patch("ptt_offline.recurring_publisher.inspect_article_identity",side_effect=plan), \
              patch("ptt_offline.recurring_publisher.run_live_once",side_effect=responses) as publisher:
             result=run_snapshot(source="unused",state_dir="/tmp/ptt48-test",
                                 send=True,batch_cap=10,max_batches=1,clock=lambda:0)
@@ -403,7 +403,7 @@ class RecurringPublisherTests(unittest.TestCase):
         ]
         with patch("ptt_offline.recurring_publisher.open_source",return_value=nullcontext(object())), \
              patch("ptt_offline.recurring_publisher.active_article_ids",return_value=[1,2]), \
-             patch("ptt_offline.recurring_publisher.inspect_latest_article",side_effect=plan), \
+             patch("ptt_offline.recurring_publisher.inspect_article_identity",side_effect=plan), \
              patch("ptt_offline.recurring_publisher.run_live_once",side_effect=responses) as publisher:
             result=run_snapshot(source="unused",state_dir="/tmp/ptt48-test",
                                 send=True,batch_cap=10,max_batches=1,clock=lambda:0)

@@ -51,11 +51,30 @@ def active_article_ids(db,limit=4):
     """Recent independent AIDs; bounded fair sweep rather than latest only."""
     if type(limit) is not int or not 1<=limit<=8:
         raise ContractError('invalid bounded article window')
+    # Keep one sort entry per article, including articles with only NULL timestamps.
+    # A scalar presence probe avoids turning EXISTS into a join over every push.
     return [r[0] for r in db.execute('''
-        SELECT a.id FROM articles a JOIN pushes p ON p.article_id=a.id
-        WHERE a.board='C_Chat'
-        GROUP BY a.id ORDER BY MAX(p.collected_at) DESC,a.id DESC LIMIT ?
+        SELECT a.id FROM articles a WHERE a.board='C_Chat'
+          AND (SELECT 1 FROM pushes p WHERE p.article_id=a.id LIMIT 1)=1
+        ORDER BY (SELECT MAX(p.collected_at) FROM pushes p WHERE p.article_id=a.id) DESC,
+                 a.id DESC LIMIT ?
     ''',(limit,)).fetchall()]
+
+def inspect_article_identity(db,*,article_id):
+    verify_schema(db)
+    return _article_identity(db, article_id)
+
+def _article_identity(db, article_id):
+    article=(db.execute('''SELECT id,board,aid,url FROM articles
+        WHERE id=? AND board='C_Chat' ''',(article_id,)).fetchone()
+        if article_id is not None else None)
+    if article is None:return {"status":"NO_REAL_COLLECTOR_ROWS","candidate_rows":[]}
+    article_id,board,raw_aid,url=article
+    receipt=identity_receipt(board,raw_aid,url)
+    source_identity=sha256(json.dumps([receipt["aid"],url],sort_keys=True,
+        separators=(",",":"),ensure_ascii=False).encode()).hexdigest()
+    return {"status":"READY","article_id":article_id,"board":board,"aid":receipt["aid"],
+            "url":url,"source_identity":source_identity}
 
 def inspect_latest_article(db,*,max_rows=50000,article_id=None):
     verify_schema(db)
@@ -64,12 +83,10 @@ def inspect_latest_article(db,*,max_rows=50000,article_id=None):
     if article_id is None:
         ids=active_article_ids(db,limit=1)
         article_id=ids[0] if ids else None
-    article=(db.execute('''SELECT id,board,aid,url,last_seen_at FROM articles
-        WHERE id=? AND board='C_Chat' ''',(article_id,)).fetchone()
-        if article_id is not None else None)
-    if article is None:return {"status":"NO_REAL_COLLECTOR_ROWS","candidate_rows":[]}
-    article_id,board,raw_aid,url,_=article
-    receipt=identity_receipt(board,raw_aid,url)
+    receipt=_article_identity(db,article_id)
+    if receipt["status"]!="READY":return receipt
+    article_id,board,url=receipt["article_id"],receipt["board"],receipt["url"]
+    source_identity=receipt["source_identity"]
     epoch=int(url.split("/M.",1)[1].split(".A.",1)[0])
     keys=("source_line","source_page","kind","author","content","ptt_date","ptt_time","collected_at")
     raw=db.execute("""
@@ -173,8 +190,6 @@ def inspect_latest_article(db,*,max_rows=50000,article_id=None):
              "source_record_key":f'{receipt["aid"]}:{row["source_line"]}',
              "floor":None})
         ready.append(normalized)
-    source_identity=sha256(json.dumps([receipt["aid"],url],sort_keys=True,
-        separators=(",",":"),ensure_ascii=False).encode()).hexdigest()
     return {"status":"READY","aid":receipt["aid"],"url":url,
             "source_identity":source_identity,"candidate_rows":ready,
             "floor_authoritative":floor_authoritative,"floor_by_source_line":floor_by_line,
@@ -204,7 +219,7 @@ def _fresh_for_burst(row, *, now=None, max_age_seconds=180):
     return age is not None and 0<=age<=max_age_seconds
 
 def run_live_once(db,*,state_path,secret=None,executor=None,reconcile_executor=None,send=False,batch_cap=5,article_id=None,
-                  fresh_only=False,now=None,write_allowed=True):
+                  fresh_only=False,now=None,write_allowed=True,expected_identity=None):
     if type(batch_cap) is not int or not 1<=batch_cap<=25:
         raise ContractError('invalid bounded live batch cap')
     path=Path(state_path)
@@ -212,6 +227,8 @@ def run_live_once(db,*,state_path,secret=None,executor=None,reconcile_executor=N
         plan=inspect_latest_article(db,article_id=article_id)
         if plan["status"]!="READY":
             return {"status":plan["status"],"sent":0}
+        if expected_identity is not None and plan["source_identity"]!=expected_identity:
+            raise ContractError("article changed while acquiring publisher lock")
         current={}
         if path.exists():
             current=json.loads(path.read_text(encoding="utf-8"))

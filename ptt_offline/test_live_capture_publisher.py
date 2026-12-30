@@ -5,7 +5,7 @@ import unittest
 from unittest.mock import patch
 from pathlib import Path
 from datetime import datetime
-from ptt_offline.live_capture_publisher import active_article_ids,content_digest,inspect_latest_article,run_live_once,state_for_source
+from ptt_offline.live_capture_publisher import active_article_ids,content_digest,inspect_article_identity,inspect_latest_article,run_live_once,state_for_source
 from ptt_offline.audit_live_line import audit
 from ptt_offline.ptt_aid_identity import aid_from_article_url
 from ptt_offline.public_today_contract import ContractError
@@ -64,6 +64,35 @@ class LiveCapturePublisherTests(unittest.TestCase):
           (2,1,2,1,'推','b','new one','10/15','18:00','2026-10-15T10:01:05Z'),
           (3,1,3,1,'→','c','new two','10/15','18:01','2026-10-15T10:02:07Z')])
         self.db.execute("INSERT INTO article_screens VALUES(1,1,1,1,1,50,'now')")
+    def test_identity_probe_avoids_full_scan_and_rechecks_inside_lock(self):
+        sql=[]
+        self.db.set_trace_callback(sql.append)
+        identity=inspect_article_identity(self.db,article_id=1)["source_identity"]
+        self.db.set_trace_callback(None)
+        self.assertFalse(any("FROM pushes" in q or "FROM article_screens" in q for q in sql))
+        self.assertEqual(identity,inspect_latest_article(self.db,article_id=1)["source_identity"])
+        with self.assertRaisesRegex(ContractError,"article changed"):
+            run_live_once(self.db,state_path=self.state,article_id=1,expected_identity="0"*64)
+        self.assertFalse(Path(self.state).exists())
+
+    def test_activity_order_matches_original_for_ties_empty_and_null(self):
+        for i in range(2,15):
+            board="Other" if i==12 else "C_Chat"
+            self.db.execute("INSERT INTO articles(id,board) VALUES(?,?)",(i,board))
+            if i==13:continue
+            for j in range(4):
+                stamp=None if i>=9 else str((i+j)%4)
+                self.db.execute("INSERT INTO pushes(article_id,source_line,collected_at) VALUES(?,?,?)",
+                                (i,j,stamp))
+        old="""SELECT a.id FROM articles a JOIN pushes p ON p.article_id=a.id
+            WHERE a.board='C_Chat' GROUP BY a.id ORDER BY MAX(p.collected_at) DESC,a.id DESC LIMIT ?"""
+        for index in ["", "CREATE INDEX by_line ON pushes(article_id,source_line)",
+                      "CREATE INDEX by_time ON pushes(article_id,collected_at DESC)"]:
+            if index:self.db.execute(index)
+            for limit in range(1,9):
+                self.assertEqual(active_article_ids(self.db,limit),
+                                 [r[0] for r in self.db.execute(old,(limit,))])
+
     def test_recent_articles_select_separate_active_aids(self):
         url="https://www.ptt.cc/bbs/C_Chat/M.1789081300.A.5FC.html"
         aid=aid_from_article_url(url)[1]

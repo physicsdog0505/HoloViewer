@@ -12,7 +12,7 @@ from datetime import datetime,timezone,timedelta
 from zoneinfo import ZoneInfo
 from pathlib import Path
 from .collector_source_preview import open_source
-from .live_capture_publisher import active_article_ids,inspect_latest_article,run_live_once,state_for_source
+from .live_capture_publisher import active_article_ids,inspect_article_identity,run_live_once,state_for_source
 from .owner_http_transport import owner_signed_http_executor, owner_signed_reconcile_executor
 from .publisher_cli import exclusive_lock
 from .publisher_telemetry import update_publisher_telemetry
@@ -125,12 +125,12 @@ def run_snapshot(*,source,state_dir,send=False,secret=None,executor=None,reconci
             budget_modeled_writes=0
             stale_fenced_rows=0
             for article_index,article_id in enumerate(article_ids):
-                plan=inspect_latest_article(db,article_id=article_id)
+                plan=inspect_article_identity(db,article_id=article_id)
                 if plan["status"]!="READY":
                     continue
                 state=state_for_source(state_dir,plan["source_identity"])
                 if not send:
-                    result=run_live_once(db,state_path=state,secret=secret,
+                    result=run_live_once(db,state_path=state,secret=secret,expected_identity=plan["source_identity"],
                        executor=executor,reconcile_executor=reconcile_executor,send=False,batch_cap=batch_cap,article_id=article_id,
                        write_allowed=write_allowed)
                     pending+=result.get("eligible",0)
@@ -159,7 +159,7 @@ def run_snapshot(*,source,state_dir,send=False,secret=None,executor=None,reconci
                 per_article_cap=max(1,remaining//remaining_articles)
                 count=0
                 for _ in range(per_article_cap):
-                    batch=run_live_once(db,state_path=state,secret=secret,
+                    batch=run_live_once(db,state_path=state,secret=secret,expected_identity=plan["source_identity"],
                         executor=executor,reconcile_executor=reconcile_executor,send=True,batch_cap=batch_cap,article_id=article_id,
                         write_allowed=write_allowed)
                     last_status=batch.get("status",last_status)
@@ -232,7 +232,7 @@ def run_snapshot(*,source,state_dir,send=False,secret=None,executor=None,reconci
                     initial_eligible>batch_cap and initial_fresh>=batch_cap and
                     initial_burst_safe==initial_eligible):
                     while total_posts<burst_max_batches:
-                        burst=run_live_once(db,state_path=state,secret=secret,
+                        burst=run_live_once(db,state_path=state,secret=secret,expected_identity=plan["source_identity"],
                             executor=executor,reconcile_executor=reconcile_executor,send=True,batch_cap=batch_cap,
                             article_id=article_id,fresh_only=True,write_allowed=write_allowed)
                         stale_fenced_rows+=burst.get("stale_fenced_rows",0)
