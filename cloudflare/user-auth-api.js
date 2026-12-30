@@ -1204,8 +1204,8 @@ async function handleGetDashboard(request, env, url) {
     dailyByChannel[cid] = Array.from(chMap.values()).sort((a, b) => a.stat_date.localeCompare(b.stat_date));
   }
 
-  // When the user has <= 6 days of span in this range, also return hourly breakdown
-  // so the frontend can render adaptive 1h / 2h / 4h / 6h buckets instead of sparse bars.
+  // When the user has <= 14 days of span in this range, also return hourly breakdown
+  // so the frontend can render adaptive 1h / 2h / 4h buckets instead of sparse daily bars.
   let hourlyDate = null;
   let hourly = [];
   const hourlyByChannel = {};
@@ -1215,7 +1215,7 @@ async function handleGetDashboard(request, env, url) {
   const spanDays = firstDay && lastDay
     ? Math.floor((Date.parse(`${lastDay}T00:00:00Z`) - Date.parse(`${firstDay}T00:00:00Z`)) / 86400000) + 1
     : 0;
-  if (firstDay && lastDay && spanDays >= 1 && spanDays <= 6) {
+  if (firstDay && lastDay && spanDays >= 1 && spanDays <= 14) {
     hourlyDate = dailyRows.length === 1 ? firstDay : `${firstDay}..${lastDay}`;
     try {
       const hStartTs = Math.floor(Date.parse(`${firstDay}T00:00:00+08:00`) / 1000);

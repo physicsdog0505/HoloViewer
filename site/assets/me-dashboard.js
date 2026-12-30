@@ -1195,13 +1195,13 @@
 
     let isHourlyView = false;
     let hourlyViewDate = "";
-    let bucketHours = 0; // 1 | 2 | 4 | 6 when in sub-day adaptive mode
-    const allDailyKeys = keys.length >= 1 && keys.length <= 6 && keys.every((k) => /^\d{4}-\d{2}-\d{2}$/.test(k.key));
+    let bucketHours = 0; // 1 | 2 | 4 when in sub-day adaptive mode
+    const allDailyKeys = keys.length >= 1 && keys.length <= 14 && keys.every((k) => /^\d{4}-\d{2}-\d{2}$/.test(k.key));
     if (allDailyKeys) {
       const dayList = keys.map((k) => k.key);
       const daySet = new Set(dayList);
       const dayTotalsBefore = new Map(keys.map((k) => [k.key, Number(k.totalSec || 0)]));
-      bucketHours = dayList.length <= 2 ? 1 : dayList.length <= 4 ? 2 : 4;
+      bucketHours = dayList.length <= 3 ? 1 : dayList.length <= 10 ? 2 : 4;
       isHourlyView = true;
       hourlyViewDate = dayList.length === 1 ? dayList[0] : `${dayList[0].slice(5).replace("-", "/")}–${dayList[dayList.length - 1].slice(5).replace("-", "/")}`;
 
@@ -1411,10 +1411,13 @@
       y: padT + plotH * (1 - pt.totalSec / maxSec),
     }));
 
-    const labelStep = keys.length > 36 ? 6 : keys.length > 15 ? 3 : 1;
+    const slotsPerDay = isHourlyView && bucketHours > 0 ? Math.round(24 / bucketHours) : 1;
+    const labelStep = isHourlyView && keys.length > 48
+      ? (keys.length > 120 ? slotsPerDay * 2 : slotsPerDay)
+      : (keys.length > 36 ? 6 : keys.length > 15 ? 3 : 1);
 
     if (useBarChart) {
-      const maxTotalBarW = Math.min(48, Math.max(6, slotW * 0.62));
+      const maxTotalBarW = Math.min(48, Math.max(3, slotW * 0.68));
       const barRx = maxTotalBarW >= 14 ? "5" : maxTotalBarW >= 8 ? "3" : "2";
       // Layer 0: Subtle background trend line & glow behind bars
       if (!hasOverlay && totalPts.length >= 2) {
@@ -1617,8 +1620,9 @@
     }
 
     // X-axis labels
+    const showLastTick = !(isHourlyView && keys.length > 48);
     totalPts.forEach((pt, i) => {
-      if (i % labelStep === 0 || i === totalPts.length - 1) {
+      if (i % labelStep === 0 || (showLastTick && i === totalPts.length - 1)) {
         const xLbl = svgEl("text", {
           x: pt.x.toFixed(1),
           y: (H - 8).toFixed(1),
