@@ -336,14 +336,21 @@
       }
       const rawTeams = Array.isArray(eventCfg.teams) ? eventCfg.teams : [];
       rawTeams.forEach((team) => {
-        if (team && team.auto_discover === true) return;
         (team && Array.isArray(team.members) ? team.members : []).forEach((m) => {
           if (m && m.channel_id) claimedStaticChannels.add(m.channel_id);
         });
       });
 
       const teams = rawTeams.map((team) => {
-        let members;
+        const staticMembers = (team.members || []).map((m) => {
+          const res = resolveMemberStream(m, eventCfg, rowsById, rows, earlyIds, isArc, cachedIds);
+          if (res && res.videoId) claimedVideoIds.add(res.videoId);
+          return {
+            ...m,
+            resolved: res,
+          };
+        });
+        let members = staticMembers;
         if (team && team.auto_discover === true) {
           const byChannel = new Map();
           for (let i = 0; i < rows.length; i += 1) {
@@ -382,16 +389,7 @@
             if (ra !== rb) return ra - rb;
             return String(a.name).localeCompare(String(b.name));
           });
-          members = discovered;
-        } else {
-          members = (team.members || []).map((m) => {
-            const res = resolveMemberStream(m, eventCfg, rowsById, rows, earlyIds, isArc, cachedIds);
-            if (res && res.videoId) claimedVideoIds.add(res.videoId);
-            return {
-              ...m,
-              resolved: res,
-            };
-          });
+          members = staticMembers.concat(discovered);
         }
         let rep = null;
         let isFallbackRep = false;
@@ -819,11 +817,21 @@
 
       const ids = [];
       if (ovId) ids.push(ovId);
-      availReps.forEach((r) => {
-        if (r.member && r.member.resolved.videoId) {
-          ids.push(r.member.resolved.videoId);
-        }
-      });
+      if (cfg.main_mode === "all") {
+        (state.teams || []).forEach((t) => {
+          (t.members || []).forEach((m) => {
+            if (m && m.resolved && m.resolved.videoId) {
+              ids.push(m.resolved.videoId);
+            }
+          });
+        });
+      } else {
+        availReps.forEach((r) => {
+          if (r.member && r.member.resolved.videoId) {
+            ids.push(r.member.resolved.videoId);
+          }
+        });
+      }
       const equalRes = buildViewerUrl(ids, {
         layout: (cfg.layouts && cfg.layouts.overview) || "equal",
         limit: desktopLimit,
@@ -1083,20 +1091,32 @@
       mainBar.appendChild(actionsRow);
 
       // Representatives summary & skipped/truncated notes
-      const repParts = [];
-      const skippedTeams = [];
-      state.representatives.forEach((rep) => {
-        if (rep.member && rep.member.resolved.videoId) {
-          repParts.push(`${rep.teamName}：${rep.member.name}${rep.isFallback ? "（替代）" : ""}`);
-        } else {
-          skippedTeams.push(rep.teamName);
+      if (cfg.main_mode === "all") {
+        if (combo.primary.count > 0) {
+          mainBar.appendChild(
+            createEl(
+              "p",
+              "hec-rep-note",
+              `主按鈕會一次開啟目前全部 ${combo.primary.count} 個已偵測視角；後續若有新成員開台會自動補入。`
+            )
+          );
         }
-      });
-      if (repParts.length) {
-        mainBar.appendChild(createEl("p", "hec-rep-note", `目前各隊代表：${repParts.join("、")}`));
-      }
-      if (skippedTeams.length) {
-        mainBar.appendChild(createEl("p", "hec-skip-note", `尚未找到直播已略過：${skippedTeams.join("、")}`));
+      } else {
+        const repParts = [];
+        const skippedTeams = [];
+        state.representatives.forEach((rep) => {
+          if (rep.member && rep.member.resolved.videoId) {
+            repParts.push(`${rep.teamName}：${rep.member.name}${rep.isFallback ? "（替代）" : ""}`);
+          } else {
+            skippedTeams.push(rep.teamName);
+          }
+        });
+        if (repParts.length) {
+          mainBar.appendChild(createEl("p", "hec-rep-note", `目前各隊代表：${repParts.join("、")}`));
+        }
+        if (skippedTeams.length) {
+          mainBar.appendChild(createEl("p", "hec-skip-note", `尚未找到直播已略過：${skippedTeams.join("、")}`));
+        }
       }
       if (combo.primary.truncated) {
         mainBar.appendChild(

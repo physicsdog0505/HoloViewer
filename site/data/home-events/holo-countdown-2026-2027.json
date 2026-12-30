@@ -56,10 +56,11 @@
     "overview": "equal",
     "team": "equal"
   },
+  "main_mode": "all",
   "limits": {
     "desktop": 16,
     "mobile": 2,
-    "team_page": 4
+    "team_page": 8
   },
   "labels": {
     "main": "一鍵開官方主台＋跨年同時視聽",
@@ -84,9 +85,10 @@
       ]
     },
     {
-      "id": "confirmed-watchalong",
-      "name": "已排定跨年同時視聽",
+      "id": "member-watchalong",
+      "name": "成員跨年同時視聽（已排定＋即時偵測）",
       "representative_member_key": "12_oozora_subaru",
+      "auto_discover": true,
       "members": [
         {
           "name": "大空スバル",
@@ -105,12 +107,6 @@
           "vod_video_id": null
         }
       ]
-    },
-    {
-      "id": "auto-watchalong",
-      "name": "即時偵測：其他成員跨年／同時視聽",
-      "auto_discover": true,
-      "members": []
     }
   ]
 }
