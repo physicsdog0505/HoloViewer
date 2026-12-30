@@ -37,6 +37,38 @@
     }
   }
 
+  const YT_EMOJI_TOKEN_RE = /(:[^:\s]+:)?(https:\/\/(?:yt3\.ggpht\.com|yt3\.googleusercontent\.com|lh3\.googleusercontent\.com)\/[^\s<>"]+)/g;
+
+  function appendRichChatText(el, text) {
+    const raw = String(text || "");
+    let lastIndex = 0;
+    YT_EMOJI_TOKEN_RE.lastIndex = 0;
+    let m;
+    while ((m = YT_EMOJI_TOKEN_RE.exec(raw)) !== null) {
+      if (m.index > lastIndex) {
+        el.appendChild(document.createTextNode(raw.slice(lastIndex, m.index)));
+      }
+      const code = m[1] || "";
+      const url = m[2];
+      const img = document.createElement("img");
+      img.className = "vmc-emoji";
+      img.src = url;
+      img.alt = code || "emoji";
+      img.title = code || "emoji";
+      img.loading = "lazy";
+      img.referrerPolicy = "no-referrer";
+      el.appendChild(img);
+      lastIndex = m.index + m[0].length;
+    }
+    if (lastIndex < raw.length) {
+      el.appendChild(document.createTextNode(raw.slice(lastIndex)));
+    }
+  }
+
+  function stripEmojiUrlsForTitle(text) {
+    return String(text || "").replace(YT_EMOJI_TOKEN_RE, (_, code) => code || "[emoji]");
+  }
+
   function formatOffset(offsetMs) {
     const totalSeconds = Math.max(0, Math.floor((Number(offsetMs) || 0) / 1000));
     const hrs = Math.floor(totalSeconds / 3600);
@@ -326,7 +358,7 @@
       card.dataset.msgId = String(msg.id);
       card.tabIndex = 0;
       if (msg.original_text && msg.original_text !== msg.zh_tw) {
-        card.title = msg.original_text;
+        card.title = stripEmojiUrlsForTitle(msg.original_text);
       }
       applyAccentStyles(card, pres);
 
@@ -350,14 +382,14 @@
 
       const body = document.createElement("div");
       body.className = "vmc-toast-zh";
-      body.textContent = msg.zh_tw;
+      appendRichChatText(body, msg.zh_tw);
 
       content.append(head, body);
 
       if (msg.original_text && msg.original_text !== msg.zh_tw) {
         const orig = document.createElement("div");
         orig.className = "vmc-toast-orig";
-        orig.textContent = msg.original_text;
+        appendRichChatText(orig, msg.original_text);
         content.appendChild(orig);
       }
 
@@ -399,7 +431,7 @@
         btn.className = "vmc-item";
         btn.dataset.index = String(index);
         if (msg.original_text && msg.original_text !== msg.zh_tw) {
-          btn.title = msg.original_text;
+          btn.title = stripEmojiUrlsForTitle(msg.original_text);
         }
         applyAccentStyles(btn, pres);
 
@@ -427,13 +459,13 @@
 
         const zh = document.createElement("span");
         zh.className = "vmc-item-zh";
-        zh.textContent = msg.zh_tw;
+        appendRichChatText(zh, msg.zh_tw);
         body.append(head, zh);
 
         if (msg.original_text && msg.original_text !== msg.zh_tw) {
           const orig = document.createElement("span");
           orig.className = "vmc-item-orig";
-          orig.textContent = msg.original_text;
+          appendRichChatText(orig, msg.original_text);
           body.appendChild(orig);
         }
 

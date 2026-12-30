@@ -1713,3 +1713,4 @@ body.mixer-popout-body{
  .viewer-mixer-foot{padding:6px 10px;gap:8px;overflow-x:auto;scrollbar-width:none}
  .viewer-mixer-foot::-webkit-scrollbar{display:none}
 }
+.vmc-emoji{display:inline-block;width:1.35em;height:1.35em;vertical-align:-0.25em;object-fit:contain;margin:0 1px}
