@@ -51,15 +51,15 @@
     return { effectiveStart, fadeStart, hardEnd };
   }
 
-  function findActiveTrackIndex(tracks, currentTime) {
+  function findActiveTrackIndex(tracks, currentTime, windows = null) {
     const t = Number(currentTime);
     if (!Number.isFinite(t) || !Array.isArray(tracks) || tracks.length === 0) return -1;
     for (let i = 0; i < tracks.length; i++) {
-      const win = computeTrackWindow(tracks, i);
+      const win = windows ? windows[i] : computeTrackWindow(tracks, i);
       if (win.hardEnd !== null) {
         if (t >= win.effectiveStart && t < win.hardEnd) return i;
       } else {
-        const nextStart = i + 1 < tracks.length ? computeTrackWindow(tracks, i + 1).effectiveStart : Infinity;
+        const nextStart = i + 1 < tracks.length ? (windows ? windows[i + 1] : computeTrackWindow(tracks, i + 1)).effectiveStart : Infinity;
         if (t >= win.effectiveStart && t < nextStart) return i;
       }
     }
@@ -166,6 +166,9 @@
     const { tabEl, paneEl, getPlayer, onHasSetlistChange } = opts || {};
     let currentVideoId = null;
     let currentDetail = null;
+    let trackWindows = [];
+    const trackItems = [];
+    const chapterItems = [];
     let currentChapters = null;
     let skipTalkEnabled = false;
     let lastActivePos = -1;
@@ -204,6 +207,9 @@
       restoreFadeVolume();
       currentVideoId = null;
       currentDetail = null;
+      trackWindows = [];
+      trackItems.length = 0;
+      chapterItems.length = 0;
       currentChapters = null;
       lastActivePos = -1;
       lastActiveChapterPos = -1;
@@ -267,6 +273,8 @@
       if (!paneEl || !currentDetail) return;
       const tracks = currentDetail.tracks || [];
       paneEl.innerHTML = "";
+      trackItems.length = 0;
+      chapterItems.length = 0;
 
       const controls = document.createElement("div");
       controls.className = "vod-music-controls";
@@ -369,6 +377,7 @@
           item.type = "button";
           item.className = "vod-music-item" + (idx === lastActivePos ? " active" : "");
           item.dataset.pos = String(idx);
+          trackItems[idx] = item;
           item.onclick = () => seekToTrack(tr);
 
           const ts = document.createElement("span");
@@ -396,6 +405,7 @@
           item.type = "button";
           item.className = "vod-music-chapter-item" + (isChActive ? " active" : "");
           item.dataset.chapterPos = String(chIdx);
+          chapterItems[chIdx] = item;
           item.onclick = () => seekToChapter(ch);
 
           const ts = document.createElement("span");
@@ -439,7 +449,7 @@
         const now = player.getCurrentTime();
         if (!Number.isFinite(now)) return;
         const tracks = currentDetail.tracks || [];
-        const pos = findActiveTrackIndex(tracks, now);
+        const pos = findActiveTrackIndex(tracks, now, trackWindows);
 
         if (skipTalkEnabled && Date.now() >= skipLockUntil && lastActivePos >= 0) {
           const curTr = tracks[lastActivePos];
@@ -485,42 +495,20 @@
             ? `${(computeChapterProgress(chapterList[chPos], now * 1000) * 100).toFixed(2)}%`
             : "0%";
 
-        if (pos !== lastActivePos || chPos !== lastActiveChapterPos) {
-          lastActivePos = pos;
-          lastActiveChapterPos = chPos;
-          if (paneEl) {
-            let activeEl = null;
-            paneEl.querySelectorAll(".vod-music-item").forEach((el) => {
-              const isAct = Number(el.dataset.pos) === pos;
-              el.classList.toggle("active", isAct);
-              if (isAct) {
-                el.style.setProperty("--item-progress", trackPct);
-                activeEl = el;
-              } else {
-                el.style.removeProperty("--item-progress");
-              }
-            });
-            paneEl.querySelectorAll(".vod-music-chapter-item").forEach((el) => {
-              const isAct = pos === -1 && Number(el.dataset.chapterPos) === chPos;
-              el.classList.toggle("active", isAct);
-              if (isAct) {
-                el.style.setProperty("--item-progress", chPct);
-                if (!activeEl) activeEl = el;
-              } else {
-                el.style.removeProperty("--item-progress");
-              }
-            });
-            if (activeEl && !paneEl.hidden && Date.now() > userScrolledUntil) {
-              scrollItemToCenter(paneEl.querySelector(".vod-music-list"), activeEl);
-            }
-          }
-        } else if (paneEl) {
-          if (pos >= 0) {
-            const activeTrackEl = paneEl.querySelector(`.vod-music-item[data-pos="${pos}"]`);
-            if (activeTrackEl) activeTrackEl.style.setProperty("--item-progress", trackPct);
-          } else if (chPos >= 0) {
-            const activeChEl = paneEl.querySelector(`.vod-music-chapter-item[data-chapter-pos="${chPos}"]`);
-            if (activeChEl) activeChEl.style.setProperty("--item-progress", chPct);
+        const changed = pos !== lastActivePos || chPos !== lastActiveChapterPos;
+        const previous = lastActivePos >= 0 ? trackItems[lastActivePos] : chapterItems[lastActiveChapterPos];
+        const active = pos >= 0 ? trackItems[pos] : chapterItems[chPos];
+        lastActivePos = pos;
+        lastActiveChapterPos = chPos;
+        if (previous && previous !== active) {
+          previous.classList.remove("active");
+          previous.style.removeProperty("--item-progress");
+        }
+        if (active) {
+          if (changed) active.classList.add("active");
+          active.style.setProperty("--item-progress", pos >= 0 ? trackPct : chPct);
+          if (changed && !paneEl.hidden && Date.now() > userScrolledUntil) {
+            scrollItemToCenter(active.parentElement, active);
           }
         }
       }, 150);
@@ -561,6 +549,7 @@
         }
 
         currentDetail = detail;
+        trackWindows = detail.tracks.map((_, i) => computeTrackWindow(detail.tracks, i));
         if (tabEl) {
           tabEl.textContent = i18nT("vodSetlistTab", { count: detail.tracks.length }, `歌單 (${detail.tracks.length})`);
           tabEl.hidden = false;

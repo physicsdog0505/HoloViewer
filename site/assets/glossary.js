@@ -31,6 +31,10 @@
     modalCopyBtn: document.getElementById("glossaryModalCopyBtn")
   };
 
+  // The loaded catalog is immutable. Keep derived data local to this page.
+  const searchTextCache = new WeakMap();
+  const cards = new WeakMap();
+
   const state = {
     terms: [],
     memberMap: new Map(),
@@ -230,7 +234,7 @@
   }
 
   function buildCard(term) {
-    const card = el("article", "glossary-card" + (state.activeTermId === term.term_id ? " is-highlighted" : ""));
+    const card = el("article", "glossary-card");
     card.setAttribute("data-term-id", term.term_id);
 
     const head = el("div", "glossary-card-head");
@@ -314,6 +318,7 @@
     const filtered = core.filterTerms(state.terms, {
       category: state.category,
       memberKey: state.memberKey,
+      searchTextCache,
       query: state.query,
       memberMap: state.memberMap
     });
@@ -332,7 +337,14 @@
     } else {
       const frag = document.createDocumentFragment();
       for (let i = 0; i < filtered.length; i += 1) {
-        frag.appendChild(buildCard(filtered[i]));
+        const term = filtered[i];
+        let card = cards.get(term);
+        if (!card) {
+          card = buildCard(term);
+          cards.set(term, card);
+        }
+        card.classList.toggle("is-highlighted", state.activeTermId === term.term_id);
+        frag.appendChild(card);
       }
       els.grid.appendChild(frag);
     }

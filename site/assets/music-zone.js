@@ -247,13 +247,58 @@
     return map;
   }
 
+  function matchVocalists(stream, hostBlob, memberIndex, memberFilters, memberMode) {
+    const perFilterHits = memberFilters.map((mf) => {
+      const hostHit = hostBlob.includes(mf);
+      const trackIds = new Set();
+      for (const t of stream.tracks || []) {
+        const singers = t.sg || [];
+        if (singers.length > 0) {
+          if (singers.some((sg) => getMemberBlob(memberIndex, sg, null).includes(mf))) {
+            trackIds.add(t.i);
+          }
+        } else if (hostHit) {
+          // Fallback only when a track has no explicit singers array
+          trackIds.add(t.i);
+        }
+      }
+      // Strict vocal match: only match streams where the member actually sang at least one track
+      return { mf, hostHit, matched: trackIds.size > 0, trackIds };
+    });
+
+    const passesMembers =
+      memberMode === "and"
+        ? perFilterHits.every((h) => h.matched)
+        : perFilterHits.some((h) => h.matched);
+    if (!passesMembers) return null;
+
+    const isHostMatch = perFilterHits.some((h) => h.hostHit);
+    const matchedGuestFilters = [];
+    const memberMatchedTrackIds = new Set();
+    const collabDuetTrackIds = new Set();
+    for (const h of perFilterHits) {
+      if (h.matched && !h.hostHit) matchedGuestFilters.push(h.mf);
+      for (const ti of h.trackIds) memberMatchedTrackIds.add(ti);
+    }
+
+    // In AND mode with 2+ members, highlight tracks sung together by all selected members first
+    if (memberMode === "and" && memberFilters.length >= 2) {
+      for (const t of stream.tracks || []) {
+        if (perFilterHits.every((h) => h.trackIds.has(t.i))) {
+          collabDuetTrackIds.add(t.i);
+        }
+      }
+    }
+    return { isHostMatch, matchedGuestFilters, memberMatchedTrackIds, collabDuetTrackIds };
+  }
+
   /**
    * Cross-field multi-token search across streams & tracks.
    * Every query token must match either stream-level fields (title, host/participant aliases)
    * or track-level fields (title, artist, song glossary aliases, actual singers + singer aliases).
    * Matched tracks are surfaced first in the 5-track preview even if beyond track #5.
    */
-  function searchStreamsAndTracks(streams, songMap, memberIndex, options) {
+  function searchStreamsAndTracks(streams, songMap, memberIndex, options, vocalCache = null) {
     const opts = options || {};
     const tokens = tokenizeQuery(opts.query || "");
     const tokenMatchers = tokens.map(makeTokenMatcher);
@@ -322,59 +367,24 @@
       const streamBlob = stream._streamBlob;
       const streamMemberBlob = stream._streamMemberBlob;
 
+      let memberHighlightIds = emptySet;
+      let memberMatchedTrackIds = emptySet;
+      let collabDuetTrackIds = emptySet;
       let isHostMatch = false;
-      const matchedGuestFilters = [];
-      const memberMatchedTrackIds = new Set();
-      const collabDuetTrackIds = new Set();
-
+      let matchedGuestFilters = [];
       if (memberFilters.length > 0) {
-        const perFilterHits = memberFilters.map((mf) => {
-          const hostHit = hostBlob.includes(mf);
-          const trackIds = new Set();
-          for (const t of stream.tracks || []) {
-            const singers = t.sg || [];
-            if (singers.length > 0) {
-              if (singers.some((sg) => getMemberBlob(memberIndex, sg, null).includes(mf))) {
-                trackIds.add(t.i);
-              }
-            } else if (hostHit) {
-              // Fallback only when a track has no explicit singers array
-              trackIds.add(t.i);
-            }
-          }
-          // Strict vocal match: only match streams where the member actually sang at least one track
-          return { mf, hostHit, matched: trackIds.size > 0, trackIds };
-        });
-
-        const passesMembers =
-          memberMode === "and"
-            ? perFilterHits.every((h) => h.matched)
-            : perFilterHits.some((h) => h.matched);
-        if (!passesMembers) continue;
-
-        isHostMatch = perFilterHits.some((h) => h.hostHit);
-        for (const h of perFilterHits) {
-          if (h.matched && !h.hostHit) matchedGuestFilters.push(h.mf);
-          for (const ti of h.trackIds) memberMatchedTrackIds.add(ti);
+        let hit = vocalCache?.get(stream);
+        if (hit === undefined) {
+          hit = matchVocalists(stream, hostBlob, memberIndex, memberFilters, memberMode);
+          if (vocalCache) vocalCache.set(stream, hit);
         }
-
-        // In AND mode with 2+ members, highlight tracks sung together by all selected members first
-        if (memberMode === "and" && memberFilters.length >= 2) {
-          for (const t of stream.tracks || []) {
-            if (perFilterHits.every((h) => h.trackIds.has(t.i))) {
-              collabDuetTrackIds.add(t.i);
-            }
-          }
+        if (!hit) continue;
+        ({ isHostMatch, matchedGuestFilters, memberMatchedTrackIds, collabDuetTrackIds } = hit);
+        if (collabDuetTrackIds.size > 0) {
+          memberHighlightIds = collabDuetTrackIds;
+        } else if (!isHostMatch || (memberMode === "and" && memberFilters.length >= 2)) {
+          memberHighlightIds = memberMatchedTrackIds;
         }
-      }
-
-      const memberHighlightIds = new Set();
-      if (collabDuetTrackIds.size > 0) {
-        for (const ti of collabDuetTrackIds) memberHighlightIds.add(ti);
-      } else if (memberFilters.length > 0 && !isHostMatch && memberMatchedTrackIds.size > 0) {
-        for (const ti of memberMatchedTrackIds) memberHighlightIds.add(ti);
-      } else if (memberMode === "and" && memberFilters.length >= 2 && memberMatchedTrackIds.size > 0) {
-        for (const ti of memberMatchedTrackIds) memberHighlightIds.add(ti);
       }
 
       const keywordTrackMatchIds = new Set();
@@ -530,9 +540,18 @@
     if (!tracks || tracks.length <= maxN) return tracks || [];
     if (!matchedIndices || matchedIndices.size === 0) return tracks.slice(0, maxN);
 
-    const hits = tracks.filter((t) => matchedIndices.has(t.i));
-    const rest = tracks.filter((t) => !matchedIndices.has(t.i));
-    return [...hits, ...rest].slice(0, maxN);
+    const bounded = Number.isInteger(maxN) && maxN > 0;
+    const hits = [];
+    const rest = [];
+    for (const track of tracks) {
+      if (matchedIndices.has(track.i)) {
+        hits.push(track);
+        if (hits.length === maxN) return hits;
+      } else if (!bounded || rest.length < maxN) {
+        rest.push(track);
+      }
+    }
+    return hits.concat(rest).slice(0, maxN);
   }
 
   /**
@@ -1186,6 +1205,7 @@
     state.songMap = buildSongMap(state.songs);
     state.members = sortMembersByGeneration(membersIdx.members || []);
     state.memberIndex = buildMemberSearchIndex(state.members);
+    browseSearch = createBrowseSearch(state.streams, state.songMap, state.memberIndex);
     installSongLab();
 
     const statsEl = $("mzDatasetStats");
@@ -1448,25 +1468,62 @@
   const STREAM_PAGE_SIZE = 30;
   const SONG_PAGE_SIZE = 40;
 
+  // Each catalog owns one vocalist selection and one result, independent of tab and UI language.
+  function createBrowseSearch(streams, songMap, memberIndex) {
+    let selection, vocalCache, lastKey, lastResult;
+    return function search(options) {
+      const key = JSON.stringify(options);
+      if (key === lastKey) return lastResult;
+      const nextSelection = JSON.stringify([options.memberMode, options.memberFilters]);
+      if (selection !== nextSelection) {
+        selection = nextSelection;
+        vocalCache = new WeakMap();
+      }
+      const result = searchStreamsAndTracks(streams, songMap, memberIndex, options, vocalCache);
+      result.filteredCandidates = buildFilteredCandidates(result.matchedSongs, options.hasActiveFilter);
+      lastKey = key;
+      lastResult = result;
+      return result;
+    };
+  }
+
+  function buildFilteredCandidates(matchedSongs, hasActiveFilter) {
+    const filteredCandidates = [];
+    if (hasActiveFilter) {
+      for (const song of matchedSongs) {
+        for (const { stream, track } of song.performances) {
+          const eligible = track.e !== null && track.e !== undefined && (track.ec === "verified" || track.ec === "estimated");
+          if (!eligible) continue;
+          filteredCandidates.push({
+            key: `${stream.video_id}:${track.i}`,
+            videoId: stream.video_id,
+            trackIndex: track.i,
+            startSeconds: track.s,
+            memberKey: stream.channel_id || stream.channel_name || "unknown",
+          });
+        }
+      }
+    }
+    return filteredCandidates;
+  }
+
+  let browseSearch = createBrowseSearch(state.streams, state.songMap, state.memberIndex);
+
   function renderBrowseResults() {
     syncBrowseUrl();
     const activeType = effectiveTypeFilter();
     const memberKeys = state.selectedMembers.map((m) => m.key);
     const hasActiveFilter = Boolean(state.query.trim() || activeType !== "all" || state.selectedMembers.length > 0);
     const needSongs = state.viewTab === "songs" || hasActiveFilter;
-    const { matchedStreams, matchedSongs } = searchStreamsAndTracks(
-      state.streams,
-      state.songMap,
-      state.memberIndex,
-      {
-        query: state.query,
-        typeFilter: activeType,
-        memberFilters: memberKeys,
-        memberMode: state.memberMode,
-        sortBy: state.sortBy,
-        includeSongs: needSongs,
-      }
-    );
+    const { matchedStreams, matchedSongs, filteredCandidates } = browseSearch({
+      query: state.query,
+      typeFilter: activeType,
+      memberFilters: memberKeys,
+      memberMode: state.memberMode,
+      sortBy: state.sortBy,
+      includeSongs: needSongs,
+      hasActiveFilter,
+    });
 
     const songCountDisplay = needSongs ? matchedSongs.length : state.songs.length;
     $("mzTabStreamsCount").textContent = String(matchedStreams.length);
@@ -1487,22 +1544,6 @@
       ? T("summaryFiltered", { parts: parts.join(" · "), streams: matchedStreams.length, songs: songCountDisplay })
       : T("summaryAll", { streams: matchedStreams.length, songs: songCountDisplay });
 
-    const filteredCandidates = [];
-    if (hasActiveFilter) {
-      for (const song of matchedSongs) {
-        for (const { stream, track } of song.performances) {
-          const eligible = track.e !== null && track.e !== undefined && (track.ec === "verified" || track.ec === "estimated");
-          if (!eligible) continue;
-          filteredCandidates.push({
-            key: `${stream.video_id}:${track.i}`,
-            videoId: stream.video_id,
-            trackIndex: track.i,
-            startSeconds: track.s,
-            memberKey: stream.channel_id || stream.channel_name || "unknown",
-          });
-        }
-      }
-    }
     state.lastSearchCandidates = filteredCandidates;
 
     const randBtn = $("mzRandomFilteredBtn");

@@ -253,6 +253,8 @@
     let currentVideoId = null;
     let currentDetail = null;
     let lastActivePos = -1;
+    const chapterItems = [];
+    let activeItem = null;
     let pollTimer = null;
     let userScrolledUntil = 0;
 
@@ -268,6 +270,8 @@
       currentVideoId = null;
       currentDetail = null;
       lastActivePos = -1;
+      chapterItems.length = 0;
+      activeItem = null;
       stopPoll();
       if (tabEl) tabEl.hidden = true;
       if (paneEl) {
@@ -321,22 +325,20 @@
 
     function applyActiveHighlight(pos, { autoScroll = false, progressRatio = 0 } = {}) {
       if (!paneEl) return;
-      let activeItem = null;
-      const pct = `${(Math.max(0, Math.min(1, Number(progressRatio) || 0)) * 100).toFixed(2)}%`;
-      paneEl.querySelectorAll(".vod-chapter-item").forEach((el) => {
-        const isActive = Number(el.dataset.pos) === pos;
-        el.classList.toggle("active", isActive);
-        if (isActive) {
-          el.setAttribute("aria-current", "true");
-          el.style.setProperty("--item-progress", pct);
-          activeItem = el;
-        } else {
-          el.removeAttribute("aria-current");
-          el.style.removeProperty("--item-progress");
-        }
-      });
+      const next = chapterItems[pos] || null;
+      if (activeItem && activeItem !== next) {
+        activeItem.classList.remove("active");
+        activeItem.removeAttribute("aria-current");
+        activeItem.style.removeProperty("--item-progress");
+      }
+      activeItem = next;
+      if (activeItem) {
+        activeItem.classList.add("active");
+        activeItem.setAttribute("aria-current", "true");
+        activeItem.style.setProperty("--item-progress", `${(progressRatio * 100).toFixed(2)}%`);
+      }
       if (autoScroll && activeItem && !paneEl.hidden && Date.now() > userScrolledUntil) {
-        scrollItemToCenter(paneEl.querySelector(".vod-chapters-list"), activeItem);
+        scrollItemToCenter(activeItem.parentElement, activeItem);
       }
     }
 
@@ -349,11 +351,8 @@
       if (pos !== lastActivePos) {
         lastActivePos = pos;
         applyActiveHighlight(pos, { autoScroll: true, progressRatio });
-      } else if (pos >= 0 && paneEl) {
-        const activeEl = paneEl.querySelector(`.vod-chapter-item[data-pos="${pos}"]`);
-        if (activeEl) {
-          activeEl.style.setProperty("--item-progress", `${(progressRatio * 100).toFixed(2)}%`);
-        }
+      } else if (pos >= 0 && activeItem) {
+        activeItem.style.setProperty("--item-progress", `${(progressRatio * 100).toFixed(2)}%`);
       }
     }
 
@@ -366,6 +365,8 @@
       if (!paneEl || !currentDetail) return;
       paneEl.innerHTML = "";
 
+      chapterItems.length = 0;
+      activeItem = null;
       const list = document.createElement("div");
       list.className = "vod-chapters-list";
       const markUserScroll = () => {
@@ -390,6 +391,8 @@
         item.type = "button";
         item.className = "vod-chapter-item" + (idx === lastActivePos ? " active" : "");
         item.dataset.pos = String(idx);
+        chapterItems[idx] = item;
+        if (idx === lastActivePos) activeItem = item;
         if (idx === lastActivePos) item.setAttribute("aria-current", "true");
         item.onclick = () => {
           lastActivePos = idx;
