@@ -25,6 +25,8 @@ for(const route of ["","viewer","watchalong-viewer"]) {
   const html = fs.readFileSync(path,"utf8");
   const a=graph(old), b=graph(html);
   if (!route) {
+    const appHash=require("node:crypto").createHash("sha256").update(fs.readFileSync("site/assets/app.js")).digest("hex").slice(0,8);
+    a.scripts=a.scripts.map(tag=>tag.replace(/\/assets\/app\.js\?v=[a-f0-9]{8}/,"/assets/app.js?v="+appHash));
     for (const [ext,tags] of [["js",a.scripts],["css",a.styles]]) {
       const path="/assets/home-digest."+ext;
       const hash=require("node:crypto").createHash("sha256").update(fs.readFileSync("site"+path)).digest("hex").slice(0,8);

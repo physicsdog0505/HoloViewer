@@ -1437,9 +1437,10 @@
       btn.onclick = () => openPlayerRoute(item.video_id, item.start_seconds, true);
 
       const img = document.createElement("img");
-      img.src = `https://i.ytimg.com/vi/${item.video_id}/mqdefault.jpg`;
       img.alt = "";
       img.loading = "lazy";
+      img.decoding = "async";
+      img.src = `https://i.ytimg.com/vi/${item.video_id}/mqdefault.jpg`;
 
       const copy = document.createElement("div");
       copy.className = "mz-recent-copy";
@@ -1615,6 +1616,73 @@
     }
   }
 
+  function createTrackPreview(stream, matchedTrackIndices, hostDisplayName) {
+    const isExpanded = state.expandedStreams.has(stream.video_id);
+    const visibleTracks = isExpanded
+      ? stream.tracks
+      : selectPreviewTracks(stream.tracks, matchedTrackIndices, PREVIEW_COUNT);
+
+    const preview = document.createElement("div");
+    preview.className = "mz-track-preview";
+
+    const normHost = normalizeText(hostDisplayName);
+    for (const t of visibleTracks) {
+      const row = document.createElement("div");
+      row.className = "mz-track-row" + (matchedTrackIndices.has(t.i) ? " is-match" : "");
+      makeSelectableClickable(row, () => openPlayerRoute(stream.video_id, t.s, true, { fromBrowse: true }));
+
+      const ts = document.createElement("span");
+      ts.className = "mz-track-ts";
+      ts.textContent = formatTime(t.s);
+
+      const info = document.createElement("span");
+      info.className = "mz-track-info";
+      const nameEl = document.createElement("span");
+      nameEl.className = "mz-track-name";
+      nameEl.textContent = `${t.i}. ${t.t}`;
+      info.appendChild(nameEl);
+      if (t.a) {
+        const artEl = document.createElement("span");
+        artEl.className = "mz-track-artist";
+        artEl.textContent = `/ ${t.a}`;
+        info.appendChild(artEl);
+      }
+
+      const singersEl = document.createElement("span");
+      singersEl.className = "mz-track-singers";
+      const resolvedSingers = dedupeStrings(
+        (t.sg || []).map((sg) => resolveMemberDisplayName(state.memberIndex, sg, null))
+      );
+      const isSoloHost =
+        resolvedSingers.length === 1 && normalizeText(resolvedSingers[0]) === normHost;
+      if (resolvedSingers.length > 0 && !isSoloHost) {
+        singersEl.textContent = resolvedSingers.join(" · ");
+      } else if (t.vn) {
+        singersEl.textContent = t.vn;
+      }
+
+      row.append(ts, info, singersEl);
+      if (root.HoloMusicPlaylists && typeof root.HoloMusicPlaylists.createAddTrackButton === "function") {
+        row.appendChild(
+          root.HoloMusicPlaylists.createAddTrackButton({
+            video_id: stream.video_id,
+            track_index: t.i,
+            song_id: t.sid || "",
+            base_start_seconds: t.s,
+            base_end_seconds: t.e !== undefined ? t.e : null,
+            title: t.t,
+            original_artist: t.a || "",
+            channel_id: stream.channel_id || "",
+            channel_name: hostDisplayName,
+            singers: resolvedSingers,
+          })
+        );
+      }
+      preview.appendChild(row);
+    }
+    return preview;
+  }
+
   function createStreamCardElement(entry) {
     const { stream, matchedTrackIndices, isGuestMemberMatch, matchedGuestFilters } = entry;
     const card = document.createElement("article");
@@ -1636,7 +1704,6 @@
     thumbBtn.onclick = () => openPlayerRoute(stream.video_id, firstStart, true, { fromBrowse: true });
 
     const img = document.createElement("img");
-    img.src = `https://i.ytimg.com/vi/${stream.video_id}/hq720.jpg`;
     img.alt = stream.title;
     img.loading = "lazy";
     img.decoding = "async";
@@ -1649,6 +1716,7 @@
     img.addEventListener("load", () => {
       if (img.naturalWidth > 0 && img.naturalWidth <= 120) fallbackThumb();
     });
+    img.src = `https://i.ytimg.com/vi/${stream.video_id}/hq720.jpg`;
     thumbBtn.appendChild(img);
 
     if (stream.duration_seconds) {
@@ -1713,69 +1781,7 @@
     head.appendChild(titleEl);
     body.appendChild(head);
 
-    const isExpanded = state.expandedStreams.has(stream.video_id);
-    const visibleTracks = isExpanded
-      ? stream.tracks
-      : selectPreviewTracks(stream.tracks, matchedTrackIndices, PREVIEW_COUNT);
-
-    const preview = document.createElement("div");
-    preview.className = "mz-track-preview";
-
-    const normHost = normalizeText(hostDisplayName);
-    for (const t of visibleTracks) {
-      const row = document.createElement("div");
-      row.className = "mz-track-row" + (matchedTrackIndices.has(t.i) ? " is-match" : "");
-      makeSelectableClickable(row, () => openPlayerRoute(stream.video_id, t.s, true, { fromBrowse: true }));
-
-      const ts = document.createElement("span");
-      ts.className = "mz-track-ts";
-      ts.textContent = formatTime(t.s);
-
-      const info = document.createElement("span");
-      info.className = "mz-track-info";
-      const nameEl = document.createElement("span");
-      nameEl.className = "mz-track-name";
-      nameEl.textContent = `${t.i}. ${t.t}`;
-      info.appendChild(nameEl);
-      if (t.a) {
-        const artEl = document.createElement("span");
-        artEl.className = "mz-track-artist";
-        artEl.textContent = `/ ${t.a}`;
-        info.appendChild(artEl);
-      }
-
-      const singersEl = document.createElement("span");
-      singersEl.className = "mz-track-singers";
-      const resolvedSingers = dedupeStrings(
-        (t.sg || []).map((sg) => resolveMemberDisplayName(state.memberIndex, sg, null))
-      );
-      const isSoloHost =
-        resolvedSingers.length === 1 && normalizeText(resolvedSingers[0]) === normHost;
-      if (resolvedSingers.length > 0 && !isSoloHost) {
-        singersEl.textContent = resolvedSingers.join(" · ");
-      } else if (t.vn) {
-        singersEl.textContent = t.vn;
-      }
-
-      row.append(ts, info, singersEl);
-      if (root.HoloMusicPlaylists && typeof root.HoloMusicPlaylists.createAddTrackButton === "function") {
-        row.appendChild(
-          root.HoloMusicPlaylists.createAddTrackButton({
-            video_id: stream.video_id,
-            track_index: t.i,
-            song_id: t.sid || "",
-            base_start_seconds: t.s,
-            base_end_seconds: t.e !== undefined ? t.e : null,
-            title: t.t,
-            original_artist: t.a || "",
-            channel_id: stream.channel_id || "",
-            channel_name: hostDisplayName,
-            singers: resolvedSingers,
-          })
-        );
-      }
-      preview.appendChild(row);
-    }
+    let preview = createTrackPreview(stream, matchedTrackIndices, hostDisplayName);
     body.appendChild(preview);
 
     const cardFooter = document.createElement("div");
@@ -1784,17 +1790,22 @@
       const expBtn = document.createElement("button");
       expBtn.type = "button";
       expBtn.className = "mz-expand-btn";
-      expBtn.textContent = isExpanded
-        ? T("collapseTracks")
-        : T("expandAllTracks", { count: stream.tracks.length });
+      const updateLabel = () => {
+        expBtn.textContent = state.expandedStreams.has(stream.video_id)
+          ? T("collapseTracks")
+          : T("expandAllTracks", { count: stream.tracks.length });
+      };
+      updateLabel();
       expBtn.onclick = () => {
         if (state.expandedStreams.has(stream.video_id)) {
           state.expandedStreams.delete(stream.video_id);
         } else {
           state.expandedStreams.add(stream.video_id);
         }
-        // Replace only this card in-place instead of rebuilding the whole list
-        card.replaceWith(createStreamCardElement(entry));
+        const next = createTrackPreview(stream, matchedTrackIndices, hostDisplayName);
+        preview.replaceWith(next);
+        preview = next;
+        updateLabel();
       };
       cardFooter.appendChild(expBtn);
     }
@@ -3579,9 +3590,10 @@
       const thumb = document.createElement("div");
       thumb.className = "mz-clip-thumb";
       const img = document.createElement("img");
-      img.src = `https://i.ytimg.com/vi/${encodeURIComponent(clip.clip_video_id)}/mqdefault.jpg`;
       img.alt = "";
       img.loading = "lazy";
+      img.decoding = "async";
+      img.src = `https://i.ytimg.com/vi/${encodeURIComponent(clip.clip_video_id)}/mqdefault.jpg`;
       thumb.appendChild(img);
       if (clip.duration_seconds) {
         const dur = document.createElement("span");
