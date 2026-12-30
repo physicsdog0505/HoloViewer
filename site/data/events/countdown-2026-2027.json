@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "kind": "holodocchi.event",
+  "event_id": "countdown-2026-2027",
+  "title": "ゆくホロくるホロ ＆ COUNTDOWN LIVE 2026▷2027",
+  "subtitle": "2026/12/31 連續 12 小時免費跨年特番＋COUNTDOWN LIVE・自動彙整成員跨年同時視聽與倒數台",
+  "hashtags": [
+    "ゆくホロくるホロ2026",
+    "holocountdown2026",
+    "年末年始はホロライブと"
+  ],
+  "timezone_display": "Asia/Taipei",
+  "main_start_at": "2026-12-31T14:30:00+08:00",
+  "main_end_at": "2027-01-01T03:00:00+08:00",
+  "home_banner_until": "2027-01-04T00:00:00+08:00",
+  "official_sources": [
+    "https://www.youtube.com/watch?v=1hEmuJOxNTI",
+    "https://www.youtube.com/watch?v=WrdbAriAPps",
+    "https://hololive.hololivepro.com/news/20261120-02-87/",
+    "https://cover-corp.com/news/detail/20261120-02"
+  ],
+  "verified_at": "2026-12-30",
+  "teams": [
+    {
+      "team_id": "official",
+      "name": "官方跨年主台＆AR見守",
+      "channel_ids": [
+        "UCJFZiqLMntJufDCHc6bQixg",
+        "UCozx5csNhCx1wsVq3SZVkBQ"
+      ]
+    },
+    {
+      "team_id": "watchalong",
+      "name": "已排定同時視聽",
+      "channel_ids": [
+        "UCvzGlP9oQwU--Y0r9id_jnA",
+        "UCYz_5n-uDuChHtLo7My1HnQ"
+      ]
+    },
+    {
+      "team_id": "jp-cast",
+      "name": "JP / DEV_IS 特番出演",
+      "channel_ids": [
+        "UCFTLzh12_nrtzqBPsTCqenA",
+        "UCQ0UDLQCjY0rmuxCDE38FGg",
+        "UC1iA6_NT4mtAcIII6ygrvCw",
+        "UCuI_opAVX6qbxZY-a-AxFuQ",
+        "UCGzTVXqMQHa4AgJVJIVvtDQ",
+        "UCvaTdHTWBGv3MKj3KVqJVCw",
+        "UCFKOVgVbGmX65RxO3EtH3iw",
+        "UC6eWCld0KwmyHFbAqK3V-Rw",
+        "UC8eitCE9Z6EwUCs-VUi1blg",
+        "UCROQtXcp2loQEmvpe5rhJzQ",
+        "UCy9mgxB8pn2C4aNK_MPthDQ",
+        "UCSjQDxud2HkAO2DVD3lwxmw",
+        "UCdn5BQ06XqgXoAxIhbqw5Rg",
+        "UC7fk0CB07ly8oSl0aqKkqFg",
+        "UCp-5t9SrOQwXMU7iIjQfARg",
+        "UC-hM6YJuNYVAmUWxeIr9FeA",
+        "UC1suqwovbL1kzsoaZgFZLKg",
+        "UCdyqAaZDKHXg4Ahi7VENThQ",
+        "UCqm3BQLlJfvkTsX_hvm0UmA",
+        "UC1uv2Oq6kNxgATlCiez59hw",
+        "UCs9_O1tRPMQTHQ-N_L6FU2g",
+        "UC9LSiN9hXI55svYEBrrK-tw",
+        "UCKMWFR6lAstLa7Vbf5dH7ig",
+        "UCvzGlP9oQwU--Y0r9id_jnA",
+        "UC1DCedRgGHBdm81E1llLhOQ",
+        "UCAWSyEs_Io8MtpY3m-zqILA",
+        "UCUKD-uaobj9jiqB-VXt71mA",
+        "UCK9V2B22uJYu3N7eR_BT9QA",
+        "UCtyWhCj3AqKh2dXctLkDtng",
+        "UCjk2nKmHzgH5Xy-C5qYRd5A",
+        "UCdXAk5MpyLD8594lm_OvtGQ"
+      ]
+    },
+    {
+      "team_id": "en-id-cast",
+      "name": "EN / ID 特番出演",
+      "channel_ids": [
+        "UC727SQYUvx5pDDGQpTICNWg",
+        "UCTvHWSfBZgtxE4sILOaurIQ",
+        "UCYz_5n-uDuChHtLo7My1HnQ",
+        "UCL_qhgtOy0dy1Agp8vkySQg",
+        "UCMwGHR0BTZuLsmjY_NT5Pwg",
+        "UCmbs8T6MWqUHP1tIQvSgKrg",
+        "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+        "UC9p_lqQ0FEDz327Vgf5JwqA",
+        "UC_sFNM0z0MWm9A6WlKPuMMg",
+        "UCDHABijvPBnJm7F-KlNME3w",
+        "UCvN5h1ShZtc7nly3pezRayg"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "c1-opening",
+      "name": "14:30 開播｜年末ホロライブ ～ゆくホロくるホロ 2026▷2027～",
+      "order": 1,
+      "start_at": "2026-12-31T14:30:00+08:00",
+      "channel_ids": [
+        "UCJFZiqLMntJufDCHc6bQixg"
+      ],
+      "practice_keywords": [
+        "ゆくホロ",
+        "くるホロ"
+      ]
+    },
+    {
+      "segment_id": "c2-music-gallery",
+      "name": "14:52｜hololive music gallery 2026 supported by Google Play",
+      "order": 2,
+      "start_at": "2026-12-31T14:52:00+08:00",
+      "channel_ids": [
+        "UCFTLzh12_nrtzqBPsTCqenA",
+        "UCQ0UDLQCjY0rmuxCDE38FGg",
+        "UC727SQYUvx5pDDGQpTICNWg",
+        "UC1iA6_NT4mtAcIII6ygrvCw",
+        "UCuI_opAVX6qbxZY-a-AxFuQ",
+        "UCGzTVXqMQHa4AgJVJIVvtDQ"
+      ],
+      "practice_keywords": [
+        "music gallery"
+      ]
+    },
+    {
+      "segment_id": "c3-thanks-and-ar",
+      "name": "16:00｜ホロライブ感謝祭 勝手にベストオブサンクス（同步開播：AR スタジオ見守り配信）",
+      "order": 3,
+      "start_at": "2026-12-31T16:00:00+08:00",
+      "channel_ids": [
+        "UCJFZiqLMntJufDCHc6bQixg",
+        "UCozx5csNhCx1wsVq3SZVkBQ"
+      ],
+      "practice_keywords": [
+        "arスタジオ見守り",
+        "同時視聴",
+        "同時視聽",
+        "watchalong"
+      ]
+    },
+    {
+      "segment_id": "c4-one-shot",
+      "name": "16:30 / 18:32｜One Shot, One Story",
+      "order": 4,
+      "start_at": "2026-12-31T16:30:00+08:00",
+      "channel_ids": [
+        "UCMwGHR0BTZuLsmjY_NT5Pwg",
+        "UCmbs8T6MWqUHP1tIQvSgKrg",
+        "UC9p_lqQ0FEDz327Vgf5JwqA",
+        "UC_sFNM0z0MWm9A6WlKPuMMg",
+        "UCDHABijvPBnJm7F-KlNME3w",
+        "UCvN5h1ShZtc7nly3pezRayg"
+      ],
+      "practice_keywords": [
+        "one shot"
+      ]
+    },
+    {
+      "segment_id": "c5-manual",
+      "name": "16:51｜先輩に学べ！ ホロ配信マニュアル〜新人研修編〜",
+      "order": 5,
+      "start_at": "2026-12-31T16:51:00+08:00",
+      "channel_ids": [
+        "UCvaTdHTWBGv3MKj3KVqJVCw",
+        "UCFKOVgVbGmX65RxO3EtH3iw",
+        "UC6eWCld0KwmyHFbAqK3V-Rw",
+        "UCTvHWSfBZgtxE4sILOaurIQ",
+        "UC8eitCE9Z6EwUCs-VUi1blg",
+        "UCROQtXcp2loQEmvpe5rhJzQ",
+        "UCy9mgxB8pn2C4aNK_MPthDQ",
+        "UCSjQDxud2HkAO2DVD3lwxmw"
+      ],
+      "practice_keywords": [
+        "配信マニュアル"
+      ]
+    },
+    {
+      "segment_id": "c6-ayafubumi",
+      "name": "17:39｜あやふぶみの年末年始に見るべし！ アニメプレゼン！",
+      "order": 6,
+      "start_at": "2026-12-31T17:39:00+08:00",
+      "channel_ids": [
+        "UCdn5BQ06XqgXoAxIhbqw5Rg",
+        "UC7fk0CB07ly8oSl0aqKkqFg",
+        "UCp-5t9SrOQwXMU7iIjQfARg"
+      ],
+      "practice_keywords": [
+        "あやふぶみ",
+        "アニメプレゼン"
+      ]
+    },
+    {
+      "segment_id": "c7-holopark",
+      "name": "18:51｜因縁に決着！ 鷹嶺ルイ軍 vs 常闇トワ軍 ホロパーク大合戦",
+      "order": 7,
+      "start_at": "2026-12-31T18:51:00+08:00",
+      "channel_ids": [
+        "UC-hM6YJuNYVAmUWxeIr9FeA",
+        "UC1suqwovbL1kzsoaZgFZLKg",
+        "UCdyqAaZDKHXg4Ahi7VENThQ",
+        "UCqm3BQLlJfvkTsX_hvm0UmA",
+        "UC1uv2Oq6kNxgATlCiez59hw",
+        "UCs9_O1tRPMQTHQ-N_L6FU2g",
+        "UC9LSiN9hXI55svYEBrrK-tw",
+        "UCKMWFR6lAstLa7Vbf5dH7ig"
+      ],
+      "practice_keywords": [
+        "ホロパーク大合戦"
+      ]
+    },
+    {
+      "segment_id": "c8-kitchen",
+      "name": "19:49｜ホロライブ・ミステリーキッチン〜穴埋めレシピを攻略せよ！〜",
+      "order": 8,
+      "start_at": "2026-12-31T19:49:00+08:00",
+      "channel_ids": [
+        "UCvzGlP9oQwU--Y0r9id_jnA",
+        "UC1DCedRgGHBdm81E1llLhOQ",
+        "UCAWSyEs_Io8MtpY3m-zqILA",
+        "UCUKD-uaobj9jiqB-VXt71mA",
+        "UCK9V2B22uJYu3N7eR_BT9QA",
+        "UCtyWhCj3AqKh2dXctLkDtng",
+        "UCjk2nKmHzgH5Xy-C5qYRd5A"
+      ],
+      "practice_keywords": [
+        "ミステリーキッチン"
+      ]
+    },
+    {
+      "segment_id": "c9-countdown-live",
+      "name": "21:30｜hololive production COUNTDOWN LIVE 2026▷2027（全編免費・含 2026 最佳歌曲決選投票）",
+      "order": 9,
+      "start_at": "2026-12-31T21:30:00+08:00",
+      "channel_ids": [
+        "UCJFZiqLMntJufDCHc6bQixg"
+      ],
+      "practice_keywords": [
+        "カウントダウン",
+        "countdown",
+        "年越し",
+        "跨年"
+      ]
+    },
+    {
+      "segment_id": "c10-otona-gp",
+      "name": "23:40｜大人のもう1本グランプリ（00:40 JST）",
+      "order": 10,
+      "start_at": "2026-12-31T23:40:00+08:00",
+      "channel_ids": [
+        "UCQ0UDLQCjY0rmuxCDE38FGg",
+        "UCL_qhgtOy0dy1Agp8vkySQg",
+        "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+        "UCtyWhCj3AqKh2dXctLkDtng",
+        "UCdXAk5MpyLD8594lm_OvtGQ",
+        "UCGzTVXqMQHa4AgJVJIVvtDQ"
+      ],
+      "practice_keywords": [
+        "もう1本グランプリ"
+      ]
+    }
+  ],
+  "practice_rules": {
+    "title_keywords": [
+      "ゆくホロ",
+      "くるホロ",
+      "カウントダウン",
+      "COUNTDOWN",
+      "年越し",
+      "跨年"
+    ],
+    "event_keywords": [
+      "ゆくホロ",
+      "くるホロ",
+      "カウントダウン",
+      "COUNTDOWN",
+      "年越し",
+      "跨年"
+    ],
+    "hashtags": [
+      "ゆくホロくるホロ2026",
+      "holocountdown2026",
+      "年末年始はホロライブと"
+    ],
+    "exclude_keywords": [
+      "切り抜き",
+      "メン限",
+      "メンバー限定",
+      "members only",
+      "members-only",
+      "🔒"
+    ]
+  },
+  "streams": {
+    "practice": [
+      "s9A381JC2Zw",
+      "wbSkJRAIL78"
+    ],
+    "main": [
+      "1hEmuJOxNTI",
+      "WrdbAriAPps"
+    ]
+  }
+}

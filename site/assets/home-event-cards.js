@@ -328,11 +328,71 @@
             resolved: resolveMemberStream(eventCfg.overview, eventCfg, rowsById, rows, earlyIds, isArc, cachedIds),
           }
         : null;
-      const teams = (eventCfg.teams || []).map((team) => {
-        const members = (team.members || []).map((m) => ({
-          ...m,
-          resolved: resolveMemberStream(m, eventCfg, rowsById, rows, earlyIds, isArc, cachedIds),
-        }));
+      const claimedVideoIds = new Set();
+      const claimedStaticChannels = new Set();
+      if (ov) {
+        if (ov.channel_id) claimedStaticChannels.add(ov.channel_id);
+        if (ov.resolved && ov.resolved.videoId) claimedVideoIds.add(ov.resolved.videoId);
+      }
+      const rawTeams = Array.isArray(eventCfg.teams) ? eventCfg.teams : [];
+      rawTeams.forEach((team) => {
+        if (team && team.auto_discover === true) return;
+        (team && Array.isArray(team.members) ? team.members : []).forEach((m) => {
+          if (m && m.channel_id) claimedStaticChannels.add(m.channel_id);
+        });
+      });
+
+      const teams = rawTeams.map((team) => {
+        let members;
+        if (team && team.auto_discover === true) {
+          const byChannel = new Map();
+          for (let i = 0; i < rows.length; i += 1) {
+            const r = rows[i];
+            const cid = r && typeof r.channel_id === "string" ? r.channel_id.trim() : "";
+            const vid = cleanVideoId(r && r.video_id);
+            if (!cid || !vid) continue;
+            if (claimedVideoIds.has(vid) || claimedStaticChannels.has(cid)) continue;
+            if (!matchesEventRules(r, { channel_id: cid }, eventCfg, earlyIds)) continue;
+            if (!byChannel.has(cid)) byChannel.set(cid, []);
+            byChannel.get(cid).push(r);
+          }
+          const discovered = [];
+          byChannel.forEach((cands, cid) => {
+            const best = pickBestCandidate(cands, startMs, isArc);
+            if (!best) return;
+            const vid = cleanVideoId(best.video_id);
+            if (!vid || claimedVideoIds.has(vid)) return;
+            claimedVideoIds.add(vid);
+            discovered.push({
+              name: String(best.channel_name || best.author || cid),
+              member_key: `auto_${cid}`,
+              channel_id: cid,
+              mascot: null,
+              resolved: {
+                videoId: vid,
+                status: normalizeLifecycle(best),
+                source: "auto",
+                title: String(best.title || ""),
+              },
+            });
+          });
+          discovered.sort((a, b) => {
+            const ra = statusRank(a.resolved.status, isArc);
+            const rb = statusRank(b.resolved.status, isArc);
+            if (ra !== rb) return ra - rb;
+            return String(a.name).localeCompare(String(b.name));
+          });
+          members = discovered;
+        } else {
+          members = (team.members || []).map((m) => {
+            const res = resolveMemberStream(m, eventCfg, rowsById, rows, earlyIds, isArc, cachedIds);
+            if (res && res.videoId) claimedVideoIds.add(res.videoId);
+            return {
+              ...m,
+              resolved: res,
+            };
+          });
+        }
         let rep = null;
         let isFallbackRep = false;
         if (team.representative_member_key) {
@@ -888,6 +948,11 @@
         quickA.addEventListener("pointerdown", refreshQuickHref);
         quickA.addEventListener("click", refreshQuickHref);
         metaGroup.appendChild(quickA);
+      }
+      if (cfg.detail_url) {
+        const detailA = createEl("a", "hec-source-link", cfg.detail_label || "活動專區 ↗");
+        detailA.href = cfg.detail_url;
+        metaGroup.appendChild(detailA);
       }
       if (cfg.source_url && isExpanded) {
         const srcA = createEl("a", "hec-source-link", "官方公告 ↗");
