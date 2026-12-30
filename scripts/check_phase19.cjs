@@ -35,6 +35,19 @@ for(const route of ["","viewer","watchalong-viewer"]) {
       tags[i]=tags[i].replace(url(tags[i]),path+"?v="+hash);
     }
   }
+  // Phase 18 versions these scripts. Keep the exact base tag for unchanged files.
+  if (route==="viewer") {
+    for (const name of ["viewing-timeline-core","viewing-timeline-viewer-adapter","viewer-standalone"]) {
+      const src="/assets/"+name+".js";
+      const data=fs.readFileSync("site"+src);
+      const original=execFileSync("git",["show",base+":site"+src]);
+      if (data.equals(original)) continue;
+      const version=require("node:crypto").createHash("sha256").update(data).digest("hex").slice(0,8);
+      const i=a.scripts.findIndex(tag=>url(tag).split("?")[0]===src);
+      assert.ok(i>=0,src);
+      a.scripts[i]=a.scripts[i].replace(url(a.scripts[i]),src+"?v="+version);
+    }
+  }
   const retain = tag => !route || !optional.has(url(tag).split("?")[0]);
   assert.deepEqual(b.scripts,a.scripts.filter(retain),path+" script order and attributes");
   assert.deepEqual(b.styles,a.styles.filter(retain),path+" stylesheet cascade");
