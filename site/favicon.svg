@@ -1,10 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
-    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#a65788"/>
-      <stop offset="100%" stop-color="#4e8ba8"/>
-    </linearGradient>
+    <filter id="dotGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="0" stdDeviation="1.6" flood-color="#B8A6D8" flood-opacity="0.7"/>
+    </filter>
   </defs>
-  <rect width="64" height="64" rx="16" fill="url(#g)"/>
-  <path d="M42 17v21.5a6.5 6.5 0 1 1-4-6V23.2l-13 3.4v16.9a6.5 6.5 0 1 1-4-6V22.5a3 3 0 0 1 2.2-2.9l15.8-4.1A2.4 2.4 0 0 1 42 17z" fill="#fff"/>
+  <!-- Offset soft-lavender shadow -->
+  <rect x="11" y="11" width="46" height="46" rx="10" fill="#B8A6D8" fill-opacity="0.58"/>
+  <!-- Outer rounded badge frame in HoloDocchi brand main (#A65788) -->
+  <rect x="7" y="7" width="46" height="46" rx="10" fill="#F6ECF2" stroke="#A65788" stroke-opacity="0.82" stroke-width="3.6"/>
+  <!-- Crisp warm-ivory inner highlight bezel -->
+  <rect x="10.4" y="10.4" width="39.2" height="39.2" rx="7" fill="none" stroke="#FFFDFA" stroke-opacity="0.85" stroke-width="2.6"/>
+  <!-- Classic bold serif H monogram in HoloDocchi brand main (#A65788) -->
+  <path d="M19.2 19.6h9.6v2.5h-2.1v6.2h6.6v-6.2h-2.1v-2.5h9.6v2.5h-2.1v15.8h2.1v2.5h-9.6v-2.5h2.1v-6.6h-6.6v6.6h2.1v2.5h-9.6v-2.5h2.1V22.1h-2.1z" fill="#A65788"/>
+  <!-- Top-right pixel accent square in HoloDocchi brand soft (#B8A6D8) -->
+  <rect x="46.5" y="4.5" width="9" height="9" rx="1" fill="#B8A6D8" filter="url(#dotGlow)"/>
 </svg>
