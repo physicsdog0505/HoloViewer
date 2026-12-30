@@ -2025,21 +2025,34 @@ function removeMultiStreamInternal(index,{allowEmpty=false,deferUi=false,keepLev
  renderControls();
  applyLayout();
  if(keepLevels){
-  // Do not rewrite surviving players, even on the 2 -> 1 transition.
+  // Preserve surviving players' actual volume levels across channel removal (including 2 -> 1).
+  if(removedWasAudioMaster&&!(equalAudioAll&&currentLayoutPreset()==='equal'&&streams.length>1)){
+   try{
+    const nextMaster=players[audioMaster];
+    if(nextMaster&&nextMaster.isMuted?.()!==false)nextMaster.unMute?.();
+   }catch{}
+  }
   mixerController?.refreshUi();
   syncAudioVisualState();
  }else{
   if(streams.length===1){
    try{
-    players[0]?.setVolume?.(100);
     if(!confirmedLiveIds.has(streams[0]?.videoId||''))players[0]?.setPlaybackRate?.(1);
    }catch{}
   }
   if(equalAudioAll&&currentLayoutPreset()==='equal'&&streams.length>1){
-   mixerController?.applyAllOutputs?.({syncExternalUi:false});
+   mixerController?.refreshUi?.();
+   syncAudioVisualState();
+  }else if(removedWasAudioMaster){
+   try{
+    const nextMaster=players[audioMaster];
+    if(nextMaster&&nextMaster.isMuted?.()!==false)nextMaster.unMute?.();
+   }catch{}
+   mixerController?.refreshUi?.();
    syncAudioVisualState();
   }else{
-   setAudioMaster(audioMaster);
+   mixerController?.refreshUi?.();
+   syncAudioVisualState();
   }
  }
  renderLiveRail(catalogRows);
@@ -2048,7 +2061,7 @@ function removeMultiStreamInternal(index,{allowEmpty=false,deferUi=false,keepLev
 }
 function removeMultiStream(index){
  setCollabAutoSync(false);
- removeMultiStreamInternal(index,{allowEmpty:false});
+ removeMultiStreamInternal(index,{allowEmpty:false,keepLevels:true});
 }
 function addDraggedLive(row){
  const id=String(row?.video_id||'');
