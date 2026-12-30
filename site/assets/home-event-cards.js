@@ -1442,7 +1442,7 @@
 
     async function loadConfigsAndInit() {
       try {
-        const idxRes = await fetch("/data/home-events/index.json", { cache: "no-cache" });
+        const idxRes = await fetch("/data/home-events/active.json", { cache: "no-cache" });
         if (!idxRes.ok) return;
         const idxJson = await idxRes.json();
         const paths = Array.isArray(idxJson && idxJson.events) ? idxJson.events : [];
