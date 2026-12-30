@@ -164,6 +164,7 @@ button,input,select{font:inherit}
 
 .mobile-bottom-dock{display:none}
 @media(max-width:760px){
+  html,body{overflow-x:clip;overscroll-behavior-x:none;max-width:100%}
   body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
   .client-main{padding-bottom:12px}
   .client-rail{display:none!important}
