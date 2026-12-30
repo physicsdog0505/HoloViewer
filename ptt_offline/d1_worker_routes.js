@@ -12,7 +12,20 @@ const binary=(a,b)=>a===b?0:a>b?1:-1;
 const sqlDescending=(a,b)=>binary(b.occurred_at,a.occurred_at)||
   binary(b.aid,a.aid)||b.source_line-a.source_line||binary(b.push_id,a.push_id);
 const TAIL_HEAD_CACHE_HOST = 'https://edge-cache.holoviewer.internal';
-const tailHeadInFlight = new Map();
+const tailHeadInFlight = new WeakMap();
+const scopeInFlight = new WeakMap();
+
+async function shareRead(pool, db, key, read) {
+  let pending = pool.get(db);
+  if (!pending) {
+    pending = new Map();
+    pool.set(db, pending);
+  }
+  if (pending.has(key)) return pending.get(key);
+  const result = read();
+  pending.set(key, result);
+  try { return await result; } finally { pending.delete(key); }
+}
 const tailHeadMem = new WeakMap();
 const json = (body, status = 200, cacheControl = null) => new Response(JSON.stringify(body), {
   status, headers: {
@@ -27,7 +40,9 @@ function defaultEdgeCache() {
 
 async function readSharedTailHead(db, cache, days) {
   if (!cache || typeof cache.match !== 'function') return null;
-  const cacheKey = `${TAIL_HEAD_CACHE_HOST}/v1/ptt/_tail-head?day=${days[0]}`;
+  // Both consumers filter after sharing. Never cache a today-only subset.
+  const previous = new Date(Date.parse(days[0]+'T00:00:00Z')-86400000).toISOString().slice(0,10);
+  const cacheKey = `${TAIL_HEAD_CACHE_HOST}/v1/ptt/_tail-head?day=${days[0]}&window=2`;
   const cacheReq = new Request(cacheKey, { method: 'GET' });
   try {
     const hit = await cache.match(cacheReq);
@@ -36,11 +51,7 @@ async function readSharedTailHead(db, cache, days) {
       if (parsed && Number.isSafeInteger(parsed.top) && Array.isArray(parsed.rows)) return parsed;
     }
   } catch {}
-  let shared = tailHeadInFlight.get(cacheKey);
-  let isLeader = false;
-  if (!shared) {
-    isLeader = true;
-    shared = (async () => {
+  return shareRead(tailHeadInFlight, db, cacheKey, async () => {
       const ceiling = await db.prepare('SELECT rowid AS top_id FROM ptt_pushes ORDER BY rowid DESC LIMIT 1').first();
       const top = ceiling?.top_id ?? 0;
       if (!Number.isSafeInteger(top) || top < 0) return null;
@@ -51,7 +62,7 @@ async function readSharedTailHead(db, cache, days) {
         payload = prev;
       } else if (prev && top > prev.top && top - prev.top <= TAIL_DELTA_CAP) {
         const sql = 'SELECT rowid AS _rowid,day,' + select + ' FROM ptt_pushes NOT INDEXED WHERE rowid>? AND rowid<=? AND day IN (?,?)';
-        const res = await db.prepare(sql).bind(prev.top, top, days[0], days.at(-1)).all();
+        const res = await db.prepare(sql).bind(prev.top, top, days[0], previous).all();
         const added = Array.isArray(res?.results) ? res.results : [];
         const minRowid = Math.max(0, top - TAIL_DELTA_CAP);
         const merged = [...prev.rows, ...added].filter(r => r._rowid > minRowid);
@@ -61,11 +72,12 @@ async function readSharedTailHead(db, cache, days) {
         let rows = [];
         if (top > 0) {
           const sql = 'SELECT rowid AS _rowid,day,' + select + ' FROM ptt_pushes NOT INDEXED WHERE rowid>? AND rowid<=? AND day IN (?,?)';
-          const res = await db.prepare(sql).bind(minRowid, top, days[0], days.at(-1)).all();
+          const res = await db.prepare(sql).bind(minRowid, top, days[0], previous).all();
           rows = Array.isArray(res?.results) ? res.results : [];
         }
         payload = { top, minRowid, rows };
       }
+      byDay.clear();
       byDay.set(days[0], payload);
       tailHeadMem.set(db, byDay);
       if (typeof cache.put === 'function') {
@@ -80,10 +92,7 @@ async function readSharedTailHead(db, cache, days) {
         } catch {}
       }
       return payload;
-    })();
-    tailHeadInFlight.set(cacheKey, shared);
-  }
-  try { return await shared; } finally { if (isLeader) tailHeadInFlight.delete(cacheKey); }
+  });
 }
 
 async function readTodayScopeCached(db, day, cache) {
@@ -97,21 +106,23 @@ async function readTodayScopeCached(db, day, cache) {
         if (parsed && Array.isArray(parsed.threads) && Array.isArray(parsed.scope)) return parsed;
       }
     } catch {}
-    const scope = await db.prepare('SELECT aid,last_success_at,has_gap FROM ptt_provider_state WHERE day=? ORDER BY aid').bind(day).all();
-    const threads = await db.prepare('SELECT aid FROM ptt_threads WHERE day=? ORDER BY aid').bind(day).all();
-    const payload = { scope: scope.results || [], threads: threads.results || [] };
-    if (payload.threads.length && typeof cache.put === 'function') {
-      try {
-        await cache.put(cacheReq, new Response(JSON.stringify(payload), {
-          status: 200,
-          headers: {
-            'content-type': 'application/json; charset=utf-8',
-            'cache-control': `public, max-age=${TAIL_HEAD_TTL_SECONDS}, s-maxage=${TAIL_HEAD_TTL_SECONDS}`
-          }
-        }));
-      } catch {}
-    }
-    return payload;
+    return shareRead(scopeInFlight, db, cacheKey, async () => {
+      const scope = await db.prepare('SELECT aid,last_success_at,has_gap FROM ptt_provider_state WHERE day=? ORDER BY aid').bind(day).all();
+      const threads = await db.prepare('SELECT aid FROM ptt_threads WHERE day=? ORDER BY aid').bind(day).all();
+      const payload = { scope: scope.results || [], threads: threads.results || [] };
+      if (payload.threads.length && typeof cache.put === 'function') {
+        try {
+          await cache.put(cacheReq, new Response(JSON.stringify(payload), {
+            status: 200,
+            headers: {
+              'content-type': 'application/json; charset=utf-8',
+              'cache-control': `public, max-age=${TAIL_HEAD_TTL_SECONDS}, s-maxage=${TAIL_HEAD_TTL_SECONDS}`
+            }
+          }));
+        } catch {}
+      }
+      return payload;
+    });
   }
   const scope = await db.prepare('SELECT aid,last_success_at,has_gap FROM ptt_provider_state WHERE day=? ORDER BY aid').bind(day).all();
   const threads = await db.prepare('SELECT aid FROM ptt_threads WHERE day=? ORDER BY aid').bind(day).all();
