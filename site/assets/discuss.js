@@ -650,6 +650,7 @@
       var result = await apiPostMessage(payload, pendingIdempotencyKey);
       if (result.ok && result.data && result.data.ok && result.data.message) {
         window.__hvDiscussLastPostAt = Date.now();
+        window.__holodocchiDiscussContextTag = "";
         saveNickname(nickname);
         bodyInput.value = "";
         pendingIdempotencyKey = generateIdempotencyKey();
@@ -681,15 +682,15 @@
       var fromPage = String(initParams.get("from") || "").trim();
       var fromVid = String(initParams.get("v") || "").trim();
       var ctxParts = [];
-      if (/^\/[A-Za-z0-9/_-]{0,79}$/.test(fromPage) && fromPage !== "/discuss" && fromPage !== "/discuss/") {
+      if (/^\/[A-Za-z0-9/_-]{1,79}$/.test(fromPage) && fromPage !== "/discuss" && fromPage !== "/discuss/") {
         ctxParts.push(fromPage);
       }
       if (/^[A-Za-z0-9_-]{11}$/.test(fromVid)) {
         ctxParts.push("影片 " + fromVid);
       }
       if (ctxParts.length > 0) {
-        contextTag = "[" + ctxParts.join(" · ") + "] ";
-        setFormStatus("已自動附帶回報來源：" + ctxParts.join(" · "), "");
+        contextTag = "[回報來源 " + ctxParts.join(" · ") + "] ";
+        setFormStatus("首則留言將自動附帶回報來源：" + ctxParts.join(" · "), "");
       }
     } catch (_e) {}
 
