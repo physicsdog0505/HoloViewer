@@ -20,10 +20,19 @@ function aidMatchesUrl(aid,url){
   return aid===expected;
 }
 
+// Share only the outstanding SQL read. Each request checks its own clock and scope.
+const pendingRows = new WeakMap();
+async function readRow(db) {
+  if (pendingRows.has(db)) return pendingRows.get(db);
+  const result=db.prepare(`SELECT generated_ms,source_checked_ms,digest,payload
+      FROM ptt_direct_snapshot WHERE id=1`).first();
+  pendingRows.set(db,result);
+  try { return await result; } finally { pendingRows.delete(db); }
+}
+
 export async function readDirect(db,now,onlyToday=false) {
   try {
-    const row=await db.prepare(`SELECT generated_ms,source_checked_ms,digest,payload
-      FROM ptt_direct_snapshot WHERE id=1`).first();
+    const row=await readRow(db);
     if(!row || ![row.generated_ms,row.source_checked_ms].every(Number.isSafeInteger) ||
        row.generated_ms>now || row.source_checked_ms>row.generated_ms ||
        now-row.generated_ms>90_000 || now-row.source_checked_ms>SOURCE_MAX_AGE_MS ||
