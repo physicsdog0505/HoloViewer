@@ -1,0 +1,43 @@
+name: Subtitle / translation error / 字幕或翻譯錯誤
+description: Report a wrong or missing Traditional Chinese subtitle line. / 回報中文字幕錯譯、漏譯或時間軸問題。
+title: "[Subtitle] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        觀看頁也可以用「回報翻譯有誤」直接送到站內討論區。這裡適合附上建議譯文。
+        The viewer can also send a report from 「回報翻譯有誤」. Use this form when you want to include a suggested correction.
+        In-site format notes: `scripts/parse_subtitle_error_reports.py`.
+  - type: input
+    id: video-id
+    attributes:
+      label: Video ID / 影片 ID
+      description: 11-character YouTube ID. / 11 碼 YouTube ID。
+      placeholder: M2aw-gbleBY
+    validations:
+      required: true
+  - type: input
+    id: timestamp
+    attributes:
+      label: Timestamp / 時間點
+      placeholder: 00:12:34
+    validations:
+      required: false
+  - type: textarea
+    id: current-text
+    attributes:
+      label: Current subtitle text / 目前字幕
+    validations:
+      required: false
+  - type: textarea
+    id: suggested-text
+    attributes:
+      label: Suggested text / 建議字幕
+    validations:
+      required: false
+  - type: textarea
+    id: note
+    attributes:
+      label: Note / 補充
+    validations:
+      required: false

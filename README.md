@@ -20,6 +20,7 @@
 - [HoloDocchi 是什麼](#holodocchi-是什麼)
 - [目前功能與頁面總覽](#目前功能與頁面總覽)
 - [目錄導覽與本地開發](#目錄導覽與本地開發)
+- [參與貢獻](#參與貢獻)
 - [為什麼架構長這樣](#為什麼架構長這樣)
 - [資料怎麼處理](#資料怎麼處理)
 - [資料來源與資料面](#資料來源與資料面)
@@ -30,6 +31,7 @@
 - [What HoloDocchi is](#what-holodocchi-is)
 - [Current features and route overview](#current-features-and-route-overview)
 - [Repository map and quick start](#repository-map-and-quick-start)
+- [Contributing](#contributing)
 - [Why the architecture looks like this](#why-the-architecture-looks-like-this)
 - [How data is handled](#how-data-is-handled)
 - [Data sources and publication surfaces](#data-sources-and-publication-surfaces)
@@ -119,7 +121,11 @@ node --test test_multiview_grid24_core.js test_viewer_focus_playback.js test_mus
 python3 -m unittest test_public_repo_hygiene.py test_discussion_frontend.py
 ```
 
-歡迎透過 [GitHub Issues](https://github.com/physicsdog0505/HoloViewer/issues)、站內 `/discuss/` 或 [Discord 社群](https://discord.gg/YmUbDVNb5M) 參與討論、回報問題或提出功能許願。詳見 [CONTRIBUTING.md](CONTRIBUTING.md)。
+歡迎透過 [GitHub Issues](https://github.com/physicsdog0505/HoloViewer/issues)、站內 `/discuss/` 或 [Discord 社群](https://discord.gg/YmUbDVNb5M) 參與討論、回報問題或提出功能許願。
+
+## 參與貢獻
+
+本地預覽與測試指令見上一節。起步說明、測試方式與幾則小題在 [CONTRIBUTING.md](CONTRIBUTING.md)。行為準則見 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)，安全性回報見 [SECURITY.md](SECURITY.md)。
 
 ---
 
@@ -436,7 +442,11 @@ node --test test_multiview_grid24_core.js test_viewer_focus_playback.js test_mus
 python3 -m unittest test_public_repo_hygiene.py test_discussion_frontend.py
 ```
 
-Feedback, bug reports, and feature requests are welcome via [GitHub Issues](https://github.com/physicsdog0505/HoloViewer/issues), `/discuss/`, or our [Discord community](https://discord.gg/YmUbDVNb5M). See [CONTRIBUTING.md](CONTRIBUTING.md).
+Feedback, bug reports, and feature requests are welcome via [GitHub Issues](https://github.com/physicsdog0505/HoloViewer/issues), `/discuss/`, or our [Discord community](https://discord.gg/YmUbDVNb5M).
+
+## Contributing
+
+Local preview and test commands are in the previous section. Setup, tests, and a few starter ideas are in [CONTRIBUTING.md](CONTRIBUTING.md). See also [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) and [SECURITY.md](SECURITY.md).
 
 ---
 

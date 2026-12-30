@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: HoloDocchi website / 網站
+    url: https://holodocchi.com/
+    about: Use the live site, /discuss/, or Discord for general questions. / 一般使用問題可先看網站、站內討論區或 Discord。
+  - name: Security policy / 安全性政策
+    url: https://github.com/physicsdog0505/HoloViewer/blob/main/SECURITY.md
+    about: Report vulnerabilities privately. Do not open a public issue with secrets or exploit details. / 請走私密管道回報漏洞，勿在公開 issue 張貼密鑰或利用細節。

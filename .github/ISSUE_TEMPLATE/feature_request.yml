@@ -1,0 +1,28 @@
+name: Feature request / 功能許願
+description: Suggest a user-facing improvement. / 提出使用者看得到的改進。
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        請描述使用者會看到什麼、解決什麼問題。其餘可省略。
+        Describe what the user would see and which problem it solves. Other fields are optional.
+  - type: textarea
+    id: user-sees
+    attributes:
+      label: What should the user see or be able to do? / 使用者會看到或能做什麼？
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve? / 這解決什麼問題？
+    validations:
+      required: false
+  - type: input
+    id: page-url
+    attributes:
+      label: Related page URL / 相關頁面
+      placeholder: https://holodocchi.com/…
+    validations:
+      required: false
