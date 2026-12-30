@@ -1418,7 +1418,7 @@
       const barRx = maxTotalBarW >= 14 ? "5" : maxTotalBarW >= 8 ? "3" : "2";
       // Layer 0: Subtle background trend line & glow behind bars
       if (!hasOverlay && totalPts.length >= 2) {
-        const bgPath = buildLinePath(totalPts, baseY);
+        const bgPath = buildSmoothPaths(totalPts, baseY);
         if (bgPath.areaD) {
           svg.appendChild(svgEl("path", { d: bgPath.areaD, fill: "url(#hv-trend-bg-grad)", "pointer-events": "none" }));
         }
