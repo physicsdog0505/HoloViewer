@@ -163,14 +163,14 @@ test("3b. Default expand rule: collapsed by default, auto-expands 30m before sta
   );
 });
 
-test("4. Current actual data: main opens OAON9AIGCr4 + TMDk6YEYD2g; Ollie 15:00 early stream excluded", () => {
+test("4. Current actual data: main opens OAON9AIGCr4 + TMDk6YEYD2g + YNTfLcecOpg; Team 5 includes Moona & Ollie", () => {
   const rows = [
     {
       video_id: "7LjqpPH274o",
       channel_id: "UCYz_5n-uDuChHtLo7My1HnQ",
-      title: "【ホロ鉄千】Ollie early stream",
+      title: "【MINECRAFT - TETSUSEN/鉄千】 DIGGING FOR A 1000 IRON!!! 【#ホロ鉄千】",
       lifecycle_state: "upcoming",
-      scheduled_start: "2026-12-30T15:00:00+08:00",
+      scheduled_start: "2026-12-30T20:00:00+08:00",
     },
     {
       video_id: "BadMela1234",
@@ -206,11 +206,16 @@ test("4. Current actual data: main opens OAON9AIGCr4 + TMDk6YEYD2g; Ollie 15:00 
     st.overview.resolved.videoId,
     ...st.representatives.map((r) => r.member && r.member.resolved.videoId).filter(Boolean),
   ];
-  assert.deepStrictEqual(mainIds, ["OAON9AIGCr4", "TMDk6YEYD2g"]);
+  assert.deepStrictEqual(mainIds, ["OAON9AIGCr4", "TMDk6YEYD2g", "YNTfLcecOpg"]);
+  const team5 = st.teams.find((t) => t.id === "team-5");
+  assert.deepStrictEqual(
+    team5.members.map((m) => m.resolved.videoId).filter(Boolean),
+    ["YNTfLcecOpg", "7LjqpPH274o"]
+  );
   const mainUrl = hec.buildViewerUrl(mainIds, { layout: "equal", limit: 16, isArchive: false });
   assert.strictEqual(
     mainUrl.url,
-    "/viewer/?streams=OAON9AIGCr4%2CTMDk6YEYD2g&layout=equal&primary=0&audio=0&ptt=live"
+    "/viewer/?streams=OAON9AIGCr4%2CTMDk6YEYD2g%2CYNTfLcecOpg&layout=equal&primary=0&audio=0&ptt=live"
   );
 
   // Team 2 currently has only Ririka -> single stream URL
@@ -223,7 +228,7 @@ test("4. Current actual data: main opens OAON9AIGCr4 + TMDk6YEYD2g; Ollie 15:00 
   const arcMulti = hec.buildViewerUrl(mainIds, { layout: "equal", limit: 16, isArchive: true, day: "2026-12-30" });
   assert.strictEqual(
     arcMulti.url,
-    "/viewer/?streams=OAON9AIGCr4%2CTMDk6YEYD2g&layout=equal&primary=0&audio=0&ptt=video"
+    "/viewer/?streams=OAON9AIGCr4%2CTMDk6YEYD2g%2CYNTfLcecOpg&layout=equal&primary=0&audio=0&ptt=video"
   );
   const arcSingle = hec.buildViewerUrl(["OAON9AIGCr4"], { limit: 16, isArchive: true, day: "2026-12-30" });
   assert.strictEqual(arcSingle.url, "/viewer/?stream=OAON9AIGCr4&ptt=video&day=2026-12-30");

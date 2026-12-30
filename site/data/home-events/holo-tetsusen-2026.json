@@ -38,14 +38,7 @@
       "🔒"
     ]
   },
-  "early_streams": [
-    {
-      "member_key": "35_kureiji_ollie",
-      "video_id": "7LjqpPH274o",
-      "start_at": "2026-12-30T15:00:00+08:00",
-      "label": "クレイジー・オリー 提前配信（是否涵蓋正式比賽未確認）"
-    }
-  ],
+  "early_streams": [],
   "layouts": {
     "overview": "equal",
     "team": "equal"
@@ -196,7 +189,7 @@
           "member_key": "33_moona_hoshinova",
           "channel_id": "UCP0BspO_AMEe3aQqqpo89Dg",
           "mascot": "/assets/oshi/mascots/mascot_33_moonabito.svg",
-          "video_id": null,
+          "video_id": "YNTfLcecOpg",
           "vod_video_id": null
         },
         {
@@ -212,7 +205,7 @@
           "member_key": "35_kureiji_ollie",
           "channel_id": "UCYz_5n-uDuChHtLo7My1HnQ",
           "mascot": "/assets/oshi/mascots/mascot_35_udin.svg",
-          "video_id": null,
+          "video_id": "7LjqpPH274o",
           "vod_video_id": null
         }
       ]
