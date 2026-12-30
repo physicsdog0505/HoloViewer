@@ -35,7 +35,7 @@ function setup(t) {
     assert.equal(response.status,200);
     return (await response.json()).pushes.map(p=>p.push_id);
   }
-  return {db,calls,store,add,get,binding};
+  return {db,calls,store,add,get,binding,cache};
 }
 
 test('today first cannot hide late prior-day rows from recent, including refresh',async t=>{
@@ -91,4 +91,20 @@ test('independent bindings never share outstanding reads',async t=>{
   b.add(4,day);
   const rows=await Promise.all([a.get(recent+1),b.get(recent+1)]);
   assert.deepEqual(rows,[['2','3'],['2','3','4']]);
+});
+
+test('missing delta results never advance or poison the shared cursor',async t=>{
+  const f=setup(t);
+  assert.deepEqual(await f.get(recent+1),['2','3']);
+  f.add(4,yesterday);
+  f.store.clear();
+  const prepare=f.binding.prepare;
+  f.binding.prepare=sql=>sql.includes('AS _rowid')
+    ? {bind:()=>({all:async()=>({})})} : prepare(sql);
+  const response=await handlePttRecentRead(new Request('https://fixture.invalid'+recent+3),
+    f.binding,{nowMs,cache:f.cache});
+  assert.equal(response.status,503);
+  assert.equal(f.store.size,0);
+  f.binding.prepare=prepare;
+  assert.deepEqual(await f.get(recent+3),['4']);
 });
