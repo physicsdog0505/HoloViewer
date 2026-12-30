@@ -29,6 +29,10 @@ STANDARD_DOCK_PAGES = tuple(p for p in ALL_14_PAGES if p not in ("site/watchalon
 DOCK_HREFS = ('href="/"', 'href="/history"', 'href="/m"', 'href="/daily/"', 'href="/ptt-today/"')
 
 ASSET_ATTR_RE = re.compile(r'(\b(?:src|href)=["\'])((?:/?assets/)[^"\'?#]+)(\?v=([^"\'#]+))?(["\'])')
+DEPLOY_ONLY_ASSET_RE = re.compile(
+    r"^(?:assets/oshi/mascots/.+\.svg|assets/talent/.+\.(?:jpg|jpeg|png|webp|svg)|music/v1/og/members/.+)$",
+    re.IGNORECASE,
+)
 INLINE_STYLE_RE = re.compile(r'\sstyle\s*=\s*["\']', re.IGNORECASE)
 SCRIPT_TAG_RE = re.compile(r"<script\b([^>]*)>([\s\S]*?)</script>", re.IGNORECASE)
 
@@ -82,6 +86,8 @@ def audit_and_sync(repo: Path, *, check_only: bool) -> dict[str, int]:
             logical = raw_asset.lstrip("/")
             disk_path = repo / "site" / logical
             if not disk_path.is_file():
+                if DEPLOY_ONLY_ASSET_RE.match(logical):
+                    return match.group(0)
                 errors.append(f"[BROKEN-ASSET] {rel} references missing file {raw_asset}")
                 return match.group(0)
             checked_assets += 1

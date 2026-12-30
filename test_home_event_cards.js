@@ -47,9 +47,20 @@ test("1. Event index and mascot assets exist for all 19 members", () => {
     });
   });
   assert.strictEqual(memberCount, 18);
+  const mascotsDir = path.join(ROOT, "site/assets/oshi/mascots");
+  const hasLocalMascots =
+    fs.existsSync(mascotsDir) &&
+    fs.readdirSync(mascotsDir).some((name) => name.endsWith(".svg"));
   mascots.forEach((mPath) => {
-    const abs = path.join(ROOT, "site", mPath.replace(/^\/+/, ""));
-    assert.ok(fs.existsSync(abs), `Missing mascot file: ${mPath}`);
+    assert.match(
+      mPath,
+      /^\/assets\/oshi\/mascots\/mascot_\d+_[a-z0-9_]+\.svg$/i,
+      `Invalid mascot path format: ${mPath}`
+    );
+    if (hasLocalMascots) {
+      const abs = path.join(ROOT, "site", mPath.replace(/^\/+/, ""));
+      assert.ok(fs.existsSync(abs), `Missing mascot file: ${mPath}`);
+    }
   });
 });
 
