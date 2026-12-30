@@ -17,10 +17,26 @@
     "03_azki": "/azki/",
     "04_sakura_miko": "/miko/",
     "05_hoshimachi_suisei": "/suisei/",
+    "06_aki_rosenthal": "/aki/",
+    "07_akai_haato": "/haato/",
     "10_nakiri_ayame": "/ayame/",
     "12_oozora_subaru": "/subaru/",
     "16_usada_pekora": "/pekora/",
   };
+
+  async function loadTalentZoneRoutes() {
+    try {
+      const res = await fetch("/data/talent-zones.json");
+      if (!res.ok) return;
+      const data = await res.json();
+      const routes = data && typeof data.routes === "object" ? data.routes : data;
+      for (const [k, v] of Object.entries(routes || {})) {
+        if (typeof k === "string" && typeof v === "string" && v.startsWith("/")) {
+          TALENT_ZONE_ROUTES[k] = v;
+        }
+      }
+    } catch (_) {}
+  }
 
   let activeBranch = "all";
   let searchQuery = "";
@@ -152,7 +168,7 @@
         ? engine.getMascotVariant(m.member_key)
         : null;
       const avUrl = avatarByChannel.get(m.channel_id);
-      const key = JSON.stringify([mode, isPrimary, inTray, activeMascot?.id, avUrl]);
+      const key = JSON.stringify([mode, isPrimary, inTray, activeMascot?.id, avUrl, zoneHref]);
       const cached = cardsByMember.get(m);
       if (cached?.key === key) {
         // The global spotlight pass may have removed the preview scope.
@@ -307,6 +323,7 @@
     await Promise.all([
       global.HoloOshiEngine.init({ registryUrl: "/assets/oshi/oshi-registry-all-68.json" }),
       loadAvatars(),
+      loadTalentZoneRoutes(),
     ]);
 
     const searchInput = $("oshiWallSearch");
