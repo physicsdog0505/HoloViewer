@@ -1,0 +1,44 @@
+name: Bug report / 問題回報
+description: Something on holodocchi.com is broken or looks wrong. / 網站功能異常或顯示錯誤。
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        能重現問題的資訊最有用。除了「發生什麼事」以外，其餘欄位都可以空白。
+        Reproduction details help most. Everything except “what happened” can be left blank.
+        Security issues: do **not** file a public issue — see [SECURITY.md](https://github.com/physicsdog0505/HoloViewer/blob/main/SECURITY.md).
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened? / 發生什麼事？
+      description: Include expected vs actual if you can. / 若方便，請寫預期行為與實際結果。
+    validations:
+      required: true
+  - type: input
+    id: page-url
+    attributes:
+      label: Page URL / 頁面網址
+      placeholder: https://holodocchi.com/viewer/?stream=…
+    validations:
+      required: false
+  - type: input
+    id: browser-device
+    attributes:
+      label: Browser and device / 瀏覽器與裝置
+      placeholder: Chrome 131 / Windows, or Safari / iPhone
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 重現步驟
+    validations:
+      required: false
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot or recording / 截圖或錄影
+      description: Paste or drag files here. / 可貼上或拖曳檔案。
+    validations:
+      required: false
