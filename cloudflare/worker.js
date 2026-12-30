@@ -682,7 +682,118 @@ function computeLiveCatalogStatus(catalog, streamCount) {
   return ageMinutes(catalog?.as_of) <= 30 ? "ok" : "delayed";
 }
 
-async function handleAiToday(request, url, ctx) {
+async function loadActiveHomeEventsForAi(env, allStreams, origin) {
+  if (!env || !env.ASSETS || typeof env.ASSETS.fetch !== "function") return [];
+  const nowMs = Date.now();
+  try {
+    const idxResp = await env.ASSETS.fetch(new Request(`${origin}/data/home-events/index.json`));
+    if (!idxResp.ok) return [];
+    const idxJson = await idxResp.json();
+    const paths = Array.isArray(idxJson?.events) ? idxJson.events : [];
+    const byChannel = new Map();
+    for (const st of Array.isArray(allStreams) ? allStreams : []) {
+      const cid = String(st?.channel_id || "").trim();
+      const vid = String(st?.video_id || "").trim();
+      if (!cid || !VIEWER_VIDEO_ID_RE.test(vid)) continue;
+      if (!byChannel.has(cid)) byChannel.set(cid, []);
+      byChannel.get(cid).push(st);
+    }
+
+    const resolveMemberVid = (member, cfg) => {
+      const explicit = String(member?.video_id || "").trim();
+      if (VIEWER_VIDEO_ID_RE.test(explicit)) return explicit;
+      const cid = String(member?.channel_id || "").trim();
+      const candidates = byChannel.get(cid) || [];
+      const anyTerms = (Array.isArray(cfg?.match?.title_any) ? cfg.match.title_any : []).map((s) => String(s).toLowerCase());
+      const exclTerms = (Array.isArray(cfg?.match?.title_exclude) ? cfg.match.title_exclude : []).map((s) => String(s).toLowerCase());
+      const earlySet = new Set(Array.isArray(cfg?.early_streams) ? cfg.early_streams : []);
+      for (const st of candidates) {
+        const vid = String(st?.video_id || "").trim();
+        if (earlySet.has(vid)) continue;
+        const titleLower = String(st?.title || "").toLowerCase();
+        if (exclTerms.some((t) => t && titleLower.includes(t))) continue;
+        if (!anyTerms.length || anyTerms.some((t) => t && titleLower.includes(t))) {
+          return vid;
+        }
+      }
+      return null;
+    };
+
+    const active = [];
+    for (const rel of paths.slice(0, 8)) {
+      if (typeof rel !== "string" || !rel.startsWith("/data/home-events/")) continue;
+      const evResp = await env.ASSETS.fetch(new Request(`${origin}${rel}`));
+      if (!evResp.ok) continue;
+      const cfg = await evResp.json();
+      if (!cfg || !cfg.enabled) continue;
+      const showMs = Date.parse(cfg.show_at || "");
+      const hideMs = Date.parse(cfg.hide_at || "");
+      if (Number.isFinite(showMs) && nowMs < showMs) continue;
+      if (Number.isFinite(hideMs) && nowMs >= hideMs) continue;
+
+      const ovVid = cfg.overview ? resolveMemberVid(cfg.overview, cfg) : null;
+      const ovObj = cfg.overview
+        ? {
+            role: "神視角 / 總覽視點 (overview / god-view)",
+            name: String(cfg.overview.name || ""),
+            channel_id: String(cfg.overview.channel_id || ""),
+            video_id: ovVid,
+            viewer_url: ovVid ? `${origin}/viewer/?stream=${ovVid}&ptt=live` : null,
+          }
+        : null;
+
+      const teams = [];
+      const repIds = [];
+      if (ovVid) repIds.push(ovVid);
+      const teamLayout = (cfg.layouts && cfg.layouts.team) || "primary";
+      const ovLayout = (cfg.layouts && cfg.layouts.overview) || "equal";
+      for (const tm of Array.isArray(cfg.teams) ? cfg.teams : []) {
+        const members = [];
+        const tmIds = [];
+        for (const m of Array.isArray(tm?.members) ? tm.members : []) {
+          const vid = resolveMemberVid(m, cfg);
+          if (vid && !tmIds.includes(vid)) tmIds.push(vid);
+          members.push({
+            name: String(m?.name || ""),
+            channel_id: String(m?.channel_id || ""),
+            video_id: vid,
+            viewer_url: vid ? `${origin}/viewer/?stream=${vid}&ptt=live` : null,
+          });
+        }
+        if (tmIds.length && !repIds.includes(tmIds[0])) repIds.push(tmIds[0]);
+        teams.push({
+          id: String(tm?.id || ""),
+          name: String(tm?.name || ""),
+          members,
+          video_ids: tmIds,
+          viewer_url: tmIds.length > 1
+            ? `${origin}/viewer/?streams=${tmIds.join(",")}&layout=${teamLayout}&primary=0&audio=0&ptt=live`
+            : tmIds.length === 1
+              ? `${origin}/viewer/?stream=${tmIds[0]}&ptt=live`
+              : null,
+        });
+      }
+
+      active.push({
+        id: String(cfg.id || ""),
+        title: String(cfg.title || ""),
+        subtitle: String(cfg.subtitle || ""),
+        start_at: cfg.start_at || null,
+        source_url: cfg.source_url || null,
+        overview_god_view: ovObj,
+        overview_plus_reps_viewer_url: repIds.length > 1
+          ? `${origin}/viewer/?streams=${repIds.join(",")}&layout=${ovLayout}&primary=0&audio=0&ptt=live`
+          : ovObj?.viewer_url || null,
+        teams,
+      });
+    }
+    return active;
+  } catch {
+    return [];
+  }
+}
+
+async function handleAiToday(request, url, env, ctx) {
   const origin = "https://holodocchi.com";
   return withEdgeCache(request, url, ctx, 60, 120, async () => {
     const today = taipeiTodayYmd();
@@ -750,6 +861,8 @@ async function handleAiToday(request, url, ctx) {
     const upcomingReturned = upcoming.slice(0, UPCOMING_CAP);
     const totalCount = live.length + upcoming.length + endedCount + unknownCount;
 
+    const featuredEvents = await loadActiveHomeEventsForAi(env, allStreams, origin);
+
     return {
       schema_version: 1,
       day: today,
@@ -764,6 +877,7 @@ async function handleAiToday(request, url, ctx) {
         unknown: unknownCount,
         live_collabs: liveCollabs.length,
         upcoming_collabs: upcomingCollabs.length,
+        featured_events: featuredEvents.length,
       },
       returned: {
         live: live.length,
@@ -771,11 +885,12 @@ async function handleAiToday(request, url, ctx) {
         upcoming_truncated: upcoming.length > UPCOMING_CAP,
         ended_included: false,
       },
+      featured_events: featuredEvents,
       live,
       upcoming: upcomingReturned,
       live_collabs: liveCollabs,
       upcoming_collabs: upcomingCollabs,
-      multiview_tip: "可任選多個 video_id 組成 https://holodocchi.com/viewer/?streams={id1},{id2},...",
+      multiview_tip: "可任選多個 video_id 組成 https://holodocchi.com/viewer/?streams={id1},{id2},...；大型活動神視角與各隊直連見 featured_events",
     };
   });
 }
@@ -1269,7 +1384,7 @@ export default {
     // -3. Edge-cached lightweight AI quick-lookup endpoints (/ai/v1/today.json, /ai/v1/status.json, find-video, find-song)
     if (request.method === "GET" || request.method === "HEAD") {
       if (url.pathname === "/ai/v1/today.json") {
-        return handleAiToday(request, url, ctx);
+        return handleAiToday(request, url, env, ctx);
       }
       if (url.pathname === "/ai/v1/status.json") {
         return handleAiStatus(request, url, env, ctx);
