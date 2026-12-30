@@ -771,6 +771,10 @@
 
     const list = Array.isArray(tracks) ? tracks : [];
     const idx = list.findIndex((t) => t && t.track_index === trackIndex);
+    return trackWindowAt(list, idx, durationSeconds, ov, hasCustomStart, hasCustomEnd);
+  }
+
+  function trackWindowAt(list, idx, durationSeconds, ov, hasCustomStart, hasCustomEnd) {
     if (idx < 0 && !hasCustomStart && !hasCustomEnd) {
       return { effectiveStart: 0, fadeStart: null, hardEnd: null };
     }
@@ -821,6 +825,29 @@
       hardEnd <= rawEnd + 0.05 ? hardEnd : Math.max(rawEnd, hardEnd - TRACK_FADEOUT_SEC);
 
     return { effectiveStart, fadeStart, hardEnd };
+  }
+
+  function findPlayingTrack(tracks, now, durationSeconds) {
+    // A duplicate index resolves to its first window, already tested in list order.
+    // Normal setlists have increasing numeric indices and need no Set per poll.
+    let previous = -Infinity;
+    let seen = null;
+    for (let i = 0; i < tracks.length; i++) {
+      const track = tracks[i];
+      const key = track.track_index;
+      if (!seen && !(typeof key === "number" && key > previous)) {
+        seen = new Set();
+        for (let j = 0; j < i; j++) seen.add(tracks[j].track_index);
+      }
+      if (seen) {
+        if (Number.isNaN(key) || seen.has(key)) continue;
+        seen.add(key);
+      }
+      previous = key;
+      const win = trackWindowAt(tracks, i, durationSeconds);
+      if (now >= win.effectiveStart && win.hardEnd !== null && now < win.hardEnd) return track;
+    }
+    return undefined;
   }
 
   function buildBrowseUrl(opts) {
@@ -1464,8 +1491,16 @@
     return "all";
   }
 
-  let streamListObserver = null;
-  let songListObserver = null;
+  let activeBrowseList = null;
+
+  function releaseBrowseList() {
+    const list = activeBrowseList;
+    if (!list) return;
+    activeBrowseList = null;
+    list.observer?.disconnect();
+    list.sentinel.onclick = null;
+    list.container.replaceChildren();
+  }
   const STREAM_PAGE_SIZE = 30;
   const SONG_PAGE_SIZE = 40;
 
@@ -1576,6 +1611,7 @@
       topRadioTrigger.classList.toggle("is-active", state.viewTab === "radio" && state.activeView === "browse");
     }
 
+    releaseBrowseList();
     if (state.viewTab === "playlists") {
       $("mzEmptyState").hidden = true;
       $("mzStreamsPanel").hidden = true;
@@ -1853,54 +1889,55 @@
 
   function renderStreamCards(matchedStreams) {
     const container = $("mzStreamList");
-    if (streamListObserver) {
-      streamListObserver.disconnect();
-      streamListObserver = null;
-    }
     container.removeAttribute("aria-busy");
-    container.innerHTML = "";
-    if (!matchedStreams.length) return;
+    renderBrowseList(container, matchedStreams, STREAM_PAGE_SIZE, createStreamCardElement);
+  }
+
+  function renderSongCards(matchedSongs) {
+    renderBrowseList($("mzSongList"), matchedSongs, SONG_PAGE_SIZE, createSongCardElement);
+  }
+
+  function renderBrowseList(container, rows, pageSize, createCard) {
+    if (container.firstChild) container.replaceChildren();
+    if (!rows.length) return;
 
     let rendered = 0;
     const sentinel = document.createElement("button");
     sentinel.type = "button";
     sentinel.className = "mz-expand-btn mz-load-more-sentinel";
+    const list = { container, sentinel, observer: null };
+    activeBrowseList = list;
 
     const appendBatch = () => {
-      const end = Math.min(rendered + STREAM_PAGE_SIZE, matchedStreams.length);
+      // A queued observer callback can still arrive after disconnect().
+      if (activeBrowseList !== list || rendered >= rows.length) return;
+      const end = Math.min(rendered + pageSize, rows.length);
       const frag = document.createDocumentFragment();
-      for (let i = rendered; i < end; i++) {
-        frag.appendChild(createStreamCardElement(matchedStreams[i]));
-      }
+      for (let i = rendered; i < end; i++) frag.appendChild(createCard(rows[i]));
       rendered = end;
-      if (sentinel.parentNode === container) {
-        container.insertBefore(frag, sentinel);
-      } else {
-        container.appendChild(frag);
-      }
-      if (rendered >= matchedStreams.length) {
-        if (streamListObserver) {
-          streamListObserver.disconnect();
-          streamListObserver = null;
-        }
+      container.insertBefore(frag, sentinel.parentNode === container ? sentinel : null);
+      if (rendered >= rows.length) {
+        list.observer?.disconnect();
+        list.observer = null;
+        sentinel.onclick = null;
         sentinel.remove();
       } else {
-        sentinel.textContent = `載入更多（已顯示 ${rendered} / ${matchedStreams.length}）`;
+        sentinel.textContent = `載入更多（已顯示 ${rendered} / ${rows.length}）`;
       }
     };
 
     sentinel.onclick = appendBatch;
     appendBatch();
-    if (rendered < matchedStreams.length) {
+    if (rendered < rows.length) {
       container.appendChild(sentinel);
       if (typeof IntersectionObserver === "function") {
-        streamListObserver = new IntersectionObserver(
+        list.observer = new IntersectionObserver(
           (entries) => {
             if (entries.some((e) => e.isIntersecting)) appendBatch();
           },
           { rootMargin: "600px" }
         );
-        streamListObserver.observe(sentinel);
+        list.observer.observe(sentinel);
       }
     }
   }
@@ -1977,59 +2014,6 @@
     }
     card.appendChild(perfList);
     return card;
-  }
-
-  function renderSongCards(matchedSongs) {
-    const container = $("mzSongList");
-    if (songListObserver) {
-      songListObserver.disconnect();
-      songListObserver = null;
-    }
-    container.innerHTML = "";
-    if (!matchedSongs.length) return;
-
-    let rendered = 0;
-    const sentinel = document.createElement("button");
-    sentinel.type = "button";
-    sentinel.className = "mz-expand-btn mz-load-more-sentinel";
-
-    const appendBatch = () => {
-      const end = Math.min(rendered + SONG_PAGE_SIZE, matchedSongs.length);
-      const frag = document.createDocumentFragment();
-      for (let i = rendered; i < end; i++) {
-        frag.appendChild(createSongCardElement(matchedSongs[i]));
-      }
-      rendered = end;
-      if (sentinel.parentNode === container) {
-        container.insertBefore(frag, sentinel);
-      } else {
-        container.appendChild(frag);
-      }
-      if (rendered >= matchedSongs.length) {
-        if (songListObserver) {
-          songListObserver.disconnect();
-          songListObserver = null;
-        }
-        sentinel.remove();
-      } else {
-        sentinel.textContent = `載入更多（已顯示 ${rendered} / ${matchedSongs.length}）`;
-      }
-    };
-
-    sentinel.onclick = appendBatch;
-    appendBatch();
-    if (rendered < matchedSongs.length) {
-      container.appendChild(sentinel);
-      if (typeof IntersectionObserver === "function") {
-        songListObserver = new IntersectionObserver(
-          (entries) => {
-            if (entries.some((e) => e.isIntersecting)) appendBatch();
-          },
-          { rootMargin: "600px" }
-        );
-        songListObserver.observe(sentinel);
-      }
-    }
   }
 
   /* ---- Player View & YouTube IFrame API ---- */
@@ -2902,10 +2886,7 @@
 
     // If user manually scrubbed inside the same video to another track (outside custom_playlist), sync active highlight
     if (state.playMode === "custom_playlist") return;
-    const matching = tracks.find((t) => {
-      const tw = computeTrackWindow(tracks, t.track_index, state.currentStream.duration_seconds);
-      return now >= tw.effectiveStart && (tw.hardEnd !== null ? now < tw.hardEnd : false);
-    });
+    const matching = findPlayingTrack(tracks, now, state.currentStream.duration_seconds);
     if (matching && matching.track_index !== state.currentTrackIndex) {
       state.currentTrackIndex = matching.track_index;
       invalidatePrefetch();
