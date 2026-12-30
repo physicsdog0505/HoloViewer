@@ -138,12 +138,20 @@ class DiscussionFrontendTests(unittest.TestCase):
             "site/viewer/index.html",
             "site/watchalong-viewer/index.html",
         }
+        dedicated_viewer_pages = {
+            "site/viewer/index.html",
+            "site/watchalong-viewer/index.html",
+        }
         for rel in pages:
             html = (REPO_ROOT / rel).read_text(encoding="utf-8")
             if rel in rail_discuss_pages:
                 self.assertIn('href="/discuss/"', html, f"missing nav link in {rel}")
-            self.assertIn("feedback-fab.css", html, f"missing fab css in {rel}")
-            self.assertIn("feedback-fab.js", html, f"missing fab js in {rel}")
+            if rel in dedicated_viewer_pages:
+                self.assertNotIn("feedback-fab.css", html, f"unexpected fab css in {rel}")
+                self.assertNotIn("feedback-fab.js", html, f"unexpected fab js in {rel}")
+            else:
+                self.assertIn("feedback-fab.css", html, f"missing fab css in {rel}")
+                self.assertIn("feedback-fab.js", html, f"missing fab js in {rel}")
 
     def test_config_and_headers_and_release_boundaries(self):
         headers = (REPO_ROOT / "site/_headers").read_text(encoding="utf-8")
