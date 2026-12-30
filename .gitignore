@@ -10,3 +10,16 @@ __pycache__/
 published_snapshot.json
 .wrangler/
 scripts/.forbidden.local.txt
+
+# Private local-only scripts (not distributed in public repo)
+scripts/backfill_playlist_raw_transcripts.py
+scripts/learn_pick_candidates.py
+
+# Deployment-time / non-MIT visual assets (kept locally for Cloudflare deploy, excluded from public repo)
+site/music/v1/og/members/
+site/assets/talent/**/*.jpg
+site/assets/talent/**/*.jpeg
+site/assets/talent/**/*.png
+site/assets/talent/**/*.webp
+site/assets/talent/**/*.svg
+site/assets/oshi/mascots/**/*.svg

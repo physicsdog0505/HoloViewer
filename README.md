@@ -327,22 +327,23 @@ HoloDocchi 對外只提供網站功能與必要的公開資料。
 
 請參閱：
 
-- [LICENSE](LICENSE)
+- [LICENSE](LICENSE)（標準 MIT 全文）
+- [NOTICE.md](NOTICE.md)（授權邊界與非 MIT 內容聲明）
 - [DATA_SOURCES_AND_ATTRIBUTION.md](DATA_SOURCES_AND_ATTRIBUTION.md)
 - [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
 - [REFERENCES.md](REFERENCES.md)
 
-### MIT 不代表所有內容都是 MIT
+### 授權範圍（MIT 不代表所有內容都是 MIT）
 
-MIT license 不會自動把第三方內容變成本專案的著作。
+MIT license 僅適用於本專案作者擁有並有權授權的程式碼，不會自動把第三方內容變成本專案的著作。
 
-尤其以下內容不會因為出現在 HoloDocchi 而被重新授權成 MIT：
+尤其以下內容**不在 MIT 授權範圍內**：
 
-- Hololive / HOLOSTARS 名稱、品牌、角色、商標與相關素材
+- Hololive / HOLOSTARS 名稱、品牌、角色、商標與相關形象素材
 - YouTube 影片、縮圖、metadata、chat 內容
 - PTT 文章與推文
-- 第三方字幕或 transcript
-- 外部來源的文字、圖片或影音
+- 字幕檔與第三方 transcript
+- 外部來源圖片與 AI 生成之角色二次創作圖檔（例如音樂成員 OG 圖、成員頭像／立繪／編年史縮圖、像素吉祥物 SVG）；這類圖片均於部署時產生或由私有儲存提供，**不存放於本公開 repo 內**
 - 外部服務提供的資料
 
 這些內容仍受各自權利人與平台條款約束。
@@ -644,22 +645,23 @@ Unless otherwise noted in an individual file, code owned by the project authors 
 
 See:
 
-- [LICENSE](LICENSE)
+- [LICENSE](LICENSE) (verbatim MIT License)
+- [NOTICE.md](NOTICE.md) (scope clarification and non-MIT content notice)
 - [DATA_SOURCES_AND_ATTRIBUTION.md](DATA_SOURCES_AND_ATTRIBUTION.md)
 - [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
 - [REFERENCES.md](REFERENCES.md)
 
-### MIT does not mean all content is MIT-licensed
+### License scope (MIT does not mean all content is MIT-licensed)
 
-The MIT License does not automatically turn third-party content into project-owned material.
+The MIT License applies only to project-owned code and does not automatically turn third-party content into project-owned material.
 
-In particular, the following are not relicensed under MIT merely because they appear in or are referenced by HoloDocchi:
+In particular, the following are **excluded from the MIT License**:
 
-- Hololive / HOLOSTARS names, brands, characters, trademarks, and related material;
+- Hololive / HOLOSTARS names, brands, characters, trademarks, and related likenesses;
 - YouTube videos, thumbnails, metadata, and chat content;
 - PTT articles and pushes;
-- third-party subtitles or transcripts;
-- externally sourced text, images, or audiovisual material;
+- subtitles and third-party transcripts;
+- externally sourced images and AI-generated derivative fan illustrations (such as Music member OG images, talent avatars/heroes/chronicle thumbnails, and pixel mascot SVGs), which are generated or supplied at deployment time and are **not committed to this public repository**;
 - data provided by external services.
 
 These materials remain subject to the rights of their respective owners and applicable platform terms.
