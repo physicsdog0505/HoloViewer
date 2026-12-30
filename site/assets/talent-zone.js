@@ -110,6 +110,9 @@
     // Chronicle ("大事記") tab
     chrIndexBuilt: false,
     chrEntries: [],
+    chrGroups: new Map(),
+    chrCuratedMonths: new Set(),
+    chrCuratedTotal: 0,
     chrDateMap: {},
     chrMode: "curated",
     chrSort: "desc",
@@ -2346,23 +2349,37 @@
     `;
   }
 
+  const streamCatalogs = new WeakMap();
+
+  function streamSelection(vods, year, category) {
+    let catalog = streamCatalogs.get(vods);
+    if (!catalog) {
+      const byYear = new Map();
+      for (const vod of vods) {
+        if (!vod.year) continue;
+        if (!byYear.has(vod.year)) byYear.set(vod.year, []);
+        byYear.get(vod.year).push(vod);
+      }
+      catalog = { byYear, years: [...byYear.keys()].filter(y => y !== "all" && y !== "unknown").sort().reverse() };
+      streamCatalogs.set(vods, catalog);
+    }
+    const last = catalog.last;
+    if (last && last.year === year && last.category === category) return last;
+    const pool = year === "all" ? vods : catalog.byYear.get(year) || [];
+    const all = category === "all" ? pool : pool.filter(v => v.category === category);
+    const subtitled = all.filter(v => v.has_zh_sub);
+    catalog.last = { year, category, all, subtitled, years: catalog.years, byYear: catalog.byYear };
+    return catalog.last;
+  }
+
   function renderAllStreamsTab() {
     const prevScrolls = captureFilterScrolls("all");
     const { vods } = state.data;
-    const yearCounts = new Map([["all", vods.length]]);
-    vods.forEach((v) => {
-      if (v.year && v.year !== "unknown") {
-        yearCounts.set(v.year, (yearCounts.get(v.year) || 0) + 1);
-      }
-    });
-    const years = [...yearCounts.keys()].filter((y) => y !== "all").sort().reverse();
-
-    let list = vods;
-    if (state.allYear !== "all") list = list.filter((v) => v.year === state.allYear);
-    if (state.allCategory !== "all") list = list.filter((v) => v.category === state.allCategory);
-    const allSubCount = list.filter((v) => v && v.has_zh_sub).length;
-    if (state.allSubOnly) list = list.filter((v) => v && v.has_zh_sub);
-    if (state.allOrder === "asc") list = [...list].reverse();
+    const selection = streamSelection(vods, state.allYear, state.allCategory);
+    const { years, byYear, subtitled } = selection;
+    const allSubCount = subtitled.length;
+    const source = state.allSubOnly ? subtitled : selection.all;
+    const list = state.allOrder === "asc" ? [...source].reverse() : source;
 
     const visible = list.slice(0, state.allLimit);
     els.status.textContent = "";
@@ -2388,7 +2405,7 @@
             .map(
               (y) =>
                 `<button type="button" class="tz-chip ${state.allYear === y ? "active" : ""}" data-all-year="${y}">
-                  ${y}<span class="tz-chip-count">${yearCounts.get(y)}</span>
+                  ${y}<span class="tz-chip-count">${byYear.get(y).length}</span>
                 </button>`
             )
             .join("")}
@@ -3005,6 +3022,11 @@
     }
 
     state.chrEntries = entries;
+    for (const entry of entries) {
+      if (!entry.isCurated) continue;
+      state.chrCuratedTotal++;
+      state.chrCuratedMonths.add(entry.date.slice(0, 7));
+    }
     state.chrDateMap = dateMap;
 
     const latestDate = (state.data.vods && state.data.vods[0] && state.data.vods[0].date) || "2026-12-24";
@@ -3056,25 +3078,56 @@
     state.chrBeaconRaf = requestAnimationFrame(step);
   }
 
+  const rowsByChronicle = new WeakMap();
+
+  function firstChronicleRow(rows, threshold) {
+    // Year sections stack vertically. Read live bounds so expanding a row needs no invalidation.
+    let lo = 0, hi = rows.length;
+    while (lo < hi) {
+      const mid = (lo + hi) >>> 1;
+      if (rows[mid].getBoundingClientRect().bottom < threshold) lo = mid + 1;
+      else hi = mid;
+    }
+    return rows[lo];
+  }
+
   window.addEventListener(
     "scroll",
     () => {
       if (state.activeTab !== "chronicle" || state.query.trim()) return;
-      const rows = els.content.querySelectorAll("[data-tl-dt]");
-      for (let i = 0; i < rows.length; i++) {
-        if (rows[i].getBoundingClientRect().bottom >= 175) {
-          rollChronicleBeaconTo(rows[i].dataset.tlDt);
-          break;
-        }
+      const root = els.content.firstElementChild;
+      if (!root) return;
+      let rows = rowsByChronicle.get(root);
+      if (!rows) {
+        rows = els.content.querySelectorAll("[data-tl-dt]");
+        rowsByChronicle.set(root, rows);
       }
+      const row = firstChronicleRow(rows, 175);
+      if (row) rollChronicleBeaconTo(row.dataset.tlDt);
     },
     { passive: true }
   );
 
-  function renderChronicleTab() {
-    ensureChronicleIndex();
-    const years = ["2026", "2025", "2024", "2023", "2022", "2021", "2020", "2019", "2018"];
-    const hmYearNum = Number(state.chrHmYear) || 2026;
+  function chronicleGroups(mode, sort) {
+    const key = mode + "/" + sort;
+    if (state.chrGroups.has(key)) return state.chrGroups.get(key);
+    const byYear = Object.create(null);
+    for (const entry of state.chrEntries) {
+      if (mode === "curated" && !entry.isCurated) continue;
+      (byYear[entry.year] ||= []).push(entry);
+    }
+    // Sort each direction independently to preserve input order for same-day entries.
+    for (const rows of Object.values(byYear)) {
+      rows.sort((a, b) => sort === "desc" ? b.date.localeCompare(a.date) : a.date.localeCompare(b.date));
+    }
+    state.chrGroups.set(key, byYear);
+    return byYear;
+  }
+
+  let lastHeatmap;
+  function chronicleHeatmap(hmYearNum, lang) {
+    if (lastHeatmap && lastHeatmap.year === hmYearNum && lastHeatmap.lang === lang
+        && lastHeatmap.dates === state.chrDateMap) return lastHeatmap;
     const jan1 = new Date(hmYearNum, 0, 1);
     const gridStart = new Date(hmYearNum, 0, 1 - ((jan1.getDay() + 6) % 7));
     const monthCols = {};
@@ -3121,6 +3174,17 @@
       );
     }
 
+    lastHeatmap = {
+      year: hmYearNum, lang, dates: state.chrDateMap, activeDays, annualTotalEntries,
+      months: monthBtnsHtml.join(""), cells: sqHtml.join(""),
+    };
+    return lastHeatmap;
+  }
+
+  function renderChronicleTab() {
+    ensureChronicleIndex();
+    const years = ["2026", "2025", "2024", "2023", "2022", "2021", "2020", "2019", "2018"];
+    const hmYearNum = Number(state.chrHmYear) || 2026;
     const lang = i18n.getLang();
     const wLabels = lang === "en"
       ? ["Mon", "", "Wed", "", "Fri", "", ""]
@@ -3128,18 +3192,10 @@
       ? ["月", "", "水", "", "金", "", ""]
       : ["一", "", "三", "", "五", "", ""];
 
-    const curatedTotal = state.chrEntries.filter((e) => e.isCurated).length;
+    const { activeDays, annualTotalEntries, months, cells } = chronicleHeatmap(hmYearNum, lang);
+    const curatedTotal = state.chrCuratedTotal;
     const fullTotal = state.chrEntries.length;
-
-    const list = state.chrEntries
-      .filter((e) => (state.chrMode === "curated" ? e.isCurated : true))
-      .sort((a, b) => (state.chrSort === "desc" ? b.date.localeCompare(a.date) : a.date.localeCompare(b.date)));
-
-    const byYear = {};
-    list.forEach((e) => {
-      if (!byYear[e.year]) byYear[e.year] = [];
-      byYear[e.year].push(e);
-    });
+    const byYear = chronicleGroups(state.chrMode, state.chrSort);
     const orderedYears = (state.chrSort === "desc" ? years : [...years].reverse()).filter(
       (y) => byYear[y] && byYear[y].length
     );
@@ -3287,12 +3343,12 @@
         </div>
         <div class="tz-hm-scroll">
           <div class="tz-hm-inner">
-            <div class="tz-hm-months">${monthBtnsHtml.join("")}</div>
+            <div class="tz-hm-months">${months}</div>
             <div class="tz-hm-grid-wrap">
               <div class="tz-hm-w-lbls" aria-hidden="true">
                 ${wLabels.map((w) => `<span>${esc(w)}</span>`).join("")}
               </div>
-              <div class="tz-hm-grid">${sqHtml.join("")}</div>
+              <div class="tz-hm-grid">${cells}</div>
             </div>
           </div>
         </div>
@@ -3865,7 +3921,7 @@
         const ym = chrMonthBtn.dataset.chrMonth;
         const yr = ym.slice(0, 4);
         ensureChronicleIndex();
-        const hasCuratedInMonth = state.chrEntries.some((x) => x.isCurated && x.date.startsWith(ym));
+        const hasCuratedInMonth = state.chrCuratedMonths.has(ym);
         if (!hasCuratedInMonth && state.chrMode === "curated") {
           state.chrMode = "full";
         }
@@ -3886,7 +3942,7 @@
         const dt = chrDateBtn.dataset.chrDate;
         const yr = dt.slice(0, 4);
         ensureChronicleIndex();
-        const hasCuratedOnDate = state.chrEntries.some((x) => x.isCurated && x.date === dt);
+        const hasCuratedOnDate = state.chrDateMap[dt]?.special;
         if (!hasCuratedOnDate) state.chrMode = "full";
         state.chrLimitByYear[yr] = 999;
         state.chrSpotlitDate = dt;
