@@ -1370,6 +1370,13 @@
     totalGrad.appendChild(svgEl("stop", { offset: "100%", "stop-color": "#1a73e8", "stop-opacity": hasOverlay ? "0.06" : (useBarChart ? "0.55" : "0.02") }));
     defs.appendChild(totalGrad);
 
+    if (useBarChart && !hasOverlay && keys.length >= 2) {
+      const trendBgGrad = svgEl("linearGradient", { id: "hv-trend-bg-grad", x1: "0", y1: "0", x2: "0", y2: "1" });
+      trendBgGrad.appendChild(svgEl("stop", { offset: "0%", "stop-color": "#1a73e8", "stop-opacity": "0.16" }));
+      trendBgGrad.appendChild(svgEl("stop", { offset: "100%", "stop-color": "#1a73e8", "stop-opacity": "0.01" }));
+      defs.appendChild(trendBgGrad);
+    }
+
     activeIds.forEach((cid, idx) => {
       const color = memberById.get(cid)?.accent || "#e53935";
       const g = svgEl("linearGradient", { id: `hv-mem-grad-${idx}`, x1: "0", y1: "0", x2: "0", y2: "1" });
@@ -1409,6 +1416,26 @@
     if (useBarChart) {
       const maxTotalBarW = Math.min(48, Math.max(6, slotW * 0.62));
       const barRx = maxTotalBarW >= 14 ? "5" : maxTotalBarW >= 8 ? "3" : "2";
+      // Layer 0: Subtle background trend line & glow behind bars
+      if (!hasOverlay && totalPts.length >= 2) {
+        const bgPath = buildLinePath(totalPts, baseY);
+        if (bgPath.areaD) {
+          svg.appendChild(svgEl("path", { d: bgPath.areaD, fill: "url(#hv-trend-bg-grad)", "pointer-events": "none" }));
+        }
+        if (bgPath.lineD) {
+          svg.appendChild(svgEl("path", {
+            d: bgPath.lineD,
+            fill: "none",
+            stroke: "#1a73e8",
+            "stroke-opacity": "0.34",
+            "stroke-width": "2",
+            "stroke-dasharray": "4 3",
+            "stroke-linecap": "round",
+            "stroke-linejoin": "round",
+            "pointer-events": "none",
+          }));
+        }
+      }
       // Layer 1: Total bars (solid blue when no overlay, soft backdrop when comparing members)
       totalPts.forEach((pt) => {
         if (pt.totalSec <= 0) return;
