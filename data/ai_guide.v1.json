@@ -49,9 +49,9 @@
       "summary": "支援歌名、原唱與成員別名查詢，直接回傳可從開唱秒數自動跳雜談播放的 /m/{videoId}/{startSeconds} 連結，0 D1 查詢、邊緣快取 10 分鐘。"
     },
     {
-      "url": "https://holodocchi.com/data/home-events/index.json",
+      "url": "https://holodocchi.com/data/home-events/active.json",
       "title": "首頁大型企劃活動卡設定索引",
-      "summary": "列出目前登錄於首頁的大型活動 JSON 路徑（如 ホロ鉄千、跨年、新春遊戲祭等），各活動檔內含開播時間、分隊成員、神視點與自動上下架時間窗，可搭配 /ai/v1/today.json 快速查詢活動多視角資訊。"
+      "summary": "列出目前啟用於首頁的大型活動 JSON 路徑（如跨年、新春遊戲祭等，`index.json` 亦同步一致），各活動檔內含開播時間、分隊成員、神視點與自動上下架時間窗，可搭配 /ai/v1/today.json 快速查詢活動多視角資訊。"
     }
   ],
   "excluded_subpage_dirs": ["roboco", "terms", "agents"],
@@ -197,10 +197,10 @@
       "id": "oshi",
       "title": "推し專區 / Oshi Archive",
       "route": "/oshi/",
-      "extra_routes": ["/ayame/", "/robocosan/", "/pekora/", "/subaru/", "/miko/", "/suisei/", "/sora/", "/azki/"],
-      "subpage_dirs": ["oshi", "ayame", "robocosan", "pekora", "subaru", "miko", "suisei", "sora", "azki"],
+      "extra_routes": ["/ayame/", "/robocosan/", "/pekora/", "/subaru/", "/miko/", "/suisei/", "/sora/", "/azki/", "/fubuki/", "/aki/", "/haato/"],
+      "subpage_dirs": ["oshi", "ayame", "robocosan", "pekora", "subaru", "miko", "suisei", "sora", "azki", "fubuki", "aki", "haato"],
       "llms_label": "推し專區 / Oshi Archive",
-      "llms_summary": "成員專屬典藏館，現已開放ロボ子さん、百鬼あやめ、兎田ぺこら、大空スバル、さくらみこ、星街すいせい、ときのそら、AZKi 等 8 位成員專區，支援中文字幕篩選、近期便利貼公佈欄與個人日報。",
+      "llms_summary": "成員專屬典藏館，現已開放ロボ子さん、百鬼あやめ、兎田ぺこら、大空スバル、さくらみこ、星街すいせい、ときのそら、AZKi、白上フブキ、アキ・ローゼンタール、赤井はあと等 11 位成員專區，支援中文字幕篩選、近期便利貼公佈欄與個人日報。",
       "jsonld_summary": "推し專區 Oshi Archive（/oshi/、/ayame/、/robocosan/）：成員專屬典藏館，已開放百鬼組集散地與ロボ子さん電池君充電站",
       "overview": "為特定 Hololive 成員打造的長期主題典藏館，將跨年度繁中字幕直播、歌回、遊戲追劇櫃與成員互動紀錄一次整理完畢。",
       "operations": [

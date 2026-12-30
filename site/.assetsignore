@@ -1,2 +1,13 @@
 .DS_Store
 Thumbs.db
+.git*
+.env*
+.wrangler*
+*.bak
+*.tmp
+*.swp
+*.orig
+*.sqlite*
+*.db
+*.py
+*.sh

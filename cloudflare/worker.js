@@ -686,7 +686,10 @@ async function loadActiveHomeEventsForAi(env, allStreams, origin) {
   if (!env || !env.ASSETS || typeof env.ASSETS.fetch !== "function") return [];
   const nowMs = Date.now();
   try {
-    const idxResp = await env.ASSETS.fetch(new Request(`${origin}/data/home-events/index.json`));
+    let idxResp = await env.ASSETS.fetch(new Request(`${origin}/data/home-events/active.json`));
+    if (!idxResp.ok) {
+      idxResp = await env.ASSETS.fetch(new Request(`${origin}/data/home-events/index.json`));
+    }
     if (!idxResp.ok) return [];
     const idxJson = await idxResp.json();
     const paths = Array.isArray(idxJson?.events) ? idxJson.events : [];
@@ -744,7 +747,30 @@ async function loadActiveHomeEventsForAi(env, allStreams, origin) {
 
       const teams = [];
       const repIds = [];
-      if (ovVid) repIds.push(ovVid);
+      const allIds = [];
+      const claimedIds = new Set();
+      const claimedStaticChannels = new Set();
+      if (cfg.overview?.channel_id) claimedStaticChannels.add(String(cfg.overview.channel_id).trim());
+      if (ovVid) {
+        repIds.push(ovVid);
+        allIds.push(ovVid);
+        claimedIds.add(ovVid);
+      }
+      for (const tm of Array.isArray(cfg.teams) ? cfg.teams : []) {
+        for (const m of Array.isArray(tm?.members) ? tm.members : []) {
+          if (m?.channel_id) claimedStaticChannels.add(String(m.channel_id).trim());
+        }
+      }
+      const matchFromMs = Date.parse(cfg?.match?.from || "");
+      const matchToMs = Date.parse(cfg?.match?.to || "");
+      const anyTerms = (Array.isArray(cfg?.match?.title_any) ? cfg.match.title_any : []).map((s) => String(s).toLowerCase());
+      const exclTerms = (Array.isArray(cfg?.match?.title_exclude) ? cfg.match.title_exclude : []).map((s) => String(s).toLowerCase());
+      const earlySet = new Set(
+        (Array.isArray(cfg?.early_streams) ? cfg.early_streams : [])
+          .map((e) => (typeof e === "string" ? e : String(e?.video_id || "").trim()))
+          .filter(Boolean)
+      );
+
       const teamLayout = (cfg.layouts && cfg.layouts.team) || "primary";
       const ovLayout = (cfg.layouts && cfg.layouts.overview) || "equal";
       for (const tm of Array.isArray(cfg.teams) ? cfg.teams : []) {
@@ -752,13 +778,42 @@ async function loadActiveHomeEventsForAi(env, allStreams, origin) {
         const tmIds = [];
         for (const m of Array.isArray(tm?.members) ? tm.members : []) {
           const vid = resolveMemberVid(m, cfg);
-          if (vid && !tmIds.includes(vid)) tmIds.push(vid);
+          if (vid) {
+            claimedIds.add(vid);
+            if (!tmIds.includes(vid)) tmIds.push(vid);
+            if (!allIds.includes(vid)) allIds.push(vid);
+          }
           members.push({
             name: String(m?.name || ""),
             channel_id: String(m?.channel_id || ""),
             video_id: vid,
             viewer_url: vid ? `${origin}/viewer/?stream=${vid}&ptt=live` : null,
           });
+        }
+        if (tm?.auto_discover === true) {
+          for (const [cid, candidates] of byChannel.entries()) {
+            if (!cid || claimedStaticChannels.has(cid)) continue;
+            for (const st of candidates) {
+              const vid = String(st?.video_id || "").trim();
+              if (!VIEWER_VIDEO_ID_RE.test(vid) || claimedIds.has(vid) || earlySet.has(vid)) continue;
+              const startMs = Date.parse(st?.actual_start || st?.scheduled_start || st?.start_at || "");
+              if (Number.isFinite(matchFromMs) && (!Number.isFinite(startMs) || startMs < matchFromMs)) continue;
+              if (Number.isFinite(matchToMs) && (!Number.isFinite(startMs) || startMs >= matchToMs)) continue;
+              const titleLower = String(st?.title || "").toLowerCase();
+              if (!titleLower || exclTerms.some((t) => t && titleLower.includes(t))) continue;
+              if (anyTerms.length && !anyTerms.some((t) => t && titleLower.includes(t))) continue;
+              claimedIds.add(vid);
+              if (!tmIds.includes(vid)) tmIds.push(vid);
+              if (!allIds.includes(vid)) allIds.push(vid);
+              members.push({
+                name: String(st?.channel_name || cid),
+                channel_id: cid,
+                video_id: vid,
+                viewer_url: `${origin}/viewer/?stream=${vid}&ptt=live`,
+              });
+              break;
+            }
+          }
         }
         if (tmIds.length && !repIds.includes(tmIds[0])) repIds.push(tmIds[0]);
         teams.push({
@@ -774,6 +829,7 @@ async function loadActiveHomeEventsForAi(env, allStreams, origin) {
         });
       }
 
+      const mainComboIds = (cfg.main_mode === "all" ? allIds : repIds).slice(0, Number(cfg?.limits?.desktop) || 16);
       active.push({
         id: String(cfg.id || ""),
         title: String(cfg.title || ""),
@@ -781,8 +837,8 @@ async function loadActiveHomeEventsForAi(env, allStreams, origin) {
         start_at: cfg.start_at || null,
         source_url: cfg.source_url || null,
         overview_god_view: ovObj,
-        overview_plus_reps_viewer_url: repIds.length > 1
-          ? `${origin}/viewer/?streams=${repIds.join(",")}&layout=${ovLayout}&primary=0&audio=0&ptt=live`
+        overview_plus_reps_viewer_url: mainComboIds.length > 1
+          ? `${origin}/viewer/?streams=${mainComboIds.join(",")}&layout=${ovLayout}&primary=0&audio=0&ptt=live`
           : ovObj?.viewer_url || null,
         teams,
       });
@@ -1712,7 +1768,19 @@ export default {
     }
 
     if (!match) {
-      return env.ASSETS.fetch(request);
+      const assetRes = await env.ASSETS.fetch(request);
+      if (url.pathname.startsWith("/data/home-events/") || url.pathname.startsWith("/data/events/")) {
+        const headers = new Headers(assetRes.headers);
+        headers.set("Cache-Control", "no-cache, no-store, must-revalidate");
+        headers.set("CDN-Cache-Control", "no-store");
+        headers.set("Cloudflare-CDN-Cache-Control", "no-store");
+        return new Response(assetRes.body, {
+          status: assetRes.status,
+          statusText: assetRes.statusText,
+          headers,
+        });
+      }
+      return assetRes;
     }
 
     // 2. Stream / Track share page (/m/{videoId} or /m/{videoId}/{sec})

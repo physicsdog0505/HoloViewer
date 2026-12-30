@@ -6,8 +6,12 @@ const path = require("path");
 const hec = require("./site/assets/home-event-cards.js");
 
 const ROOT = __dirname;
-const INDEX_JSON = JSON.parse(
-  fs.readFileSync(path.join(ROOT, "site/data/home-events/index.json"), "utf8")
+const ACTIVE_RAW = fs.readFileSync(path.join(ROOT, "site/data/home-events/active.json"), "utf8");
+const INDEX_RAW = fs.readFileSync(path.join(ROOT, "site/data/home-events/index.json"), "utf8");
+const ACTIVE_JSON = JSON.parse(ACTIVE_RAW);
+const INDEX_JSON = JSON.parse(INDEX_RAW);
+const COUNTDOWN_CFG = JSON.parse(
+  fs.readFileSync(path.join(ROOT, "site/data/home-events/holo-countdown-2026-2027.json"), "utf8")
 );
 const TETSUSEN_CFG = JSON.parse(
   fs.readFileSync(path.join(ROOT, "site/data/home-events/holo-tetsusen-2026.json"), "utf8")
@@ -339,6 +343,161 @@ test("7. Strict CSP check: no inline style/script/event handlers in home-event-c
   assert.ok(!/\.style\./.test(jsSrc), "home-event-cards.js must not mutate .style.* (CSP style-src 'self')");
   assert.ok(!/setAttribute\(\s*["']style["']/.test(jsSrc), "home-event-cards.js must not set style attribute");
   assert.ok(!/innerHTML/.test(jsSrc), "home-event-cards.js must use DOM + textContent, not innerHTML");
+});
+
+test("8. Production active.json & index.json manifest parity and taken-down event isolation", () => {
+  assert.strictEqual(ACTIVE_RAW, INDEX_RAW, "active.json and index.json must remain byte-for-byte identical");
+  assert.strictEqual(ACTIVE_JSON.schema_version, 1);
+  assert.ok(ACTIVE_JSON.events.includes("/data/home-events/holo-countdown-2026-2027.json"));
+  assert.ok(ACTIVE_JSON.events.includes("/data/home-events/holo-newyear-gamefes-2027.json"));
+  assert.ok(!ACTIVE_JSON.events.includes("/data/home-events/holo-tetsusen-2026.json"));
+  assert.strictEqual(hec.validateEventConfig(COUNTDOWN_CFG), true);
+  assert.strictEqual(COUNTDOWN_CFG.main_mode, "all");
+});
+
+test("9. Countdown real config: main_mode=all, 7 views + dynamic new member discovery, official deduplication, mobile max-2 & desktop multi-view", () => {
+  const baseRows = [
+    {
+      video_id: "1hEmuJOxNTI",
+      channel_id: "UCJFZiqLMntJufDCHc6bQixg",
+      channel_name: "hololive ホロライブ - VTuber Group",
+      title: "【年末超特番】ゆくホロくるホロ ＆ COUNTDOWN LIVE 2026▷2027",
+      lifecycle_state: "upcoming",
+      scheduled_start: "2026-12-31T14:30:00+08:00",
+    },
+    {
+      video_id: "WrdbAriAPps",
+      channel_id: "UCJFZiqLMntJufDCHc6bQixg",
+      channel_name: "hololive ホロライブ - VTuber Group",
+      title: "【公式凸待ち】同時視聴！ARスタジオ見守り配信【#年末年始はホロライブと】",
+      lifecycle_state: "upcoming",
+      scheduled_start: "2026-12-31T16:00:00+08:00",
+    },
+    // Extra official-channel stream must NOT be duplicated into member auto-discovery
+    {
+      video_id: "OffExtra123",
+      channel_id: "UCJFZiqLMntJufDCHc6bQixg",
+      channel_name: "hololive ホロライブ - VTuber Group",
+      title: "【告知】ゆくホロくるホロ カウントダウン直前ショート",
+      lifecycle_state: "upcoming",
+      scheduled_start: "2026-12-31T14:00:00+08:00",
+    },
+    {
+      video_id: "s9A381JC2Zw",
+      channel_id: "UCvzGlP9oQwU--Y0r9id_jnA",
+      channel_name: "Subaru Ch. 大空スバル",
+      title: "ゆくホロくるホロ同時視聴会",
+      lifecycle_state: "upcoming",
+      scheduled_start: "2026-12-31T16:45:00+08:00",
+    },
+    {
+      video_id: "wbSkJRAIL78",
+      channel_id: "UCYz_5n-uDuChHtLo7My1HnQ",
+      channel_name: "Kureiji Ollie Ch. hololive-ID",
+      title: "【WATCHALONG - hololive COUNTDOWN LIVE 2026▷2027】",
+      lifecycle_state: "upcoming",
+      scheduled_start: "2026-12-31T21:15:00+08:00",
+    },
+    {
+      video_id: "vWvTw3A_yeU",
+      channel_id: "UCTvHWSfBZgtxE4sILOaurIQ",
+      channel_name: "Vestia Zeta Ch. hololive-ID",
+      title: "【Watchalong】ゆくホロくるホロ ＆ COUNTDOWN LIVE 2026▷2027",
+      lifecycle_state: "upcoming",
+      scheduled_start: "2026-12-31T21:00:00+08:00",
+    },
+    {
+      video_id: "GU3JfKFs9JU",
+      channel_id: "UCjk2nKmHzgH5Xy-C5qYRd5A",
+      channel_name: "Su Ch. 水宮枢 - FLOW GLOW",
+      title: "【雑談＆同時視聴】COUNTDOWN LIVE 2026▷2027",
+      lifecycle_state: "upcoming",
+      scheduled_start: "2026-12-31T21:00:00+08:00",
+    },
+    {
+      video_id: "JmLQzGoZAPs",
+      channel_id: "UCFKOVgVbGmX65RxO3EtH3iw",
+      channel_name: "Lamy Ch. 雪花ラミィ",
+      title: "【年越し同時視聴】カウントダウン一緒に見よう！",
+      lifecycle_state: "upcoming",
+      scheduled_start: "2026-12-31T22:30:00+08:00",
+    },
+  ];
+
+  const st7 = hec.resolveEventState(COUNTDOWN_CFG, baseRows, Date.parse("2026-12-31T13:30:00+08:00"));
+  assert.strictEqual(st7.phase, "pre");
+  const desktop7 = hec.computeMainCombo(COUNTDOWN_CFG, st7, { isMobile: false });
+  assert.strictEqual(desktop7.primary.count, 7);
+  assert.strictEqual(desktop7.primary.ids[0], "1hEmuJOxNTI");
+  assert.strictEqual(new Set(desktop7.primary.ids).size, 7, "All 7 video IDs must be strictly deduplicated");
+  assert.ok(!desktop7.primary.ids.includes("OffExtra123"));
+  assert.ok(desktop7.primary.url.includes("layout=equal&primary=0&audio=0&ptt=live"));
+  assert.ok(desktop7.primaryLayout.url.includes("layout=primary&primary=0&audio=0&ptt=live"));
+
+  // Mobile caps strictly at 2 views (Official Main + 1 selected group representative)
+  const mobile2 = hec.computeMainCombo(COUNTDOWN_CFG, st7, { isMobile: true });
+  assert.strictEqual(mobile2.primary.count, 2);
+  assert.deepStrictEqual(mobile2.primary.ids, ["1hEmuJOxNTI", "WrdbAriAPps"]);
+  const mobileMemberPick = hec.computeMainCombo(COUNTDOWN_CFG, st7, {
+    isMobile: true,
+    mobileOverviewTeamId: "member-watchalong",
+  });
+  assert.strictEqual(mobileMemberPick.primary.count, 2);
+  assert.deepStrictEqual(mobileMemberPick.primary.ids, ["1hEmuJOxNTI", "s9A381JC2Zw"]);
+
+  // Dynamic addition: 2 more members open rooms (including cross-year 2027-01-01 00:15+08:00)
+  const rows9 = [
+    ...baseRows,
+    {
+      video_id: "MikoCnt2026",
+      channel_id: "UC-hM6YJuNYVAmUWxeIr9FeA",
+      channel_name: "Miko Ch. さくらみこ",
+      title: "【年越し同時視聴】ゆくホロくるホロ＆カウントダウン！",
+      lifecycle_state: "live",
+      actual_start: "2026-12-31T20:30:00+08:00",
+    },
+    {
+      video_id: "FbkAfterMid",
+      channel_id: "UCdn5BQ06XqgXoAxIhbqw5Rg",
+      channel_name: "フブキCh。白上フブキ",
+      title: "【2027年越し後夜祭】カウントダウン振り返り同時視聴",
+      lifecycle_state: "live",
+      actual_start: "2027-01-01T00:15:00+08:00",
+    },
+  ];
+  const st9 = hec.resolveEventState(COUNTDOWN_CFG, rows9, Date.parse("2027-01-01T00:20:00+08:00"));
+  assert.strictEqual(st9.phase, "live");
+  const desktop9 = hec.computeMainCombo(COUNTDOWN_CFG, st9, { isMobile: false });
+  assert.strictEqual(desktop9.primary.count, 9);
+  assert.ok(desktop9.primary.ids.includes("MikoCnt2026"));
+  assert.ok(desktop9.primary.ids.includes("FbkAfterMid"));
+});
+
+test("10. Countdown cross-year lifecycle: before show_at -> pre -> live (across midnight 2027-01-01) -> archive -> hidden", () => {
+  assert.strictEqual(
+    hec.resolveEventState(COUNTDOWN_CFG, [], Date.parse("2026-12-30T11:59:59+08:00")).phase,
+    "hidden"
+  );
+  assert.strictEqual(
+    hec.resolveEventState(COUNTDOWN_CFG, [], Date.parse("2026-12-31T14:29:59+08:00")).phase,
+    "pre"
+  );
+  assert.strictEqual(
+    hec.resolveEventState(COUNTDOWN_CFG, [], Date.parse("2026-12-31T14:30:00+08:00")).phase,
+    "live"
+  );
+  assert.strictEqual(
+    hec.resolveEventState(COUNTDOWN_CFG, [], Date.parse("2027-01-01T00:00:00+08:00")).phase,
+    "live"
+  );
+  assert.strictEqual(
+    hec.resolveEventState(COUNTDOWN_CFG, [], Date.parse("2027-01-01T03:00:00+08:00")).phase,
+    "archive"
+  );
+  assert.strictEqual(
+    hec.resolveEventState(COUNTDOWN_CFG, [], Date.parse("2027-01-04T00:00:00+08:00")).phase,
+    "hidden"
+  );
 });
 
 console.log(`\nTotal passed: ${passed}`);

@@ -504,6 +504,92 @@
     };
   }
 
+  function computeMainCombo(cfg, state, options) {
+    const opts = options || {};
+    const mobile = Boolean(opts.isMobile);
+    const isArchive = state.phase === "archive";
+    const limits = (cfg && cfg.limits) || {};
+    const desktopLimit = Number(limits.desktop) || 16;
+    const mobileLimit = Number(limits.mobile) || 2;
+    const dayStr = formatTaipeiDay(cfg && cfg.start_at, cfg && cfg.timezone);
+    const ovId = state.overview && state.overview.resolved ? state.overview.resolved.videoId : null;
+    const availReps = (state.representatives || []).filter((r) => r.member && r.member.resolved.videoId);
+
+    if (mobile) {
+      if (state.overview) {
+        let selectedTeamId = opts.mobileOverviewTeamId || null;
+        const validTeam = availReps.find((r) => r.teamId === selectedTeamId);
+        if (!validTeam) {
+          selectedTeamId = availReps.length ? availReps[0].teamId : null;
+        }
+        const chosenRep = availReps.find((r) => r.teamId === selectedTeamId) || null;
+        const ids = [];
+        if (ovId) ids.push(ovId);
+        if (chosenRep && chosenRep.member) ids.push(chosenRep.member.resolved.videoId);
+        return {
+          primary: buildViewerUrl(ids, {
+            layout: (cfg.layouts && cfg.layouts.overview) || "equal",
+            limit: mobileLimit,
+            isArchive,
+            day: dayStr,
+          }),
+          ovOnly: ovId
+            ? buildViewerUrl([ovId], { limit: 1, isArchive, day: dayStr })
+            : { url: "", count: 0, ids: [], truncated: false },
+          selectedTeamId,
+          availReps,
+        };
+      }
+      const repIds = availReps.slice(0, mobileLimit).map((r) => r.member.resolved.videoId);
+      return {
+        primary: buildViewerUrl(repIds, {
+          layout: (cfg.layouts && cfg.layouts.overview) || "equal",
+          limit: mobileLimit,
+          isArchive,
+          day: dayStr,
+        }),
+        ovOnly: { url: "", count: 0, ids: [], truncated: false },
+        selectedTeamId: null,
+        availReps,
+      };
+    }
+
+    const ids = [];
+    if (ovId) ids.push(ovId);
+    if (cfg && cfg.main_mode === "all") {
+      (state.teams || []).forEach((t) => {
+        (t.members || []).forEach((m) => {
+          if (m && m.resolved && m.resolved.videoId) {
+            ids.push(m.resolved.videoId);
+          }
+        });
+      });
+    } else {
+      availReps.forEach((r) => {
+        if (r.member && r.member.resolved.videoId) {
+          ids.push(r.member.resolved.videoId);
+        }
+      });
+    }
+    const equalRes = buildViewerUrl(ids, {
+      layout: (cfg && cfg.layouts && cfg.layouts.overview) || "equal",
+      limit: desktopLimit,
+      isArchive,
+      day: dayStr,
+    });
+    const primaryRes =
+      ovId && equalRes.count > 1
+        ? buildViewerUrl(ids, {
+            layout: "primary",
+            limit: desktopLimit,
+            isArchive,
+            day: dayStr,
+          })
+        : { url: "", count: 0, ids: [], truncated: false };
+
+    return { primary: equalRes, primaryLayout: primaryRes, availReps };
+  }
+
   function sortActiveEvents(entries) {
     const phaseWeight = (p) => (p === "live" || p === "pre" ? 0 : 1);
     return entries.slice().sort((a, b) => {
@@ -766,89 +852,14 @@
     }
 
     function buildMainComboData(cfg, state, uState) {
-      const isArchive = state.phase === "archive";
-      const limits = cfg.limits || {};
-      const desktopLimit = Number(limits.desktop) || 16;
-      const mobileLimit = Number(limits.mobile) || 2;
-      const dayStr = formatTaipeiDay(cfg.start_at, cfg.timezone);
-      const ovId = state.overview && state.overview.resolved ? state.overview.resolved.videoId : null;
-      const availReps = state.representatives.filter((r) => r.member && r.member.resolved.videoId);
-
-      if (isMobile) {
-        if (state.overview) {
-          let selectedTeamId = uState.mobileOverviewTeamId;
-          const validTeam = availReps.find((r) => r.teamId === selectedTeamId);
-          if (!validTeam) {
-            selectedTeamId = availReps.length ? availReps[0].teamId : null;
-            uState.mobileOverviewTeamId = selectedTeamId;
-          }
-          const chosenRep = availReps.find((r) => r.teamId === selectedTeamId) || null;
-          const ids = [];
-          if (ovId) ids.push(ovId);
-          if (chosenRep && chosenRep.member) ids.push(chosenRep.member.resolved.videoId);
-          return {
-            primary: buildViewerUrl(ids, {
-              layout: (cfg.layouts && cfg.layouts.overview) || "equal",
-              limit: mobileLimit,
-              isArchive,
-              day: dayStr,
-            }),
-            ovOnly: ovId
-              ? buildViewerUrl([ovId], { limit: 1, isArchive, day: dayStr })
-              : { url: "", count: 0, ids: [], truncated: false },
-            selectedTeamId,
-            availReps,
-          };
-        }
-        // Overview is null on mobile: open first up to 2 available reps
-        const repIds = availReps.slice(0, mobileLimit).map((r) => r.member.resolved.videoId);
-        return {
-          primary: buildViewerUrl(repIds, {
-            layout: (cfg.layouts && cfg.layouts.overview) || "equal",
-            limit: mobileLimit,
-            isArchive,
-            day: dayStr,
-          }),
-          ovOnly: { url: "", count: 0, ids: [], truncated: false },
-          selectedTeamId: null,
-          availReps,
-        };
-      }
-
-      const ids = [];
-      if (ovId) ids.push(ovId);
-      if (cfg.main_mode === "all") {
-        (state.teams || []).forEach((t) => {
-          (t.members || []).forEach((m) => {
-            if (m && m.resolved && m.resolved.videoId) {
-              ids.push(m.resolved.videoId);
-            }
-          });
-        });
-      } else {
-        availReps.forEach((r) => {
-          if (r.member && r.member.resolved.videoId) {
-            ids.push(r.member.resolved.videoId);
-          }
-        });
-      }
-      const equalRes = buildViewerUrl(ids, {
-        layout: (cfg.layouts && cfg.layouts.overview) || "equal",
-        limit: desktopLimit,
-        isArchive,
-        day: dayStr,
+      const res = computeMainCombo(cfg, state, {
+        isMobile,
+        mobileOverviewTeamId: uState.mobileOverviewTeamId,
       });
-      const primaryRes =
-        ovId && ids.length > 1
-          ? buildViewerUrl(ids, {
-              layout: "primary",
-              limit: desktopLimit,
-              isArchive,
-              day: dayStr,
-            })
-          : { url: "", count: 0, ids: [], truncated: false };
-
-      return { primary: equalRes, primaryLayout: primaryRes, availReps };
+      if (isMobile && state.overview) {
+        uState.mobileOverviewTeamId = res.selectedTeamId;
+      }
+      return res;
     }
 
     function getMobileTeamSelectedIds(team, uState, mobileLimit) {
@@ -1531,6 +1542,7 @@
     resolveMemberStream,
     resolveEventState,
     buildViewerUrl,
+    computeMainCombo,
     sortActiveEvents,
     paginateTeamMembers,
     statusLabel,

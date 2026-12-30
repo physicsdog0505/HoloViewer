@@ -25,6 +25,23 @@ ALL_14_PAGES = (
     "site/discuss/index.html",
 )
 
+EXTRA_HASH_SYNC_PAGES = (
+    "site/roboco/index.html",
+    "site/sora/index.html",
+    "site/azki/index.html",
+    "site/miko/index.html",
+    "site/suisei/index.html",
+    "site/aki/index.html",
+    "site/haato/index.html",
+    "site/fubuki/index.html",
+    "site/subaru/index.html",
+    "site/pekora/index.html",
+    "site/event/countdown-2026-2027/index.html",
+    "site/glossary/index.html",
+    "site/terms/index.html",
+    "site/404.html",
+)
+
 STANDARD_DOCK_PAGES = tuple(p for p in ALL_14_PAGES if p not in ("site/watchalong-viewer/index.html", "site/m/index.html"))
 DOCK_HREFS = ('href="/"', 'href="/history"', 'href="/m"', 'href="/daily/"', 'href="/ptt-today/"')
 
@@ -33,8 +50,21 @@ DEPLOY_ONLY_ASSET_RE = re.compile(
     r"^(?:assets/oshi/mascots/.+\.svg|assets/talent/.+\.(?:jpg|jpeg|png|webp|svg)|music/v1/og/members/.+)$",
     re.IGNORECASE,
 )
-INLINE_STYLE_RE = re.compile(r'\sstyle\s*=\s*["\']', re.IGNORECASE)
+ALWAYS_VERSIONED_ASSETS = {
+    "assets/shared-shell.css",
+    "assets/app.css",
+    "assets/home-event-cards.js",
+    "assets/viewer-standalone.css",
+    "assets/vod-member-chats.js",
+    "assets/event-hub.css",
+    "assets/event-hub-core.js",
+    "assets/event-hub.js",
+    "assets/countdown-watchalong.js",
+}
 SCRIPT_TAG_RE = re.compile(r"<script\b([^>]*)>([\s\S]*?)</script>", re.IGNORECASE)
+
+
+INLINE_STYLE_RE = re.compile(r'\sstyle\s*=\s*["\']', re.IGNORECASE)
 
 
 def asset_hash8(path: Path) -> str:
@@ -46,7 +76,7 @@ def audit_and_sync(repo: Path, *, check_only: bool) -> dict[str, int]:
     updated_pages = 0
     checked_assets = 0
 
-    for rel in (*ALL_14_PAGES, "site/roboco/index.html"):
+    for rel in (*ALL_14_PAGES, *EXTRA_HASH_SYNC_PAGES):
         page_path = repo / rel
         if not page_path.is_file():
             errors.append(f"Missing page: {rel}")
@@ -91,7 +121,9 @@ def audit_and_sync(repo: Path, *, check_only: bool) -> dict[str, int]:
                 errors.append(f"[BROKEN-ASSET] {rel} references missing file {raw_asset}")
                 return match.group(0)
             checked_assets += 1
-            if not has_v or disk_path.suffix.lower() not in (".js", ".css"):
+            if disk_path.suffix.lower() not in (".js", ".css"):
+                return match.group(0)
+            if not has_v and logical not in ALWAYS_VERSIONED_ASSETS:
                 return match.group(0)
             expected_v = asset_hash8(disk_path)
             if old_v != expected_v:

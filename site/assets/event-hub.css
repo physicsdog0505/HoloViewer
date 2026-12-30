@@ -455,6 +455,39 @@ body.event-page {
   border: 1px solid var(--ev-warn-border);
 }
 
+.event-badge-official {
+  background: var(--ev-surface-alt);
+  color: var(--ev-accent);
+  border: 1px solid var(--ev-accent);
+}
+
+.event-badge-live {
+  background: var(--ev-live-bg);
+  color: var(--ev-live-text);
+  border: 1px solid var(--ev-live-border);
+}
+
+.event-badge-waiting {
+  background: var(--ev-ok-bg);
+  color: var(--ev-text);
+  border: 1px solid var(--ev-ok-border);
+}
+
+.event-badge-ended {
+  background: var(--ev-surface-alt);
+  color: var(--ev-muted);
+  border: 1px solid var(--ev-border);
+}
+
+.event-stream-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 2px;
+}
+
 .event-stream-title {
   margin: 0;
   font-size: 0.93rem;

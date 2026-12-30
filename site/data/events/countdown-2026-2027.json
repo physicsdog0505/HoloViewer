@@ -2,8 +2,9 @@
   "schema_version": 1,
   "kind": "holodocchi.event",
   "event_id": "countdown-2026-2027",
+  "event_type": "countdown",
   "title": "ゆくホロくるホロ ＆ COUNTDOWN LIVE 2026▷2027",
-  "subtitle": "2026/12/31 連續 12 小時免費跨年特番＋COUNTDOWN LIVE・自動彙整成員跨年同時視聽與倒數台",
+  "subtitle": "2026/12/31 連續 12 小時免費跨年特番＋COUNTDOWN LIVE・官方節目表與成員跨年同時視聽自動彙整",
   "hashtags": [
     "ゆくホロくるホロ2026",
     "holocountdown2026",
@@ -13,11 +14,48 @@
   "main_start_at": "2026-12-31T14:30:00+08:00",
   "main_end_at": "2027-01-01T03:00:00+08:00",
   "home_banner_until": "2027-01-04T00:00:00+08:00",
+  "official_main_video_id": "1hEmuJOxNTI",
+  "official_channels": [
+    "UCJFZiqLMntJufDCHc6bQixg",
+    "UCozx5csNhCx1wsVq3SZVkBQ"
+  ],
+  "official_streams": [
+    {
+      "video_id": "1hEmuJOxNTI",
+      "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "role": "official_main",
+      "badge": "官方跨年主台",
+      "start_at": "2026-12-31T14:30:00+08:00",
+      "title": "【年末超特番】ゆくホロくるホロ ＆ COUNTDOWN LIVE 2026▷2027【#年末年始はホロライブと】"
+    },
+    {
+      "video_id": "WrdbAriAPps",
+      "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "role": "official_ar",
+      "badge": "官方 AR 見守台",
+      "start_at": "2026-12-31T16:00:00+08:00",
+      "title": "【公式凸待ち】同時視聴！ARスタジオ見守り配信【#年末年始はホロライブと】"
+    }
+  ],
   "official_sources": [
-    "https://www.youtube.com/watch?v=1hEmuJOxNTI",
-    "https://www.youtube.com/watch?v=WrdbAriAPps",
-    "https://hololive.hololivepro.com/news/20261120-02-87/",
-    "https://cover-corp.com/news/detail/20261120-02"
+    {
+      "label": "官方主台待機室",
+      "url": "https://www.youtube.com/watch?v=1hEmuJOxNTI"
+    },
+    {
+      "label": "官方 AR 攝影棚見守台",
+      "url": "https://www.youtube.com/watch?v=WrdbAriAPps"
+    },
+    {
+      "label": "Hololive 官方公告",
+      "url": "https://hololive.hololivepro.com/news/20261120-02-87/"
+    },
+    {
+      "label": "COVER 官方新聞稿",
+      "url": "https://cover-corp.com/news/detail/20261120-02"
+    }
   ],
   "verified_at": "2026-12-30",
   "teams": [
@@ -31,7 +69,7 @@
     },
     {
       "team_id": "watchalong",
-      "name": "已排定同時視聽",
+      "name": "已排定個人同時視聽成員",
       "channel_ids": [
         "UCvzGlP9oQwU--Y0r9id_jnA",
         "UCYz_5n-uDuChHtLo7My1HnQ"
@@ -39,7 +77,7 @@
     },
     {
       "team_id": "jp-cast",
-      "name": "JP / DEV_IS 特番出演",
+      "name": "JP / DEV_IS 官方特番出演名單",
       "channel_ids": [
         "UCFTLzh12_nrtzqBPsTCqenA",
         "UCQ0UDLQCjY0rmuxCDE38FGg",
@@ -76,7 +114,7 @@
     },
     {
       "team_id": "en-id-cast",
-      "name": "EN / ID 特番出演",
+      "name": "EN / ID 官方特番出演名單",
       "channel_ids": [
         "UC727SQYUvx5pDDGQpTICNWg",
         "UCTvHWSfBZgtxE4sILOaurIQ",
@@ -98,12 +136,11 @@
       "name": "14:30 開播｜年末ホロライブ ～ゆくホロくるホロ 2026▷2027～",
       "order": 1,
       "start_at": "2026-12-31T14:30:00+08:00",
+      "official_video_ids": [
+        "1hEmuJOxNTI"
+      ],
       "channel_ids": [
         "UCJFZiqLMntJufDCHc6bQixg"
-      ],
-      "practice_keywords": [
-        "ゆくホロ",
-        "くるホロ"
       ]
     },
     {
@@ -111,6 +148,9 @@
       "name": "14:52｜hololive music gallery 2026 supported by Google Play",
       "order": 2,
       "start_at": "2026-12-31T14:52:00+08:00",
+      "official_video_ids": [
+        "1hEmuJOxNTI"
+      ],
       "channel_ids": [
         "UCFTLzh12_nrtzqBPsTCqenA",
         "UCQ0UDLQCjY0rmuxCDE38FGg",
@@ -118,9 +158,6 @@
         "UC1iA6_NT4mtAcIII6ygrvCw",
         "UCuI_opAVX6qbxZY-a-AxFuQ",
         "UCGzTVXqMQHa4AgJVJIVvtDQ"
-      ],
-      "practice_keywords": [
-        "music gallery"
       ]
     },
     {
@@ -128,15 +165,13 @@
       "name": "16:00｜ホロライブ感謝祭 勝手にベストオブサンクス（同步開播：AR スタジオ見守り配信）",
       "order": 3,
       "start_at": "2026-12-31T16:00:00+08:00",
+      "official_video_ids": [
+        "1hEmuJOxNTI",
+        "WrdbAriAPps"
+      ],
       "channel_ids": [
         "UCJFZiqLMntJufDCHc6bQixg",
         "UCozx5csNhCx1wsVq3SZVkBQ"
-      ],
-      "practice_keywords": [
-        "arスタジオ見守り",
-        "同時視聴",
-        "同時視聽",
-        "watchalong"
       ]
     },
     {
@@ -144,6 +179,9 @@
       "name": "16:30 / 18:32｜One Shot, One Story",
       "order": 4,
       "start_at": "2026-12-31T16:30:00+08:00",
+      "official_video_ids": [
+        "1hEmuJOxNTI"
+      ],
       "channel_ids": [
         "UCMwGHR0BTZuLsmjY_NT5Pwg",
         "UCmbs8T6MWqUHP1tIQvSgKrg",
@@ -151,9 +189,6 @@
         "UC_sFNM0z0MWm9A6WlKPuMMg",
         "UCDHABijvPBnJm7F-KlNME3w",
         "UCvN5h1ShZtc7nly3pezRayg"
-      ],
-      "practice_keywords": [
-        "one shot"
       ]
     },
     {
@@ -161,6 +196,9 @@
       "name": "16:51｜先輩に学べ！ ホロ配信マニュアル〜新人研修編〜",
       "order": 5,
       "start_at": "2026-12-31T16:51:00+08:00",
+      "official_video_ids": [
+        "1hEmuJOxNTI"
+      ],
       "channel_ids": [
         "UCvaTdHTWBGv3MKj3KVqJVCw",
         "UCFKOVgVbGmX65RxO3EtH3iw",
@@ -170,9 +208,6 @@
         "UCROQtXcp2loQEmvpe5rhJzQ",
         "UCy9mgxB8pn2C4aNK_MPthDQ",
         "UCSjQDxud2HkAO2DVD3lwxmw"
-      ],
-      "practice_keywords": [
-        "配信マニュアル"
       ]
     },
     {
@@ -180,14 +215,13 @@
       "name": "17:39｜あやふぶみの年末年始に見るべし！ アニメプレゼン！",
       "order": 6,
       "start_at": "2026-12-31T17:39:00+08:00",
+      "official_video_ids": [
+        "1hEmuJOxNTI"
+      ],
       "channel_ids": [
         "UCdn5BQ06XqgXoAxIhbqw5Rg",
         "UC7fk0CB07ly8oSl0aqKkqFg",
         "UCp-5t9SrOQwXMU7iIjQfARg"
-      ],
-      "practice_keywords": [
-        "あやふぶみ",
-        "アニメプレゼン"
       ]
     },
     {
@@ -195,6 +229,9 @@
       "name": "18:51｜因縁に決着！ 鷹嶺ルイ軍 vs 常闇トワ軍 ホロパーク大合戦",
       "order": 7,
       "start_at": "2026-12-31T18:51:00+08:00",
+      "official_video_ids": [
+        "1hEmuJOxNTI"
+      ],
       "channel_ids": [
         "UC-hM6YJuNYVAmUWxeIr9FeA",
         "UC1suqwovbL1kzsoaZgFZLKg",
@@ -204,9 +241,6 @@
         "UCs9_O1tRPMQTHQ-N_L6FU2g",
         "UC9LSiN9hXI55svYEBrrK-tw",
         "UCKMWFR6lAstLa7Vbf5dH7ig"
-      ],
-      "practice_keywords": [
-        "ホロパーク大合戦"
       ]
     },
     {
@@ -214,6 +248,9 @@
       "name": "19:49｜ホロライブ・ミステリーキッチン〜穴埋めレシピを攻略せよ！〜",
       "order": 8,
       "start_at": "2026-12-31T19:49:00+08:00",
+      "official_video_ids": [
+        "1hEmuJOxNTI"
+      ],
       "channel_ids": [
         "UCvzGlP9oQwU--Y0r9id_jnA",
         "UC1DCedRgGHBdm81E1llLhOQ",
@@ -222,9 +259,6 @@
         "UCK9V2B22uJYu3N7eR_BT9QA",
         "UCtyWhCj3AqKh2dXctLkDtng",
         "UCjk2nKmHzgH5Xy-C5qYRd5A"
-      ],
-      "practice_keywords": [
-        "ミステリーキッチン"
       ]
     },
     {
@@ -232,14 +266,11 @@
       "name": "21:30｜hololive production COUNTDOWN LIVE 2026▷2027（全編免費・含 2026 最佳歌曲決選投票）",
       "order": 9,
       "start_at": "2026-12-31T21:30:00+08:00",
+      "official_video_ids": [
+        "1hEmuJOxNTI"
+      ],
       "channel_ids": [
         "UCJFZiqLMntJufDCHc6bQixg"
-      ],
-      "practice_keywords": [
-        "カウントダウン",
-        "countdown",
-        "年越し",
-        "跨年"
       ]
     },
     {
@@ -247,6 +278,9 @@
       "name": "23:40｜大人のもう1本グランプリ（00:40 JST）",
       "order": 10,
       "start_at": "2026-12-31T23:40:00+08:00",
+      "official_video_ids": [
+        "1hEmuJOxNTI"
+      ],
       "channel_ids": [
         "UCQ0UDLQCjY0rmuxCDE38FGg",
         "UCL_qhgtOy0dy1Agp8vkySQg",
@@ -254,28 +288,24 @@
         "UCtyWhCj3AqKh2dXctLkDtng",
         "UCdXAk5MpyLD8594lm_OvtGQ",
         "UCGzTVXqMQHa4AgJVJIVvtDQ"
-      ],
-      "practice_keywords": [
-        "もう1本グランプリ"
       ]
     }
   ],
-  "practice_rules": {
-    "title_keywords": [
+  "watchalong_window": {
+    "from": "2026-12-31T12:00:00+08:00",
+    "to": "2027-01-01T04:00:00+08:00"
+  },
+  "watchalong_rules": {
+    "keywords": [
       "ゆくホロ",
       "くるホロ",
       "カウントダウン",
-      "COUNTDOWN",
+      "countdown",
       "年越し",
-      "跨年"
-    ],
-    "event_keywords": [
-      "ゆくホロ",
-      "くるホロ",
-      "カウントダウン",
-      "COUNTDOWN",
-      "年越し",
-      "跨年"
+      "跨年",
+      "同時視聴",
+      "同時視聽",
+      "watchalong"
     ],
     "hashtags": [
       "ゆくホロくるホロ2026",
@@ -292,7 +322,8 @@
     ]
   },
   "streams": {
-    "practice": [
+    "practice": [],
+    "watchalong": [
       "s9A381JC2Zw",
       "wbSkJRAIL78"
     ],
