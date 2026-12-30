@@ -47,8 +47,11 @@ class DailyDigestRelatedClipsFrontendTests(unittest.TestCase):
     def test_default_surface_is_top_three_and_expands_rest(self):
         self.assertIn("clips.slice(0,3)", self.js)
         self.assertIn("clips.slice(3)", self.js)
-        self.assertIn("'查看全部 '+String(clips.length)+' 支'", self.js)
-        self.assertIn("'精華剪輯'", self.js)
+        self.assertIn("tr('viewAllClips',{n:clips.length})", self.js)
+        self.assertIn("tr('relatedClips')", self.js)
+        i18n = (ROOT / "site" / "assets" / "daily-digest-i18n.js").read_text(encoding="utf-8")
+        self.assertIn('viewAllClips: "查看全部 {n} 支"', i18n)
+        self.assertIn('relatedClips: "精華剪輯"', i18n)
         self.assertNotIn("'相關烤肉'", self.js)
 
     def test_external_clip_links_are_isolated(self):
@@ -99,7 +102,7 @@ class DailyDigestRelatedClipsFrontendTests(unittest.TestCase):
         self.assertIn('href="/daily/" class="active" aria-current="page"', self.daily_html)
 
     def test_ptt_and_viewer_sidebars_include_daily_digest(self):
-        daily_link = '<a href="/daily/"><span class="rail-icon">報</span><span class="rail-label">Docchi News</span></a>'
+        daily_link = '<a href="/daily/"><span class="rail-icon">News</span><span class="rail-label">Docchi News</span></a>'
         self.assertIn(daily_link, self.ptt_html)
         self.assertIn(daily_link, self.viewer_html)
         self.assertIn('<a href="/daily/">Docchi News</a>', self.ptt_html)

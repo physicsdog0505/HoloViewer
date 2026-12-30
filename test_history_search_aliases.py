@@ -72,7 +72,7 @@ console.log(JSON.stringify({{
     def test_schema_and_current_seed_coverage(self):
         self.assertEqual(self.data["schema_version"], 1)
         self.assertEqual(self.data["dataset"], "holodocchi-member-aliases-v1")
-        self.assertEqual(len(self.members), 69)
+        self.assertEqual(len(self.members), 81)
         self.assertGreaterEqual(sum(len(m.get("aliases", [])) for m in self.members), 390)
 
     def test_no_strong_alias_collision(self):

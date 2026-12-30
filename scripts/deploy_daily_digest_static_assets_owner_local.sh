@@ -11,7 +11,7 @@ sha256_file(){ if command -v shasum >/dev/null 2>&1; then shasum -a 256 "$1"|awk
 require_hex(){ value="$1"; length="$2"; [ "${#value}" -eq "$length" ]||fail "invalid hexadecimal length"; case "$value" in *[!0-9a-f]*) fail "expected lowercase hexadecimal";; esac; }
 
 current_version(){
-  tmp="$(mktemp /private/tmp/daily-digest-static-status.XXXXXX)"
+  tmp="$(mktemp ${TMPDIR:-/tmp}/daily-digest-static-status.XXXXXX)"
   if npx --yes wrangler deployments status --config "$WRANGLER_CONFIG" --name "$WORKER_NAME" >"$tmp" 2>&1; then
     awk '/Version\(s\):/{print $3; exit}' "$tmp"
   else
@@ -24,7 +24,7 @@ preserve_live_related_clips(){
   root="$ASSET_ROOT/data/daily-digest/months"
   [ -d "$root" ]||fail "month shard root missing"
 
-  tmp="$(mktemp -d /private/tmp/daily-digest-static-preserve.XXXXXX)"
+  tmp="$(mktemp -d ${TMPDIR:-/tmp}/daily-digest-static-preserve.XXXXXX)"
   find "$root" -type f -name '*.json' >"$tmp/months"
 
   while IFS= read -r month_file; do
@@ -115,7 +115,7 @@ verify_candidate(){
 }
 
 readback(){
-  tmp="$(mktemp -d /private/tmp/daily-digest-static-readback.XXXXXX)"
+  tmp="$(mktemp -d ${TMPDIR:-/tmp}/daily-digest-static-readback.XXXXXX)"
 
   find "$ASSET_ROOT/data/daily-digest/months" -type f -name '*.json' | while read -r file; do
     rel="${file#$ASSET_ROOT/}"

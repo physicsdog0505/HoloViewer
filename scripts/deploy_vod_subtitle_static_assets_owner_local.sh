@@ -60,7 +60,7 @@ case "$mode" in
   [ "$#" -eq 2 ]||fail "usage: $0 smoke INDEX_SHA256"
   require_hex "$2" 64
   repo_root="$(CDPATH= cd -- "$(dirname "$0")/.." && pwd)"
-  tmp="$(mktemp /private/tmp/vod-subtitle-index.XXXXXX)"
+  tmp="$(mktemp ${TMPDIR:-/tmp}/vod-subtitle-index.XXXXXX)"
   curl -fsS --max-time 30 "$LIVE_ORIGIN/data/subtitles/index.json" -o "$tmp"
   [ "$(sha256_file "$tmp")" = "$2" ]||fail "deployed availability index hash mismatch"
   curl -fsS --max-time 30 "$LIVE_ORIGIN/data/subtitles/catalog.json" -o "$tmp"
