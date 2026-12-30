@@ -139,6 +139,10 @@
       if (!query) {
         return true;
       }
+      const cache = opts && opts.searchTextCache;
+      if (cache && cache.has(term)) {
+        return cache.get(term).indexOf(query) !== -1;
+      }
       const memberTexts = [];
       if (memberMap && mKeys.length > 0) {
         for (let i = 0; i < mKeys.length; i += 1) {
@@ -157,6 +161,9 @@
         term.origin_zh || "",
         memberTexts.join(" ")
       ].join(" "));
+      if (cache) {
+        cache.set(term, haystack);
+      }
       return haystack.indexOf(query) !== -1;
     });
   }

@@ -10,7 +10,7 @@
     terms: [],
     matcherIndex: [],
     loaded: false,
-    lastLessonId: ""
+    lastMatch: null
   };
 
   function el(tag, className, text) {
@@ -91,15 +91,19 @@
     const subPanel = document.getElementById("lessonSubtitlePanel");
     const studyPanel = document.getElementById("lessonStudyPanel");
 
-    const byId = lessonId ? core.findTermsForLesson(state.terms, lessonId) : [];
-    const seen = new Set(byId.map(function (t) { return t.term_id; }));
-    const combined = byId.slice();
-
     const textPool = [
       topTitleEl ? topTitleEl.textContent : "",
       subPanel ? subPanel.textContent : "",
       studyPanel ? studyPanel.textContent : ""
     ].join(" ");
+    let box = document.getElementById("learnLessonGlossaryStrip");
+    const last = state.lastMatch;
+    if (last && last.lessonId === lessonId && last.textPool === textPool && last.box === box) {
+      return;
+    }
+
+    const combined = lessonId ? core.findTermsForLesson(state.terms, lessonId) : [];
+    const seen = new Set(combined.map(function (t) { return t.term_id; }));
     const textHits = core.matchSubtitleText(textPool, state.matcherIndex, 6);
     textHits.forEach(function (term) {
       if (!seen.has(term.term_id)) {
@@ -108,8 +112,8 @@
       }
     });
 
-    let box = document.getElementById("learnLessonGlossaryStrip");
     if (combined.length === 0) {
+      state.lastMatch = { lessonId, textPool, box };
       if (box) {
         box.hidden = true;
       }
@@ -134,7 +138,7 @@
     const chips = box.querySelector(".learn-glossary-chips");
     renderChips(chips, combined.slice(0, 8));
     box.hidden = false;
-    state.lastLessonId = lessonId;
+    state.lastMatch = { lessonId, textPool, box };
   }
 
   function init() {

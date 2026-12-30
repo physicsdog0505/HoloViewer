@@ -74,6 +74,10 @@
       if (!query) {
         return true;
       }
+      const cache = opts && opts.searchTextCache;
+      if (cache && cache.has(unit)) {
+        return cache.get(unit).indexOf(query) !== -1;
+      }
       const haystack = [
         unit.badge,
         unit.week_badge || "",
@@ -84,6 +88,9 @@
         Array.isArray(unit.grammar_focus) ? unit.grammar_focus.join(" ") : "",
         Array.isArray(unit.featured_members) ? unit.featured_members.join(" ") : ""
       ].join(" ").toLowerCase();
+      if (cache) {
+        cache.set(unit, haystack);
+      }
       return haystack.indexOf(query) !== -1;
     });
   }

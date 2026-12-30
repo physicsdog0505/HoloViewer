@@ -5,6 +5,10 @@
   const assetCfg = Core.resolveTextbookAssetConfig(window.HOLOVIEWER_CONFIG || {}, window.location);
   const STORAGE_KEY = "holodocchi_textbook_progress_v1";
 
+  // The loaded catalog is immutable. Keep derived data local to this page.
+  const searchTextCache = new WeakMap();
+  const catalogCards = new WeakMap();
+
   const state = {
     indexData: null,
     level: "all",
@@ -353,6 +357,12 @@
   }
 
   function buildUnitCatalogCard(unit) {
+    const saved = state.progress[unit.id];
+    const cached = catalogCards.get(unit);
+    // saveProgress replaces the record for the completed unit.
+    if (cached && cached.saved === saved) {
+      return cached.card;
+    }
     const card = el("button", "tb-unit-card");
     card.type = "button";
     card.addEventListener("click", function () {
@@ -371,7 +381,6 @@
     }
     top.appendChild(leftMeta);
 
-    const saved = state.progress[unit.id];
     if (saved && saved.completed) {
       top.appendChild(el("span", "tb-done-tag", "✓ 測驗 " + saved.correct + "/" + saved.total));
     }
@@ -393,6 +402,7 @@
     footer.appendChild(el("span", "", unit.vocab_count + " 單字" + lpPart + "・" + unit.pattern_count + " 句型・" + unit.quiz_count + " 測驗"));
     footer.appendChild(el("span", "", "約 " + unit.estimated_minutes + " 分鐘"));
     card.appendChild(footer);
+    catalogCards.set(unit, { card, saved });
     return card;
   }
 
@@ -403,6 +413,7 @@
     const units = Core.filterUnits(state.indexData.units, {
       level: state.level,
       week: state.week,
+      searchTextCache,
       query: state.query
     });
     clearNode(els.catalogGrid);
@@ -612,20 +623,22 @@
     const grid = el("div", "tb-lp-grid");
     sec.appendChild(grid);
 
-    const categories = ["all"];
+    const byCategory = new Map([["all", phrases]]);
     phrases.forEach(function (p) {
-      if (p.category && categories.indexOf(p.category) === -1) {
-        categories.push(p.category);
+      if (!p.category || p.category === "all") {
+        return;
       }
+      if (!byCategory.has(p.category)) {
+        byCategory.set(p.category, []);
+      }
+      byCategory.get(p.category).push(p);
     });
-    if (categories.indexOf(state.lpCategory) === -1) {
+    if (!byCategory.has(state.lpCategory)) {
       state.lpCategory = "all";
     }
 
     function getVisiblePhrases() {
-      return phrases.filter(function (p) {
-        return state.lpCategory === "all" || p.category === state.lpCategory;
-      });
+      return byCategory.get(state.lpCategory) || [];
     }
 
     function startContinuousPlay() {
@@ -724,13 +737,11 @@
 
     function drawCats() {
       clearNode(catsRow);
-      if (categories.length <= 2) {
+      if (byCategory.size <= 2) {
         return;
       }
-      categories.forEach(function (cat) {
-        const count = cat === "all"
-          ? phrases.length
-          : phrases.filter(function (p) { return p.category === cat; }).length;
+      byCategory.forEach(function (items, cat) {
+        const count = items.length;
         const label = (cat === "all" ? "全部情境" : cat) + " (" + count + ")";
         const pill = el("button", "tb-pill" + (state.lpCategory === cat ? " active" : ""), label);
         pill.type = "button";
