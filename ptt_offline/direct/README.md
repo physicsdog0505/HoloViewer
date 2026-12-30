@@ -101,3 +101,36 @@ window.
 * To reverse, disable `PTT_DIRECT_READ`, stop only this new loop and restore the
   prior frontend assets if reverting timing. Leave the optional table intact.
   The original Publisher requires no rollback.
+
+## Optional unchanged snapshot check (offline first)
+
+This option only applies to the direct snapshot trial. It has no effect on the
+canonical Publisher, API, frontend polling, SQL schema or scheduled intervals.
+Run the following with an approved local seed and read-only inputs. It does
+not contact D1 or write receipts.
+
+```sh
+python3 -B -m ptt_offline.direct.publish \
+  --source "$COLLECTOR_DB" --state-dir "$PUBLISHER_STATE_DIR" \
+  --seed "$PUBLIC_EXPORT" --cycles 12 --coalesce-unchanged
+```
+
+Count `would_send` and `would_skip` lines. Offline projections assume successful
+writes. In send mode only a confirmed upload can suppress a later identical
+payload, including order and the pagination flag. A different payload is sent
+on its usual tick. No receipt persists between runs. Use one exclusive writer
+for the destination. The first tick, Taipei date change, source regression,
+and a previous source observation aged at least 240s force another upload
+if the existing source and publication gates pass. Failed uploads stop the run.
+
+The target heartbeat for identical data is 60s with less than 1s scheduling
+tolerance. The Worker still rejects a snapshot older than 90s or a source
+observation older than 300s. Skipped ticks leave less slack for delays or an
+outage. Compare canonical fallback traffic, D1 reads and writes, errors, and
+freshness against the unmodified trial before adoption. A delayed refresh can
+raise fallback reads. Remove the option on the next authorized run to restore
+per-tick uploads. Do not enable a new trial solely to obtain these savings.
+
+```sh
+python3 -B -m unittest ptt_offline.test_direct_publish ptt_offline.test_direct_coalesce
+```

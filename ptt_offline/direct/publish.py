@@ -212,19 +212,44 @@ def upload(ms, checked_ms, body):
         conn.close()
 
 
+def can_reuse(last_ack, now, checked_ms, body):
+    """Keep the previous confirmed row only within both Worker freshness limits."""
+    if last_ack is None:
+        return False
+    sent_at, source_ms, previous = last_ack
+    elapsed = (now - sent_at).total_seconds()
+    # Worker rejects rows after 90s and source observations after 300s.
+    # Target a 60s heartbeat, allowing <1s of scheduler jitter.
+    return (0 < elapsed < 61 - period(now) and
+            now.astimezone(TPE).date() == sent_at.astimezone(TPE).date() and
+            source_ms <= checked_ms and
+            int(now.timestamp() * 1000) - source_ms < (SOURCE_MAX_AGE_SECONDS - 60) * 1000 and
+            body == previous)
+
+
 def run(args):
     seed = json.loads(args.seed.read_text(encoding='utf8'))
+    last_ack = None
     for index in range(args.cycles):
         now = datetime.now(timezone.utc)
         with closing(open_source(args.source)) as db:
             db.execute('BEGIN')
             rows, more, checked_ms, more_day = build(db, args.state_dir, seed, now)
         body = pack(rows, more)
-        if args.send:
+        mode = 'offline'
+        if args.send or args.coalesce_unchanged:
             if (datetime.now(timezone.utc) - now).total_seconds() >= period(now):
                 raise RuntimeError('snapshot build exceeded interval')
-            upload(int(now.timestamp() * 1000), checked_ms, body)
-        print(json.dumps({'mode': 'sent' if args.send else 'offline',
+            if args.coalesce_unchanged and can_reuse(last_ack, now, checked_ms, body):
+                mode = 'unchanged' if args.send else 'would_skip'
+            else:
+                if args.send:
+                    upload(int(now.timestamp() * 1000), checked_ms, body)
+                mode = 'sent' if args.send else 'would_send'
+                # Offline projections live only in this loop and never authorize a send.
+                if args.coalesce_unchanged:
+                    last_ack = (now, checked_ms, body)
+        print(json.dumps({'mode': mode,
                           'bytes': len(body.encode()), 'candidates': len(rows),
                           'visible_max': min(1_000, len(rows)),
                           'source_checked_ms': checked_ms,
@@ -242,6 +267,8 @@ def main():
         parser.add_argument('--' + name, type=Path, required=True)
     parser.add_argument('--cycles', type=int, default=1)
     parser.add_argument('--send', action='store_true')
+    parser.add_argument('--coalesce-unchanged', action='store_true',
+                        help='Skip identical confirmed snapshots for less than 60s within this run')
     args = parser.parse_args()
     if not 1 <= args.cycles <= 3_240:
         parser.error('cycles must be 1..3240')
