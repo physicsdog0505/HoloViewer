@@ -421,7 +421,30 @@ let multiPlaybackIntent=null;
 let subtitleOverlayDirty=false;
 let viewerReadyForPlayers=false;
 let settingsTouchedByUser=false;
-let equalAudioAll=false;
+const NAV_MIX_STORAGE_KEY='holodocchi-viewer-nav-mix';
+function currentStreamsMixKey(){
+ return streams.map(s=>s.videoId).filter(Boolean).sort().join(',');
+}
+function saveNavMixState(mixOn){
+ try{
+  const key=currentStreamsMixKey();
+  if(!key||streams.length<2)return;
+  sessionStorage.setItem(NAV_MIX_STORAGE_KEY,JSON.stringify({key,mixAll:Boolean(mixOn),ts:Date.now()}));
+ }catch{}
+}
+function loadRestoredNavMixState(){
+ try{
+  const key=currentStreamsMixKey();
+  if(!key||streams.length<2)return false;
+  const raw=sessionStorage.getItem(NAV_MIX_STORAGE_KEY);
+  if(!raw)return false;
+  const parsed=JSON.parse(raw);
+  if(!parsed||parsed.key!==key)return false;
+  if(Date.now()-Number(parsed.ts||0)>120000)return false;
+  return Boolean(parsed.mixAll);
+ }catch{return false}
+}
+let equalAudioAll=loadRestoredNavMixState();
 const equalAudioMutedIds=new Set();
 let collabAutoSyncEnabled=false;
 let lockedIndex=workspaceLayout==='focus'?primaryIndex:null;
@@ -5246,6 +5269,8 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
    const g24Active=Boolean(layout==='grid24'&&grid24Controller?.isActive?.());
    const g24Preset=g24Active?(grid24Controller?.getActivePreset?.()||'auto'):null;
    const g24MainVid=g24Active?(grid24Controller?.getMainVideoId?.()||null):null;
+   const soloVideoIds=(raw.tracks||[]).filter(t=>Boolean(t.solo)).map(t=>t.videoId);
+   const soloActive=soloVideoIds.length>0;
    return {
     layout:raw.layout,
     watch_mode:watchMode,
@@ -5254,7 +5279,9 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
     grid24_main_video_id:g24MainVid,
     available_layouts:VIEWER_AVAILABLE_LAYOUTS,
     master_volume:raw.master,
-    mix_all:Boolean(raw.mixAll),
+    mix_all:Boolean(raw.mixAll)&&!soloActive,
+    solo_active:soloActive,
+    solo_video_ids:soloVideoIds,
     primary_video_id:raw.primary||streams[primaryIndex]?.videoId||null,
     audio_master_video_id:raw.audioMaster||streams[audioMaster]?.videoId||null,
     sidebar:raw.sidebar,
@@ -5324,6 +5351,7 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
     if(!targetPath.startsWith('/')||targetPath.startsWith('//')||/[\r\n\t\\]/.test(targetPath)){
      throw new Error('invalid_internal_url');
     }
+    saveNavMixState(equalAudioAll&&!mixerController?.hasAnySolo?.());
     setTimeout(()=>{window.location.assign(targetPath);},60);
     return {navigating_to:targetPath};
    }else if(action==='open_streams'){
@@ -5347,6 +5375,7 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
     }
     if(!preserveAudio&&multi&&mixerController&&streams[idx]){
      try{mixerController.listenOnly(streams[idx].videoId);}catch{}
+     saveNavMixState(false);
     }
     startCarousel();
    }else if(action==='set_volume'){
@@ -5386,7 +5415,16 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
     const vid=streams[idx].videoId;
     const muted=Boolean(cmd.muted);
     if(multi&&mixerController){
+     if(!muted&&mixerController.hasAnySolo?.()&&!mixerController.getTrackState(vid)?.solo){
+      equalAudioAll=true;
+      try{mixerController.clearAllSolo();}catch{}
+     }else if(!muted&&!equalAudioAll&&idx!==audioMaster){
+      equalAudioAll=true;
+      try{mixerController.clearAllSolo?.();}catch{}
+      saveNavMixState(true);
+     }
      mixerController.setIsolatedMute(vid,muted);
+     try{mixerController.applyAllOutputs?.();}catch{}
     }else if(players[idx]){
      if(muted)players[idx].mute();else players[idx].unMute();
     }
@@ -5395,6 +5433,7 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
     if(idx<0)throw new Error('target_not_found');
     if(multi&&mixerController){
      mixerController.listenOnly(streams[idx].videoId);
+     saveNavMixState(false);
     }else if(players[idx]){
      try{players[idx].unMute();}catch{}
     }
@@ -5405,6 +5444,11 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
     const defVol=Number.isFinite(Number(cmd.default_volume))?Math.max(0,Math.min(100,Math.round(Number(cmd.default_volume)))):35;
     if(multi&&mixerController){
      equalAudioAll=true;
+     equalAudioMutedIds.clear();
+     // Clear any existing Solo locks first so non-solo tracks are NOT forced to output=0
+     try{mixerController.handleExternalEqualModeChange(true);}catch{
+      try{mixerController.clearAllSolo?.();}catch{}
+     }
      // Unmute all and apply default volume first
      for(const s of streams){
       try{mixerController.setIsolatedMute(s.videoId,false);}catch{}
@@ -5424,6 +5468,9 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
        try{mixerController.setTrackBase(vid,v,{preserveMix:true});}catch{}
       }
      }
+     try{mixerController.applyAllOutputs?.();}catch{}
+     renderControls();
+     saveNavMixState(true);
     }
    }else if(action==='set_master_volume'){
     const vol=Math.max(0,Math.min(100,Math.round(Number(cmd.volume))));

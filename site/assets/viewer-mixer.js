@@ -432,6 +432,16 @@
       deps.onAudioStateChanged?.();
     }
 
+    function clearAllSolo() {
+      const streams = getActiveStreams();
+      streams.forEach((s) => {
+        ensureTrack(s.videoId).solo = false;
+      });
+      syncHostAudioFlagsFromMixer();
+      persist();
+      applyAllOutputs();
+    }
+
     function listenOnly(videoId) {
       const streams = getActiveStreams();
       const index = streams.findIndex(s => s.videoId === videoId);
@@ -1302,6 +1312,8 @@
         track.muted = true;
       },
       setIsolatedMute,
+      clearAllSolo,
+      hasAnySolo,
       listenOnly,
       toggleTrackMute,
       toggleTrackSolo,
