@@ -4895,10 +4895,21 @@ async function main() {
     exportPreset: buildExportObject
   };
 
-  const SIZE = 148;
-  const COMP_H = 176;
-  const fixedHomeX = Math.max(90, document.documentElement.clientWidth - 110);
-  const fixedHomeY = Math.max(120, window.innerHeight - 105);
+  const isMobileViewport = () => Boolean(window.matchMedia && window.matchMedia("(max-width: 760px)").matches);
+  const getCompSize = () => (isMobileViewport() ? { w: 108, h: 130, footOffset: 42 } : { w: 148, h: 176, footOffset: 58 });
+  const getSafeHome = () => {
+    const mobile = isMobileViewport();
+    const x = Math.max(70, document.documentElement.clientWidth - (mobile ? 64 : 110));
+    const y = clamp(
+      window.scrollY + window.innerHeight - (mobile ? 128 : 105),
+      110,
+      Math.max(200, document.documentElement.scrollHeight - 90)
+    );
+    return { x, y };
+  };
+  const initialHome = getSafeHome();
+  let fixedHomeX = initialHome.x;
+  let fixedHomeY = initialHome.y;
 
   const st = {
     x: fixedHomeX,
@@ -4918,7 +4929,7 @@ async function main() {
     gazePitch: 0,
     pointerInWindow: true,
     lastMoveAt: performance.now(),
-    lastScrollAt: 0,
+    lastScrollAt: performance.now(),
     lastDirX: 0,
     lastDirY: 0,
     reversalTimes: [],
@@ -4937,7 +4948,23 @@ async function main() {
     wanderTarget: null,
     wanderPhase: "turn",
     wanderLookUntil: 0,
-    lastFxAt: 0
+    lastFxAt: 0,
+    viewportChasing: false,
+    viewportTargetX: fixedHomeX,
+    viewportTargetY: fixedHomeY,
+    touchHoldingOnHead: false,
+    touchOnNousagi: false,
+    touchStartAt: 0,
+    touchStartX: 0,
+    touchStartY: 0,
+    touchMaxMove: 0,
+    touchLastX: 0,
+    touchLastDirX: 0,
+    touchRubTimes: [],
+    lastTapAt: 0,
+    tapReactAction: null,
+    tapReactUntil: 0,
+    touchGlanceUntil: 0
   };
 
   function spawnFx(symbol, colorClass) {
@@ -4954,6 +4981,103 @@ async function main() {
     st.reversalTimes = [];
     st.beckoning = false;
     st.beckonDuration = 0;
+    st.viewportChasing = false;
+  }, { passive: true });
+
+  const TAP_REACT_POOL = ["hop", "cute_pose", "play_spin", "hum"];
+  function recordPointerSample(docX, docY, now) {
+    st.pointerDocX = docX;
+    st.pointerDocY = docY;
+    st.pointerHistory.push({ t: now, x: docX, y: docY });
+    const cutoff = now - 2500;
+    while (st.pointerHistory.length > 2 && st.pointerHistory[0].t < cutoff) {
+      st.pointerHistory.shift();
+    }
+  }
+
+  window.addEventListener("touchstart", (e) => {
+    if (!e.touches || e.touches.length !== 1) return;
+    const touch = e.touches[0];
+    const now = performance.now();
+    const docX = touch.clientX + window.scrollX;
+    const docY = touch.clientY + window.scrollY;
+    st.pointerInWindow = true;
+    st.leftWindowAt = 0;
+    st.lastMoveAt = now;
+    recordPointerSample(docX, docY, now);
+
+    const hitDist = Math.hypot(docX - st.x, docY - st.y);
+    if (hitDist <= 62) {
+      st.touchOnNousagi = true;
+      st.touchHoldingOnHead = true;
+      st.touchStartAt = now;
+      st.touchStartX = touch.clientX;
+      st.touchStartY = touch.clientY;
+      st.touchMaxMove = 0;
+      st.touchLastX = touch.clientX;
+      st.touchLastDirX = 0;
+      st.touchRubTimes = [];
+      st.viewportChasing = false;
+    } else {
+      st.touchOnNousagi = false;
+      st.touchHoldingOnHead = false;
+      st.touchGlanceUntil = now + 3500;
+    }
+  }, { passive: true });
+
+  window.addEventListener("touchmove", (e) => {
+    if (!st.touchOnNousagi || !e.touches || e.touches.length !== 1) return;
+    const touch = e.touches[0];
+    const now = performance.now();
+    const moveDist = Math.hypot(touch.clientX - st.touchStartX, touch.clientY - st.touchStartY);
+    if (moveDist > st.touchMaxMove) st.touchMaxMove = moveDist;
+    const dx = touch.clientX - st.touchLastX;
+    if (Math.abs(dx) >= 10) {
+      const dir = Math.sign(dx);
+      if (st.touchLastDirX !== 0 && dir !== st.touchLastDirX) {
+        st.touchRubTimes.push(now);
+        st.touchRubTimes = st.touchRubTimes.filter((ts) => now - ts <= 1200);
+        if (st.touchRubTimes.length >= 3 && now > st.dizzyUntil) {
+          st.dizzyUntil = now + 2600;
+          st.touchHoldingOnHead = false;
+          st.touchRubTimes = [];
+          st.tapReactUntil = 0;
+          spawnFx("★", "fx-pop-gold");
+        }
+      }
+      st.touchLastDirX = dir;
+      st.touchLastX = touch.clientX;
+    }
+    if (moveDist > 26 && Math.abs(touch.clientY - st.touchStartY) > Math.abs(touch.clientX - st.touchStartX) * 1.4) {
+      st.touchHoldingOnHead = false;
+    }
+  }, { passive: true });
+
+  window.addEventListener("touchend", () => {
+    if (!st.touchOnNousagi) return;
+    const now = performance.now();
+    const dur = now - st.touchStartAt;
+    if (dur < 280 && st.touchMaxMove < 18 && now > st.dizzyUntil) {
+      if (now - st.lastTapAt < 340) {
+        st.tapReactAction = "startle";
+        st.tapReactUntil = now + 2200;
+        st.lastTapAt = 0;
+        spawnFx("!", "fx-pop-red");
+      } else {
+        st.lastTapAt = now;
+        const pick = TAP_REACT_POOL[Math.floor(Math.random() * TAP_REACT_POOL.length)];
+        st.tapReactAction = pick;
+        st.tapReactUntil = now + 2600;
+        if (pick === "hum") spawnFx("♪", "fx-pop-brand");
+      }
+    }
+    st.touchOnNousagi = false;
+    st.touchHoldingOnHead = false;
+  }, { passive: true });
+
+  window.addEventListener("touchcancel", () => {
+    st.touchOnNousagi = false;
+    st.touchHoldingOnHead = false;
   }, { passive: true });
 
   let prevClientX = null;
@@ -5098,7 +5222,28 @@ async function main() {
     const dx = st.pointerDocX - st.x;
     const dy = st.pointerDocY - st.y;
     const dist = Math.hypot(dx, dy);
-    const onHead = st.pointerInWindow && dist < 64 && dy < 14;
+    const mobileNow = isMobileViewport();
+    const onHead = st.touchHoldingOnHead || (!mobileNow && st.pointerInWindow && dist < 64 && dy < 14);
+
+    if (!lockedAction && !st.touchOnNousagi && !st.beckoning && now >= st.dizzyUntil) {
+      const viewTop = window.scrollY;
+      const viewBottom = viewTop + window.innerHeight;
+      const outOfView = (st.y < viewTop + 36) || (st.y > viewBottom - 26);
+      if (outOfView && !st.viewportChasing && (now - st.lastScrollAt >= 6000)) {
+        const nextHome = getSafeHome();
+        st.viewportTargetX = nextHome.x;
+        st.viewportTargetY = nextHome.y;
+        const fromAbove = st.y < viewTop + 36;
+        if (fromAbove && st.y < viewTop - 120) {
+          st.x = nextHome.x;
+          st.y = Math.max(84, viewTop - 28);
+        } else if (!fromAbove && st.y > viewBottom + 120) {
+          st.x = nextHome.x;
+          st.y = Math.min(document.documentElement.scrollHeight - 84, viewBottom + 32);
+        }
+        st.viewportChasing = true;
+      }
+    }
 
     const gazeDelayMs = clamp(Number(activeModelParams.gazeDelaySec ?? 0.30), 0, 1.5) * 1000;
     if (gazeDelayMs <= 1 || st.pointerHistory.length === 0) {
@@ -5131,7 +5276,7 @@ async function main() {
 
     let targetSpeed = 0;
     let moveAngle = Math.atan2(dy, dx);
-    let desiredYaw = Math.atan2(gdx, gdy);
+    let desiredYaw = (mobileNow && now > st.touchGlanceUntil) ? 0 : Math.atan2(gdx, gdy);
     let isReturnPausing = false;
 
     if (lockedAction) {
@@ -5171,6 +5316,27 @@ async function main() {
         st.action = "pet_lv3";
         desiredYaw = 0;
         targetSpeed = 0;
+      } else if (now < st.tapReactUntil && st.tapReactAction) {
+        st.action = st.tapReactAction;
+        desiredYaw = 0;
+        targetSpeed = 0;
+      } else if (st.viewportChasing) {
+        const vdx = st.viewportTargetX - st.x;
+        const vdy = st.viewportTargetY - st.y;
+        const vdist = Math.hypot(vdx, vdy);
+        if (vdist <= 12) {
+          st.viewportChasing = false;
+          fixedHomeX = st.viewportTargetX;
+          fixedHomeY = st.viewportTargetY;
+          st.action = "watch";
+          targetSpeed = 0;
+          desiredYaw = 0;
+        } else {
+          st.action = "sneak_hop";
+          moveAngle = Math.atan2(vdy, vdx);
+          desiredYaw = Math.atan2(vdx, vdy);
+          targetSpeed = clamp(vdist * 0.45, 16, 42);
+        }
       } else
       if (!st.pointerInWindow) {
         const hdx = fixedHomeX - st.x;
@@ -5196,7 +5362,7 @@ async function main() {
         const progress = clamp(st.beckonDuration / 3.8, 0, 1);
         targetSpeed = clamp(12 + progress * progress * 38, 12, 50);
         st.action = "beckon_hop";
-      } else if (now - st.lastMoveAt >= 10000 && dist > 66) {
+      } else if (now - st.lastMoveAt >= 10000 && dist > 66 && !mobileNow) {
         st.action = "sneak_hop";
         targetSpeed = clamp(activeMotionPresets.sneak_hop.moveSpeed || 3, 1, 6);
       } else {
@@ -5205,7 +5371,8 @@ async function main() {
           st.action = "beckon_hop";
         } else {
           if (now >= st.nextIdleAt) {
-            st.idleAction = IDLE_POOL[Math.floor(Math.random() * IDLE_POOL.length)];
+            const idlePool = mobileNow ? IDLE_POOL.filter((a) => a !== "wander") : IDLE_POOL;
+            st.idleAction = idlePool[Math.floor(Math.random() * idlePool.length)];
             const baseIdleMs = clamp(Number(activeModelParams.idleSwitchSec ?? 14), 4, 45) * 1000;
             st.nextIdleAt = now + baseIdleMs + Math.random() * (baseIdleMs * 0.65);
             if (st.idleAction === "wander") {
@@ -5333,7 +5500,8 @@ async function main() {
     st.gazePitch = 0;
 
     if (compStage) {
-      compStage.style.transform = `translate3d(${(st.x - SIZE / 2).toFixed(1)}px, ${(st.y - COMP_H + 58).toFixed(1)}px, 0)`;
+      const sz = getCompSize();
+      compStage.style.transform = `translate3d(${(st.x - sz.w / 2).toFixed(1)}px, ${(st.y - sz.h + sz.footOffset).toFixed(1)}px, 0)`;
     }
     const isPetRecovering = st.action === "pet_lv3" && now < st.petRecoverUntil;
     const recoverProgress = isPetRecovering ? clamp((now - st.petRecoverStart) / Math.max(1, st.petRecoverUntil - st.petRecoverStart), 0, 1) : 0;

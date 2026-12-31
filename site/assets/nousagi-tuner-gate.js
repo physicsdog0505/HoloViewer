@@ -30,7 +30,7 @@
     if (gateEl) gateEl.classList.add("is-hidden");
     if (workbenchEl) workbenchEl.classList.remove("is-hidden");
     if (companionEl) companionEl.classList.remove("is-hidden");
-    await import("/assets/companion-3d-engine.js?v=6");
+    await import("/assets/companion-3d-engine.js?v=7");
   } catch {
     showGate();
   }

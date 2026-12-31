@@ -15,10 +15,17 @@ body {
 }
 
 #companionCanvas {
-  width: 148px;
-  height: 176px;
+  width: 100%;
+  height: 100%;
   display: block;
   pointer-events: none;
+}
+
+@media (max-width: 760px) {
+  #companionStage {
+    width: 108px;
+    height: 130px;
+  }
 }
 
 #companionFx {
