@@ -25,6 +25,11 @@ body {
   #companionStage {
     width: 108px;
     height: 130px;
+    pointer-events: auto;
+    touch-action: pan-y;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
   }
 }
 

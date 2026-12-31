@@ -4995,6 +4995,17 @@ async function main() {
     }
   }
 
+  if (compStage) {
+    compStage.addEventListener("click", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+    });
+    compStage.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+    });
+  }
+
   window.addEventListener("touchstart", (e) => {
     if (!e.touches || e.touches.length !== 1) return;
     const touch = e.touches[0];
