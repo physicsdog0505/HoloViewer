@@ -1,0 +1,75 @@
+body {
+  position: relative;
+}
+
+#companionStage {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 148px;
+  height: 176px;
+  pointer-events: none;
+  z-index: 90;
+  transform: translate3d(-9999px, -9999px, 0);
+  will-change: transform;
+}
+
+#companionCanvas {
+  width: 148px;
+  height: 176px;
+  display: block;
+  pointer-events: none;
+}
+
+#companionFx {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.fx-pop {
+  position: absolute;
+  left: 50%;
+  top: 22px;
+  font-size: 16px;
+  font-weight: 900;
+  pointer-events: none;
+  animation: fxFloat 1.15s ease-out forwards;
+  text-shadow: 0 2px 6px rgba(255, 255, 255, 0.9);
+}
+
+.fx-pop-pink {
+  color: #e85d8a;
+}
+
+.fx-pop-gold {
+  color: #f2b918;
+}
+
+.fx-pop-red {
+  color: #d92626;
+}
+
+.fx-pop-purple {
+  color: #7e6fa8;
+}
+
+.fx-pop-brand {
+  color: #2b88c9;
+}
+
+@keyframes fxFloat {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 6px) scale(0.7);
+  }
+  20% {
+    opacity: 1;
+    transform: translate(-50%, -4px) scale(1.08);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -34px) scale(0.92);
+  }
+}
