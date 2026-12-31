@@ -48,8 +48,8 @@ export const NOUSAGI_MODEL_DEFAULTS = {
   carrotScale: 1.0,
   tailScale: 1.0,
   innerEarColor: "pink",
-  gazeDelaySec: 0.35,
-  gazeTurnSpeed: 1.10,
+  gazeDelaySec: 0.30,
+  gazeTurnSpeed: 1.65,
   idleSwitchSec: 14.0
 };
 
@@ -4914,6 +4914,7 @@ async function main() {
     pointerHistory: [{ t: performance.now(), x: fixedHomeX - 200, y: fixedHomeY - 120 }],
     gazeDocX: fixedHomeX - 200,
     gazeDocY: fixedHomeY - 120,
+    gazePitch: 0,
     pointerInWindow: true,
     lastMoveAt: performance.now(),
     lastScrollAt: 0,
@@ -5098,22 +5099,30 @@ async function main() {
     const dist = Math.hypot(dx, dy);
     const onHead = st.pointerInWindow && dist < 64 && dy < 14;
 
-    const gazeDelayMs = clamp(Number(activeModelParams.gazeDelaySec ?? 0.35), 0, 1.5) * 1000;
-    if (gazeDelayMs <= 1) {
+    const gazeDelayMs = clamp(Number(activeModelParams.gazeDelaySec ?? 0.30), 0, 1.5) * 1000;
+    if (gazeDelayMs <= 1 || st.pointerHistory.length === 0) {
       st.gazeDocX = st.pointerDocX;
       st.gazeDocY = st.pointerDocY;
     } else {
       const sampleTime = now - gazeDelayMs;
-      let sample = st.pointerHistory[0];
-      for (let i = st.pointerHistory.length - 1; i >= 0; i--) {
-        if (st.pointerHistory[i].t <= sampleTime) {
-          sample = st.pointerHistory[i];
-          break;
+      const hist = st.pointerHistory;
+      const lastPt = hist[hist.length - 1];
+      if (sampleTime >= lastPt.t) {
+        st.gazeDocX = lastPt.x;
+        st.gazeDocY = lastPt.y;
+      } else if (sampleTime <= hist[0].t) {
+        st.gazeDocX = hist[0].x;
+        st.gazeDocY = hist[0].y;
+      } else {
+        for (let i = hist.length - 1; i >= 1; i--) {
+          if (hist[i - 1].t <= sampleTime && sampleTime <= hist[i].t) {
+            const span = Math.max(1, hist[i].t - hist[i - 1].t);
+            const alpha = clamp((sampleTime - hist[i - 1].t) / span, 0, 1);
+            st.gazeDocX = lerp(hist[i - 1].x, hist[i].x, alpha);
+            st.gazeDocY = lerp(hist[i - 1].y, hist[i].y, alpha);
+            break;
+          }
         }
-      }
-      if (sample) {
-        st.gazeDocX = sample.x;
-        st.gazeDocY = sample.y;
       }
     }
     const gdx = st.gazeDocX - st.x;
@@ -5121,7 +5130,8 @@ async function main() {
 
     let targetSpeed = 0;
     let moveAngle = Math.atan2(dy, dx);
-    let desiredYaw = Math.atan2(gdx, gdy);
+    let desiredYaw = clamp(Math.atan2(gdx, 220), -1.18, 1.18);
+    let desiredGazePitch = clamp(gdy / 650, -0.22, 0.14);
     let isReturnPausing = false;
 
     if (lockedAction) {
@@ -5308,15 +5318,20 @@ async function main() {
 
     const activeCfg = activeMotionPresets[st.action] || activeMotionPresets.watch;
     const isGazeOnly = targetSpeed <= 0.05 && !lockedAction && st.action !== "wander";
-    const gazeRate = clamp(Number(activeModelParams.gazeTurnSpeed ?? 1.1), 0.25, 3.5);
+    const gazeRate = clamp(Number(activeModelParams.gazeTurnSpeed ?? 1.65), 0.25, 3.5);
     const maxTurnRate = isGazeOnly ? gazeRate : clamp(activeCfg.turnSpeed || 1.75, 0.5, 4.5);
     const dyaw = wrapAngle(desiredYaw - st.yaw);
     if (isGazeOnly) {
-      const smoothStep = dyaw * (1 - Math.exp(-gazeRate * 2.2 * dt));
-      st.yaw = wrapAngle(st.yaw + clamp(smoothStep, -maxTurnRate * dt, maxTurnRate * dt));
+      const expStep = dyaw * (1 - Math.exp(-gazeRate * 3.0 * dt));
+      const minStep = Math.sign(dyaw) * Math.min(Math.abs(dyaw), gazeRate * 0.45 * dt);
+      const step = Math.abs(expStep) >= Math.abs(minStep) ? expStep : minStep;
+      st.yaw = wrapAngle(st.yaw + clamp(step, -maxTurnRate * dt, maxTurnRate * dt));
     } else {
       st.yaw = wrapAngle(st.yaw + clamp(dyaw, -maxTurnRate * dt, maxTurnRate * dt));
     }
+
+    const targetPitch = (isGazeOnly && st.pointerInWindow && !onHead && now >= st.dizzyUntil) ? desiredGazePitch : 0;
+    st.gazePitch = lerp(st.gazePitch, targetPitch, clamp(dt * gazeRate * 2.4, 0, 1));
 
     if (compStage) {
       compStage.style.transform = `translate3d(${(st.x - SIZE / 2).toFixed(1)}px, ${(st.y - COMP_H + 58).toFixed(1)}px, 0)`;
@@ -5333,6 +5348,9 @@ async function main() {
       wanderMoving: st.action === "wander" && st.wanderPhase === "hop" && compPhase !== undefined,
       wanderPhase: st.action === "wander" ? st.wanderPhase : undefined
     }, comp3D.particles);
+    if (rigsComp[activeChar] && rigsComp[activeChar].root) {
+      rigsComp[activeChar].root.rotation.x += st.gazePitch;
+    }
     comp3D.renderer.render(comp3D.scene, comp3D.camera);
 
     const stAction = document.getElementById("stAction");
