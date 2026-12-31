@@ -699,9 +699,10 @@ body.immersive .viewer-workspace.workspace-focus.layout-primary{
 
 
 /* Mobile Viewer V2: phone-specific geometry only. Desktop viewer remains unchanged. */
+.mobile-chrome-toggle{display:none}
 @media(max-width:760px){
-  html,body{width:100%;min-height:100%;overflow:hidden;background:#050608}
-  .viewer-shell{margin-left:0!important;width:100vw;min-height:100dvh;background:#050608}
+  html,body{position:fixed;inset:0;width:100%;height:100dvh;max-height:100dvh;overflow:hidden;overscroll-behavior:none;background:#050608}
+  .viewer-shell{margin-left:0!important;width:100vw;height:100dvh;max-height:100dvh;min-height:0;overflow:hidden;background:#050608}
   .mobile-bottom-dock{
     left:20px;right:20px;
     bottom:calc(6px + env(safe-area-inset-bottom));
@@ -711,7 +712,29 @@ body.immersive .viewer-workspace.workspace-focus.layout-primary{
     border:1px solid rgba(255,255,255,.14)!important;
     backdrop-filter:blur(24px) saturate(160%);
     -webkit-backdrop-filter:blur(24px) saturate(160%);
-    box-shadow:0 8px 24px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.12)!important
+    box-shadow:0 8px 24px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.12)!important;
+    transition:transform .22s ease,opacity .22s ease
+  }
+  body.mobile-chrome-collapsed .mobile-bottom-dock{
+    transform:translateY(calc(100% + 28px))!important;
+    opacity:0!important;
+    pointer-events:none!important
+  }
+  body.mobile-chrome-collapsed .viewer-main,
+  body.mobile-chrome-collapsed.settings-open .viewer-main{
+    padding-bottom:calc(4px + env(safe-area-inset-bottom))!important
+  }
+  body.mobile-chrome-collapsed .ptt-heading{display:none!important}
+  .viewer-ptt{position:relative}
+  .ptt-feed{overscroll-behavior:contain;touch-action:pan-y;-webkit-overflow-scrolling:touch}
+  body.mobile-chrome-collapsed .mobile-chrome-toggle{
+    display:inline-flex;align-items:center;justify-content:center;
+    position:absolute;right:8px;top:6px;z-index:16;
+    padding:3px 10px;border-radius:999px;
+    border:1px solid rgba(255,255,255,.2);
+    background:rgba(20,22,28,.82);color:#e2e7f0;
+    font-size:11px;font-weight:700;line-height:1.3;cursor:pointer;
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)
   }
   .mobile-bottom-dock a{height:38px;color:#aeb3be!important}
   .mobile-bottom-dock a.active{background:rgba(255,255,255,.14)!important;color:#fff!important}

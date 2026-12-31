@@ -5997,3 +5997,73 @@ document.addEventListener('visibilitychange',()=>{
 
 if(window.YT?.Player)tryMountPlayers();
 else window.onYouTubeIframeAPIReady=tryMountPlayers;
+
+(function initMobileViewerChromeAutoCollapse(){
+ const mq=window.matchMedia?.('(max-width: 760px)');
+ const toggleBtn=document.getElementById('mobileChromeToggle');
+ const pttHeading=document.querySelector('.ptt-heading');
+ const bottomDock=document.querySelector('.mobile-bottom-dock');
+ if(!mq)return;
+ let collapseTimer=0;
+ const IDLE_MS=3500;
+ function pinFeedIfFollowing(){
+  if(!pttFeed||!pttFollowing||pttPanel?.hidden)return;
+  requestAnimationFrame(()=>{
+   if(pttFollowing&&pttFeed){
+    pttFeed.scrollTop=pttFeed.scrollHeight;
+    if(pttNewest)pttNewest.hidden=true;
+   }
+  });
+ }
+ function setCollapsed(collapsed){
+  if(!mq.matches){
+   document.body.classList.remove('mobile-chrome-collapsed');
+   return;
+  }
+  document.body.classList.toggle('mobile-chrome-collapsed',Boolean(collapsed));
+  pinFeedIfFollowing();
+ }
+ function scheduleCollapse(){
+  clearTimeout(collapseTimer);
+  if(!mq.matches)return;
+  collapseTimer=setTimeout(()=>setCollapsed(true),IDLE_MS);
+ }
+ function expandTemporarily(){
+  setCollapsed(false);
+  scheduleCollapse();
+ }
+ if(toggleBtn){
+  toggleBtn.addEventListener('click',event=>{
+   event.stopPropagation();
+   expandTemporarily();
+  });
+ }
+ [pttHeading,bottomDock].forEach(el=>{
+  if(!el)return;
+  el.addEventListener('pointerdown',()=>scheduleCollapse(),{passive:true});
+  el.addEventListener('input',()=>scheduleCollapse(),{passive:true});
+  el.addEventListener('change',()=>scheduleCollapse(),{passive:true});
+ });
+ if(pttFeed){
+  pttFeed.addEventListener('pointerdown',()=>{
+   if(mq.matches&&!document.body.classList.contains('mobile-chrome-collapsed')){
+    clearTimeout(collapseTimer);
+    setCollapsed(true);
+   }
+  },{passive:true});
+ }
+ if(window.visualViewport){
+  window.visualViewport.addEventListener('resize',()=>{
+   if(mq.matches)pinFeedIfFollowing();
+  });
+ }
+ mq.addEventListener?.('change',event=>{
+  if(!event.matches){
+   clearTimeout(collapseTimer);
+   document.body.classList.remove('mobile-chrome-collapsed');
+  }else{
+   scheduleCollapse();
+  }
+ });
+ if(mq.matches)scheduleCollapse();
+})();

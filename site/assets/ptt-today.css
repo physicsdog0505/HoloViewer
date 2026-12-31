@@ -85,12 +85,13 @@ body.ptt-focus-mode .ptt-toolbar .ptt-meta{display:none}
 body.ptt-focus-mode .ptt-toolbar .subtle-action{font-size:11px;padding:6px 9px}
 
 @media(max-width:760px){
- html,body{height:100%;overflow:hidden}
+ html,body{position:fixed;inset:0;width:100%;height:100dvh;max-height:100dvh;overflow:hidden;overscroll-behavior:none}
  body{padding-bottom:0!important}
  .client-main{
   height:calc(100dvh - 58px);
+  max-height:calc(100dvh - 58px);
   max-width:none;
-  padding:8px 8px calc(82px + env(safe-area-inset-bottom));
+  padding:8px 8px calc(68px + env(safe-area-inset-bottom));
   overflow:hidden
  }
  .ptt-shell{max-width:none;height:100%;min-height:0}
@@ -102,8 +103,8 @@ body.ptt-focus-mode .ptt-toolbar .subtle-action{font-size:11px;padding:6px 9px}
  }
  .ptt-reader .pushes{
   height:100%;min-height:0;overflow-y:auto;overscroll-behavior:contain;
-  -webkit-overflow-scrolling:touch;
-  padding-bottom:calc(18px + env(safe-area-inset-bottom))
+  -webkit-overflow-scrolling:touch;touch-action:pan-y;
+  padding-bottom:calc(14px + env(safe-area-inset-bottom))
  }
  .ptt-reader-action{display:grid}
 }

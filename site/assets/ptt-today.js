@@ -97,7 +97,17 @@ function pttToLatest(force=false){
  if(!force&&!pttFollowing)return;
  pttProgrammatic=true;
  list.scrollTop=list.scrollHeight;
- requestAnimationFrame(()=>{pttProgrammatic=false});
+ requestAnimationFrame(()=>{
+  if(force||pttFollowing)list.scrollTop=list.scrollHeight;
+  pttProgrammatic=false;
+ });
+ setTimeout(()=>{
+  if(force||pttFollowing){
+   pttProgrammatic=true;
+   list.scrollTop=list.scrollHeight;
+   requestAnimationFrame(()=>{pttProgrammatic=false});
+  }
+ },120);
  $('ptt-newest').hidden=true;
 }
 function pttApplyFloorPreference(show){
@@ -224,6 +234,9 @@ function init(){
   $('mobileNavButton').setAttribute('aria-expanded',String(opening));
  });
  setFocus(new URLSearchParams(location.search).get('focus')==='1');
+ if(window.visualViewport){
+  window.visualViewport.addEventListener('resize',()=>{if(pttFollowing)pttToLatest(true)});
+ }
  loadPtt();
 }
 init();
