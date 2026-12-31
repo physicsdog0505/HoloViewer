@@ -49,7 +49,7 @@ export const NOUSAGI_MODEL_DEFAULTS = {
   tailScale: 1.0,
   innerEarColor: "pink",
   gazeDelaySec: 0.30,
-  gazeTurnSpeed: 1.65,
+  gazeTurnSpeed: 2.00,
   idleSwitchSec: 14.0
 };
 
@@ -5130,8 +5130,7 @@ async function main() {
 
     let targetSpeed = 0;
     let moveAngle = Math.atan2(dy, dx);
-    let desiredYaw = clamp(Math.atan2(gdx, 220), -1.18, 1.18);
-    let desiredGazePitch = clamp(gdy / 650, -0.22, 0.14);
+    let desiredYaw = Math.atan2(gdx, gdy);
     let isReturnPausing = false;
 
     if (lockedAction) {
@@ -5318,20 +5317,19 @@ async function main() {
 
     const activeCfg = activeMotionPresets[st.action] || activeMotionPresets.watch;
     const isGazeOnly = targetSpeed <= 0.05 && !lockedAction && st.action !== "wander";
-    const gazeRate = clamp(Number(activeModelParams.gazeTurnSpeed ?? 1.65), 0.25, 3.5);
+    const gazeRate = clamp(Number(activeModelParams.gazeTurnSpeed ?? 2.0), 0.25, 3.5);
     const maxTurnRate = isGazeOnly ? gazeRate : clamp(activeCfg.turnSpeed || 1.75, 0.5, 4.5);
     const dyaw = wrapAngle(desiredYaw - st.yaw);
     if (isGazeOnly) {
       const expStep = dyaw * (1 - Math.exp(-gazeRate * 3.0 * dt));
-      const minStep = Math.sign(dyaw) * Math.min(Math.abs(dyaw), gazeRate * 0.45 * dt);
+      const minStep = Math.sign(dyaw) * Math.min(Math.abs(dyaw), gazeRate * 0.55 * dt);
       const step = Math.abs(expStep) >= Math.abs(minStep) ? expStep : minStep;
       st.yaw = wrapAngle(st.yaw + clamp(step, -maxTurnRate * dt, maxTurnRate * dt));
     } else {
       st.yaw = wrapAngle(st.yaw + clamp(dyaw, -maxTurnRate * dt, maxTurnRate * dt));
     }
 
-    const targetPitch = (isGazeOnly && st.pointerInWindow && !onHead && now >= st.dizzyUntil) ? desiredGazePitch : 0;
-    st.gazePitch = lerp(st.gazePitch, targetPitch, clamp(dt * gazeRate * 2.4, 0, 1));
+    st.gazePitch = 0;
 
     if (compStage) {
       compStage.style.transform = `translate3d(${(st.x - SIZE / 2).toFixed(1)}px, ${(st.y - COMP_H + 58).toFixed(1)}px, 0)`;
