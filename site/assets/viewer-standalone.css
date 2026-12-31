@@ -727,13 +727,15 @@ body.immersive .viewer-workspace.workspace-focus.layout-primary{
   body.mobile-chrome-collapsed .ptt-heading{display:none!important}
   .viewer-ptt{position:relative}
   .ptt-feed{overscroll-behavior:contain;touch-action:pan-y;-webkit-overflow-scrolling:touch}
+  body.mobile-chrome-collapsed .ptt-feed{padding-bottom:36px!important}
   body.mobile-chrome-collapsed .mobile-chrome-toggle{
     display:inline-flex;align-items:center;justify-content:center;
-    position:absolute;right:8px;top:6px;z-index:16;
-    padding:3px 10px;border-radius:999px;
-    border:1px solid rgba(255,255,255,.2);
-    background:rgba(20,22,28,.82);color:#e2e7f0;
+    position:fixed;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:45;
+    padding:4px 11px;border-radius:999px;
+    border:1px solid rgba(255,255,255,.22);
+    background:rgba(20,22,28,.78);color:#e2e7f0;
     font-size:11px;font-weight:700;line-height:1.3;cursor:pointer;
+    box-shadow:0 4px 14px rgba(0,0,0,.42);
     backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)
   }
   .mobile-bottom-dock a{height:38px;color:#aeb3be!important}
