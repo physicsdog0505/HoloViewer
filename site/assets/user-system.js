@@ -1173,6 +1173,157 @@
     return computeSubtitleNotifications().filter((n) => n.unread);
   }
 
+  let notifPopoverOpen = false;
+  let notifDocListenerBound = false;
+
+  function makeNotifBellSvg() {
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("aria-hidden", "true");
+    svg.classList.add("hv-notif-bell-svg");
+    const p1 = document.createElementNS(ns, "path");
+    p1.setAttribute("d", "M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9");
+    const p2 = document.createElementNS(ns, "path");
+    p2.setAttribute("d", "M13.73 21a2 2 0 0 1-3.46 0");
+    svg.appendChild(p1);
+    svg.appendChild(p2);
+    return svg;
+  }
+
+  function formatNotifRelativeTime(tsSec) {
+    const ts = Number(tsSec || 0);
+    if (!ts) return "";
+    const diff = Math.max(0, Math.floor(Date.now() / 1000) - ts);
+    if (diff < 60) return "剛剛";
+    if (diff < 3600) return `${Math.floor(diff / 60)} 分鐘前`;
+    if (diff < 86400) return `${Math.floor(diff / 3600)} 小時前`;
+    const days = Math.floor(diff / 86400);
+    if (days <= 30) return `${days} 天前`;
+    const d = new Date(ts * 1000);
+    return `${d.getMonth() + 1}/${d.getDate()}`;
+  }
+
+  function closeNotifPopover() {
+    if (!notifPopoverOpen) return;
+    notifPopoverOpen = false;
+    const pop = document.getElementById("hvNotifPopover");
+    if (pop) pop.hidden = true;
+    const btn = document.getElementById("hvNotifBtn");
+    if (btn) btn.setAttribute("aria-expanded", "false");
+  }
+
+  function bindNotifDocListeners() {
+    if (notifDocListenerBound) return;
+    notifDocListenerBound = true;
+    document.addEventListener("click", (ev) => {
+      if (!notifPopoverOpen) return;
+      const wrap = document.getElementById("hvNotifWrap");
+      if (wrap && wrap.contains(ev.target)) return;
+      closeNotifPopover();
+    });
+    document.addEventListener("keydown", (ev) => {
+      if (ev.key === "Escape" && notifPopoverOpen) closeNotifPopover();
+    });
+  }
+
+  function buildNotifItemEl(item) {
+    const a = makeEl("a", `hv-notif-item${item.unread ? " is-unread" : ""}`);
+    a.href = `/viewer/?stream=${encodeURIComponent(item.video_id)}`;
+    a.addEventListener("click", () => {
+      if (item.unread) {
+        markSubtitleNotifsSeen([item.video_id], 0);
+      }
+      closeNotifPopover();
+    });
+
+    const thumbWrap = makeEl("div", "hv-notif-thumb");
+    const img = document.createElement("img");
+    img.src = `https://i.ytimg.com/vi/${encodeURIComponent(item.video_id)}/mqdefault.jpg`;
+    img.alt = "";
+    img.loading = "lazy";
+    thumbWrap.appendChild(img);
+    a.appendChild(thumbWrap);
+
+    const body = makeEl("div", "hv-notif-body");
+    const topLine = makeEl("div", "hv-notif-top");
+    if (item.unread) {
+      topLine.appendChild(makeEl("span", "hv-notif-new-pill", "新翻譯"));
+    } else {
+      topLine.appendChild(makeEl("span", "hv-notif-done-pill", "中文字幕"));
+    }
+    const rel = formatNotifRelativeTime(item.completed_at);
+    if (rel) topLine.appendChild(makeEl("span", "hv-notif-time", rel));
+    body.appendChild(topLine);
+
+    body.appendChild(makeEl("div", "hv-notif-title", item.video_title || item.video_id));
+    if (item.channel_name) {
+      body.appendChild(makeEl("div", "hv-notif-meta", item.channel_name));
+    }
+    a.appendChild(body);
+    return a;
+  }
+
+  function populateNotifPopover(pop) {
+    pop.replaceChildren();
+    const allItems = computeSubtitleNotifications();
+    const unreadItems = allItems.filter((n) => n.unread);
+    const readItems = allItems.filter((n) => !n.unread);
+
+    const head = makeEl("div", "hv-notif-head");
+    const titleWrap = makeEl("div", "hv-notif-head-title");
+    titleWrap.appendChild(makeEl("strong", "", "站內通知"));
+    if (unreadItems.length > 0) {
+      titleWrap.appendChild(makeEl("span", "hv-notif-head-badge", `${unreadItems.length} 則新翻譯`));
+    }
+    head.appendChild(titleWrap);
+
+    if (unreadItems.length > 0) {
+      const markAllBtn = makeEl("button", "hv-notif-mark-all", "全部標為已讀");
+      markAllBtn.type = "button";
+      markAllBtn.addEventListener("click", async (ev) => {
+        ev.stopPropagation();
+        const maxTs = Math.max(
+          ...unreadItems.map((n) => Number(n.completed_at || 0)),
+          Math.floor(Date.now() / 1000)
+        );
+        await markSubtitleNotifsSeen(unreadItems.map((n) => n.video_id), maxTs);
+        emitChange();
+      });
+      head.appendChild(markAllBtn);
+    }
+    pop.appendChild(head);
+
+    const list = makeEl("div", "hv-notif-list");
+    if (allItems.length === 0) {
+      const empty = makeEl("div", "hv-notif-empty");
+      empty.appendChild(makeEl("div", "hv-notif-empty-title", "目前沒有新的翻譯通知"));
+      empty.appendChild(makeEl("div", "hv-notif-empty-sub", "收藏尚未翻譯的影片，完成中文字幕後會在此通知你。"));
+      list.appendChild(empty);
+    } else {
+      if (unreadItems.length > 0) {
+        list.appendChild(makeEl("div", "hv-notif-section-label", `未讀（${unreadItems.length}）`));
+        for (const item of unreadItems) {
+          list.appendChild(buildNotifItemEl(item));
+        }
+      }
+      if (readItems.length > 0) {
+        list.appendChild(makeEl("div", "hv-notif-section-label", "最近已完成翻譯"));
+        for (const item of readItems) {
+          list.appendChild(buildNotifItemEl(item));
+        }
+      }
+    }
+    pop.appendChild(list);
+
+    const foot = makeEl("div", "hv-notif-foot");
+    const footLink = makeEl("a", "hv-notif-foot-link", "前往我的收藏清單 →");
+    footLink.href = "/me/?tab=saved";
+    footLink.addEventListener("click", closeNotifPopover);
+    foot.appendChild(footLink);
+    pop.appendChild(foot);
+  }
+
   function maybeClearCurrentViewerNotif() {
     if (!userState.authenticated) return;
     if (!/^\/viewer(\/|$)/.test(global.location.pathname || "")) return;
@@ -1228,12 +1379,10 @@
     const oshiProf = userState.primaryOshi && oshiProfilesCache ? oshiProfilesCache.get(userState.primaryOshi) : null;
     const hasAnyOshi = Boolean(pageMascotSrc || oshiKitMember || oshiProf);
     const link = makeEl("a", hasAnyOshi ? "hv-user-btn has-oshi" : "hv-user-btn");
-    link.href = unreadCount > 0 ? "/me/?tab=saved" : "/me/";
+    link.href = "/me/";
     const oshiName = oshiKitMember ? (oshiKitMember.name_zh || oshiKitMember.name_jp) : (oshiProf ? oshiProf.name : "");
     const label = userState.authenticated
-      ? (unreadCount > 0
-          ? `${userState.user?.name || "我的帳號"}（${unreadCount} 支收藏影片已完成中文字幕）`
-          : `${userState.user?.name || "我的帳號"}${oshiName ? ` · 主推：${oshiName}` : ""}（前往我的專區）`)
+      ? `${userState.user?.name || "我的帳號"}${oshiName ? ` · 主推：${oshiName}` : ""}（前往我的專區）`
       : (oshiName ? `我的主推：${oshiName}（前往個人專區）` : "登入 / 我的專區");
     link.setAttribute("aria-label", label);
     link.title = label;
@@ -1265,8 +1414,48 @@
       link.appendChild(makeUserSilhouetteSvg());
     }
 
-    if (unreadCount > 0) {
-      link.appendChild(makeEl("span", "hv-user-notif-dot", unreadCount > 9 ? "9+" : String(unreadCount)));
+    if (userState.authenticated) {
+      bindNotifDocListeners();
+      const wrap = makeEl("div", "hv-notif-wrap");
+      wrap.id = "hvNotifWrap";
+
+      const notifBtn = makeEl("button", `hv-notif-btn${unreadCount > 0 ? " has-unread" : ""}`);
+      notifBtn.id = "hvNotifBtn";
+      notifBtn.type = "button";
+      const notifLabel = unreadCount > 0
+        ? `站內通知（${unreadCount} 支收藏影片已完成中文字幕）`
+        : "站內通知";
+      notifBtn.setAttribute("aria-label", notifLabel);
+      notifBtn.setAttribute("aria-haspopup", "dialog");
+      notifBtn.setAttribute("aria-expanded", String(notifPopoverOpen));
+      notifBtn.title = notifLabel;
+      notifBtn.appendChild(makeNotifBellSvg());
+      if (unreadCount > 0) {
+        notifBtn.appendChild(makeEl("span", "hv-user-notif-dot", unreadCount > 9 ? "9+" : String(unreadCount)));
+      }
+
+      const pop = makeEl("div", "hv-notif-popover");
+      pop.id = "hvNotifPopover";
+      pop.setAttribute("role", "dialog");
+      pop.setAttribute("aria-label", "站內通知");
+      pop.hidden = !notifPopoverOpen;
+      if (notifPopoverOpen) {
+        populateNotifPopover(pop);
+      }
+
+      notifBtn.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        notifPopoverOpen = !notifPopoverOpen;
+        notifBtn.setAttribute("aria-expanded", String(notifPopoverOpen));
+        pop.hidden = !notifPopoverOpen;
+        if (notifPopoverOpen) {
+          populateNotifPopover(pop);
+        }
+      });
+
+      wrap.appendChild(notifBtn);
+      wrap.appendChild(pop);
+      slot.appendChild(wrap);
     }
 
     slot.appendChild(link);
@@ -1374,6 +1563,7 @@
     toggleFavoriteVideo,
     getFavoritesTranslationStatus,
     getUnreadSubtitleNotifs,
+    getAllSubtitleNotifs: computeSubtitleNotifications,
     markSubtitleNotifsSeen,
     makeBookmarkSvg,
     syncBookmarkButtons,

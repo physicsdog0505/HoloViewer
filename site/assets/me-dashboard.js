@@ -2676,22 +2676,15 @@
 
   function syncSavedNewBadge() {
     const newBadge = $("meSavedNewBadge");
-    if (!newBadge) return;
     const unread = global.HoloUser && typeof global.HoloUser.getUnreadSubtitleNotifs === "function"
       ? global.HoloUser.getUnreadSubtitleNotifs()
       : [];
-    if (activeMeTab === "saved" && unread.length > 0) {
-      for (const n of unread) justArrivedSubIds.add(n.video_id);
-      const maxTs = Math.max(...unread.map((n) => Number(n.completed_at || 0)), Math.floor(Date.now() / 1000));
-      if (global.HoloUser && typeof global.HoloUser.markSubtitleNotifsSeen === "function") {
-        global.HoloUser.markSubtitleNotifsSeen(unread.map((n) => n.video_id), maxTs);
-      }
-      newBadge.hidden = true;
-      return;
-    }
+    justArrivedSubIds.clear();
+    for (const n of unread) justArrivedSubIds.add(n.video_id);
+    if (!newBadge) return;
     if (unread.length > 0) {
       newBadge.textContent = `+${unread.length > 9 ? "9+" : unread.length}`;
-      newBadge.title = `${unread.length} 支收藏影片已完成中文字幕`;
+      newBadge.title = `${unread.length} 支收藏影片已完成中文字幕（點開觀看即標為已讀）`;
       newBadge.hidden = false;
     } else {
       newBadge.hidden = true;
@@ -3149,6 +3142,25 @@
       }
       return true;
     });
+
+    // Float newly translated unread videos to the top so users immediately see them
+    if (justArrivedSubIds.size > 0) {
+      const completedAtByVid = new Map(
+        (global.HoloUser && typeof global.HoloUser.getUnreadSubtitleNotifs === "function"
+          ? global.HoloUser.getUnreadSubtitleNotifs()
+          : []
+        ).map((n) => [n.video_id, Number(n.completed_at || 0)])
+      );
+      filtered.sort((a, b) => {
+        const aNew = justArrivedSubIds.has(a.video_id) ? 1 : 0;
+        const bNew = justArrivedSubIds.has(b.video_id) ? 1 : 0;
+        if (aNew !== bNew) return bNew - aNew;
+        if (aNew && bNew) {
+          return (completedAtByVid.get(b.video_id) || 0) - (completedAtByVid.get(a.video_id) || 0);
+        }
+        return 0;
+      });
+    }
 
     if (enriched.length === 0) {
       grid.replaceChildren(el("div", "me-empty", "尚未收藏任何影片。你可以在「今日直播」、「歷史直播」卡片左上角，或播放器右上角點擊書籤圖示加入收藏！"));
