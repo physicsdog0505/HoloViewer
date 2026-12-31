@@ -379,6 +379,10 @@
       "name_zh": "BanG Dream! 少女樂團派對",
       "genre": "rhythm"
     },
+    "barezu-ni-yofukashi": {
+      "name_zh": "偷偷熬夜不穿幫",
+      "genre": "indie"
+    },
     "battle-cats": {
       "name_zh": "貓咪大戰爭",
       "genre": "other"
@@ -547,6 +551,10 @@
       "name_zh": "決勝時刻：黑色行動冷戰 Call of Duty: BOCW",
       "genre": "fps"
     },
+    "call-of-duty-mobile": {
+      "name_zh": "決勝時刻 M Call of Duty: Mobile",
+      "genre": "fps"
+    },
     "candy-shop-simulator": {
       "name_zh": "糖果店模擬器 Candy Shop Simulator",
       "genre": "sim"
@@ -699,9 +707,17 @@
       "name_zh": "瘋狂英語會話測驗",
       "genre": "party"
     },
+    "crime-scene-cleaner": {
+      "name_zh": "犯罪現場清潔工 Crime Scene Cleaner",
+      "genre": "sim"
+    },
     "crimson-desert": {
       "name_zh": "赤血沙漠 Crimson Desert",
       "genre": "action"
+    },
+    "cruelty": {
+      "name_zh": "CRUELTY",
+      "genre": "horror"
     },
     "crypt-of-the-necrodancer": {
       "name_zh": "節奏地牢 Crypt of the NecroDancer",
@@ -911,6 +927,10 @@
       "name_zh": "生死格鬥：沙灘排球 維納斯假期",
       "genre": "sim"
     },
+    "dollmare": {
+      "name_zh": "Dollmare",
+      "genre": "horror"
+    },
     "donkey-kong": {
       "name_zh": "超級森喜剛系列",
       "genre": "nintendo"
@@ -1062,6 +1082,10 @@
     "ender-lilies": {
       "name_zh": "終結者莉莉 ENDER LILIES",
       "genre": "action"
+    },
+    "enou": {
+      "name_zh": "怨枉",
+      "genre": "horror"
     },
     "ensemble-stars-music": {
       "name_zh": "偶像夢幻祭！！Music",
@@ -1287,6 +1311,10 @@
       "name_zh": "FUBUKI ～zero in on Holoearth～",
       "genre": "action"
     },
+    "fudou": {
+      "name_zh": "孵道",
+      "genre": "horror"
+    },
     "full-stride": {
       "name_zh": "Full Stride",
       "genre": "sim"
@@ -1305,6 +1333,10 @@
     },
     "fushinsha-jouhou": {
       "name_zh": "可疑人物情報",
+      "genre": "horror"
+    },
+    "fushinsha-tsuuhou": {
+      "name_zh": "已通報可疑人物",
       "genre": "horror"
     },
     "gacha-capsule-shop-sim": {
@@ -1369,6 +1401,10 @@
     },
     "ghost-exorcism-inc": {
       "name_zh": "Ghost Exorcism INC.",
+      "genre": "horror"
+    },
+    "ghost-room": {
+      "name_zh": "靈室 Ghost room",
       "genre": "horror"
     },
     "ghostrunner": {
@@ -1691,6 +1727,10 @@
       "name_zh": "Hologuard",
       "genre": "indie"
     },
+    "holojan": {
+      "name_zh": "hololive 麻將",
+      "genre": "party"
+    },
     "hololive-dreams": {
       "name_zh": "hololive DREAMS",
       "genre": "rhythm"
@@ -1751,8 +1791,20 @@
       "name_zh": "恬靜生活庭園",
       "genre": "sim"
     },
+    "hooked-on-you": {
+      "name_zh": "迷戀上你：黎明死線戀愛模擬 Hooked on You",
+      "genre": "sim"
+    },
     "hot-springs-story-2": {
       "name_zh": "溫泉物語 2",
+      "genre": "sim"
+    },
+    "house-flipper": {
+      "name_zh": "房產達人 House Flipper",
+      "genre": "sim"
+    },
+    "house-flipper-2": {
+      "name_zh": "房產達人 2 House Flipper 2",
       "genre": "sim"
     },
     "house-on-the-hill": {
@@ -1830,6 +1882,10 @@
     "idoly-pride": {
       "name_zh": "偶像榮耀 IDOLY PRIDE",
       "genre": "rpg"
+    },
+    "ihen-fumikiri": {
+      "name_zh": "異變平交道",
+      "genre": "horror"
     },
     "iiwake-king": {
       "name_zh": "藉口之王",
@@ -1971,6 +2027,10 @@
       "name_zh": "Jumpscare Scare Jump",
       "genre": "horror"
     },
+    "juso-on-no-sho": {
+      "name_zh": "咒巢：怨之章",
+      "genre": "horror"
+    },
     "juusou": {
       "name_zh": "咒巢",
       "genre": "horror"
@@ -2039,6 +2099,10 @@
       "name_zh": "獸耳茶時間 Kemono Teatime",
       "genre": "sim"
     },
+    "keroro-gunso-hachamecha": {
+      "name_zh": "Keroro 軍曹新作",
+      "genre": "action"
+    },
     "ketsubattler": {
       "name_zh": "臀部對決 Ketsubattler",
       "genre": "party"
@@ -2066,6 +2130,10 @@
     "kinosei-sugiru-rpg": {
       "name_zh": "過於錯覺的RPG",
       "genre": "rpg"
+    },
+    "kinsokuchi-ao-oni": {
+      "name_zh": "禁足地：青鬼之窟",
+      "genre": "horror"
     },
     "kirby-64": {
       "name_zh": "星之卡比 64",
@@ -2126,6 +2194,10 @@
     "kotobateru": {
       "name_zh": "詞語猜謎對決 Kotobateru",
       "genre": "party"
+    },
+    "kuchisake-onna-vs-ao-oni": {
+      "name_zh": "口裂女 VS 青鬼",
+      "genre": "horror"
     },
     "kunitsu-gami": {
       "name_zh": "祇：女神之路",
@@ -2215,6 +2287,10 @@
       "name_zh": "邊獄巴士公司 Limbus Company",
       "genre": "rpg"
     },
+    "liminalcore": {
+      "name_zh": "Liminalcore",
+      "genre": "horror"
+    },
     "little-friends-dogs-and-cats": {
       "name_zh": "小夥伴：狗狗與貓咪",
       "genre": "sim"
@@ -2264,6 +2340,10 @@
       "genre": "action"
     },
     "love-sam": {
+      "name_zh": "Love, Sam",
+      "genre": "horror"
+    },
+    "lovesam": {
       "name_zh": "Love, Sam",
       "genre": "horror"
     },
@@ -2543,6 +2623,10 @@
       "name_zh": "爆鑽小英雄 鑽頭樂園",
       "genre": "action"
     },
+    "mubembe-radio": {
+      "name_zh": "穆本貝廣播",
+      "genre": "horror"
+    },
     "muda-ga-oosugiru-rpg": {
       "name_zh": "多餘要素過多的RPG",
       "genre": "indie"
@@ -2619,6 +2703,10 @@
       "name_zh": "New 寶可夢隨樂拍",
       "genre": "nintendo"
     },
+    "newspaper-day": {
+      "name_zh": "報紙配送日 Newspaper Day",
+      "genre": "horror"
+    },
     "nier-automata": {
       "name_zh": "尼爾：自動人形 NieR:Automata",
       "genre": "rpg"
@@ -2693,6 +2781,10 @@
     },
     "observation-duty": {
       "name_zh": "監控值班 Observation Duty",
+      "genre": "horror"
+    },
+    "occult": {
+      "name_zh": "Occult",
       "genre": "horror"
     },
     "octopath-traveler": {
@@ -2966,6 +3058,10 @@
     "pi-doxxing": {
       "name_zh": "PI",
       "genre": "indie"
+    },
+    "pi-horror": {
+      "name_zh": "P.I.",
+      "genre": "horror"
     },
     "pico-park": {
       "name_zh": "PICO PARK",
@@ -3473,6 +3569,10 @@
     },
     "shissou-takeshi": {
       "name_zh": "失蹤：阿武你說得沒錯那座廢村太危險了",
+      "genre": "horror"
+    },
+    "shissou-yuujin-game": {
+      "name_zh": "失蹤友人留下的遊戲",
       "genre": "horror"
     },
     "shizuka-na-osouji": {
@@ -4011,6 +4111,10 @@
       "name_zh": "小偷模擬器 2 Thief Simulator 2",
       "genre": "sim"
     },
+    "third-horror": {
+      "name_zh": "THIRD 恐怖遊戲",
+      "genre": "horror"
+    },
     "thomas-wonders-of-sodor": {
       "name_zh": "湯瑪士小火車：多多島的奇蹟",
       "genre": "sim"
@@ -4134,6 +4238,10 @@
     "trouble-days": {
       "name_zh": "Trouble Days",
       "genre": "sim"
+    },
+    "truth-or-xxx": {
+      "name_zh": "真實還是禁語",
+      "genre": "horror"
     },
     "tsugunohi": {
       "name_zh": "翌日 Tsugunohi 系列",
@@ -4343,6 +4451,10 @@
       "name_zh": "水上樂園模擬器 Waterpark Simulator",
       "genre": "sim"
     },
+    "we-harvest-shadows": {
+      "name_zh": "We Harvest Shadows",
+      "genre": "horror"
+    },
     "we-went-back": {
       "name_zh": "We Went Back",
       "genre": "horror"
@@ -4370,6 +4482,10 @@
     "when-the-past-was-around": {
       "name_zh": "過去曾在我身邊 When the Past was Around",
       "genre": "indie"
+    },
+    "while-we-wait-here": {
+      "name_zh": "While We Wait Here",
+      "genre": "horror"
     },
     "whos-who": {
       "name_zh": "Who's Who?",
@@ -4568,5 +4684,5 @@
       "genre": "indie"
     }
   },
-  "updated_at": "2026-12-30"
+  "updated_at": "2026-12-31"
 }
