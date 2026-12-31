@@ -4190,7 +4190,8 @@ async function main() {
     return { stage, rig, yaw: entry.yaw };
   }).filter(Boolean) : [];
 
-  const poyoyoTurn = turnCanvas ? await loadPoyoyoModel().catch(() => null) : null;
+  const hasPoyoyoSwitch = Boolean(document.querySelector('[data-char="poyoyo"]'));
+  const poyoyoTurn = (turnCanvas && hasPoyoyoSwitch) ? await loadPoyoyoModel().catch(() => null) : null;
   const poyoyoComp = poyoyoTurn ? await loadPoyoyoModel().catch(() => null) : null;
   const nousagiTurn = turnCanvas ? buildNousagi3D(activeModelParams) : null;
   const nousagiComp = buildNousagi3D(activeModelParams);

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>野兔 Nousagi 動作調參測試室 — HoloDocchi</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
+  <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+  <link rel="stylesheet" href="/assets/nousagi-tuner.css?v=1">
+</head>
+<body>
+  <div class="wrap">
+    <div class="tuner-topbar">
+      <div class="btn-row">
+        <a class="btn btn-link" href="/me/">← 回到我的專區</a>
+        <a class="btn btn-accent btn-link" href="/pekora/" target="_blank" rel="noopener noreferrer">🐰 前往兔子專區實機試玩 ↗</a>
+      </div>
+      <span class="pill" id="stUser">驗證登入狀態中…</span>
+    </div>
+
+    <section class="card tuner-gate-card" id="tunerAuthLoading">
+      <h1>正在驗證登入狀態…</h1>
+      <p class="lead">此野兔動作調參測試工具僅開放已登入的使用者。</p>
+    </section>
+
+    <section class="card tuner-gate-card is-hidden" id="tunerLoginGate">
+      <h1>僅限登入使用者</h1>
+      <p class="lead">此野兔動作調參測試頁為限時內部測試功能，請先登入帳號後再進入使用。</p>
+      <div class="tuner-gate-actions">
+        <a class="btn btn-save btn-link" href="/auth/google/start?next=%2Fme%2Fnousagi-tuner%2F">使用 Google 登入</a>
+        <a class="btn btn-link" href="/auth/discord/start?next=%2Fme%2Fnousagi-tuner%2F">使用 Discord 登入</a>
+        <a class="btn btn-link" href="/me/">回到我的專區</a>
+      </div>
+    </section>
+
+    <div id="tunerWorkbench" class="is-hidden">
+      <section class="card">
+        <h1>野兔 Nousagi 動作調參測試室</h1>
+        <p class="lead">左邊可近距離檢視大野兔的每個動作細節，右下角同時有一隻可互動的野兔小夥伴陪你實測。按下「💾 儲存此動作」或「⬆ 匯入 JSON」後，設定會直接存入你的本機瀏覽器並同步套用到本頁與 <a href="/pekora/" target="_blank" rel="noopener noreferrer">兔子專區（/pekora/）</a>；全部調完後點「⬇ 匯出定案 JSON」即可把檔案傳回彙整。</p>
+        <div class="status-row">
+          <span class="pill" id="stChar">角色：野兔 Nousagi（Toon 3D）</span>
+          <span class="pill" id="stAction">動作：watch</span>
+          <span class="pill" id="stSpeed">速度：0.0 px/s</span>
+          <span class="pill" id="stPet">撫摸：無</span>
+          <span class="pill pill-sync" id="stSync">自由互動：同步最新定案參數</span>
+        </div>
+      </section>
+
+      <section class="card grid workspace-grid">
+        <div class="stage-sticky" id="stageStickyPane">
+          <div class="turntable-box">
+            <canvas id="turntableCanvas"></canvas>
+            <span class="badge badge-angle" id="angleBadge">0°</span>
+            <span class="badge badge-action" id="poseBadge">watch</span>
+            <span class="badge badge-stage" id="stageBadge">Watch 柔和呼吸待機</span>
+          </div>
+          <div class="telemetry-bar" id="shadowTelemetry">離地 y: 0.00 | 影子縮放: 1.00x | 柔焦: 0.16 | 透明度: 0.42</div>
+          <div class="slider-row">
+            <span class="slider-label">360°</span>
+            <input id="yawSlider" type="range" min="0" max="360" value="0">
+            <button type="button" class="btn" id="btnAutoSpin">↻ 旋轉</button>
+            <button type="button" class="btn" id="btnReplayAction">↺ 重播</button>
+            <button type="button" class="btn" id="btnFloatStage">📌 浮動小視窗</button>
+          </div>
+          <div class="quick-angles">
+            <button type="button" class="btn is-active" data-angle="0">0° 正面</button>
+            <button type="button" class="btn" data-angle="30">30°</button>
+            <button type="button" class="btn" data-angle="45">45°</button>
+            <button type="button" class="btn" data-angle="90">90° 側面</button>
+            <button type="button" class="btn" data-angle="180">180° 背面</button>
+            <button type="button" class="btn" data-angle="270">270° 左側</button>
+          </div>
+        </div>
+
+        <div class="controls-pane">
+          <div class="group-title">1. 互動動作（摸頭 3 段・繞圈暈眩）</div>
+          <div class="btn-row">
+            <button type="button" class="btn" data-action="pet_lv1">Lv1 輕摸迎合 pet_lv1</button>
+            <button type="button" class="btn" data-action="pet_lv2">Lv2 開心大笑 pet_lv2 ♥</button>
+            <button type="button" class="btn" data-action="pet_lv3">Lv3 麻糬融化 pet_lv3 ♥✦♪</button>
+            <button type="button" class="btn" data-action="dizzy">快速繞圈暈眩 dizzy ★</button>
+          </div>
+
+          <div class="group-title">2. 待機與招牌動作</div>
+          <div class="btn-row">
+            <button type="button" class="btn is-active" data-action="watch">好奇張望 watch</button>
+            <button type="button" class="btn" data-action="hop">原地開心連跳 hop</button>
+            <button type="button" class="btn" data-action="cute_pose">賣萌眨眼擺 Pose cute_pose</button>
+          </div>
+
+          <div class="group-title">3. 情緒演出</div>
+          <div class="btn-row">
+            <button type="button" class="btn" data-action="play_spin">原地轉圈玩耍 play_spin</button>
+            <button type="button" class="btn" data-action="hum">開心哼歌搖擺 hum ♪</button>
+            <button type="button" class="btn" data-action="startle">受驚嚇彈起 startle !</button>
+          </div>
+
+          <div class="group-title">4. 探索動作</div>
+          <div class="btn-row">
+            <button type="button" class="btn" data-action="wander">自由漫步小跳 wander</button>
+            <button type="button" class="btn" data-action="shake_body">甩身體抖毛 shake_body</button>
+            <button type="button" class="btn" data-action="sniff">低頭左右嗅聞 sniff</button>
+          </div>
+
+          <div class="group-title">5. 休憩動作</div>
+          <div class="btn-row">
+            <button type="button" class="btn" data-action="nap">打盹點頭 nap</button>
+            <button type="button" class="btn" data-action="snore">熟睡打呼 snore Zzz</button>
+            <button type="button" class="btn" data-action="stretch">伸懶腰 stretch</button>
+          </div>
+
+          <div class="group-title">6. 移動彈跳</div>
+          <div class="btn-row">
+            <button type="button" class="btn" data-action="sneak_hop">偷跳 sneak_hop (3 px/s)</button>
+            <button type="button" class="btn" data-action="beckon_hop">招手跟隨跳 beckon_hop (12–50 px/s)</button>
+            <button type="button" class="btn" data-action="return_home">失落垂耳回家 return_home</button>
+          </div>
+
+          <div class="btn-row btn-row-spaced">
+            <button type="button" class="btn btn-sync" id="btnResumeAuto">▶ 解除鎖定・恢復右下角野兔自由互動（套用目前參數）</button>
+          </div>
+
+          <hr class="pane-divider">
+
+          <div class="tuner-header">
+            <div class="tuner-title-wrap">
+              <h2>目前動作專屬微調面板（僅顯示本動作使用的控制項）</h2>
+              <div class="tuner-meta">
+                <span class="tuner-status" id="tunerStatus">目前微調動作模板：watch</span>
+                <span class="saved-badge" id="savedBadge">未儲存變更</span>
+              </div>
+            </div>
+            <div class="btn-row">
+              <button type="button" class="btn btn-save" id="btnSavePresets">💾 儲存此動作</button>
+              <button type="button" class="btn" id="btnResetAction">↺ 還原預設</button>
+              <button type="button" class="btn btn-accent" id="btnExportJson">⬇ 匯出定案 JSON</button>
+              <button type="button" class="btn" id="btnImportJson">⬆ 匯入 JSON</button>
+              <button type="button" class="btn" id="btnCopyJson">📋 複製 JSON</button>
+              <button type="button" class="btn" id="btnApplyPastedJson">✓ 套用編輯區 JSON</button>
+              <button type="button" class="btn" id="btnResetAll">⟲ 全部重設</button>
+              <input type="file" id="importJsonInput" accept=".json,application/json" class="sr-file-input">
+            </div>
+          </div>
+
+          <div id="actionTunerGrid"></div>
+
+          <details class="tuner-details">
+            <summary class="tuner-details-summary">全域模型骨架比例、耳內配色與墨線（點擊展開）</summary>
+            <div class="tuner-grid" id="modelTunerGrid"></div>
+          </details>
+
+          <details class="tuner-details">
+            <summary class="tuner-details-summary">定案 JSON 預覽與匯入編輯區（點擊展開）</summary>
+            <textarea class="tuner-json" id="tunerJsonOutput" aria-label="定案 JSON 匯出與匯入編輯視窗"></textarea>
+          </details>
+        </div>
+      </section>
+
+      <section class="playground">
+        <div>
+          <h2>右下角小夥伴互動測試說明</h2>
+          <ul class="tips">
+            <li><strong>靜止 10 秒（<code>sneak_hop</code>）</strong>：滑鼠不動滿 10 秒，野兔會悄悄小碎跳靠近，一動滑鼠就停住。</li>
+            <li><strong>左右招手（<code>beckon_hop</code>）</strong>：滑鼠左右來回晃動 ≥ 2 次，野兔會開心跳過來跟隨。</li>
+            <li><strong>繞圈晃動（<code>dizzy</code>）</strong>：滑鼠在野兔周圍快速畫圈，會進入正面螺旋眼暈眩＋頭頂星星環，之後搖頭清醒。</li>
+            <li><strong>滑鼠停在頭上摸頭</strong>：0–1.5s 輕壓迎合（<code>pet_lv1</code>）→ 1.5–4s 開心大笑冒愛心（<code>pet_lv2</code>）→ 4s+ 麻糬融化（<code>pet_lv3</code>），移開後彈性復原。</li>
+            <li><strong>滑鼠移出視窗（<code>return_home</code>）</strong>：失落停頓垂耳後慢慢跳回右下角。</li>
+            <li><strong>同步到兔子專區</strong>：這裡按「💾 儲存此動作」或「⬆ 匯入 JSON」的設定會立刻套用到你的 <a href="/pekora/" target="_blank" rel="noopener noreferrer">兔子專區（/pekora/）</a>，不用重新部署就能實機感受！</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div id="companionStage" class="is-hidden" aria-hidden="true">
+    <canvas id="companionCanvas"></canvas>
+    <div id="companionFx"></div>
+  </div>
+
+  <script src="/assets/nousagi-tuner-gate.js?v=1" defer></script>
+</body>
+</html>

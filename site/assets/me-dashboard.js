@@ -2324,8 +2324,10 @@
     const loginGate = $("meLoginGate");
     const authedContent = $("meAuthedContent");
     const logoutBtn = $("meLogoutBtn");
+    const nousagiTunerLink = $("meNousagiTunerLink");
     isDashboardUnlocked = Boolean(fresh.authenticated || isGuestMode());
     if (logoutBtn) logoutBtn.hidden = !isDashboardUnlocked;
+    if (nousagiTunerLink) nousagiTunerLink.hidden = !Boolean(fresh.authenticated);
 
     if (!isDashboardUnlocked) {
       if (loginGate) {
