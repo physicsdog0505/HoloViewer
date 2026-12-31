@@ -7,56 +7,394 @@
   "member_status": "official_group",
   "title": "【3D LIVE】Merry Go Home【#ホロ0期生ライブ2026】",
   "published_at": "2026-12-25T10:55:16.000Z",
-  "duration_seconds": 4218,
+  "duration_seconds": 4235,
   "category": "3d_live",
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
-  "setlist_source": "comment",
+  "setlist_source": "holodex",
   "participants": [
     "hololive ホロライブ - VTuber Group",
-    "さくらみこ",
-    "AZKi",
     "ときのそら",
+    "ロボ子さん",
     "星街すいせい",
-    "ロボ子さん"
+    "さくらみこ",
+    "AZKi"
   ],
   "stream_summary_zh_tw": "hololive 0 期生五人（ときのそら、ロボ子さん、星街すいせい、さくらみこ、AZKi）舉辦 3D 聖誕演唱會《Merry Go Home》，首唱原創曲〈Merry Go Home〉（12/25 24:00 JST 數位發行），並發表 0 期生周邊、そら 2027/12/17–18 橫濱 Arena、ロボ子さん 2027 年 3 月專輯、すいせい新年周邊與 2027 巡演、みこ鳴門鯛焼本舗第 5 彈（2027/02/19）與 K-Arena 演出（2027/01/09–10）。",
-  "track_count": 2,
-  "playable_track_count": 2,
+  "track_count": 18,
+  "playable_track_count": 18,
   "talk_chapter_count": 0,
   "clip_count": 23,
   "tracks": [
     {
       "track_index": 1,
-      "song_id": "song_9e6f083c5b",
-      "start_seconds": 1001,
-      "end_seconds": 1241,
-      "end_confidence": "estimated",
+      "song_id": "song_9254cb3095",
+      "start_seconds": 338,
+      "end_seconds": 427,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "《MCパート》",
-      "title_canonical": "《MCパート》",
-      "original_artist": null,
+      "title_raw": "好き、泣いちゃいそうだ / Suki, Naichaisou da (Short ver.) (Sora) [3D Live]",
+      "title_canonical": "好き、泣いちゃいそうだ / Suki, Naichaisou da (Short ver.)",
+      "original_artist": "ときのそら",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "ときのそら"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 2,
-      "song_id": "song_3b194c3579",
-      "start_seconds": 2865,
-      "end_seconds": 3105,
-      "end_confidence": "estimated",
+      "song_id": "song_64f8252f12",
+      "start_seconds": 428,
+      "end_seconds": 493,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "《MCパート2》",
-      "title_canonical": "《MCパート2》",
-      "original_artist": null,
+      "title_raw": "Pong de Ding (Short ver.) (Roboco) [3D Live]",
+      "title_canonical": "Pong de Ding (Short ver.)",
+      "original_artist": "Robocosan",
       "singers": [
-        "hololive ホロライブ - VTuber Group"
+        "ロボ子さん"
       ],
       "version_note": null,
       "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_32fadb49d2",
+      "start_seconds": 495,
+      "end_seconds": 572,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ / Bibbidiba (Short ver.) (Suisei) [3D Live]",
+      "title_canonical": "ビビデバ / Bibbidiba (Short ver.)",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2f9fb242a2",
+      "start_seconds": 571,
+      "end_seconds": 644,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シンデレラ・ストーリー / Cinderella Story (Short ver.) (Miko) [3D Live]",
+      "title_canonical": "シンデレラ・ストーリー / Cinderella Story (Short ver.)",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_27d4c3621d",
+      "start_seconds": 644,
+      "end_seconds": 722,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オキドキ / Okey Dokey (Short ver.) (AZKi) [3D Live]",
+      "title_canonical": "オキドキ / Okey Dokey (Short ver.)",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 731,
+      "end_seconds": 1002,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade (ft. Sora, Roboco, Suisei, Miko & AZKi) [3D Live]",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "hololive ホロライブ - VTuber Group",
+        "ときのそら",
+        "ロボ子さん",
+        "星街すいせい",
+        "さくらみこ",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4327bfbb24",
+      "start_seconds": 1157,
+      "end_seconds": 1470,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初めての恋が終わる時 / Hajimete no Koi ga Owaru Toki (ft. Sora, Roboco & AZKi) [3D Live]",
+      "title_canonical": "初めての恋が終わる時 / Hajimete no Koi ga Owaru Toki",
+      "original_artist": "ryo",
+      "singers": [
+        "hololive ホロライブ - VTuber Group",
+        "ときのそら",
+        "ロボ子さん",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_dd678bb518",
+      "start_seconds": 1470,
+      "end_seconds": 1751,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サンドリヨン 10th Anniversary/ Cendrillon 10th Anniversary (ft. Suisei & Miko) [3D Live]",
+      "title_canonical": "サンドリヨン 10th Anniversary/ Cendrillon 10th Anniversary",
+      "original_artist": "Dios/シグナルP",
+      "singers": [
+        "hololive ホロライブ - VTuber Group",
+        "星街すいせい",
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_847fc089ff",
+      "start_seconds": 1764,
+      "end_seconds": 2024,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白い雪のプリンセスは / The Snow White Princess is (ft. Sora, Roboco, Suisei, Miko & AZKi) [3D Live]",
+      "title_canonical": "白い雪のプリンセスは / The Snow White Princess is",
+      "original_artist": "のぼる↑",
+      "singers": [
+        "hololive ホロライブ - VTuber Group",
+        "ときのそら",
+        "ロボ子さん",
+        "星街すいせい",
+        "さくらみこ",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "QQPMy4R-U88",
+          "title": "白い雪のプリンセスは - のぼる↑P【hololive 0th Generation/ホロライブ0期生】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 272,
+          "source_start_seconds": 1757,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ff572299bd",
+      "start_seconds": 2037,
+      "end_seconds": 2318,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のワルツ / Tsuki no Waltz (ft. Miko & Roboco) [3D Live]",
+      "title_canonical": "月のワルツ / Tsuki no Waltz",
+      "original_artist": "諫山実生",
+      "singers": [
+        "hololive ホロライブ - VTuber Group",
+        "さくらみこ",
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9ffdeb475d",
+      "start_seconds": 2331,
+      "end_seconds": 2635,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Subtitle (ft. Sora, Suisei & AZKi) [3D Live]",
+      "title_canonical": "Subtitle",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "hololive ホロライブ - VTuber Group",
+        "ときのそら",
+        "星街すいせい",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_914fa97975",
+      "start_seconds": 2647,
+      "end_seconds": 2860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "好きすぎて滅! / Sukisugite METSU! (ft. Sora, Roboco, Suisei, Miko & AZKi) [3D Live]",
+      "title_canonical": "好きすぎて滅! / Sukisugite METSU!",
+      "original_artist": "M!LK",
+      "singers": [
+        "hololive ホロライブ - VTuber Group",
+        "ときのそら",
+        "ロボ子さん",
+        "星街すいせい",
+        "さくらみこ",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "PEWirz0n5Eo",
+          "title": "「好きすぎて滅!」covered by holo 零期生【Hololive/中文翻譯】#hololive #shorts",
+          "channel_name": "Fudd123",
+          "published_at": null,
+          "duration_seconds": 39,
+          "source_start_seconds": 2636,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_1c796980fa",
+      "start_seconds": 3202,
+      "end_seconds": 3274,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "現世アリス / Utsushiyo Alice (Short ver.) (ft. AZKi & Roboco) [3D Live]",
+      "title_canonical": "現世アリス / Utsushiyo Alice (Short ver.)",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "hololive ホロライブ - VTuber Group",
+        "AZKi",
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_809cef4bcb",
+      "start_seconds": 3274,
+      "end_seconds": 3339,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プリマドンナ / Prima Donna (Short ver.) (ft. Roboco & Suisei) [3D Live]",
+      "title_canonical": "プリマドンナ / Prima Donna (Short ver.)",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "hololive ホロライブ - VTuber Group",
+        "ロボ子さん",
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_59d6710354",
+      "start_seconds": 3339,
+      "end_seconds": 3392,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PON-DERFUL!!! (Short ver.) (ft. Suisei & Miko) [3D Live]",
+      "title_canonical": "PON-DERFUL!!! (Short ver.)",
+      "original_artist": "Sakura Miko",
+      "singers": [
+        "hololive ホロライブ - VTuber Group",
+        "星街すいせい",
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_59001087e8",
+      "start_seconds": 3392,
+      "end_seconds": 3488,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beyond (Short ver.) (ft. Miko & Sora) [3D Live]",
+      "title_canonical": "Beyond (Short ver.)",
+      "original_artist": "ときのそら",
+      "singers": [
+        "hololive ホロライブ - VTuber Group",
+        "さくらみこ",
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_288226e951",
+      "start_seconds": 3490,
+      "end_seconds": 3580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "未来カンパネラ / Mirai Campanella (Short ver.) (ft. Sora & AZKi) [3D Live]",
+      "title_canonical": "未来カンパネラ / Mirai Campanella (Short ver.)",
+      "original_artist": "AZKi",
+      "singers": [
+        "hololive ホロライブ - VTuber Group",
+        "ときのそら",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_a2a9a471e3",
+      "start_seconds": 3592,
+      "end_seconds": 3839,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Merry Go Home (ft. Sora, Roboco, Suisei, Miko & AZKi) [3D Live]",
+      "title_canonical": "Merry Go Home",
+      "original_artist": "hololive 0th Generation",
+      "singers": [
+        "hololive ホロライブ - VTuber Group",
+        "ときのそら",
+        "ロボ子さん",
+        "星街すいせい",
+        "さくらみこ",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "vIawCRblb1k",
+          "title": "Merry Go Home【hololive 0th Generation/ホロライブ0期生】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 252,
+          "source_start_seconds": 3583,
+          "attach_type": "track",
+          "track_index": 18,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [],
@@ -323,5 +661,5 @@
     }
   ],
   "source_batch_id": "OhhdgYVVJ-A",
-  "source_generated_at": "2026-12-25T18:10:59Z"
+  "source_generated_at": "2026-12-31T20:29:29Z"
 }
