@@ -2791,11 +2791,11 @@ function createToonGradientMap() {
   c.height = 1;
   const ctx = c.getContext("2d");
   const g = ctx.createLinearGradient(0, 0, 256, 0);
-  g.addColorStop(0.0, "#dadbe8");
-  g.addColorStop(0.28, "#dadbe8");
-  g.addColorStop(0.32, "#f2f2f7");
-  g.addColorStop(0.62, "#f2f2f7");
-  g.addColorStop(0.66, "#ffffff");
+  g.addColorStop(0.0, "#eceef5");
+  g.addColorStop(0.22, "#eceef5");
+  g.addColorStop(0.26, "#fafafd");
+  g.addColorStop(0.46, "#fafafd");
+  g.addColorStop(0.50, "#ffffff");
   g.addColorStop(1.0, "#ffffff");
   ctx.fillStyle = g;
   ctx.fillRect(0, 0, 256, 1);
@@ -3367,16 +3367,16 @@ function setupStage(canvas, width, height, camY = 1.98, camZ = 7.45, lookY = 1.5
   renderer.setSize(width, height, false);
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 1.06;
+  renderer.toneMappingExposure = 1.24;
 
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(34, width / height, 0.1, 40);
   camera.position.set(0, camY, camZ);
   camera.lookAt(0, lookY, 0);
 
-  const hemi = new THREE.HemisphereLight(0xffffff, 0xf2e6f0, 1.5);
+  const hemi = new THREE.HemisphereLight(0xffffff, 0xf8f8fc, 1.85);
   scene.add(hemi);
-  const key = new THREE.DirectionalLight(0xfffaf4, 1.3);
+  const key = new THREE.DirectionalLight(0xffffff, 1.45);
   key.position.set(3.2, 5.5, 4.4);
   scene.add(key);
   const rim = new THREE.DirectionalLight(0xe6deff, 0.6);

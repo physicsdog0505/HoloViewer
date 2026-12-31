@@ -2327,7 +2327,7 @@
     const nousagiTunerLink = $("meNousagiTunerLink");
     isDashboardUnlocked = Boolean(fresh.authenticated || isGuestMode());
     if (logoutBtn) logoutBtn.hidden = !isDashboardUnlocked;
-    if (nousagiTunerLink) nousagiTunerLink.hidden = !Boolean(fresh.authenticated);
+    if (nousagiTunerLink) nousagiTunerLink.hidden = true;
 
     if (!isDashboardUnlocked) {
       if (loginGate) {
