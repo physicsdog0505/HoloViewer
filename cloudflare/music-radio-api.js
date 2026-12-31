@@ -1556,13 +1556,25 @@ export class MusicRadioRoomDO {
     }
 
     if (url.pathname === "/_ai-ctrl/state" && request.method === "GET") {
-      const sockets = getChannelSockets();
-      const st =
+      const sockets = getChannelSockets().sort(
+        (a, b) => Number(this.getSocketMeta(b)?.connectedAt || 0) - Number(this.getSocketMeta(a)?.connectedAt || 0)
+      );
+      const newestMeta = sockets.length ? this.getSocketMeta(sockets[0]) : null;
+      let st =
         channel === "viewer"
           ? this.aiViewerState || null
           : channel === "site"
             ? this.aiSiteState || null
             : this.aiPlayerState || null;
+      if (channel === "viewer" && this.aiViewerStateByPeer && sockets.length > 0) {
+        for (const ws of sockets) {
+          const pid = this.getSocketMeta(ws)?.peerId;
+          if (pid && this.aiViewerStateByPeer.has(pid)) {
+            st = this.aiViewerStateByPeer.get(pid);
+            break;
+          }
+        }
+      }
       const ack =
         channel === "viewer"
           ? this.aiViewerLastAck || null
@@ -1574,6 +1586,9 @@ export class MusicRadioRoomDO {
           ok: true,
           channel,
           connected_clients: sockets.length,
+          reported_client_id: st?.reported_client_id || newestMeta?.peerId || null,
+          newest_client_id: newestMeta?.peerId || null,
+          client_ids: sockets.map((s) => this.getSocketMeta(s)?.peerId).filter(Boolean),
           state: st,
           last_ack: ack,
         }),
@@ -1597,8 +1612,8 @@ export class MusicRadioRoomDO {
         ? sockets.filter((ws) => this.getSocketMeta(ws)?.supportsNavigate)
         : sockets;
       const pool = navCapable.length > 0 ? navCapable : sockets;
-      // For cross-channel or navigate commands, target the single newest capable socket
-      const targetSockets = (channel === "any" || cmd?.action === "navigate") && pool.length > 1 ? [pool[0]] : pool;
+      // Target the single newest capable socket to avoid stale background tabs fighting commands
+      const targetSockets = pool.length > 1 ? [pool[0]] : pool;
       let delivered = 0;
       let deliveredChannel = null;
       const payloadStr = JSON.stringify({ type: "ai_ctrl_command", channel, command: cmd });
@@ -1643,15 +1658,26 @@ export class MusicRadioRoomDO {
       if (msg?.type === "ping") {
         this.sendToSocket(ws, { type: "pong", server_now_ms: Date.now() });
       } else if (msg?.type === "state" && msg.state && typeof msg.state === "object") {
-        const nextSt = { ...msg.state, updated_at: Math.floor(Date.now() / 1000) };
-        if (isViewer) this.aiViewerState = nextSt;
-        else if (isSite) this.aiSiteState = nextSt;
+        const nextSt = {
+          ...msg.state,
+          reported_client_id: aiMeta.peerId || null,
+          updated_at: Math.floor(Date.now() / 1000),
+        };
+        if (isViewer) {
+          if (!this.aiViewerStateByPeer) this.aiViewerStateByPeer = new Map();
+          if (aiMeta.peerId) this.aiViewerStateByPeer.set(aiMeta.peerId, nextSt);
+          this.aiViewerState = nextSt;
+        } else if (isSite) this.aiSiteState = nextSt;
         else this.aiPlayerState = nextSt;
       } else if (msg?.type === "ack" && msg.command_id) {
         const nextAck = {
           command_id: String(msg.command_id),
+          client_id: aiMeta.peerId || null,
           ok: Boolean(msg.ok),
           error: msg.error ? String(msg.error) : null,
+          warning: msg.warning ? String(msg.warning) : null,
+          autoplay_blocked: Boolean(msg.autoplay_blocked),
+          hint: msg.hint ? String(msg.hint) : null,
           at: Math.floor(Date.now() / 1000),
         };
         if (isViewer) this.aiViewerLastAck = nextAck;

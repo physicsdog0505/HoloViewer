@@ -5303,7 +5303,15 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
    const g24MainVid=g24Active?(grid24Controller?.getMainVideoId?.()||null):null;
    const soloVideoIds=(raw.tracks||[]).filter(t=>Boolean(t.solo)).map(t=>t.videoId);
    const soloActive=soloVideoIds.length>0;
+   const mountedCount=players.filter(Boolean).length;
+   const visibleTracks=(raw.tracks||[]).filter((_,i)=>!focusConcealsIndex(i));
+   const anyPlayingOrBuffering=visibleTracks.some(t=>t.playerState===1||t.playerState===3);
+   const autoplayBlocked=Boolean(multiPlaybackIntent===true&&mountedCount>0&&!anyPlayingOrBuffering);
    return {
+    page_path:`${location.pathname}${location.search}`,
+    ready_state:mountedCount>0?'ready':'loading',
+    user_activated:Boolean(navigator.userActivation?.hasBeenActive),
+    autoplay_blocked:autoplayBlocked,
     layout:raw.layout,
     watch_mode:watchMode,
     grid24_active:g24Active,
@@ -5341,6 +5349,7 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
       is_primary:s.videoId===(g24MainVid||raw.primary||streams[primaryIndex]?.videoId),
       is_audio_master:s.videoId===(raw.audioMaster||streams[audioMaster]?.videoId),
       playing:t.playerState===1,
+      player_state:Number.isFinite(t.playerState)?t.playerState:null,
       seconds:Number.isFinite(t.seconds)?Math.round(t.seconds*10)/10:null,
       duration:Number.isFinite(t.duration)?Math.round(t.duration*10)/10:null,
      };
@@ -5548,6 +5557,17 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
     setTimeout(applyNow,150);
    }else if(action==='play_all'){
     playViewerAll();
+    await new Promise(r=>setTimeout(r,650));
+    const snap=buildViewerSnapshot();
+    if(snap.autoplay_blocked){
+     return {
+      ...snap,
+      warning:'autoplay_blocked',
+      autoplay_blocked:true,
+      hint:'瀏覽器因未偵測到使用者點擊手勢而阻擋含聲音自動播放，請使用者點一下畫面開始播放。',
+     };
+    }
+    return snap;
    }else if(action==='pause_all'){
     pauseViewerAll();
    }else if(action==='resume_carousel'){
@@ -5759,6 +5779,8 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
     sock.addEventListener('open',()=>{
      retryMs=3000;
      sendState(true);
+     setTimeout(()=>sendState(true),1200);
+     setTimeout(()=>sendState(true),3000);
      if(!stateTimer){
       stateTimer=setInterval(()=>{if(document.visibilityState!=='hidden')sendState(false);},6000);
      }
@@ -5768,9 +5790,15 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
      if(msg?.type==='ai_ctrl_command'&&msg.command){
       const cmdId=msg.command.command_id||'';
       try{
-       await executeViewerCommand(msg.command);
+       const result=await executeViewerCommand(msg.command);
        sendState(true);
-       if(sock.readyState===1)sock.send(JSON.stringify({type:'ack',command_id:cmdId,ok:true}));
+       if(sock.readyState===1){
+        const ackPayload={type:'ack',command_id:cmdId,ok:true};
+        if(result&&result.warning)ackPayload.warning=result.warning;
+        if(result&&result.autoplay_blocked)ackPayload.autoplay_blocked=true;
+        if(result&&result.hint)ackPayload.hint=result.hint;
+        sock.send(JSON.stringify(ackPayload));
+       }
        setTimeout(()=>sendState(true),350);
       }catch(err){
        if(sock.readyState===1)sock.send(JSON.stringify({type:'ack',command_id:cmdId,ok:false,error:String(err?.message||err)}));
