@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -87,7 +87,21 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1w8eZeiuNsg",
+      "title": "從動感到抒情一次滿足😳 Kobo 自彈自唱原創曲串燒☔☔☔【HoloID|中文翻譯】#hololive中文 #holoid #kobokanaeru",
+      "channel_name": "Sour",
+      "published_at": null,
+      "duration_seconds": 317,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "oDUfIi2fxhI",
   "source_generated_at": "2026-12-25T01:31:15Z"
 }

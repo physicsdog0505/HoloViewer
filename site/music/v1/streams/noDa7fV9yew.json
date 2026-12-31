@@ -11,7 +11,7 @@
   "category": "karaoke",
   "type_bucket": "karaoke",
   "verification_status": "verified_setlist",
-  "setlist_source": "vod_transcript",
+  "setlist_source": "holodex",
   "participants": [
     "桃鈴ねね"
   ],
@@ -23,14 +23,14 @@
   "tracks": [
     {
       "track_index": 1,
-      "song_id": "song_3ee1c47430",
-      "start_seconds": 396,
-      "end_seconds": 677,
+      "song_id": "song_23c2d0594e",
+      "start_seconds": 380,
+      "end_seconds": 674,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "ワールドランプシェード",
-      "title_canonical": "ワールドランプシェード",
-      "original_artist": "buzzG feat. 初音ミク",
+      "title_raw": "ワールド・ランプシェード / World Lampshade",
+      "title_canonical": "ワールド・ランプシェード / World Lampshade",
+      "original_artist": "buzzG",
       "singers": [
         "桃鈴ねね"
       ],
@@ -39,14 +39,14 @@
     },
     {
       "track_index": 2,
-      "song_id": "song_2b1e754c86",
-      "start_seconds": 771,
-      "end_seconds": 935,
+      "song_id": "song_94ea5c5787",
+      "start_seconds": 697,
+      "end_seconds": 933,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "セツナプラス",
-      "title_canonical": "セツナプラス",
-      "original_artist": "トラボルタ feat. 初音ミク",
+      "title_raw": "刹那プラス / Setsuna Plus",
+      "title_canonical": "刹那プラス / Setsuna Plus",
+      "original_artist": "みきとP",
       "singers": [
         "桃鈴ねね"
       ],
@@ -55,14 +55,14 @@
     },
     {
       "track_index": 3,
-      "song_id": "song_20d849bfda",
+      "song_id": "song_dded7d62bf",
       "start_seconds": 968,
-      "end_seconds": 1190,
+      "end_seconds": 1227,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "クワイア",
-      "title_canonical": "クワイア",
-      "original_artist": "n-buna feat. 初音ミク",
+      "title_raw": "クライヤ / Cryer",
+      "title_canonical": "クライヤ / Cryer",
+      "original_artist": "すこっぷ",
       "singers": [
         "桃鈴ねね"
       ],
@@ -71,14 +71,14 @@
     },
     {
       "track_index": 4,
-      "song_id": "song_9c02075f92",
-      "start_seconds": 1345,
-      "end_seconds": 1557,
+      "song_id": "song_acf88f73a3",
+      "start_seconds": 1335,
+      "end_seconds": 1553,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "モノクロアクト",
-      "title_canonical": "モノクロアクト",
-      "original_artist": "テヅカ feat. 初音ミク",
+      "title_raw": "モノクロ∞ブルースカイ / Monochrome∞BlueSky",
+      "title_canonical": "モノクロ∞ブルースカイ / Monochrome∞BlueSky",
+      "original_artist": "のぼる↑",
       "singers": [
         "桃鈴ねね"
       ],
@@ -87,14 +87,14 @@
     },
     {
       "track_index": 5,
-      "song_id": "song_cec7e63c1f",
-      "start_seconds": 1633,
-      "end_seconds": 1926,
+      "song_id": "song_3d9e89e44a",
+      "start_seconds": 1624,
+      "end_seconds": 1930,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "少年と魔法のロボット",
-      "title_canonical": "少年と魔法のロボット",
-      "original_artist": "40mP feat. GUMI",
+      "title_raw": "少年と魔法のロボット / The Magical Robot and the Boy",
+      "title_canonical": "少年と魔法のロボット / The Magical Robot and the Boy",
+      "original_artist": "40mP",
       "singers": [
         "桃鈴ねね"
       ],
@@ -103,14 +103,14 @@
     },
     {
       "track_index": 6,
-      "song_id": "song_093b004305",
-      "start_seconds": 1976,
-      "end_seconds": 2184,
+      "song_id": "song_1af88a7fc0",
+      "start_seconds": 1973,
+      "end_seconds": 2182,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "トエト",
-      "title_canonical": "トエト",
-      "original_artist": "トラボルタ feat. 巡音ルカ",
+      "title_raw": "トエト / Toeto",
+      "title_canonical": "トエト / Toeto",
+      "original_artist": "トラボルタ",
       "singers": [
         "桃鈴ねね"
       ],
@@ -119,14 +119,14 @@
     },
     {
       "track_index": 7,
-      "song_id": "song_581df4e656",
-      "start_seconds": 2352,
-      "end_seconds": 2556,
+      "song_id": "song_e06fc337ff",
+      "start_seconds": 2247,
+      "end_seconds": 2558,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "SPiCa",
-      "title_canonical": "SPiCa",
-      "original_artist": "とくP feat. 初音ミク",
+      "title_raw": "世田谷ナイトサファリ / Setagaya Night Safari",
+      "title_canonical": "世田谷ナイトサファリ / Setagaya Night Safari",
+      "original_artist": "みきとP",
       "singers": [
         "桃鈴ねね"
       ],
@@ -135,14 +135,14 @@
     },
     {
       "track_index": 8,
-      "song_id": "song_e549ad904e",
-      "start_seconds": 2597,
-      "end_seconds": 2803,
+      "song_id": "song_254f9eb80d",
+      "start_seconds": 2581,
+      "end_seconds": 2804,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "夜行ハイズ",
-      "title_canonical": "夜行ハイズ",
-      "original_artist": "TOOBOE feat. 初音ミク",
+      "title_raw": "夜行性ハイズ / Yakousie Haizu",
+      "title_canonical": "夜行性ハイズ / Yakousie Haizu",
+      "original_artist": "DECO*27",
       "singers": [
         "桃鈴ねね"
       ],
@@ -151,14 +151,14 @@
     },
     {
       "track_index": 9,
-      "song_id": "song_0453e09d2e",
-      "start_seconds": 2859,
-      "end_seconds": 3174,
+      "song_id": "song_ee086786bb",
+      "start_seconds": 2845,
+      "end_seconds": 3197,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "りんご売りの泡沫少女",
-      "title_canonical": "りんご売りの泡沫少女",
-      "original_artist": "ゆよゆっぺ feat. 巡音ルカ",
+      "title_raw": "林檎売りの泡沫少女 / The Transient Apple Salesgirl",
+      "title_canonical": "林檎売りの泡沫少女 / The Transient Apple Salesgirl",
+      "original_artist": "yukkedoluce",
       "singers": [
         "桃鈴ねね"
       ],
@@ -167,14 +167,14 @@
     },
     {
       "track_index": 10,
-      "song_id": "song_1f9dbe67fc",
-      "start_seconds": 3226,
-      "end_seconds": 3409,
+      "song_id": "song_50b7ef373f",
+      "start_seconds": 3211,
+      "end_seconds": 3416,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "厨病激発ボーイ",
-      "title_canonical": "厨病激発ボーイ",
-      "original_artist": "れるりり feat. 鏡音リン",
+      "title_raw": "厨病激発ボーイ / Chubyou Gekihatsu Boy",
+      "title_canonical": "厨病激発ボーイ / Chubyou Gekihatsu Boy",
+      "original_artist": "れるりり",
       "singers": [
         "桃鈴ねね"
       ],
@@ -183,14 +183,14 @@
     },
     {
       "track_index": 11,
-      "song_id": "song_b7a89ac72d",
-      "start_seconds": 3482,
-      "end_seconds": 3727,
+      "song_id": "song_78e2e6edf9",
+      "start_seconds": 3474,
+      "end_seconds": 3740,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "僕らは初音ミクにキスをした",
-      "title_canonical": "僕らは初音ミクにキスをした",
-      "original_artist": "みきとP feat. 初音ミク",
+      "title_raw": "僕は初音ミクとキスをした / Boku wa Hatsune Miku to Kiss wo Shita",
+      "title_canonical": "僕は初音ミクとキスをした / Boku wa Hatsune Miku to Kiss wo Shita",
+      "original_artist": "みきとP feat.初音ミク",
       "singers": [
         "桃鈴ねね"
       ],
@@ -199,14 +199,14 @@
     },
     {
       "track_index": 12,
-      "song_id": "song_b4004e89dd",
-      "start_seconds": 3836,
-      "end_seconds": 4082,
+      "song_id": "song_552b31de13",
+      "start_seconds": 3829,
+      "end_seconds": 4126,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "ピエロ",
-      "title_canonical": "ピエロ",
-      "original_artist": "KEI feat. 初音ミク",
+      "title_raw": "ピエロ / Pierrot",
+      "title_canonical": "ピエロ / Pierrot",
+      "original_artist": "KEI",
       "singers": [
         "桃鈴ねね"
       ],
@@ -215,18 +215,18 @@
     },
     {
       "track_index": 13,
-      "song_id": "song_dea8e9a881",
-      "start_seconds": 4257,
-      "end_seconds": 4335,
+      "song_id": "song_66ee301bf9",
+      "start_seconds": 4254,
+      "end_seconds": 4496,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "寝かしつけギラファ",
-      "title_canonical": "寝かしつけギラファ",
-      "original_artist": "otetsu feat. 巡音ルカ",
+      "title_raw": "ねねちのギラギラファンミーティング / Nenechi's Giragira Fan Meeting",
+      "title_canonical": "ねねちのギラギラファンミーティング / Nenechi's Giragira Fan Meeting",
+      "original_artist": "桃鈴ねね",
       "singers": [
         "桃鈴ねね"
       ],
-      "version_note": "安可曲（原曲為世田谷ナイトサファリ途中腰斬並改為長頸鹿鋸鍬形蟲惡搞哄睡版）",
+      "version_note": null,
       "clips": []
     }
   ],

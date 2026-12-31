@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -135,7 +135,21 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Uenqr4ahCS4",
+      "title": "喵喵喵【hololive精華】【ホロライブ/白上フブキ】【Hololive中文】",
+      "channel_name": "し(ゆwゆ)  【Vtuber烤肉】",
+      "published_at": null,
+      "duration_seconds": 47,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "kh_lrxeg72M",
   "source_generated_at": "2026-12-29T01:30:39Z"
 }

@@ -1,0 +1,245 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "voyC1Tu_NEs",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】 夜にまったり歌っていこうか【ときのそら/ホロライブ】",
+  "published_at": "2026-12-29T14:18:59.000Z",
+  "duration_seconds": 7024,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_video",
+  "participants": [
+    "ときのそら",
+    "角巻わため"
+  ],
+  "stream_summary_zh_tw": "修正 #050 畫面異常後重開深夜歌回，獻唱〈DIVA〉、〈Subtitle〉、〈メリクリ〉、〈ヒバナ〉、〈雪の華〉、〈ロマンスの神様〉與〈ゴーストルール〉等 14 曲；中段驚喜撥入角巻わため 7 週年凸待擔任壓軸嘉賓暢聊 26 分鐘並相約未來合唱〈革命デュアリズム〉。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 9,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_74b728f220",
+      "start_seconds": 120,
+      "end_seconds": 306,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Diva",
+      "title_canonical": "Diva",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_74e9b5cd42",
+      "start_seconds": 373,
+      "end_seconds": 552,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コールボーイ",
+      "title_canonical": "コールボーイ",
+      "original_artist": "syudou",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 826,
+      "end_seconds": 1011,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_898bb5f6e7",
+      "start_seconds": 1623,
+      "end_seconds": 1872,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリクリ",
+      "title_canonical": "メリクリ",
+      "original_artist": "BoA",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f50ecd266f",
+      "start_seconds": 2495,
+      "end_seconds": 2706,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dancing Reed",
+      "title_canonical": "Dancing Reed",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b88df777d3",
+      "start_seconds": 4084,
+      "end_seconds": 4304,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンスの神様",
+      "title_canonical": "ロマンスの神様",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_02253d9119",
+      "start_seconds": 4814,
+      "end_seconds": 5046,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 5324,
+      "end_seconds": 5530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 120,
+      "title_zh_tw": "開場與日常閒聊",
+      "summary_zh_tw": "そらちゃん開場與聊天室打招呼，提及本次深夜歌回主題與歌單安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 306,
+      "end_seconds": 373,
+      "title_zh_tw": "MC：歌曲介紹",
+      "summary_zh_tw": "談論第一首歌曲「Diva」以及聊天室互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 552,
+      "end_seconds": 826,
+      "title_zh_tw": "MC：曲目更動說明",
+      "summary_zh_tw": "解釋歌單調整與選曲考量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1011,
+      "end_seconds": 1623,
+      "title_zh_tw": "MC：冬季歌曲閒聊",
+      "summary_zh_tw": "與觀眾互動討論冬季應景歌曲與聖誕/冬季回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1872,
+      "end_seconds": 2495,
+      "title_zh_tw": "MC：聊天與超卡聊天室互動",
+      "summary_zh_tw": "讀SC與聊天室觀眾交流，分享近期近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2706,
+      "end_seconds": 4084,
+      "title_zh_tw": "MC：わため凸待專訪",
+      "summary_zh_tw": "角巻わため7週年突擊凸待連線，雙方暢聊並提及未來合作合唱〈革命デュアリズム〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4304,
+      "end_seconds": 4814,
+      "title_zh_tw": "MC：後半戰開場",
+      "summary_zh_tw": "送走わため後，繼續後半場的懷舊與熱門歌曲演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 5046,
+      "end_seconds": 5324,
+      "title_zh_tw": "MC：歌曲感想交流",
+      "summary_zh_tw": "演唱完雪の華後的感言與粉絲聊天。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 5530,
+      "end_seconds": null,
+      "title_zh_tw": "MC：曲目串場與SC感謝",
+      "summary_zh_tw": "感謝聊天室的SuperChat與歌唱感想。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "EK3K8BSX7WY",
+      "title": "Sora's Dai-Senpai Pressure: \"SING IT, MICOMET!\" (Tokino Sora / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "voyC1Tu_NEs",
+  "source_generated_at": "2026-12-31T02:30:46Z"
+}
