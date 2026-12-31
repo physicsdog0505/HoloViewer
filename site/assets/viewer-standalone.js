@@ -1743,7 +1743,39 @@ function reloadPlayerAt(index,{auto=false}={}){
  destroyPlayerAt(index);
  const autoplay=isLive||multiPlaybackIntent!==false;
  mountPlayerAt(index,autoplay,seekSeconds);
+ setTimeout(()=>{
+  if(mixerController&&watchMode==='multi'&&streams.length>1){
+   try{mixerController.applyToPlayerAt(index);}catch{}
+  }
+ },900);
 }
+const liveBufferSince=new Map();
+const liveAutoReloadAt=new Map();
+setInterval(()=>{
+ if(document.hidden||!window.YT?.PlayerState||multiPlaybackIntent===false)return;
+ const now=Date.now();
+ for(let i=0;i<streams.length;i++){
+  const s=streams[i];
+  const p=players[i];
+  if(!s||!p||focusConcealsIndex(i))continue;
+  const isLive=confirmedLiveIds.has(s.videoId)||
+   catalogRows.some(r=>String(r?.video_id||'')===s.videoId&&String(r?.lifecycle_state||r?.state||'').toLowerCase()==='live');
+  if(!isLive){liveBufferSince.delete(s.videoId);continue;}
+  const st=readViewerPlayerState(p);
+  if(st===YT.PlayerState.BUFFERING){
+   const started=liveBufferSince.get(s.videoId)||now;
+   if(!liveBufferSince.has(s.videoId))liveBufferSince.set(s.videoId,now);
+   const lastReload=liveAutoReloadAt.get(s.videoId)||0;
+   if(now-started>=18000&&now-lastReload>=60000){
+    liveBufferSince.delete(s.videoId);
+    liveAutoReloadAt.set(s.videoId,now);
+    reloadPlayerAt(i,{auto:true});
+   }
+  }else{
+   liveBufferSince.delete(s.videoId);
+  }
+ }
+},5000);
 function handlePlayerError(player,errorCode){
  const index=players.indexOf(player);
  if(index<0)return;
@@ -5437,6 +5469,16 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
     }else if(players[idx]){
      try{players[idx].unMute();}catch{}
     }
+   }else if(action==='reload_stream'){
+    if(cmd.all&&!cmd.video_id&&!cmd.member&&!Number.isInteger(cmd.index)){
+     streams.forEach((_,i)=>{
+      if(!focusConcealsIndex(i))reloadPlayerAt(i);
+     });
+    }else{
+     const idx=resolveTargetIndex(cmd);
+     if(idx<0)throw new Error('target_not_found');
+     reloadPlayerAt(idx);
+    }
    }else if(action==='mix_audio'){
     if(Number.isFinite(Number(cmd.master_volume))&&mixerController?.setMasterVolume){
      mixerController.setMasterVolume(Math.max(0,Math.min(100,Math.round(Number(cmd.master_volume)))));
@@ -5682,6 +5724,7 @@ if(mixerController && window.createHoloViewerControls && window.crypto?.randomUU
      : {action:'adjust_volume',member:String(memberOrId||''),delta}
    ),
    mixAudio:(defaultVolume=35,overrides=[])=>executeViewerCommand({action:'mix_audio',default_volume:defaultVolume,overrides}),
+   reloadStream:(target)=>executeViewerCommand(Object.assign({action:'reload_stream'},target&&typeof target==='object'?target:{all:true})),
    listenOnly:(memberOrId)=>executeViewerCommand(
     /^[A-Za-z0-9_-]{11}$/.test(String(memberOrId||''))
      ? {action:'listen_only',video_id:memberOrId}

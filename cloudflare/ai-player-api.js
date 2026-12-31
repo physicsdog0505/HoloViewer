@@ -183,6 +183,7 @@ const ALLOWED_VIEWER_ACTIONS = new Set([
   "set_subtitle",
   "seek",
   "set_sidebar",
+  "reload_stream",
 ]);
 
 const GRID24_PRESET_IDS = new Set([
@@ -195,7 +196,7 @@ const GRID24_PRESET_IDS = new Set([
   "grid-5-center",
   "equal-full",
 ]);
-const ALLOWED_VIEWER_LAYOUTS = new Set(["primary", "equal", "focus", "grid24", ...GRID24_PRESET_IDS]);
+const ALLOWED_VIEWER_LAYOUTS = new Set(["primary", "equal", "stack", "focus", "grid24", ...GRID24_PRESET_IDS]);
 const ALLOWED_SIDEBAR_PANELS = new Set(["hidden", "ptt", "youtube", "music", "transcript"]);
 
 function normalizeViewerTarget(obj) {
@@ -275,6 +276,13 @@ function validateAndNormalizeViewerCommand(body, requestOrigin) {
   } else if (action === "listen_only") {
     if (!hasViewerTarget(target)) return { error: "missing_target", hint: "請提供 member、video_id 或 index。" };
     Object.assign(cmd, target);
+  } else if (action === "reload_stream") {
+    if (hasViewerTarget(target)) {
+      Object.assign(cmd, target);
+    } else {
+      cmd.all = true;
+    }
+    if (body.all === true) cmd.all = true;
   } else if (action === "mix_audio") {
     if (body.default_volume !== undefined && body.default_volume !== null) {
       const dv = Number(body.default_volume);
