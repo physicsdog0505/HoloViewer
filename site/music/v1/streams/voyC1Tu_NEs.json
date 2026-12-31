@@ -11,21 +11,21 @@
   "category": "karaoke",
   "type_bucket": "karaoke",
   "verification_status": "verified_setlist",
-  "setlist_source": "gemini_video",
+  "setlist_source": "holodex",
   "participants": [
     "ときのそら",
     "角巻わため"
   ],
   "stream_summary_zh_tw": "修正 #050 畫面異常後重開深夜歌回，獻唱〈DIVA〉、〈Subtitle〉、〈メリクリ〉、〈ヒバナ〉、〈雪の華〉、〈ロマンスの神様〉與〈ゴーストルール〉等 14 曲；中段驚喜撥入角巻わため 7 週年凸待擔任壓軸嘉賓暢聊 26 分鐘並相約未來合唱〈革命デュアリズム〉。",
-  "track_count": 8,
-  "playable_track_count": 8,
+  "track_count": 14,
+  "playable_track_count": 14,
   "talk_chapter_count": 9,
   "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
       "song_id": "song_74b728f220",
-      "start_seconds": 120,
+      "start_seconds": 115,
       "end_seconds": 306,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
@@ -33,119 +33,229 @@
       "title_canonical": "Diva",
       "original_artist": "ときのそら",
       "singers": [
-        "ときのそら"
+        "ときのそら",
+        "角巻わため"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 2,
-      "song_id": "song_74e9b5cd42",
-      "start_seconds": 373,
-      "end_seconds": 552,
+      "song_id": "song_9ffdeb475d",
+      "start_seconds": 369,
+      "end_seconds": 670,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "コールボーイ",
-      "title_canonical": "コールボーイ",
-      "original_artist": "syudou",
+      "title_raw": "Subtitle",
+      "title_canonical": "Subtitle",
+      "original_artist": "Official髭男dism",
       "singers": [
-        "ときのそら"
+        "ときのそら",
+        "角巻わため"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 3,
-      "song_id": "song_eeedef304a",
-      "start_seconds": 826,
-      "end_seconds": 1011,
+      "song_id": "song_03685936c3",
+      "start_seconds": 821,
+      "end_seconds": 1026,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "ヒバナ",
-      "title_canonical": "ヒバナ",
-      "original_artist": "DECO*27",
+      "title_raw": "コールボーイ / Call Boy",
+      "title_canonical": "コールボーイ / Call Boy",
+      "original_artist": "syudou",
       "singers": [
-        "ときのそら"
+        "ときのそら",
+        "角巻わため"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 4,
-      "song_id": "song_898bb5f6e7",
-      "start_seconds": 1623,
-      "end_seconds": 1872,
-      "end_confidence": "verified",
-      "auto_skip_eligible": true,
-      "title_raw": "メリクリ",
-      "title_canonical": "メリクリ",
-      "original_artist": "BoA",
-      "singers": [
-        "ときのそら"
-      ],
-      "version_note": null,
-      "clips": []
-    },
-    {
-      "track_index": 5,
       "song_id": "song_f50ecd266f",
-      "start_seconds": 2495,
-      "end_seconds": 2706,
+      "start_seconds": 1158,
+      "end_seconds": 1360,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Dancing Reed",
       "title_canonical": "Dancing Reed",
       "original_artist": "ときのそら",
       "singers": [
-        "ときのそら"
+        "ときのそら",
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b898cdba96",
+      "start_seconds": 1578,
+      "end_seconds": 1908,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリクリ / Merikuri",
+      "title_canonical": "メリクリ / Merikuri",
+      "original_artist": "BoA",
+      "singers": [
+        "ときのそら",
+        "角巻わため"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 6,
-      "song_id": "song_b88df777d3",
-      "start_seconds": 4084,
-      "end_seconds": 4304,
+      "song_id": "song_399b4b54ab",
+      "start_seconds": 3693,
+      "end_seconds": 3898,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "ロマンスの神様",
-      "title_canonical": "ロマンスの神様",
-      "original_artist": "広瀬香美",
+      "title_raw": "ヒバナ / Hibana",
+      "title_canonical": "ヒバナ / Hibana",
+      "original_artist": "DECO*27",
       "singers": [
-        "ときのそら"
+        "ときのそら",
+        "角巻わため"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 7,
-      "song_id": "song_02253d9119",
-      "start_seconds": 4814,
-      "end_seconds": 5046,
+      "song_id": "song_9bf21d4b20",
+      "start_seconds": 4064,
+      "end_seconds": 4325,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "雪の華",
-      "title_canonical": "雪の華",
-      "original_artist": "中島美嘉",
+      "title_raw": "白い雪のプリンセスは (feat. 初音ミク)",
+      "title_canonical": "白い雪のプリンセスは (feat. 初音ミク)",
+      "original_artist": "のぼる↑",
       "singers": [
-        "ときのそら"
+        "ときのそら",
+        "角巻わため"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 8,
+      "song_id": "song_907094e1fb",
+      "start_seconds": 4388,
+      "end_seconds": 4664,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サンドリヨン",
+      "title_canonical": "サンドリヨン",
+      "original_artist": "シグナルP",
+      "singers": [
+        "ときのそら",
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_02253d9119",
+      "start_seconds": 4778,
+      "end_seconds": 5115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華",
+      "title_canonical": "雪の華",
+      "original_artist": "中島 美嘉",
+      "singers": [
+        "ときのそら",
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
       "song_id": "song_f3b781ecda",
-      "start_seconds": 5324,
-      "end_seconds": 5530,
+      "start_seconds": 5184,
+      "end_seconds": 5401,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "HOT LIMIT",
       "title_canonical": "HOT LIMIT",
       "original_artist": "T.M.Revolution",
       "singers": [
-        "ときのそら"
+        "ときのそら",
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_046c04f0ef",
+      "start_seconds": 5470,
+      "end_seconds": 5792,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンスの神様 / Romance No Kamisama",
+      "title_canonical": "ロマンスの神様 / Romance No Kamisama",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "ときのそら",
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a7e17a0472",
+      "start_seconds": 5923,
+      "end_seconds": 6145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "異邦人 / Ihojin",
+      "title_canonical": "異邦人 / Ihojin",
+      "original_artist": "久保田 早紀",
+      "singers": [
+        "ときのそら",
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_8c60ea2322",
+      "start_seconds": 6311,
+      "end_seconds": 6583,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "命に嫌われている / Hated by Life",
+      "title_canonical": "命に嫌われている / Hated by Life",
+      "original_artist": "カンザキイオリ",
+      "singers": [
+        "ときのそら",
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 6699,
+      "end_seconds": 6907,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "ときのそら",
+        "角巻わため"
       ],
       "version_note": null,
       "clips": []
