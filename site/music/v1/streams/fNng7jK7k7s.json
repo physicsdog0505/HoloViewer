@@ -21,7 +21,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 0,
-  "clip_count": 21,
+  "clip_count": 22,
   "tracks": [
     {
       "track_index": 1,
@@ -293,6 +293,19 @@
       "channel_name": "Osekkaiおせっかい",
       "published_at": null,
       "duration_seconds": 214,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VFyAolg4f1c",
+      "title": "Calli Tells IRyS to \"Meet the Deacon\" and Immediately Regrets How It Sounds!",
+      "channel_name": "Labclipers",
+      "published_at": null,
+      "duration_seconds": 68,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,

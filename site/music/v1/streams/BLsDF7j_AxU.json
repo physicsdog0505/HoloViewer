@@ -19,7 +19,7 @@
   "track_count": 3,
   "playable_track_count": 3,
   "talk_chapter_count": 6,
-  "clip_count": 13,
+  "clip_count": 14,
   "tracks": [
     {
       "track_index": 1,
@@ -127,6 +127,19 @@
       "channel_name": "Fugu Clips",
       "published_at": null,
       "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1xKIqlzzxEM",
+      "title": "공감 20000% [홀로라이브 / 이누가미 코로네]",
+      "channel_name": "HOLO CLIP 콘스프",
+      "published_at": null,
+      "duration_seconds": 193,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,
