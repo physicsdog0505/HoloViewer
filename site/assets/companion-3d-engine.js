@@ -3886,7 +3886,7 @@ function animateRig(rig, shadow, stars, rawAction, t, yaw, dt, opts = {}, partic
   rp.sy = lerp(rp.sy, sy, smooth);
   rp.sz = lerp(rp.sz, sz, smooth);
   rp.py = lerp(rp.py, py, smooth);
-  rp.rx = lerp(rp.rx, rx, smooth);
+  rp.rx = lerp(rp.rx, rx + (opts.gazePitch || 0), smooth);
   rp.rz = lerp(rp.rz, rz, smooth);
   rp.tailWag = lerp(rp.tailWag, tailWag, smooth);
   rp.bellSwing = lerp(rp.bellSwing, bellSwing, smooth);
@@ -5346,11 +5346,9 @@ async function main() {
       liveRecover: isPetRecovering,
       recoverProgress,
       wanderMoving: st.action === "wander" && st.wanderPhase === "hop" && compPhase !== undefined,
-      wanderPhase: st.action === "wander" ? st.wanderPhase : undefined
+      wanderPhase: st.action === "wander" ? st.wanderPhase : undefined,
+      gazePitch: st.gazePitch
     }, comp3D.particles);
-    if (rigsComp[activeChar] && rigsComp[activeChar].root) {
-      rigsComp[activeChar].root.rotation.x += st.gazePitch;
-    }
     comp3D.renderer.render(comp3D.scene, comp3D.camera);
 
     const stAction = document.getElementById("stAction");
