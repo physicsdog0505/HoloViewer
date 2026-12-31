@@ -1593,7 +1593,7 @@
     if (!state.data || !state.data.talent || !state.data.talent.channel_id) return;
     const cid = state.data.talent.channel_id;
     const YT_BASE = "https://holoviewer-youtube-static-assets.singlebagel.workers.dev";
-    const SUB_INDEX_URL = "https://holoviewer-vod-subtitles-static-assets.singlebagel.workers.dev/data/subtitles/index.json";
+    const SUB_INDEX_URL = "https://subtitles.holodocchi.com/data/subtitles/index.json";
 
     const [todayRes, manifestRes, subRes] = await Promise.allSettled([
       fetch("https://holoviewer-public-api.singlebagel.workers.dev/v1/catalog/today", {
@@ -2504,7 +2504,7 @@
   }
 
   const VISITS_FEED_URL =
-    "https://holoviewer-vod-subtitles-static-assets.singlebagel.workers.dev/data/member-chats/feed.v1.json";
+    "https://subtitles.holodocchi.com/data/member-chats/feed.v1.json";
 
   const VISITS_FALLBACK_CHANNELS = {
     "UC9LSiN9hXI55svYEBrrK-tw": "響咲リオナ",

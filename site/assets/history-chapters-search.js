@@ -4,7 +4,7 @@
   const SUB_BASE = String(
     (CFG.vodSubtitleAvailability && CFG.vodSubtitleAvailability.base) ||
     CFG.vodSubtitleStaticBase ||
-    'https://holoviewer-vod-subtitles-static-assets.singlebagel.workers.dev'
+    'https://subtitles.holodocchi.com'
   ).replace(/\/$/, '');
   const INDEX_PATH = String(
     (CFG.vodSubtitleAvailability && CFG.vodSubtitleAvailability.chaptersSearchIndexPath) ||

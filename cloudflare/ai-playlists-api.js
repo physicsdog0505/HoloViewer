@@ -29,7 +29,7 @@ import {
   jsonResponse,
 } from "./user-auth-api.js";
 
-const VOD_SUBTITLE_BASE = "https://holoviewer-vod-subtitles-static-assets.singlebagel.workers.dev";
+const VOD_SUBTITLE_BASE = "https://subtitles.holodocchi.com";
 const RAW_TRANSCRIPT_BASE = "https://holoviewer-raw-transcripts-static-assets.singlebagel.workers.dev";
 const SHARE_URL_BASE = "https://holodocchi.com/m/?playlist=";
 const VIDEO_ID_RE = /^[A-Za-z0-9_-]{11}$/;

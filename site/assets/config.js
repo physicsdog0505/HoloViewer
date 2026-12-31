@@ -11,10 +11,10 @@ window.HOLOVIEWER_CONFIG = Object.freeze({
   apiBase: "https://holoviewer-public-api.singlebagel.workers.dev",
   youtubeStaticBase: "https://holoviewer-youtube-static-assets.singlebagel.workers.dev",
   watchalongStaticBase: "https://holoviewer-watchalong-static-assets.singlebagel.workers.dev",
-  vodSubtitleStaticBase: "https://holoviewer-vod-subtitles-static-assets.singlebagel.workers.dev",
+  vodSubtitleStaticBase: "https://subtitles.holodocchi.com",
   talentStaticBase: "https://holoviewer-talent-static-assets.singlebagel.workers.dev",
   vodSubtitleAvailability: Object.freeze({
-    base: "https://holoviewer-vod-subtitles-static-assets.singlebagel.workers.dev",
+    base: "https://subtitles.holodocchi.com",
     indexPath: "/data/subtitles/index.json",
     catalogPath: "/data/subtitles/catalog.json",
     memberChatsIndexPath: "/data/member-chats/index.json",

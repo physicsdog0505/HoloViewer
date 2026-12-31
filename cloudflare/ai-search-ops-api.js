@@ -7,7 +7,7 @@ import {
 
 const TALENT_STATIC_BASE = "https://holoviewer-talent-static-assets.singlebagel.workers.dev";
 const DAILY_DIGEST_BASE = "https://holoviewer-daily-digest-static-assets.singlebagel.workers.dev";
-const VOD_SUBTITLE_BASE = "https://holoviewer-vod-subtitles-static-assets.singlebagel.workers.dev";
+const VOD_SUBTITLE_BASE = "https://subtitles.holodocchi.com";
 
 const VIDEO_ID_RE = /^[A-Za-z0-9_-]{11}$/;
 const CHANNEL_ID_RE = /^UC[A-Za-z0-9_-]{22}$/;
