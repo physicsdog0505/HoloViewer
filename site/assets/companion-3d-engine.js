@@ -4964,8 +4964,105 @@ async function main() {
     lastTapAt: 0,
     tapReactAction: null,
     tapReactUntil: 0,
-    touchGlanceUntil: 0
+    touchGlanceUntil: 0,
+    grabCandidate: false,
+    grabbed: false,
+    grabStartAt: 0,
+    grabStartX: 0,
+    grabStartY: 0,
+    grabOffsetX: 0,
+    grabOffsetY: 0,
+    grabSamples: [],
+    grabSwing: 0,
+    tossed: false,
+    tossVx: 0,
+    tossVy: 0,
+    tossSpin: 0,
+    tossOffscreen: false,
+    dismissed: false
   };
+
+  let recallBtn = document.getElementById("companionRecallBtn");
+  if (!recallBtn && compStage && !turnCanvas) {
+    recallBtn = document.createElement("button");
+    recallBtn.id = "companionRecallBtn";
+    recallBtn.type = "button";
+    recallBtn.className = "companion-recall-btn";
+    recallBtn.textContent = "🥕 叫回野兔";
+    recallBtn.hidden = true;
+    document.body.appendChild(recallBtn);
+    recallBtn.addEventListener("click", () => {
+      st.dismissed = false;
+      st.tossed = false;
+      st.tossOffscreen = false;
+      recallBtn.hidden = true;
+      if (compStage) compStage.hidden = false;
+      const home = getSafeHome();
+      st.x = home.x;
+      st.y = Math.min(document.documentElement.scrollHeight - 84, window.scrollY + window.innerHeight + 30);
+      st.viewportTargetX = home.x;
+      st.viewportTargetY = home.y;
+      st.viewportChasing = true;
+      spawnFx("♥", "fx-pop-pink");
+    });
+  }
+
+  function pushGrabSample(docX, docY, now) {
+    st.grabSamples.push({ t: now, x: docX, y: docY });
+    const cut = now - 140;
+    while (st.grabSamples.length > 2 && st.grabSamples[0].t < cut) {
+      st.grabSamples.shift();
+    }
+  }
+
+  function computeThrowVelocity() {
+    const s = st.grabSamples;
+    if (s.length < 2) return { vx: 0, vy: 0 };
+    const first = s[0];
+    const last = s[s.length - 1];
+    const dtSec = Math.max(0.016, (last.t - first.t) / 1000);
+    return {
+      vx: clamp((last.x - first.x) / dtSec, -2200, 2200),
+      vy: clamp((last.y - first.y) / dtSec, -2200, 2200)
+    };
+  }
+
+  function releaseGrab(now) {
+    if (!st.grabbed) {
+      st.grabCandidate = false;
+      return;
+    }
+    const vel = computeThrowVelocity();
+    const speed = Math.hypot(vel.vx, vel.vy);
+    st.grabbed = false;
+    st.grabCandidate = false;
+    st.grabSwing = 0;
+    st.petElapsed = 0;
+
+    const vw = document.documentElement.clientWidth;
+    const vh = window.innerHeight;
+    const sy = window.scrollY;
+    const nearLeft = st.x < 72 && vel.vx < -220;
+    const nearRight = st.x > vw - 72 && vel.vx > 220;
+    const nearTop = (st.y - sy) < 95 && vel.vy < -220;
+    const nearBottom = (st.y - sy) > vh - 85 && vel.vy > 220;
+
+    if (speed > 850 || nearLeft || nearRight || nearTop || nearBottom) {
+      st.tossed = true;
+      st.tossVx = vel.vx;
+      st.tossVy = vel.vy;
+      st.tossSpin = clamp(vel.vx * 0.008, -10, 10);
+      st.tossOffscreen = speed > 1050 || nearLeft || nearRight || nearTop || nearBottom;
+      if (st.tossOffscreen) spawnFx("!", "fx-pop-red");
+    } else {
+      st.tossed = false;
+      st.tossOffscreen = false;
+      fixedHomeX = clamp(st.x, 60, vw - 60);
+      fixedHomeY = clamp(st.y, 84, document.documentElement.scrollHeight - 84);
+      st.tapReactAction = "hop";
+      st.tapReactUntil = now + 700;
+    }
+  }
 
   function spawnFx(symbol, colorClass) {
     if (!compFx) return;
@@ -5006,8 +5103,34 @@ async function main() {
     });
   }
 
+  window.addEventListener("mousedown", (e) => {
+    if (e.button !== 0 || st.dismissed || lockedAction) return;
+    const now = performance.now();
+    const docX = e.clientX + window.scrollX;
+    const docY = e.clientY + window.scrollY;
+    if (Math.hypot(docX - st.x, docY - st.y) <= 58) {
+      st.grabCandidate = true;
+      st.grabbed = false;
+      st.grabStartAt = now;
+      st.grabStartX = docX;
+      st.grabStartY = docY;
+      st.grabOffsetX = st.x - docX;
+      st.grabOffsetY = st.y - docY;
+      st.grabSamples = [{ t: now, x: docX, y: docY }];
+      st.viewportChasing = false;
+      st.tossed = false;
+      e.preventDefault();
+    }
+  });
+
+  window.addEventListener("mouseup", () => {
+    if (st.grabbed || st.grabCandidate) {
+      releaseGrab(performance.now());
+    }
+  });
+
   window.addEventListener("touchstart", (e) => {
-    if (!e.touches || e.touches.length !== 1) return;
+    if (!e.touches || e.touches.length !== 1 || st.dismissed) return;
     const touch = e.touches[0];
     const now = performance.now();
     const docX = touch.clientX + window.scrollX;
@@ -5029,6 +5152,15 @@ async function main() {
       st.touchLastDirX = 0;
       st.touchRubTimes = [];
       st.viewportChasing = false;
+      st.tossed = false;
+      st.grabCandidate = true;
+      st.grabbed = false;
+      st.grabStartAt = now;
+      st.grabStartX = docX;
+      st.grabStartY = docY;
+      st.grabOffsetX = st.x - docX;
+      st.grabOffsetY = st.y - docY;
+      st.grabSamples = [{ t: now, x: docX, y: docY }];
     } else {
       st.touchOnNousagi = false;
       st.touchHoldingOnHead = false;
@@ -5040,8 +5172,32 @@ async function main() {
     if (!st.touchOnNousagi || !e.touches || e.touches.length !== 1) return;
     const touch = e.touches[0];
     const now = performance.now();
+    const docX = touch.clientX + window.scrollX;
+    const docY = touch.clientY + window.scrollY;
     const moveDist = Math.hypot(touch.clientX - st.touchStartX, touch.clientY - st.touchStartY);
     if (moveDist > st.touchMaxMove) st.touchMaxMove = moveDist;
+
+    if (st.grabbed) {
+      e.preventDefault();
+      const prevX = st.x;
+      st.x = docX + st.grabOffsetX;
+      st.y = docY + st.grabOffsetY;
+      st.grabSwing = clamp((st.x - prevX) * 0.045, -0.55, 0.55);
+      pushGrabSample(docX, docY, now);
+      return;
+    }
+
+    if (st.grabCandidate && (now - st.touchStartAt >= 260) && moveDist >= 16) {
+      st.grabbed = true;
+      st.touchHoldingOnHead = false;
+      st.petElapsed = 0;
+      e.preventDefault();
+      st.x = docX + st.grabOffsetX;
+      st.y = docY + st.grabOffsetY;
+      pushGrabSample(docX, docY, now);
+      return;
+    }
+
     const dx = touch.clientX - st.touchLastX;
     if (Math.abs(dx) >= 10) {
       const dir = Math.sign(dx);
@@ -5051,6 +5207,7 @@ async function main() {
         if (st.touchRubTimes.length >= 3 && now > st.dizzyUntil) {
           st.dizzyUntil = now + 2600;
           st.touchHoldingOnHead = false;
+          st.grabCandidate = false;
           st.touchRubTimes = [];
           st.tapReactUntil = 0;
           spawnFx("★", "fx-pop-gold");
@@ -5062,11 +5219,18 @@ async function main() {
     if (moveDist > 26 && Math.abs(touch.clientY - st.touchStartY) > Math.abs(touch.clientX - st.touchStartX) * 1.4) {
       st.touchHoldingOnHead = false;
     }
-  }, { passive: true });
+  }, { passive: false });
 
   window.addEventListener("touchend", () => {
     if (!st.touchOnNousagi) return;
     const now = performance.now();
+    if (st.grabbed) {
+      releaseGrab(now);
+      st.touchOnNousagi = false;
+      st.touchHoldingOnHead = false;
+      return;
+    }
+    st.grabCandidate = false;
     const dur = now - st.touchStartAt;
     if (dur < 280 && st.touchMaxMove < 18 && now > st.dizzyUntil) {
       if (now - st.lastTapAt < 340) {
@@ -5089,6 +5253,8 @@ async function main() {
   window.addEventListener("touchcancel", () => {
     st.touchOnNousagi = false;
     st.touchHoldingOnHead = false;
+    st.grabCandidate = false;
+    st.grabbed = false;
   }, { passive: true });
 
   let prevClientX = null;
@@ -5104,6 +5270,22 @@ async function main() {
     const cutoff = now - 2500;
     while (st.pointerHistory.length > 2 && st.pointerHistory[0].t < cutoff) {
       st.pointerHistory.shift();
+    }
+
+    if (st.grabCandidate && !st.grabbed) {
+      const mDist = Math.hypot(st.pointerDocX - st.grabStartX, st.pointerDocY - st.grabStartY);
+      if (mDist >= 8 || now - st.grabStartAt >= 240) {
+        st.grabbed = true;
+        st.petElapsed = 0;
+      }
+    }
+    if (st.grabbed) {
+      const prevX = st.x;
+      st.x = st.pointerDocX + st.grabOffsetX;
+      st.y = st.pointerDocY + st.grabOffsetY;
+      st.grabSwing = clamp((st.x - prevX) * 0.045, -0.55, 0.55);
+      pushGrabSample(st.pointerDocX, st.pointerDocY, now);
+      return;
     }
 
     if (prevClientX !== null && now - st.lastScrollAt > 250) {
@@ -5236,7 +5418,54 @@ async function main() {
     const mobileNow = isMobileViewport();
     const onHead = st.touchHoldingOnHead || (!mobileNow && st.pointerInWindow && dist < 64 && dy < 14);
 
-    if (!lockedAction && !st.touchOnNousagi && !st.beckoning && now >= st.dizzyUntil) {
+    if (st.dismissed) {
+      if (compStage) compStage.hidden = true;
+      frameCount += 1;
+      if (!isStaticAudit || frameCount < 4) requestAnimationFrame(tick);
+      return;
+    }
+
+    if (st.grabCandidate && !st.grabbed && !mobileNow && (now - st.grabStartAt >= 260)) {
+      st.grabbed = true;
+      st.petElapsed = 0;
+    }
+
+    if (st.tossed) {
+      st.tossVy += 1450 * dt;
+      st.x += st.tossVx * dt;
+      st.y += st.tossVy * dt;
+      st.yaw = wrapAngle(st.yaw + st.tossSpin * dt);
+      const vw = document.documentElement.clientWidth;
+      const vh = window.innerHeight;
+      const sy = window.scrollY;
+      if (st.tossOffscreen) {
+        const gone = st.x < -110 || st.x > vw + 110 || st.y < sy - 140 || st.y > sy + vh + 160;
+        if (gone) {
+          st.tossed = false;
+          st.dismissed = true;
+          if (compStage) compStage.hidden = true;
+          if (recallBtn) recallBtn.hidden = false;
+        }
+      } else {
+        if (st.x < 56) { st.x = 56; st.tossVx = Math.abs(st.tossVx) * 0.55; }
+        if (st.x > vw - 56) { st.x = vw - 56; st.tossVx = -Math.abs(st.tossVx) * 0.55; }
+        const floorY = clamp(sy + vh - (mobileNow ? 120 : 100), 110, document.documentElement.scrollHeight - 84);
+        if (st.y >= floorY && st.tossVy > 0) {
+          st.y = floorY;
+          st.tossVy = -st.tossVy * 0.35;
+          st.tossVx *= 0.6;
+          if (Math.abs(st.tossVy) < 120) {
+            st.tossed = false;
+            fixedHomeX = clamp(st.x, 60, vw - 60);
+            fixedHomeY = floorY;
+            st.tapReactAction = "hop";
+            st.tapReactUntil = now + 650;
+          }
+        }
+      }
+    }
+
+    if (!lockedAction && !st.grabbed && !st.tossed && !st.touchOnNousagi && !st.beckoning && now >= st.dizzyUntil) {
       const viewTop = window.scrollY;
       const viewBottom = viewTop + window.innerHeight;
       const outOfView = (st.y < viewTop + 36) || (st.y > viewBottom - 26);
@@ -5290,7 +5519,16 @@ async function main() {
     let desiredYaw = (mobileNow && now > st.touchGlanceUntil) ? 0 : Math.atan2(gdx, gdy);
     let isReturnPausing = false;
 
-    if (lockedAction) {
+    if (st.grabbed) {
+      st.action = "startle";
+      desiredYaw = 0;
+      targetSpeed = 0;
+      st.grabSwing = lerp(st.grabSwing, 0, clamp(dt * 8, 0, 1));
+    } else if (st.tossed) {
+      st.action = "startle";
+      desiredYaw = st.yaw;
+      targetSpeed = 0;
+    } else if (lockedAction) {
       st.action = resolveActionKey(lockedAction);
       desiredYaw = 0;
       targetSpeed = 0;
@@ -5517,7 +5755,7 @@ async function main() {
     const isPetRecovering = st.action === "pet_lv3" && now < st.petRecoverUntil;
     const recoverProgress = isPetRecovering ? clamp((now - st.petRecoverStart) / Math.max(1, st.petRecoverUntil - st.petRecoverStart), 0, 1) : 0;
     animateRig(rigsComp[activeChar], comp3D.shadow, comp3D.stars, st.action, t, st.yaw, dt, {
-      phase: compPhase,
+      phase: st.grabbed ? 0.32 : compPhase,
       speed,
       isPausing: isReturnPausing,
       liveHold: st.action === "pet_lv3" && !isPetRecovering && onHead,
@@ -5527,6 +5765,9 @@ async function main() {
       wanderPhase: st.action === "wander" ? st.wanderPhase : undefined,
       gazePitch: st.gazePitch
     }, comp3D.particles);
+    if (st.grabbed && rigsComp[activeChar] && rigsComp[activeChar].pivot) {
+      rigsComp[activeChar].pivot.rotation.z += st.grabSwing;
+    }
     comp3D.renderer.render(comp3D.scene, comp3D.camera);
 
     const stAction = document.getElementById("stAction");
