@@ -93,6 +93,7 @@
     <section id="viewerControls" class="viewer-controls" hidden>
       <button type="button" class="subtle-action" id="playbackTabs" hidden>播放分頁</button><div class="layout-segment" id="layoutGroup" role="group" aria-label="觀看版型">
         <button type="button" data-layout-preset="equal" aria-pressed="false">預設</button>
+        <button type="button" data-layout-preset="stack" id="layoutStackBtn" aria-pressed="false" title="兩台時上下均分（大螢幕＋右側聊天室畫面最大）" hidden>上下</button>
         <button type="button" data-layout-preset="primary" aria-pressed="false">輪播</button>
         <button type="button" data-layout-preset="grid24" aria-pressed="false" title="24×24 自由多窗（支援拖拉縮放與匯入 Holodex 網址）">自由多窗</button>
       </div>
@@ -163,6 +164,7 @@
   </header>
 
   <div id="viewerImmersiveBar" class="viewer-immersive-bar" aria-label="沉浸模式控制">
+    <button id="viewerImmersiveToggleStack" type="button" hidden title="兩台時切換上下均分或左右均分">上下均分</button>
     <button id="viewerImmersiveToggleSidebar" type="button" aria-pressed="false" title="移除或加回聊天室（PTT／YouTube Chat／歌單／章節）">移除聊天室</button>
     <button id="viewerImmersiveExit" type="button">退出沉浸</button>
   </div>
@@ -265,7 +267,7 @@
 <script src="/assets/viewer-mixer.js?v=1849dba1"></script>
 <script src="/assets/viewer-subtitle-report.js?v=a2d73f36"></script>
 <script src="/assets/viewer-controls.js?v=f18dc312" defer></script>
-<script src="/assets/viewer-standalone.js?v=958cc7db" defer fetchpriority="high"></script>
+<script src="/assets/viewer-standalone.js?v=af97a34d" defer fetchpriority="high"></script>
 <script src="/assets/pwa-launch.js?v=62a18839" defer></script>
 <script src="/assets/clarity-loader.js" defer></script>
 <script src="/assets/talent-origin.js" defer></script>
