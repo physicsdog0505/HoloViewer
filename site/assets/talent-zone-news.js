@@ -607,16 +607,23 @@
         if (srAnns.some((id) => coveredEditorialIds.has(id))) return;
 
         const sig = sr.editorial_signals || {};
+        const summaryRaw = sr.public_summary || sr.summary || "";
+        let resolvedTitle = stripMarkdownPlain(
+          sr.short_title || sr.stream_title || sr.title || (vid && matcher.vodTitleMap ? matcher.vodTitleMap.get(vid) : "") || ""
+        );
+        if (!resolvedTitle && summaryRaw) {
+          const plainSum = stripMarkdownPlain(summaryRaw);
+          const firstClause = plainSum.split(/[。！？；\n]/)[0] || plainSum;
+          resolvedTitle = firstClause.length > 32 ? `${firstClause.slice(0, 31)}…` : firstClause;
+        }
         dayFinal.push({
           uid: `${targetDay}:stream:${vid || idx}`,
           rawId: vid,
           targetDay,
           kind: "stream",
           isMajor: false,
-          title: stripMarkdownPlain(
-            sr.short_title || sr.stream_title || sr.title || (vid && matcher.vodTitleMap ? matcher.vodTitleMap.get(vid) : "") || ""
-          ),
-          summaryRaw: sr.public_summary || sr.summary || "",
+          title: resolvedTitle,
+          summaryRaw,
           eventDateText: "",
           videoIds: vid ? [vid] : [],
           primaryVideoId: vid,
