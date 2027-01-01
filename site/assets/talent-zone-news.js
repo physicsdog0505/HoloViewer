@@ -250,9 +250,29 @@
     return set;
   }
 
+  function collectMemberVideoTitles(talentData) {
+    const map = new Map();
+    if (!talentData || typeof talentData !== "object") return map;
+    const listKeys = ["vods", "all_vods", "music_videos", "non_live_videos", "recent_streams"];
+    listKeys.forEach((key) => {
+      const arr = talentData[key];
+      if (!Array.isArray(arr)) return;
+      arr.forEach((item) => {
+        if (!item || typeof item !== "object") return;
+        const vid = item.id || item.video_id || item.videoId;
+        const title = item.title || item.stream_title || item.short_title || "";
+        if (vid && typeof vid === "string" && title && !map.has(vid)) {
+          map.set(vid, String(title));
+        }
+      });
+    });
+    return map;
+  }
+
   function buildMemberMatcher(talentData) {
     const talent = (talentData && talentData.talent) ? talentData.talent : (talentData || {});
     const vodSet = collectMemberVideoIds(talentData);
+    const vodTitleMap = collectMemberVideoTitles(talentData);
     const exactAliases = new Set();
     const cjkChannelTokens = new Set();
     const latinChannelPrefixes = new Set();
@@ -370,6 +390,7 @@
 
     return {
       vodSet,
+      vodTitleMap,
       matchesVideoIds,
       matchesMemberNames,
       matchesChannelName,
@@ -592,7 +613,9 @@
           targetDay,
           kind: "stream",
           isMajor: false,
-          title: stripMarkdownPlain(sr.short_title || sr.stream_title || sr.title || ""),
+          title: stripMarkdownPlain(
+            sr.short_title || sr.stream_title || sr.title || (vid && matcher.vodTitleMap ? matcher.vodTitleMap.get(vid) : "") || ""
+          ),
           summaryRaw: sr.public_summary || sr.summary || "",
           eventDateText: "",
           videoIds: vid ? [vid] : [],
