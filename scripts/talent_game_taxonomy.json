@@ -111,6 +111,10 @@
       "name_zh": "911 緊急接線員 911 Operator",
       "genre": "sim"
     },
+    "a-building-full-of-cats": {
+      "name_zh": "滿屋皆貓 A Building Full of Cats",
+      "genre": "indie"
+    },
     "a-castle-full-of-cats": {
       "name_zh": "滿城皆貓 A Castle Full of Cats",
       "genre": "indie"
@@ -195,6 +199,10 @@
       "name_zh": "網路天才 Akinator",
       "genre": "party"
     },
+    "akui": {
+      "name_zh": "惡意",
+      "genre": "horror"
+    },
     "all-you-need-is-help": {
       "name_zh": "All You Need is Help",
       "genre": "party"
@@ -227,6 +235,10 @@
       "name_zh": "自動人偶之旅 An automaton's journey",
       "genre": "indie"
     },
+    "angels-of-death": {
+      "name_zh": "殺戮的天使",
+      "genre": "horror"
+    },
     "ango-jikake-no-sekai": {
       "name_zh": "暗號機關的世界",
       "genre": "indie"
@@ -238,6 +250,10 @@
     "animal-tower-battle": {
       "name_zh": "動物疊疊樂 Animal Tower Battle",
       "genre": "party"
+    },
+    "animal-well": {
+      "name_zh": "動物井 ANIMAL WELL",
+      "genre": "indie"
     },
     "ano-game": {
       "name_zh": "廣告裡常見的那個遊戲",
@@ -427,6 +443,10 @@
       "name_zh": "Become Blackhole",
       "genre": "indie"
     },
+    "behind-glass-aquarium-simulator": {
+      "name_zh": "玻璃背後：水族箱模擬器",
+      "genre": "sim"
+    },
     "beholder": {
       "name_zh": "旁觀者 Beholder",
       "genre": "indie"
@@ -474,6 +494,10 @@
     "black-rose": {
       "name_zh": "Black Rose",
       "genre": "horror"
+    },
+    "blasphemous": {
+      "name_zh": "瀆神 Blasphemous",
+      "genre": "action"
     },
     "blazing-sails": {
       "name_zh": "烈焰帆船 Blazing Sails",
@@ -530,6 +554,10 @@
     "bravely-default-2": {
       "name_zh": "勇氣默示錄 II",
       "genre": "rpg"
+    },
+    "bread-and-fred": {
+      "name_zh": "Bread & Fred",
+      "genre": "indie"
     },
     "brotato": {
       "name_zh": "馬鈴薯兄弟 Brotato",
@@ -693,6 +721,14 @@
     },
     "coffee-caravan": {
       "name_zh": "咖啡大篷車 Coffee Caravan",
+      "genre": "sim"
+    },
+    "coffee-talk": {
+      "name_zh": "Coffee Talk",
+      "genre": "indie"
+    },
+    "coffee-talk-2": {
+      "name_zh": "咖啡談話 Episode 2 Coffee Talk Episode 2",
       "genre": "sim"
     },
     "content-warning": {
@@ -899,6 +935,10 @@
       "name_zh": "恐怖之森 Death Forest",
       "genre": "horror"
     },
+    "death-forest-seikin": {
+      "name_zh": "恐怖之森 SEIKIN",
+      "genre": "horror"
+    },
     "death-momotaro": {
       "name_zh": "死亡桃太郎",
       "genre": "indie"
@@ -963,6 +1003,10 @@
       "name_zh": "Dinoblade",
       "genre": "action"
     },
+    "diofield-chronicle": {
+      "name_zh": "神領編年史 The DioField Chronicle",
+      "genre": "rpg"
+    },
     "disaster-report-2": {
       "name_zh": "絕體絕命都市 2",
       "genre": "survival"
@@ -1014,6 +1058,10 @@
     "dont-scream-together": {
       "name_zh": "DON'T SCREAM TOGETHER",
       "genre": "horror"
+    },
+    "dont-starve-together": {
+      "name_zh": "饑荒聯機版 Don't Starve Together",
+      "genre": "survival"
     },
     "donut-no-ana": {
       "name_zh": "甜甜圈的洞",
@@ -1227,8 +1275,16 @@
       "name_zh": "F-ZERO 99",
       "genre": "nintendo"
     },
+    "f-zero-x": {
+      "name_zh": "F-ZERO X",
+      "genre": "nintendo"
+    },
     "f1-24": {
       "name_zh": "F1 24",
+      "genre": "sim"
+    },
+    "factorio": {
+      "name_zh": "異星工廠 Factorio",
       "genre": "sim"
     },
     "fall-guys": {
@@ -1299,6 +1355,10 @@
       "name_zh": "Fate/Grand Order",
       "genre": "rpg"
     },
+    "fields-of-mistria": {
+      "name_zh": "Fields of Mistria",
+      "genre": "sim"
+    },
     "fifa-23": {
       "name_zh": "FIFA 23",
       "genre": "other"
@@ -1310,6 +1370,14 @@
     "final-fantasy": {
       "name_zh": "Final Fantasy 系列",
       "genre": "rpg"
+    },
+    "finnish-cottage-simulator": {
+      "name_zh": "芬蘭木屋模擬器 Finnish Cottage Simulator",
+      "genre": "sim"
+    },
+    "fire-emblem-path-of-radiance": {
+      "name_zh": "聖火降魔錄 蒼炎之軌跡",
+      "genre": "nintendo"
     },
     "firefighting-simulator": {
       "name_zh": "消防隊模擬器 Firefighting Simulator",
@@ -1442,6 +1510,10 @@
     "game-of-life": {
       "name_zh": "人生遊戲",
       "genre": "party"
+    },
+    "ganbare-goemon": {
+      "name_zh": "大盜五右衛門系列",
+      "genre": "action"
     },
     "garten-of-banban": {
       "name_zh": "班班幼兒園 Garten of Banban",
@@ -1663,6 +1735,10 @@
       "name_zh": "牧場物語 2",
       "genre": "sim"
     },
+    "hatoful-boyfriend": {
+      "name_zh": "帥哥鴿子男友 Hatoful Boyfriend",
+      "genre": "sim"
+    },
     "hatsunemiku-project-diva": {
       "name_zh": "初音未來 Project DIVA",
       "genre": "rhythm"
@@ -1731,6 +1807,10 @@
       "name_zh": "姬井水壩",
       "genre": "horror"
     },
+    "hitman": {
+      "name_zh": "刺客任務 HITMAN",
+      "genre": "action"
+    },
     "hitman-2": {
       "name_zh": "刺客任務 2 HITMAN 2",
       "genre": "action"
@@ -1778,6 +1858,10 @@
     "holo-kingdom": {
       "name_zh": "HOLO-KINGDOM",
       "genre": "action"
+    },
+    "holo-reversi": {
+      "name_zh": "hololive 黑白棋 Holo Reversi",
+      "genre": "party"
     },
     "holo-suika": {
       "name_zh": "holo 西瓜遊戲",
@@ -1875,9 +1959,17 @@
       "name_zh": "恬靜生活庭園",
       "genre": "sim"
     },
+    "hookah-haze": {
+      "name_zh": "水煙水霧 Hookah Haze",
+      "genre": "sim"
+    },
     "hooked-on-you": {
       "name_zh": "迷戀上你：黎明死線戀愛模擬 Hooked on You",
       "genre": "sim"
+    },
+    "horror-collab": {
+      "name_zh": "恐怖遊戲實況",
+      "genre": "horror"
     },
     "hot-springs-story-2": {
       "name_zh": "溫泉物語 2",
@@ -1902,6 +1994,10 @@
     "how-to-fish": {
       "name_zh": "How to Fish",
       "genre": "indie"
+    },
+    "hoyeon": {
+      "name_zh": "護縁 Go-En",
+      "genre": "rpg"
     },
     "htolniq": {
       "name_zh": "螢火蟲日記 htoL#NiQ",
@@ -1978,6 +2074,10 @@
     "ihen-mahjong": {
       "name_zh": "異變麻將",
       "genre": "indie"
+    },
+    "iiwake-docchi": {
+      "name_zh": "藉口選哪個!?",
+      "genre": "party"
     },
     "iiwake-king": {
       "name_zh": "藉口之王",
@@ -2195,6 +2295,10 @@
       "name_zh": "獸耳茶時間 Kemono Teatime",
       "genre": "sim"
     },
+    "kendama-100-sim": {
+      "name_zh": "劍玉百人模擬器",
+      "genre": "indie"
+    },
     "keroro-gunso-hachamecha": {
       "name_zh": "Keroro 軍曹新作",
       "genre": "action"
@@ -2206,6 +2310,10 @@
     "ketsuen": {
       "name_zh": "血怨",
       "genre": "horror"
+    },
+    "kid-icarus": {
+      "name_zh": "光神話 帕爾提娜之鏡",
+      "genre": "nintendo"
     },
     "kids": {
       "name_zh": "KIDS",
@@ -2255,6 +2363,10 @@
       "name_zh": "星之卡比 Wii 豪華版",
       "genre": "nintendo"
     },
+    "kirby-star-allies": {
+      "name_zh": "星之卡比 新星同盟",
+      "genre": "nintendo"
+    },
     "kirby-super-star": {
       "name_zh": "星之卡比 超級豪華版",
       "genre": "nintendo"
@@ -2262,6 +2374,10 @@
     "kirbys-dream-buffet": {
       "name_zh": "卡比的美食節",
       "genre": "nintendo"
+    },
+    "kirisame-ga-furu-mori": {
+      "name_zh": "霧雨飄散之森 重製版",
+      "genre": "horror"
     },
     "klonoa-phantasy-reverie": {
       "name_zh": "風之少年克羅諾亞 1&2 乘風歸來",
@@ -2283,6 +2399,10 @@
       "name_zh": "超商的常客",
       "genre": "horror"
     },
+    "korone-home-wan-derby": {
+      "name_zh": "沁音的全壘打大賽",
+      "genre": "indie"
+    },
     "kotoba-game": {
       "name_zh": "文字接龍猜詞遊戲",
       "genre": "party"
@@ -2302,6 +2422,10 @@
     "kuroneko-no-hanashi": {
       "name_zh": "黑貓的故事",
       "genre": "indie"
+    },
+    "kuru-kuru-kururin": {
+      "name_zh": "滾滾轉轉棒 Kuru Kuru Kururin",
+      "genre": "nintendo"
     },
     "kusodeka-bayashi": {
       "name_zh": "爆音囃子",
@@ -2431,6 +2555,10 @@
       "name_zh": "王國紀元 Lords Mobile",
       "genre": "other"
     },
+    "lost-egg": {
+      "name_zh": "Lost Egg",
+      "genre": "indie"
+    },
     "lost-egg-2": {
       "name_zh": "Lost Egg 2: Be Together",
       "genre": "party"
@@ -2451,6 +2579,10 @@
       "name_zh": "運氣拚輸贏",
       "genre": "other"
     },
+    "lucky-happening": {
+      "name_zh": "幸運意外 Lucky Happening",
+      "genre": "indie"
+    },
     "luigis-mansion-2": {
       "name_zh": "路易吉洋樓 2 HD",
       "genre": "nintendo"
@@ -2466,6 +2598,10 @@
     "machine-party": {
       "name_zh": "Machine Party",
       "genre": "party"
+    },
+    "machorium": {
+      "name_zh": "肌肉水族館模擬器 Machorium",
+      "genre": "sim"
     },
     "mad-father": {
       "name_zh": "狂父 Mad Father",
@@ -2514,6 +2650,10 @@
     "marathon": {
       "name_zh": "Marathon",
       "genre": "fps"
+    },
+    "mario-and-luigi-rpg": {
+      "name_zh": "瑪利歐＆路易吉 RPG",
+      "genre": "nintendo"
     },
     "mario-golf-super-rush": {
       "name_zh": "瑪利歐高爾夫 超級衝衝衝",
@@ -2571,6 +2711,10 @@
       "name_zh": "洛克人 X",
       "genre": "action"
     },
+    "mega-man-zero": {
+      "name_zh": "洛克人 Zero Mega Man Zero",
+      "genre": "action"
+    },
     "megabonk": {
       "name_zh": "Megabonk",
       "genre": "indie"
@@ -2603,6 +2747,30 @@
       "name_zh": "暗喻幻想：ReFantazio",
       "genre": "rpg"
     },
+    "metroid": {
+      "name_zh": "初代銀河戰士 Metroid",
+      "genre": "nintendo"
+    },
+    "metroid-dread": {
+      "name_zh": "銀河戰士 生存恐懼 Metroid Dread",
+      "genre": "nintendo"
+    },
+    "metroid-fusion": {
+      "name_zh": "銀河戰士 融合",
+      "genre": "nintendo"
+    },
+    "metroid-prime": {
+      "name_zh": "銀河戰士 Prime 重製版",
+      "genre": "nintendo"
+    },
+    "metroid-prime-4": {
+      "name_zh": "銀河戰士 Prime 4 Metroid Prime 4",
+      "genre": "nintendo"
+    },
+    "metroid-zero-mission": {
+      "name_zh": "銀河戰士 零點任務",
+      "genre": "nintendo"
+    },
     "microsoft-flight-sim": {
       "name_zh": "微軟模擬飛行 Microsoft Flight Simulator",
       "genre": "sim"
@@ -2622,6 +2790,10 @@
     "mimesis": {
       "name_zh": "MIMESIS",
       "genre": "horror"
+    },
+    "mina-the-hollower": {
+      "name_zh": "Mina the Hollower",
+      "genre": "action"
     },
     "mindhack": {
       "name_zh": "MINDHACK 心靈駭客",
@@ -2706,6 +2878,10 @@
     "moo-who": {
       "name_zh": "Moo Who?",
       "genre": "party"
+    },
+    "moonstone-island": {
+      "name_zh": "月光石島 Moonstone Island",
+      "genre": "rpg"
     },
     "mooz": {
       "name_zh": "MOOZ",
@@ -2875,6 +3051,10 @@
       "name_zh": "Nintendo Switch 運動",
       "genre": "nintendo"
     },
+    "nintendo-world-championships-nes": {
+      "name_zh": "Nintendo World Championships FC世界大會",
+      "genre": "nintendo"
+    },
     "nnatan-pixel-princess": {
       "name_zh": "璐娜的點陣公主",
       "genre": "indie"
@@ -3019,6 +3199,14 @@
       "name_zh": "航海王 時光旅詩 ONE PIECE ODYSSEY",
       "genre": "rpg"
     },
+    "one-piece-sea-restaurant": {
+      "name_zh": "ONE PIECE 海上美食餐廳",
+      "genre": "sim"
+    },
+    "oneshot": {
+      "name_zh": "OneShot",
+      "genre": "indie"
+    },
     "onigiri-shop-sim": {
       "name_zh": "飯糰店模擬器",
       "genre": "sim"
@@ -3083,6 +3271,10 @@
       "name_zh": "幻獸帕魯 Palworld",
       "genre": "survival"
     },
+    "panel-de-pon": {
+      "name_zh": "方塊精靈 Panel de Pon",
+      "genre": "nintendo"
+    },
     "panicore": {
       "name_zh": "PANICORE",
       "genre": "horror"
@@ -3090,6 +3282,10 @@
     "paon": {
       "name_zh": "PAON",
       "genre": "horror"
+    },
+    "paper-mario-64": {
+      "name_zh": "紙片瑪利歐 64",
+      "genre": "nintendo"
     },
     "paper-mario-origami-king": {
       "name_zh": "紙片瑪利歐 摺紙國王",
@@ -3150,6 +3346,10 @@
     "path-of-exile-2": {
       "name_zh": "流亡黯道 2 Path of Exile 2",
       "genre": "rpg"
+    },
+    "pawapoke-r": {
+      "name_zh": "實況力量職棒口袋版 R",
+      "genre": "sim"
     },
     "pawapuro": {
       "name_zh": "實況野球 Pawapuro",
@@ -3287,6 +3487,10 @@
       "name_zh": "寶可夢不可思議迷宮 救難隊 DX",
       "genre": "rpg"
     },
+    "pokemon-pokopia": {
+      "name_zh": "寶可夢 Pokopia",
+      "genre": "nintendo"
+    },
     "pokemon-tcg-pocket": {
       "name_zh": "寶可夢集換式卡牌遊戲 Pocket",
       "genre": "other"
@@ -3334,6 +3538,10 @@
     "priconne-r": {
       "name_zh": "超異域公主連結☆Re:Dive",
       "genre": "rpg"
+    },
+    "princess-peach-showtime": {
+      "name_zh": "碧姬公主 表演時刻！",
+      "genre": "nintendo"
     },
     "prison-escape-simulator": {
       "name_zh": "越獄模擬器 Prison Escape Simulator",
@@ -3551,6 +3759,10 @@
       "name_zh": "復活邪神 3",
       "genre": "rpg"
     },
+    "romancing-saga-minstrel-song": {
+      "name_zh": "復活邪神 吟遊詩人之歌 Remastered",
+      "genre": "rpg"
+    },
     "romancing-saga-reuniverse": {
       "name_zh": "復活邪神 Re;univerSe",
       "genre": "rpg"
@@ -3566,6 +3778,10 @@
     "run-pizza-run": {
       "name_zh": "Run Pizza Run",
       "genre": "indie"
+    },
+    "rune-factory-3-special": {
+      "name_zh": "符文工廠 3 豪華版",
+      "genre": "rpg"
     },
     "rune-factory-azuma": {
       "name_zh": "符文工廠 龍之天地",
@@ -3597,6 +3813,10 @@
     },
     "saga-emerald-beyond": {
       "name_zh": "復活邪神：碧翠彼方",
+      "genre": "rpg"
+    },
+    "saga-frontier": {
+      "name_zh": "復活邪神：邪神領域 Remastered",
       "genre": "rpg"
     },
     "sakuga-houkai-time": {
@@ -3863,6 +4083,10 @@
       "name_zh": "任天堂明星大亂鬥 特別版",
       "genre": "nintendo"
     },
+    "snowed-under": {
+      "name_zh": "雪葬 Snowed Under",
+      "genre": "horror"
+    },
     "snufkin-melody-of-moominvalley": {
       "name_zh": "史力奇：姆明山谷的旋律",
       "genre": "indie"
@@ -4067,6 +4291,18 @@
       "name_zh": "超級瑪利歐 RPG",
       "genre": "nintendo"
     },
+    "super-metroid": {
+      "name_zh": "超級銀河戰士 Super Metroid",
+      "genre": "nintendo"
+    },
+    "super-nodage-party": {
+      "name_zh": "超級野田遊戲 PARTY",
+      "genre": "party"
+    },
+    "super-paper-mario": {
+      "name_zh": "超級紙片瑪利歐",
+      "genre": "nintendo"
+    },
     "superliminal": {
       "name_zh": "超閾限空間 Superliminal",
       "genre": "indie"
@@ -4093,6 +4329,10 @@
     },
     "survival-quiz-city": {
       "name_zh": "Survival Quiz CITY",
+      "genre": "party"
+    },
+    "sushi-party": {
+      "name_zh": "壽司派對 Sushi Party",
       "genre": "party"
     },
     "sushi-shot": {
@@ -4271,6 +4511,10 @@
       "name_zh": "The Headliners",
       "genre": "horror"
     },
+    "the-hunter-call-of-the-wild": {
+      "name_zh": "獵人：荒野的呼喚 theHunter: Call of the Wild",
+      "genre": "sim"
+    },
     "the-karaoke": {
       "name_zh": "卡拉OK The Karaoke",
       "genre": "horror"
@@ -4419,6 +4663,10 @@
       "name_zh": "都市傳說.exe",
       "genre": "horror"
     },
+    "touhou-08": {
+      "name_zh": "東方永夜抄",
+      "genre": "action"
+    },
     "touhou-10": {
       "name_zh": "東方風神錄",
       "genre": "action"
@@ -4447,6 +4695,10 @@
       "name_zh": "玩具工廠 Toy Factory",
       "genre": "indie"
     },
+    "toy-shop-simulator": {
+      "name_zh": "玩具店模擬器 Toy Shop Simulator",
+      "genre": "sim"
+    },
     "train-crew": {
       "name_zh": "TRAIN CREW 列車乘務員",
       "genre": "sim"
@@ -4455,9 +4707,17 @@
       "name_zh": "TrapTrekUltimateOtherMe",
       "genre": "indie"
     },
+    "trials-of-mana": {
+      "name_zh": "聖劍傳說 3 TRIALS of MANA",
+      "genre": "rpg"
+    },
     "trials-rising": {
       "name_zh": "特技摩托賽：崛起 Trials Rising",
       "genre": "action"
+    },
+    "triangle-strategy": {
+      "name_zh": "三角戰略 Triangle Strategy",
+      "genre": "rpg"
     },
     "tribe-nine": {
       "name_zh": "TRIBE NINE 戰極死遊",
@@ -4815,6 +5075,14 @@
       "name_zh": "世界最難操作的遊戲",
       "genre": "indie"
     },
+    "wowowow-korone-box": {
+      "name_zh": "WOWOWOW KORONE BOX",
+      "genre": "indie"
+    },
+    "wrecking-crew": {
+      "name_zh": "拆屋工 Wrecking Crew",
+      "genre": "nintendo"
+    },
     "wuthering-waves": {
       "name_zh": "鳴潮 Wuthering Waves",
       "genre": "rpg"
@@ -4829,6 +5097,10 @@
     },
     "xenoblade": {
       "name_zh": "異度神劍 終極版",
+      "genre": "rpg"
+    },
+    "xenoblade-2": {
+      "name_zh": "異度神劍 2",
       "genre": "rpg"
     },
     "yabai-juunin": {
