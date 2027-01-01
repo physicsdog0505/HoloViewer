@@ -1357,7 +1357,7 @@
     if (!document.querySelector('link[href*="/assets/talent-zone-news.css"]')) {
       const link = document.createElement("link");
       link.rel = "stylesheet";
-      link.href = "/assets/talent-zone-news.css?v=75f131f9";
+      link.href = "/assets/talent-zone-news.css?v=20270102a";
       document.head.appendChild(link);
     }
     if (!document.querySelector('script[src*="/assets/talent-zone-news.js"]')) {

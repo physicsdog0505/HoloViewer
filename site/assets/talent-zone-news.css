@@ -145,40 +145,42 @@ html.dark .tzn-daily-link:hover {
 /* Scattered wide bulletin-board mode (used on full-width standalone boards below Hero) */
 .tzn-board--scattered .tzn-postit-stage {
   width: 100%;
-  min-height: 292px;
-  margin: 6px 0 8px;
+  min-height: 256px;
+  margin: 4px 0 4px;
 }
 
 .tzn-scattered-layout {
   display: grid;
-  grid-template-columns: minmax(180px, 21%) minmax(0, 1fr);
+  grid-template-columns: minmax(120px, 16%) minmax(0, 1fr);
   align-items: center;
-  gap: 14px;
-  min-height: 282px;
+  gap: 12px;
+  min-height: 248px;
 }
 
 .tzn-board-left-dock {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  min-height: 180px;
+  min-height: 160px;
   padding: 6px 8px;
 }
 
 .tzn-postit-grid {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   justify-content: center;
-  align-items: flex-start;
-  gap: 18px 8px;
-  padding: 16px 12px 20px 6px;
+  align-items: center;
+  gap: 12px 14px;
+  padding: 12px 10px 14px 6px;
 }
 
 .tzn-postit-pile {
   position: relative;
-  width: min(100%, 278px);
-  min-height: 238px;
-  flex: 0 1 278px;
+  width: min(100%, 268px);
+  min-width: 0;
+  min-height: 224px;
+  flex: 1 1 0;
+  max-width: 268px;
   transition: z-index 0s;
 }
 
@@ -186,25 +188,25 @@ html.dark .tzn-daily-link:hover {
   z-index: 16;
 }
 
-/* Deliberately messy, hand-stuck bulletin board scatter (position only on pile so hover straightens to exact 0deg) */
+/* Deliberately messy, hand-stuck bulletin board scatter (compact single-row height; extra notes stay stacked behind) */
 .tzn-postit-pile--0 {
-  transform: translate(6px, -12px);
+  transform: translate(4px, -6px);
   z-index: 2;
 }
 .tzn-postit-pile--1 {
-  transform: translate(-10px, 16px);
+  transform: translate(-6px, 8px);
   z-index: 3;
 }
 .tzn-postit-pile--2 {
-  transform: translate(-14px, -6px);
+  transform: translate(-10px, -4px);
   z-index: 2;
 }
 
-.tzn-board--scattered .tzn-postit.is-front.tzn-tilt-0 { transform: rotate(-5.2deg); }
-.tzn-board--scattered .tzn-postit.is-front.tzn-tilt-1 { transform: rotate(4.6deg); }
-.tzn-board--scattered .tzn-postit.is-front.tzn-tilt-2 { transform: rotate(-3.9deg); }
-.tzn-board--scattered .tzn-postit.is-front.tzn-tilt-3 { transform: rotate(5.4deg); }
-.tzn-board--scattered .tzn-postit.is-front.tzn-tilt-4 { transform: rotate(-2.8deg); }
+.tzn-board--scattered .tzn-postit.is-front.tzn-tilt-0 { transform: rotate(-4.2deg); }
+.tzn-board--scattered .tzn-postit.is-front.tzn-tilt-1 { transform: rotate(3.8deg); }
+.tzn-board--scattered .tzn-postit.is-front.tzn-tilt-2 { transform: rotate(-3.4deg); }
+.tzn-board--scattered .tzn-postit.is-front.tzn-tilt-3 { transform: rotate(4.4deg); }
+.tzn-board--scattered .tzn-postit.is-front.tzn-tilt-4 { transform: rotate(-2.4deg); }
 
 .tzn-board--scattered .tzn-postit.is-front:hover,
 .tzn-board--scattered .tzn-postit.is-front:focus-visible {
@@ -215,13 +217,13 @@ html.dark .tzn-daily-link:hover {
 }
 
 .tzn-board--scattered .tzn-postit.is-second {
-  transform: translate(20px, 10px) rotate(8.2deg) scale(0.98);
+  transform: translate(14px, 7px) rotate(6.4deg) scale(0.98);
 }
 .tzn-board--scattered .tzn-postit.is-third {
-  transform: translate(-22px, 14px) rotate(-8.8deg) scale(0.965);
+  transform: translate(-15px, 9px) rotate(-6.8deg) scale(0.965);
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 1240px) {
   .tzn-scattered-layout {
     grid-template-columns: 1fr;
   }
