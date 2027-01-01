@@ -11,7 +11,7 @@
   "category": "karaoke",
   "type_bucket": "karaoke",
   "verification_status": "verified_setlist",
-  "setlist_source": "comment",
+  "setlist_source": "holodex",
   "participants": [
     "夏色まつり"
   ],
@@ -23,14 +23,14 @@
   "tracks": [
     {
       "track_index": 1,
-      "song_id": "song_5230f05da6",
+      "song_id": "song_64b54e97c4",
       "start_seconds": 241,
-      "end_seconds": 481,
-      "end_confidence": "estimated",
+      "end_seconds": 432,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "(01)ヒロインオーディション",
-      "title_canonical": "(01)ヒロインオーディション",
-      "original_artist": "アキ・ローゼンタール [2021]",
+      "title_raw": "ヒロインオーディション / Heroine Audition",
+      "title_canonical": "ヒロインオーディション / Heroine Audition",
+      "original_artist": "アキ・ローゼンタール",
       "singers": [
         "夏色まつり"
       ],
@@ -39,14 +39,14 @@
     },
     {
       "track_index": 2,
-      "song_id": "song_61b6dea2d2",
+      "song_id": "song_5490264ff6",
       "start_seconds": 608,
-      "end_seconds": 848,
-      "end_confidence": "estimated",
+      "end_seconds": 852,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "(02)至上主義アドトラック",
-      "title_canonical": "(02)至上主義アドトラック",
-      "original_artist": "hololive IDOL PROJECT [2021]",
+      "title_raw": "至上主義アドトラック / SHIJOSHUGI ADTRUCK",
+      "title_canonical": "至上主義アドトラック / SHIJOSHUGI ADTRUCK",
+      "original_artist": "hololive IDOL PROJECT",
       "singers": [
         "夏色まつり"
       ],
@@ -55,14 +55,14 @@
     },
     {
       "track_index": 3,
-      "song_id": "song_d266699004",
+      "song_id": "song_162a2c25aa",
       "start_seconds": 971,
-      "end_seconds": 1041,
-      "end_confidence": "estimated",
+      "end_seconds": 1002,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "(03)人生リセットボタンぽちーw",
-      "title_canonical": "(03)人生リセットボタンぽちーw",
-      "original_artist": "沙花又クロヱ [2022]",
+      "title_raw": "人生リセットボタンぽちーw / Jinsei Reset Button Pochi",
+      "title_canonical": "人生リセットボタンぽちーw / Jinsei Reset Button Pochi",
+      "original_artist": "沙花叉クロヱ",
       "singers": [
         "夏色まつり"
       ],
@@ -71,14 +71,14 @@
     },
     {
       "track_index": 4,
-      "song_id": "song_cd74c666d3",
+      "song_id": "song_64fc2c079f",
       "start_seconds": 1053,
-      "end_seconds": 1293,
-      "end_confidence": "estimated",
+      "end_seconds": 1249,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "(04)もぐもぐYUMMY!",
-      "title_canonical": "(04)もぐもぐYUMMY!",
-      "original_artist": "猫又おかゆ [2021]",
+      "title_raw": "もぐもぐYUMMY! / Mogu Mogu Yummy!",
+      "title_canonical": "もぐもぐYUMMY! / Mogu Mogu Yummy!",
+      "original_artist": "猫又おかゆ",
       "singers": [
         "夏色まつり"
       ],
@@ -87,14 +87,14 @@
     },
     {
       "track_index": 5,
-      "song_id": "song_a44fe7495f",
+      "song_id": "song_d8d1cb12e8",
       "start_seconds": 1313,
-      "end_seconds": 1553,
-      "end_confidence": "estimated",
+      "end_seconds": 1566,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "(05)ラヴレター",
-      "title_canonical": "(05)ラヴレター",
-      "original_artist": "夏色まつり [2025]",
+      "title_raw": "ラヴレター / LOVE LETTER",
+      "title_canonical": "ラヴレター / LOVE LETTER",
+      "original_artist": "夏色まつり",
       "singers": [
         "夏色まつり"
       ],
@@ -103,14 +103,14 @@
     },
     {
       "track_index": 6,
-      "song_id": "song_aaf935ce39",
+      "song_id": "song_d5b6789065",
       "start_seconds": 1657,
-      "end_seconds": 1856,
-      "end_confidence": "estimated",
+      "end_seconds": 1811,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "(06)ウーニャカ",
-      "title_canonical": "(06)ウーニャカ",
-      "original_artist": "夏色まつり [2025]",
+      "title_raw": "ウーニャカ / U-NYAKA",
+      "title_canonical": "ウーニャカ / U-NYAKA",
+      "original_artist": "夏色まつり",
       "singers": [
         "夏色まつり"
       ],
@@ -119,14 +119,14 @@
     },
     {
       "track_index": 7,
-      "song_id": "song_e94faf8838",
+      "song_id": "song_4b62266c16",
       "start_seconds": 1868,
-      "end_seconds": 2108,
-      "end_confidence": "estimated",
+      "end_seconds": 2065,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "(07)リルビ",
-      "title_canonical": "(07)リルビ",
-      "original_artist": "ロボ子さん [2022]",
+      "title_raw": "リルビ / Rirubi",
+      "title_canonical": "リルビ / Rirubi",
+      "original_artist": "ロボ子さん",
       "singers": [
         "夏色まつり"
       ],
@@ -135,14 +135,14 @@
     },
     {
       "track_index": 8,
-      "song_id": "song_a1194c8b40",
+      "song_id": "song_0cba67b979",
       "start_seconds": 2197,
-      "end_seconds": 2437,
-      "end_confidence": "estimated",
+      "end_seconds": 2453,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "(08)ねねねねねねねね！大爆走",
-      "title_canonical": "(08)ねねねねねねねね！大爆走",
-      "original_artist": "桃鈴ねね [2021]",
+      "title_raw": "ねねねねねねねね!大爆走 / Nenenenenenenene! Dai Bakusou",
+      "title_canonical": "ねねねねねねねね!大爆走 / Nenenenenenenene! Dai Bakusou",
+      "original_artist": "桃鈴ねね",
       "singers": [
         "夏色まつり"
       ],
@@ -151,14 +151,14 @@
     },
     {
       "track_index": 9,
-      "song_id": "song_7b0e248118",
+      "song_id": "song_151cbb2dfe",
       "start_seconds": 2510,
-      "end_seconds": 2750,
-      "end_confidence": "estimated",
+      "end_seconds": 2652,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "(10)ぽ",
-      "title_canonical": "(10)ぽ",
-      "original_artist": "尾丸ポルカ [2021]",
+      "title_raw": "ぽ / Po",
+      "title_canonical": "ぽ / Po",
+      "original_artist": "尾丸ポルカ",
       "singers": [
         "夏色まつり"
       ],
@@ -167,14 +167,14 @@
     },
     {
       "track_index": 10,
-      "song_id": "song_e92a2d4c21",
+      "song_id": "song_0f86bd5a3c",
       "start_seconds": 2922,
-      "end_seconds": 3162,
-      "end_confidence": "estimated",
+      "end_seconds": 3086,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "(11)ビビデバ",
-      "title_canonical": "(11)ビビデバ",
-      "original_artist": "星街すいせい [2024]",
+      "title_raw": "ビビデバ / Bibbidiba",
+      "title_canonical": "ビビデバ / Bibbidiba",
+      "original_artist": "星街すいせい",
       "singers": [
         "夏色まつり"
       ],
@@ -183,14 +183,14 @@
     },
     {
       "track_index": 11,
-      "song_id": "song_20b9a2af5d",
+      "song_id": "song_a142ef2163",
       "start_seconds": 3236,
-      "end_seconds": 3476,
-      "end_confidence": "estimated",
+      "end_seconds": 3416,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "(12)FG ROADSTER",
-      "title_canonical": "(12)FG ROADSTER",
-      "original_artist": "FLOWGLOW [2026]",
+      "title_raw": "FG ROADSTER",
+      "title_canonical": "FG ROADSTER",
+      "original_artist": "FLOW GLOW",
       "singers": [
         "夏色まつり"
       ],
@@ -199,13 +199,13 @@
     },
     {
       "track_index": 12,
-      "song_id": "song_bf72315c6e",
+      "song_id": "song_41e49ce4fa",
       "start_seconds": 3584,
-      "end_seconds": 3824,
-      "end_confidence": "estimated",
+      "end_seconds": 3861,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "(13)あすいろClearSky",
-      "title_canonical": "(13)あすいろClearSky",
+      "title_raw": "あすいろClearSky / Asuiro ClearSky",
+      "title_canonical": "あすいろClearSky / Asuiro ClearSky",
       "original_artist": "hololive IDOL PROJECT",
       "singers": [
         "夏色まつり"

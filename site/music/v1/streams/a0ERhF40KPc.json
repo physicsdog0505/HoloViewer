@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 3,
-  "clip_count": 2,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -210,6 +210,19 @@
   ],
   "clips": [
     {
+      "clip_video_id": "YEO1yBqIeBw",
+      "title": "ioSora貼貼💚💙~iofi在馬來西亞被空姐姐摸頭的故事【Hololive中文】【iofi】【HoloID】",
+      "channel_name": "小畫家的調色盤",
+      "published_at": null,
+      "duration_seconds": 235,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
       "clip_video_id": "ihX773NJ8CM",
       "title": "Iofi Forgot What She Wants To Talk #vtuber #hololive #ioLyfe #Airani_Iofifteen #IOFORIA #iomemes",
       "channel_name": "Tora Clips",
@@ -228,6 +241,19 @@
       "channel_name": "Ninja Zombie ch",
       "published_at": null,
       "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ukzdY0gbFz0",
+      "title": "iofi got headpat from Sora💚💙【Hololive】【iofi】【HoloID】",
+      "channel_name": "Palette",
+      "published_at": null,
+      "duration_seconds": 235,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,

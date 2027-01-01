@@ -11,7 +11,7 @@
   "category": "karaoke",
   "type_bucket": "karaoke",
   "verification_status": "verified_setlist",
-  "setlist_source": "comment",
+  "setlist_source": "holodex",
   "participants": [
     "風真いろは"
   ],
@@ -23,14 +23,14 @@
   "tracks": [
     {
       "track_index": 1,
-      "song_id": "song_54f861a4b9",
+      "song_id": "song_0029f1c9e8",
       "start_seconds": 529,
-      "end_seconds": 719,
-      "end_confidence": "estimated",
+      "end_seconds": 723,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "KICK BACK",
       "title_canonical": "KICK BACK",
-      "original_artist": null,
+      "original_artist": "米津玄師",
       "singers": [
         "風真いろは"
       ],
@@ -39,14 +39,14 @@
     },
     {
       "track_index": 2,
-      "song_id": "song_69a174de1b",
+      "song_id": "song_f483fa5713",
       "start_seconds": 925,
-      "end_seconds": 1106,
-      "end_confidence": "estimated",
+      "end_seconds": 1102,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "モニタリング",
-      "title_canonical": "モニタリング",
-      "original_artist": null,
+      "title_raw": "モニタリング / Monitoring",
+      "title_canonical": "モニタリング / Monitoring",
+      "original_artist": "DECO*27 & 初音ミク",
       "singers": [
         "風真いろは"
       ],
@@ -55,14 +55,14 @@
     },
     {
       "track_index": 3,
-      "song_id": "song_66c44d1b89",
+      "song_id": "song_5627d029e8",
       "start_seconds": 1319,
-      "end_seconds": 1515,
-      "end_confidence": "estimated",
+      "end_seconds": 1521,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "ダーリンダンス",
-      "title_canonical": "ダーリンダンス",
-      "original_artist": null,
+      "title_raw": "ダーリンダンス / Darling Dance",
+      "title_canonical": "ダーリンダンス / Darling Dance",
+      "original_artist": "かいりきベア",
       "singers": [
         "風真いろは"
       ],
@@ -71,14 +71,14 @@
     },
     {
       "track_index": 4,
-      "song_id": "song_32415c3949",
+      "song_id": "song_7f11153c9e",
       "start_seconds": 1644,
-      "end_seconds": 1821,
-      "end_confidence": "estimated",
+      "end_seconds": 1825,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "アスノヨゾラ哨戒班",
-      "title_canonical": "アスノヨゾラ哨戒班",
-      "original_artist": null,
+      "title_raw": "アスノヨゾラ哨戒班 / Night Sky Patrol of Tomorrow",
+      "title_canonical": "アスノヨゾラ哨戒班 / Night Sky Patrol of Tomorrow",
+      "original_artist": "Orangestar",
       "singers": [
         "風真いろは"
       ],
@@ -87,14 +87,14 @@
     },
     {
       "track_index": 5,
-      "song_id": "song_6cc4ce1efe",
+      "song_id": "song_a6f5878d7b",
       "start_seconds": 1985,
-      "end_seconds": 2168,
-      "end_confidence": "estimated",
+      "end_seconds": 2172,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "青春アーカイブ",
-      "title_canonical": "青春アーカイブ",
-      "original_artist": null,
+      "title_raw": "青春アーカイブ / Seishun Archive",
+      "title_canonical": "青春アーカイブ / Seishun Archive",
+      "original_artist": "hololive IDOL PROJECT",
       "singers": [
         "風真いろは"
       ],
@@ -103,14 +103,14 @@
     },
     {
       "track_index": 6,
-      "song_id": "song_77d066e668",
+      "song_id": "song_cac6665ed2",
       "start_seconds": 2333,
-      "end_seconds": 2561,
-      "end_confidence": "estimated",
+      "end_seconds": 2578,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "如月アテンション",
-      "title_canonical": "如月アテンション",
-      "original_artist": null,
+      "title_raw": "如月アテンション / Kisaragi Attention",
+      "title_canonical": "如月アテンション / Kisaragi Attention",
+      "original_artist": "じん",
       "singers": [
         "風真いろは"
       ],
@@ -119,14 +119,14 @@
     },
     {
       "track_index": 7,
-      "song_id": "song_206abe654c",
+      "song_id": "song_37504c756c",
       "start_seconds": 2852,
-      "end_seconds": 3033,
-      "end_confidence": "estimated",
+      "end_seconds": 3040,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "Rolling star",
       "title_canonical": "Rolling star",
-      "original_artist": null,
+      "original_artist": "YUI",
       "singers": [
         "風真いろは"
       ],
@@ -135,14 +135,14 @@
     },
     {
       "track_index": 8,
-      "song_id": "song_ca5f839877",
+      "song_id": "song_a4c849cb94",
       "start_seconds": 3261,
-      "end_seconds": 3522,
-      "end_confidence": "estimated",
+      "end_seconds": 3521,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "今好きになる。",
-      "title_canonical": "今好きになる。",
-      "original_artist": null,
+      "title_raw": "今好きになる。 / Ima Suki ni Naru",
+      "title_canonical": "今好きになる。 / Ima Suki ni Naru",
+      "original_artist": "HoneyWorks",
       "singers": [
         "風真いろは"
       ],
@@ -151,14 +151,14 @@
     },
     {
       "track_index": 9,
-      "song_id": "song_65ab72c6b4",
-      "start_seconds": 3709,
+      "song_id": "song_55349bc7a6",
+      "start_seconds": 3710,
       "end_seconds": 3907,
-      "end_confidence": "estimated",
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "勇者",
-      "title_canonical": "勇者",
-      "original_artist": null,
+      "title_raw": "勇者 / Yuusha",
+      "title_canonical": "勇者 / Yuusha",
+      "original_artist": "YOASOBI",
       "singers": [
         "風真いろは"
       ],
@@ -167,14 +167,14 @@
     },
     {
       "track_index": 10,
-      "song_id": "song_171372b624",
+      "song_id": "song_0331537cbc",
       "start_seconds": 4009,
-      "end_seconds": 4208,
-      "end_confidence": "estimated",
+      "end_seconds": 4214,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "ノンブレス・オブリージュ",
-      "title_canonical": "ノンブレス・オブリージュ",
-      "original_artist": null,
+      "title_raw": "ノンブレス・オブリージュ / Non-Breath Oblige",
+      "title_canonical": "ノンブレス・オブリージュ / Non-Breath Oblige",
+      "original_artist": "ピノキオピー",
       "singers": [
         "風真いろは"
       ],
@@ -183,14 +183,14 @@
     },
     {
       "track_index": 11,
-      "song_id": "song_a2f8be0612",
+      "song_id": "song_3c75c46bce",
       "start_seconds": 4432,
-      "end_seconds": 4690,
-      "end_confidence": "estimated",
+      "end_seconds": 4689,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "恋愛サーキュレーション",
-      "title_canonical": "恋愛サーキュレーション",
-      "original_artist": null,
+      "title_raw": "恋愛サーキュレーション / Renai Circulation",
+      "title_canonical": "恋愛サーキュレーション / Renai Circulation",
+      "original_artist": "千石撫子（花澤香菜）",
       "singers": [
         "風真いろは"
       ],
@@ -199,14 +199,14 @@
     },
     {
       "track_index": 12,
-      "song_id": "song_2ba9842c94",
+      "song_id": "song_9c257fdfdd",
       "start_seconds": 4893,
-      "end_seconds": 5118,
-      "end_confidence": "estimated",
+      "end_seconds": 5143,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "からくりピエロ",
-      "title_canonical": "からくりピエロ",
-      "original_artist": null,
+      "title_raw": "からくりピエロ / Karakuri Pierrot",
+      "title_canonical": "からくりピエロ / Karakuri Pierrot",
+      "original_artist": "40mP",
       "singers": [
         "風真いろは"
       ],
@@ -215,14 +215,14 @@
     },
     {
       "track_index": 13,
-      "song_id": "song_f2156f2da2",
+      "song_id": "song_fe87ffcaed",
       "start_seconds": 5473,
-      "end_seconds": 5707,
-      "end_confidence": "estimated",
+      "end_seconds": 5704,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "シャルル",
-      "title_canonical": "シャルル",
-      "original_artist": null,
+      "title_raw": "シャルル / Charles",
+      "title_canonical": "シャルル / Charles",
+      "original_artist": "バルーン",
       "singers": [
         "風真いろは"
       ],
@@ -231,14 +231,14 @@
     },
     {
       "track_index": 14,
-      "song_id": "song_b9fa8c0a13",
+      "song_id": "song_2ed35e02b2",
       "start_seconds": 5904,
-      "end_seconds": 6144,
-      "end_confidence": "estimated",
+      "end_seconds": 6170,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "カイセイノウタ",
-      "title_canonical": "カイセイノウタ",
-      "original_artist": null,
+      "title_raw": "カイセイノウタ / Song of Rebirth",
+      "title_canonical": "カイセイノウタ / Song of Rebirth",
+      "original_artist": "風真いろは",
       "singers": [
         "風真いろは"
       ],

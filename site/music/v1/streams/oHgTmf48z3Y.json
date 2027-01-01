@@ -11,7 +11,7 @@
   "category": "karaoke",
   "type_bucket": "karaoke",
   "verification_status": "verified_setlist",
-  "setlist_source": "comment",
+  "setlist_source": "holodex",
   "participants": [
     "UNIT B (Pre-Debut) - mekPark"
   ],
@@ -23,13 +23,13 @@
   "tracks": [
     {
       "track_index": 1,
-      "song_id": "song_2d010c2948",
+      "song_id": "song_88c7d8b4bf",
       "start_seconds": 394,
-      "end_seconds": 646,
-      "end_confidence": "estimated",
+      "end_seconds": 672,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "雨とカプチーノ",
-      "title_canonical": "雨とカプチーノ",
+      "title_raw": "雨とカプチーノ (Acoustic ver.) (Lyra)",
+      "title_canonical": "雨とカプチーノ (Acoustic ver.) (Lyra)",
       "original_artist": "ヨルシカ",
       "singers": [
         "UNIT B (Pre-Debut) - mekPark"
@@ -39,13 +39,13 @@
     },
     {
       "track_index": 2,
-      "song_id": "song_12244b6d90",
+      "song_id": "song_0db2971605",
       "start_seconds": 1022,
-      "end_seconds": 1194,
-      "end_confidence": "estimated",
+      "end_seconds": 1211,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "エイリアンエイリアン",
-      "title_canonical": "エイリアンエイリアン",
+      "title_raw": "エイリアンエイリアン / Alien Alien (Acoustic ver.) (Lyra)",
+      "title_canonical": "エイリアンエイリアン / Alien Alien (Acoustic ver.) (Lyra)",
       "original_artist": "ナユタン星人",
       "singers": [
         "UNIT B (Pre-Debut) - mekPark"
@@ -55,13 +55,13 @@
     },
     {
       "track_index": 3,
-      "song_id": "song_fb2acccbb3",
+      "song_id": "song_a4e27ceaa0",
       "start_seconds": 1446,
-      "end_seconds": 1731,
-      "end_confidence": "estimated",
+      "end_seconds": 1711,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "orion",
-      "title_canonical": "orion",
+      "title_raw": "orion (Acoustic ver.) (Lyra)",
+      "title_canonical": "orion (Acoustic ver.) (Lyra)",
       "original_artist": "米津玄師",
       "singers": [
         "UNIT B (Pre-Debut) - mekPark"
@@ -71,14 +71,14 @@
     },
     {
       "track_index": 4,
-      "song_id": "song_5dcc921df1",
+      "song_id": "song_00deda1dd3",
       "start_seconds": 2064,
-      "end_seconds": 2304,
-      "end_confidence": "estimated",
+      "end_seconds": 2438,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "Chijou no Hoshi",
-      "title_canonical": "Chijou no Hoshi",
-      "original_artist": "Nakajima Miyuki",
+      "title_raw": "地上の星 / Chijou no Hoshi (Acoustic ver.) (Lyra)",
+      "title_canonical": "地上の星 / Chijou no Hoshi (Acoustic ver.) (Lyra)",
+      "original_artist": "中島みゆき",
       "singers": [
         "UNIT B (Pre-Debut) - mekPark"
       ],
@@ -87,14 +87,14 @@
     },
     {
       "track_index": 5,
-      "song_id": "song_9ee29ce02b",
+      "song_id": "song_896a1b03d1",
       "start_seconds": 2677,
-      "end_seconds": 2917,
-      "end_confidence": "estimated",
+      "end_seconds": 2735,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "異星にいこうね 【アカペラ",
-      "title_canonical": "異星にいこうね 【アカペラ",
-      "original_artist": "Iyowa feat.星界",
+      "title_raw": "異星にいこうね / Take You to an Alien (Acappella) (Lyra)",
+      "title_canonical": "異星にいこうね / Take You to an Alien (Acappella) (Lyra)",
+      "original_artist": "いよわ",
       "singers": [
         "UNIT B (Pre-Debut) - mekPark"
       ],
@@ -103,13 +103,13 @@
     },
     {
       "track_index": 6,
-      "song_id": "song_84bc348d6c",
+      "song_id": "song_9d566b1732",
       "start_seconds": 3021,
-      "end_seconds": 3331,
-      "end_confidence": "estimated",
+      "end_seconds": 3337,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "スターライトパレード",
-      "title_canonical": "スターライトパレード",
+      "title_raw": "スターライトパレード / Starlight Parade (Acoustic ver.) (Lyra)",
+      "title_canonical": "スターライトパレード / Starlight Parade (Acoustic ver.) (Lyra)",
       "original_artist": "SEKAI NO OWARI",
       "singers": [
         "UNIT B (Pre-Debut) - mekPark"
@@ -119,13 +119,13 @@
     },
     {
       "track_index": 7,
-      "song_id": "song_ecdb9b0361",
+      "song_id": "song_576fc89bd4",
       "start_seconds": 3765,
-      "end_seconds": 3982,
-      "end_confidence": "estimated",
+      "end_seconds": 3988,
+      "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "本能",
-      "title_canonical": "本能",
+      "title_raw": "本能 (Acoustic ver.) (Lyra)",
+      "title_canonical": "本能 (Acoustic ver.) (Lyra)",
       "original_artist": "椎名林檎",
       "singers": [
         "UNIT B (Pre-Debut) - mekPark"
