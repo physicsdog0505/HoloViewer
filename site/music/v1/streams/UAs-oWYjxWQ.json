@@ -19,7 +19,7 @@
   "track_count": 98,
   "playable_track_count": 98,
   "talk_chapter_count": 13,
-  "clip_count": 7,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -1729,6 +1729,19 @@
       "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
       "published_at": null,
       "duration_seconds": 178,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Iu1yLhtnvKM",
+      "title": "『天才的なエモート芸』を披露するみこち【ホロライブ切り抜き/ホロライブ/さくらみこ 】#shorts",
+      "channel_name": "ホロまる【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 34,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,
