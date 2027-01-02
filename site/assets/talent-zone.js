@@ -969,7 +969,7 @@
     const uM = t("unitSong");
     const uG = t("unitGame");
     const yearsTargetTab = hasChronicleTab() ? "chronicle" : "all";
-    const zhSubCount = (state.data.vods || []).filter((v) => v && v.has_zh_sub).length;
+    const zhSubCount = (state.data.vods || []).filter((v) => v && v.has_zh_sub && !v.embed_blocked).length;
     const pills = [
       { label: t("statStreams"), val: `${stats.total_vods}${uS ? " " + uS : ""}`, highlight: true, tab: "all" },
       ...(zhSubCount > 0
@@ -1078,10 +1078,12 @@
     const cardHref = isExtYt ? ytUrl(v.id) : viewerUrl(v.id);
     const extAttr = isExtYt ? ' target="_blank" rel="noopener noreferrer"' : "";
     if (isExtYt) {
-      tags.push(`<span class="tz-tag">YouTube ↗</span>`);
+      tags.push(`<span class="tz-tag">${esc(isZh() ? "僅限外連 YouTube ↗" : isJa() ? "YouTube限定 ↗" : "YouTube Only ↗")}</span>`);
     }
 
-    const subBadgeHtml = v.has_zh_sub
+    const subBadgeHtml = isExtYt
+      ? `<span class="tz-badge-tl is-ext-yt">${esc(isZh() ? "僅限外連 YouTube ↗" : isJa() ? "YouTube限定 ↗" : "YouTube Only ↗")}</span>`
+      : v.has_zh_sub
       ? `<span class="tz-badge-tl is-zh-sub">${esc(isZh() ? "中文字幕" : t("chrZhSubPill"))}</span>`
       : "";
 
@@ -1749,8 +1751,11 @@
         ${list
           .map((v) => {
             const dur = formatDuration(v.duration);
-            const hasZhSub = Boolean(v.has_zh_sub || state.vodById.get(v.id)?.has_zh_sub);
-            const subBadgeHtml = hasZhSub
+            const isExtYt = Boolean(v.embed_blocked || state.vodById.get(v.id)?.embed_blocked);
+            const hasZhSub = !isExtYt && Boolean(v.has_zh_sub || state.vodById.get(v.id)?.has_zh_sub);
+            const subBadgeHtml = isExtYt
+              ? `<span class="tz-badge-tl is-ext-yt">${esc(isZh() ? "僅限外連 YouTube ↗" : isJa() ? "YouTube限定 ↗" : "YouTube Only ↗")}</span>`
+              : hasZhSub
               ? `<span class="tz-badge-tl is-zh-sub">${esc(isZh() ? "中文字幕" : t("chrZhSubPill"))}</span>`
               : "";
             const tagHtml = v.game_name
@@ -2261,9 +2266,9 @@
     if (state.programYear !== "all") {
       filtered = filtered.filter((v) => v.year === state.programYear);
     }
-    const programSubCount = filtered.filter((v) => v && v.has_zh_sub).length;
+    const programSubCount = filtered.filter((v) => v && v.has_zh_sub && !v.embed_blocked).length;
     if (state.programSubOnly) {
-      filtered = filtered.filter((v) => v && v.has_zh_sub);
+      filtered = filtered.filter((v) => v && v.has_zh_sub && !v.embed_blocked);
     }
 
     const visible = filtered.slice(0, state.programLimit);
@@ -2402,7 +2407,7 @@
     if (last && last.year === year && last.category === category) return last;
     const pool = year === "all" ? vods : catalog.byYear.get(year) || [];
     const all = category === "all" ? pool : pool.filter(v => v.category === category);
-    const subtitled = all.filter(v => v.has_zh_sub);
+    const subtitled = all.filter(v => v.has_zh_sub && !v.embed_blocked);
     catalog.last = { year, category, all, subtitled, years: catalog.years, byYear: catalog.byYear };
     return catalog.last;
   }
@@ -2975,7 +2980,7 @@
         mmdd: dt.slice(5).replace("-", "."),
         title: v.title || "",
         duration: Number(v.duration || 0),
-        hasZh: Boolean(v.has_zh_sub),
+        hasZh: Boolean(v.has_zh_sub && !v.embed_blocked),
         category: v.category || "game",
         isCurated,
         stampKey,

@@ -4044,7 +4044,15 @@ function refreshMobileSubtitleAvailability(){
  const videoId=viewerPrimaryVideoId();
  const selection=mobileSubtitleSelection(videoId);
  const isBuiltInAi=viewerLocalSubtitleMode==='holodocchi'&&Boolean(viewerVodSubtitle&&viewerVodSubtitle.videoId===videoId);
- if(viewerSubtitleAiMetaNote)viewerSubtitleAiMetaNote.hidden=!isBuiltInAi;
+ const isAudioAsr=Boolean(isBuiltInAi&&viewerVodSubtitle&&viewerVodSubtitle.isAudioAsr);
+ const asrLabel=isAudioAsr?(viewerVodSubtitle.speakerCount>=2?'🎙️ ASR 聽音精譯・多色語者':'🎙️ ASR 聽音精譯'):'';
+ if(viewerSubtitleAiMetaNote){
+  viewerSubtitleAiMetaNote.hidden=!isBuiltInAi;
+  const firstTxt=viewerSubtitleAiMetaNote.firstChild;
+  if(firstTxt&&firstTxt.nodeType===Node.TEXT_NODE){
+   firstTxt.nodeValue=isAudioAsr?`${asrLabel}（AI 翻譯，可能有誤）。`:'內建字幕為 AI 翻譯，可能有誤。';
+  }
+ }
  if(!isBuiltInAi)subtitleReportController?.closeReportBox?.();
  if(viewerLocalSubtitlePanel){
   const hasSub=Boolean(selection);
@@ -4058,6 +4066,10 @@ function refreshMobileSubtitleAvailability(){
  if(mobileSubtitleAiBar){
   const isAi=Boolean(available&&mobileSubtitleOpen&&isBuiltInAi);
   mobileSubtitleAiBar.hidden=!isAi;
+  const span=mobileSubtitleAiBar.querySelector('span');
+  if(span){
+   span.textContent=isAudioAsr?`${asrLabel}・AI 翻譯`:'AI 翻譯，可能有誤';
+  }
  }
  if(!available&&mobileSubtitleText)mobileSubtitleText.textContent='';
  if(!selection&&transcriptMode)setTranscriptMode(false);

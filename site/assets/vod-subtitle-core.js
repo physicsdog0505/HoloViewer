@@ -52,12 +52,16 @@
    const spkColor=spkMeta&&typeof spkMeta.color==='string'&&/^#[0-9a-fA-F]{6}$/.test(spkMeta.color)?spkMeta.color:'';
    return {id:String(row.id),index,start:row.start_ms/1000,end:row.end_ms/1000,original:'',translation:row.zh_tw,speaker:spkLabel,speakerAccent:spkColor};
   });
+  const speakerCount=speakersMap?Object.keys(speakersMap).length:0;
+  const isAudioAsr=Boolean(/audio|asr|colab/i.test(`${identity.model} ${identity.rules_version}`)||speakerCount>=2);
   return {
    videoId:payload.video_id,
    sourceTranscriptId:payload.source_transcript_id,
    sourceContentHash:payload.source_content_hash,
    translationArtifactId:payload.translation_artifact_id,
    segmentCount:payload.segment_count,
+   isAudioAsr,
+   speakerCount,
    cues
   };
  }
