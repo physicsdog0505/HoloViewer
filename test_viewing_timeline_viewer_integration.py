@@ -254,7 +254,7 @@ assert.equal(adapter.absoluteTimeMs(),1060500);
         self.assertIn("if(!archive||archive.coverageStatus!=='COMPLETE')", VIEWER)
         self.assertIn("d1=await loadPttDayWindowRows(day,rangeStart,rangeEnd)", VIEWER)
         self.assertIn("function pttVodMode(){return pttContext.mode==='vod'}", VIEWER)
-        self.assertIn("const VOD_PTT_HISTORY_PAGE_CAP=20;", VIEWER)
+        self.assertIn("const VOD_PTT_HISTORY_PAGE_CAP=60;", VIEWER)
         self.assertIn("'/v1/ptt/today?day='+encodeURIComponent(day)+'&limit=300'", VIEWER)
         self.assertNotIn("&limit=1000", VIEWER)
         self.assertIn("source:'today-tail'", VIEWER)
