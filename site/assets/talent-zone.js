@@ -1086,7 +1086,7 @@
     const subBadgeHtml = isExtYt
       ? `<span class="tz-badge-tl is-ext-yt">${esc(isZh() ? "僅限外連 YouTube ↗" : isJa() ? "YouTube限定 ↗" : "YouTube Only ↗")}</span>`
       : isAsrSub
-      ? `<span class="tz-badge-tl is-asr-sub">${esc(isZh() ? "🎙️ ASR 精譯" : isJa() ? "🎙️ ASR精訳" : "🎙️ ASR Sub")}</span>`
+      ? `<span class="tz-badge-tl is-asr-sub">${esc(isZh() ? "🎙️ ASR 翻譯" : isJa() ? "🎙️ ASR翻訳" : "🎙️ ASR Sub")}</span>`
       : v.has_zh_sub
       ? `<span class="tz-badge-tl is-zh-sub">${esc(isZh() ? "中文字幕" : t("chrZhSubPill"))}</span>`
       : "";
@@ -1774,7 +1774,7 @@
             const subBadgeHtml = isExtYt
               ? `<span class="tz-badge-tl is-ext-yt">${esc(isZh() ? "僅限外連 YouTube ↗" : isJa() ? "YouTube限定 ↗" : "YouTube Only ↗")}</span>`
               : isAsrSub
-              ? `<span class="tz-badge-tl is-asr-sub">${esc(isZh() ? "🎙️ ASR 精譯" : isJa() ? "🎙️ ASR精訳" : "🎙️ ASR Sub")}</span>`
+              ? `<span class="tz-badge-tl is-asr-sub">${esc(isZh() ? "🎙️ ASR 翻譯" : isJa() ? "🎙️ ASR翻訳" : "🎙️ ASR Sub")}</span>`
               : hasZhSub
               ? `<span class="tz-badge-tl is-zh-sub">${esc(isZh() ? "中文字幕" : t("chrZhSubPill"))}</span>`
               : "";

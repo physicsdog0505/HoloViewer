@@ -4045,7 +4045,7 @@ function refreshMobileSubtitleAvailability(){
  const selection=mobileSubtitleSelection(videoId);
  const isBuiltInAi=viewerLocalSubtitleMode==='holodocchi'&&Boolean(viewerVodSubtitle&&viewerVodSubtitle.videoId===videoId);
  const isAudioAsr=Boolean(isBuiltInAi&&viewerVodSubtitle&&viewerVodSubtitle.isAudioAsr);
- const asrLabel=isAudioAsr?(viewerVodSubtitle.speakerCount>=2?'🎙️ ASR 聽音精譯・多色語者':'🎙️ ASR 聽音精譯'):'';
+ const asrLabel=isAudioAsr?(viewerVodSubtitle.speakerCount>=2?'🎙️ ASR 翻譯・多色語者':'🎙️ ASR 翻譯'):'';
  if(viewerSubtitleAiMetaNote){
   viewerSubtitleAiMetaNote.hidden=!isBuiltInAi;
   const firstTxt=viewerSubtitleAiMetaNote.firstChild;
