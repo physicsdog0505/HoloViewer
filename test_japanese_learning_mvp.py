@@ -61,13 +61,54 @@ class JapaneseLearningMvpTests(unittest.TestCase):
                     self.assertIn(item["lesson_id"], lesson_ids)
 
     def test_learn_js_syntax_and_no_unsafe_dom(self):
-        for rel in ("site/assets/learn-core.js", "site/assets/learn.js"):
+        for rel in (
+            "site/assets/learn-core.js",
+            "site/assets/learn.js",
+            "site/assets/learn-srs-core.js",
+            "site/assets/learn-studio.js",
+        ):
             path = ROOT / rel
             text = path.read_text(encoding="utf-8")
             for bad in ("eval(", "document.write(", "innerHTML"):
                 self.assertNotIn(bad, text, f"{rel} must not use {bad}")
             res = subprocess.run(["node", "--check", rel], cwd=ROOT, capture_output=True, text=True)
             self.assertEqual(res.returncode, 0, res.stderr)
+
+    def test_study_packs_flashcards_and_listening_drills(self):
+        fc_path = LEARN_STATIC / "flashcards.v1.json"
+        ld_path = LEARN_STATIC / "listening-drills.v1.json"
+        self.assertTrue(fc_path.is_file(), "Missing flashcards.v1.json")
+        self.assertTrue(ld_path.is_file(), "Missing listening-drills.v1.json")
+        fc = json.loads(fc_path.read_text(encoding="utf-8"))
+        ld = json.loads(ld_path.read_text(encoding="utf-8"))
+        self.assertGreaterEqual(len(fc.get("cards", [])), 1000)
+        self.assertGreaterEqual(len(ld.get("drills", [])), 200)
+        for card in fc["cards"][:50]:
+            self.assertTrue(card.get("id") and card.get("word") and card.get("meaning"))
+        for drill in ld["drills"][:50]:
+            self.assertTrue(drill.get("id") and drill.get("ja") and drill.get("zh"))
+            self.assertEqual(len(drill.get("distractors_zh", [])), 3)
+
+    def test_learn_srs_core_in_node(self):
+        script = r"""
+const assert = require('assert');
+const Srs = require('./site/assets/learn-srs-core.js');
+const now = 1700000000000;
+const again = Srs.computeNextReview(null, 'again', now);
+assert.strictEqual(again.status, 'learning');
+assert.strictEqual(again.dueAt, now + 10 * 60 * 1000);
+const good1 = Srs.computeNextReview(null, 'good', now);
+assert.strictEqual(good1.reps, 1);
+const good2 = Srs.computeNextReview(good1, 'good', now);
+assert.strictEqual(good2.reps, 2);
+assert.strictEqual(Srs.normalizeJapaneseAnswer('やってる！ '), 'やってる');
+const chk = Srs.checkClozeAnswer(' やってる。', 'やってる', ['やってる']);
+assert.strictEqual(chk.correct, true);
+console.log('SRS_OK');
+"""
+        res = subprocess.run(["node", "-e", script], cwd=ROOT, capture_output=True, text=True)
+        self.assertEqual(res.returncode, 0, res.stderr)
+        self.assertIn("SRS_OK", res.stdout)
 
     def test_learn_core_behavior_in_node(self):
         script = r"""

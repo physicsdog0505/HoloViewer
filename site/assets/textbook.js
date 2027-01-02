@@ -557,6 +557,49 @@
         grid.appendChild(item);
       });
       card.appendChild(grid);
+
+      // Depth blocks: written_vs_spoken, confusable_grammar, listening_traps
+      const hasWvs = p.written_vs_spoken && (p.written_vs_spoken.written || p.written_vs_spoken.spoken);
+      const hasConf = p.confusable_grammar && (p.confusable_grammar.pair || p.confusable_grammar.explanation);
+      const traps = Array.isArray(p.listening_traps) ? p.listening_traps.filter(Boolean) : [];
+      if (hasWvs || hasConf || traps.length > 0) {
+        const depthBox = el("div", "depth-box tb-depth-box");
+        if (hasWvs) {
+          const wvs = el("div", "depth-compare");
+          wvs.appendChild(el("div", "depth-label", "📝 書面語 vs 直播口語對照"));
+          if (p.written_vs_spoken.written) {
+            wvs.appendChild(el("p", "depth-line", "書面語：" + p.written_vs_spoken.written));
+          }
+          if (p.written_vs_spoken.spoken) {
+            wvs.appendChild(el("p", "depth-line depth-line-spoken", "直播口語：" + p.written_vs_spoken.spoken));
+          }
+          if (p.written_vs_spoken.diff_note || p.written_vs_spoken.note) {
+            wvs.appendChild(el("p", "depth-note", p.written_vs_spoken.diff_note || p.written_vs_spoken.note));
+          }
+          depthBox.appendChild(wvs);
+        }
+        if (hasConf) {
+          const conf = el("div", "depth-confusable");
+          conf.appendChild(el("div", "depth-label", "⚖️ 易混淆文法辨析"));
+          if (p.confusable_grammar.pair) {
+            conf.appendChild(el("p", "depth-pair", p.confusable_grammar.pair));
+          }
+          if (p.confusable_grammar.explanation) {
+            conf.appendChild(el("p", "depth-note", p.confusable_grammar.explanation));
+          }
+          depthBox.appendChild(conf);
+        }
+        if (traps.length > 0) {
+          const trapWrap = el("div", "depth-trap");
+          trapWrap.appendChild(el("div", "depth-label", "👂 常見聽錯陷阱"));
+          traps.forEach(function (t) {
+            trapWrap.appendChild(el("p", "depth-note", "• " + t));
+          });
+          depthBox.appendChild(trapWrap);
+        }
+        card.appendChild(depthBox);
+      }
+
       list.appendChild(card);
     });
     sec.appendChild(list);
@@ -1135,6 +1178,23 @@
     if (clipsSec) {
       els.unitBody.appendChild(clipsSec);
     }
+
+    // Closed-loop CTA: Jump directly to Flashcard SRS & Listening Drills for this unit
+    const loopSec = el("section", "tb-block tb-loop-cta");
+    const loopHeader = el("div", "tb-block-header");
+    loopHeader.appendChild(el("p", "tb-block-kicker", "NEXT STEP · ACTIVE RECALL"));
+    loopHeader.appendChild(el("h2", "", "🔁 立刻用「單字卡 SRS ＋ 聽力實戰」鞏固本單元"));
+    loopSec.appendChild(loopHeader);
+    const loopActions = el("div", "tb-ref-bar");
+    const fcLink = el("a", "tb-ref-link tb-ref-link-primary", "🗂️ 刷本單元單字卡（SRS） →");
+    fcLink.href = "/learn/?view=flashcards&deck=" + encodeURIComponent(unit.id);
+    loopActions.appendChild(fcLink);
+    const ldLink = el("a", "tb-ref-link", "🎧 練本單元聽力實戰 →");
+    ldLink.href = "/learn/?view=listening&deck=" + encodeURIComponent(unit.id);
+    loopActions.appendChild(ldLink);
+    loopSec.appendChild(loopActions);
+    els.unitBody.appendChild(loopSec);
+
     els.unitBody.appendChild(renderUnitPager(unit));
     window.scrollTo({ top: 0, behavior: "instant" });
   }

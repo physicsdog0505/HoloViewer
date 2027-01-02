@@ -902,6 +902,52 @@
       els.studyPanel.appendChild(extraBlock);
     }
 
+    // Depth blocks: written_vs_spoken, confusable_grammar, listening_trap(s)
+    const hasWvs = card.written_vs_spoken && (card.written_vs_spoken.written || card.written_vs_spoken.spoken);
+    const hasConf = card.confusable_grammar && (card.confusable_grammar.pair || card.confusable_grammar.explanation);
+    const traps = Array.isArray(card.listening_traps)
+      ? card.listening_traps.filter(Boolean)
+      : (card.listening_trap ? [card.listening_trap] : []);
+    if (hasWvs || hasConf || traps.length > 0) {
+      const depthBlock = el("section", "study-block depth-box");
+      depthBlock.appendChild(el("span", "study-badge study-badge-depth", "深度解析・口語與聽力眉角"));
+      if (hasWvs) {
+        const wvs = el("div", "depth-compare");
+        wvs.appendChild(el("div", "depth-label", "📝 書面語 vs 直播口語對照"));
+        if (card.written_vs_spoken.written) {
+          wvs.appendChild(el("p", "depth-line", "書面語：" + card.written_vs_spoken.written));
+        }
+        if (card.written_vs_spoken.spoken) {
+          wvs.appendChild(el("p", "depth-line depth-line-spoken", "直播口語：" + card.written_vs_spoken.spoken));
+        }
+        const diffNote = card.written_vs_spoken.note || card.written_vs_spoken.diff_note;
+        if (diffNote) {
+          wvs.appendChild(el("p", "depth-note", diffNote));
+        }
+        depthBlock.appendChild(wvs);
+      }
+      if (hasConf) {
+        const conf = el("div", "depth-confusable");
+        conf.appendChild(el("div", "depth-label", "⚖️ 易混淆文法辨析"));
+        if (card.confusable_grammar.pair) {
+          conf.appendChild(el("p", "depth-pair", card.confusable_grammar.pair));
+        }
+        if (card.confusable_grammar.explanation) {
+          conf.appendChild(el("p", "depth-note", card.confusable_grammar.explanation));
+        }
+        depthBlock.appendChild(conf);
+      }
+      if (traps.length > 0) {
+        const trapWrap = el("div", "depth-trap");
+        trapWrap.appendChild(el("div", "depth-label", "👂 常見聽錯陷阱"));
+        traps.forEach(function (t) {
+          trapWrap.appendChild(el("p", "depth-note", "• " + t));
+        });
+        depthBlock.appendChild(trapWrap);
+      }
+      els.studyPanel.appendChild(depthBlock);
+    }
+
     // Daily examples
     if (Array.isArray(card.daily_examples) && card.daily_examples.length > 0) {
       const dailyBlock = el("section", "study-block study-block-daily");
@@ -1255,8 +1301,68 @@
     });
   }
 
+  function initHubNavigation() {
+    const hubTabs = Array.from(document.querySelectorAll("[data-learn-hub]"));
+    const catalogPane = document.getElementById("learnCatalogPane");
+    const flashcardView = document.getElementById("learnFlashcardView");
+    const listeningView = document.getElementById("learnListeningView");
+    if (!hubTabs.length || !catalogPane || !flashcardView || !listeningView) {
+      return { setHubView: function () {} };
+    }
+
+    if (window.HoloLearnStudio && typeof window.HoloLearnStudio.init === "function") {
+      window.HoloLearnStudio.init({
+        assetConfig: assetCfg,
+        flashcardRoot: flashcardView,
+        listeningRoot: listeningView,
+        onOpenLesson: function (lessonId) {
+          if (lessonId) {
+            openLesson(lessonId, true);
+          }
+        }
+      });
+    }
+
+    function setHubView(viewName, updateUrl) {
+      const next = (viewName === "flashcards" || viewName === "listening") ? viewName : "catalog";
+      if (window.HoloLearnStudio && typeof window.HoloLearnStudio.stopAudio === "function") {
+        window.HoloLearnStudio.stopAudio();
+      }
+      hubTabs.forEach(function (btn) {
+        const active = btn.dataset.learnHub === next;
+        btn.classList.toggle("active", active);
+        btn.setAttribute("aria-selected", active ? "true" : "false");
+      });
+      catalogPane.hidden = next !== "catalog";
+      flashcardView.hidden = next !== "flashcards";
+      listeningView.hidden = next !== "listening";
+      if (next !== "catalog" && window.HoloLearnStudio && typeof window.HoloLearnStudio.activateTab === "function") {
+        window.HoloLearnStudio.activateTab(next);
+      }
+      if (updateUrl && window.history && typeof window.history.replaceState === "function") {
+        const url = new URL(window.location.href);
+        if (next === "catalog") {
+          url.searchParams.delete("view");
+          url.searchParams.delete("deck");
+        } else {
+          url.searchParams.set("view", next);
+        }
+        window.history.replaceState({}, "", url.pathname + url.search);
+      }
+    }
+
+    hubTabs.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        setHubView(btn.dataset.learnHub, true);
+      });
+    });
+
+    return { setHubView: setHubView };
+  }
+
   function init() {
     bindEvents();
+    const hub = initHubNavigation();
     fetch(assetCfg.indexUrl, { cache: "no-store" })
       .then(function (res) {
         if (!res.ok) {
@@ -1270,8 +1376,20 @@
         renderCatalog();
         const params = new URLSearchParams(window.location.search);
         const initialLesson = params.get("lesson");
+        const initialView = params.get("view");
+        const initialDeck = params.get("deck");
         if (initialLesson) {
           openLesson(initialLesson, false);
+        } else if (initialView === "flashcards") {
+          hub.setHubView("flashcards", false);
+          if (initialDeck && window.HoloLearnStudio && typeof window.HoloLearnStudio.openDeck === "function") {
+            window.HoloLearnStudio.openDeck(initialDeck);
+          }
+        } else if (initialView === "listening") {
+          hub.setHubView("listening", false);
+          if (initialDeck && window.HoloLearnStudio && typeof window.HoloLearnStudio.openListeningFilter === "function") {
+            window.HoloLearnStudio.openListeningFilter(initialDeck);
+          }
         }
       })
       .catch(function (err) {

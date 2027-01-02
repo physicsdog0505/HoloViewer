@@ -90,12 +90,12 @@ console.log('CORE_OK');
         self.assertIn("japaneseTextbook:", cfg)
 
         index_data = json.loads((ROOT / "learn-static" / "data" / "textbook" / "index.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(index_data["units"]), 16)
-        self.assertEqual([u["id"] for u in index_data["units"]], [f"unit-{i}" for i in range(16)])
+        self.assertEqual(len(index_data["units"]), 22)
+        self.assertEqual([u["id"] for u in index_data["units"]], [f"unit-{i}" for i in range(22)])
         total_vocab = sum(u["vocab_count"] for u in index_data["units"])
         total_listening = sum(u.get("listening_count", 0) for u in index_data["units"])
-        self.assertGreaterEqual(total_vocab, 600)
-        self.assertGreaterEqual(total_listening, 300)
+        self.assertGreaterEqual(total_vocab, 880)
+        self.assertGreaterEqual(total_listening, 440)
 
     def test_textbook_lint_mjs_passes(self):
         res = subprocess.run(
@@ -105,7 +105,7 @@ console.log('CORE_OK');
             text=True,
         )
         self.assertEqual(res.returncode, 0, res.stderr + res.stdout)
-        self.assertIn("OK: linted 16 units", res.stdout)
+        self.assertIn("OK: linted 22 units", res.stdout)
 
     def test_reference_json_files_and_kana_counts(self):
         ref_dir = ROOT / "learn-static" / "data" / "textbook" / "reference"

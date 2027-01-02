@@ -6,7 +6,8 @@
   <title>Learn Japanese — HoloDocchi</title><meta name="description" content="Learn Japanese with Hololive talking streams.">
   <link rel="stylesheet" href="/assets/shared-shell.css?v=01c8ec3c">
   <link rel="stylesheet" href="/assets/user-system.css?v=20270101a">
-  <link rel="stylesheet" href="/assets/learn.css?v=c0db9220">
+  <link rel="stylesheet" href="/assets/learn.css?v=20270102a">
+  <link rel="stylesheet" href="/assets/learn-studio.css?v=20270102a">
   <link rel="stylesheet" href="/assets/learn-glossary-bridge.css">
   <link rel="stylesheet" href="/assets/feedback-fab.css?v=aa4369f9">
 <script src="/assets/site-theme.js"></script><link rel="stylesheet" href="/assets/site-dark.css"><link rel="stylesheet" href="/assets/oshi/oshi-ui-base.css?v=edd9ac5b"><link rel="stylesheet" href="/assets/oshi/oshi-skins-all-68.css?v=d1e1f2b3"><link rel="stylesheet" href="/assets/oshi/oshi-presence.css?v=a1008e24"><script src="/assets/oshi/oshi-theme-engine.js?v=b2d8b630"></script><script src="/assets/oshi/oshi-presence.js?v=4b7d215d" defer></script><link rel="alternate" type="text/markdown" href="/llms.txt" title="HoloDocchi AI Reference"><link rel="stylesheet" href="/assets/ai-help.css"><link rel="canonical" href="https://holodocchi.com/learn/"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=3"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#faf7f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141418" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="HoloDocchi"></head>
@@ -41,31 +42,42 @@
 
   <main class="client-main learn-shell" id="learnCatalogView">
     <header class="learn-hero">
-      <p class="learn-eyebrow">HOLODOCCHI JAPANESE ZONE · 8-WEEK REAL STREAM IMMERSION</p>
+      <p class="learn-eyebrow">HOLODOCCHI JAPANESE ZONE · N5 → N4 REAL STREAM IMMERSION</p>
       <h1>跟著推的雜談原片學日文</h1>
-      <p class="learn-hero-copy">精選自站內已精譯直播的 1 分鐘真實橋段，完整對齊 8 週（16 單元）零基礎至 N5 課表：先看逐詞字幕、再拆重點卡、最後原速盲聽驗收。</p>
+      <p class="learn-hero-copy">精選自站內已精譯直播的 46 堂真實橋段，對齊 11 週（22 單元）零基礎至 N4 實況口語課表：看逐詞字幕、刷 SRS 單字卡、練原音盲聽，一站閉環。</p>
       <div class="learn-hero-cta-row">
-        <a class="learn-textbook-cta" href="/textbook/">📖 前往 8 週基礎教材（16 單元・640+ 核心單字・320+ 盲聽連播片語） →</a>
+        <a class="learn-textbook-cta" href="/textbook/">📖 前往 N5→N4 系統教材（22 單元・880+ 核心單字・深度對照） →</a>
         <a class="learn-textbook-cta" href="/glossary/">📚 Hololive 用語・梗字典（招呼語・老梗・看台用語） →</a>
       </div>
     </header>
 
-    <section class="learn-controls" aria-label="教材篩選與搜尋">
-      <div class="learn-search-wrap">
-        <input id="learnSearchInput" type="search" placeholder="搜尋日文、中文意思或用法（例：大丈夫、ちょっと待って）" aria-label="搜尋教材">
-      </div>
-      <div class="learn-filter-row" id="learnMemberFilters" role="group" aria-label="依成員篩選"></div>
-      <div class="learn-filter-row" id="learnLevelFilters" role="group" aria-label="依程度篩選"></div>
-      <div class="learn-view-tabs" role="tablist" aria-label="目錄瀏覽方式">
-        <button type="button" role="tab" class="learn-view-tab active" data-catalog-tab="all" aria-selected="true">全部橋段</button>
-        <button type="button" role="tab" class="learn-view-tab" data-catalog-tab="curriculum" aria-selected="false">按 8 週單元</button>
-        <button type="button" role="tab" class="learn-view-tab" data-catalog-tab="situations" aria-selected="false">按情境</button>
-        <button type="button" role="tab" class="learn-view-tab" data-catalog-tab="topics" aria-selected="false">按單字／句型</button>
-      </div>
-    </section>
+    <nav class="learn-hub-tabs" role="tablist" aria-label="學習功能切換">
+      <button type="button" role="tab" class="learn-hub-tab active" data-learn-hub="catalog" aria-selected="true">🎬 實況影音課程</button>
+      <button type="button" role="tab" class="learn-hub-tab" data-learn-hub="flashcards" aria-selected="false">🗂️ 單字卡 SRS 複習</button>
+      <button type="button" role="tab" class="learn-hub-tab" data-learn-hub="listening" aria-selected="false">🎧 聽力實戰訓練</button>
+    </nav>
 
-    <p id="learnCatalogStatus" class="learn-status" role="status" aria-live="polite">正在載入日文學習教材…</p>
-    <section id="learnCatalogContent" class="learn-catalog-content" aria-live="polite"></section>
+    <div id="learnCatalogPane">
+      <section class="learn-controls" aria-label="教材篩選與搜尋">
+        <div class="learn-search-wrap">
+          <input id="learnSearchInput" type="search" placeholder="搜尋日文、中文意思或用法（例：大丈夫、ちょっと待って）" aria-label="搜尋教材">
+        </div>
+        <div class="learn-filter-row" id="learnMemberFilters" role="group" aria-label="依成員篩選"></div>
+        <div class="learn-filter-row" id="learnLevelFilters" role="group" aria-label="依程度篩選"></div>
+        <div class="learn-view-tabs" role="tablist" aria-label="目錄瀏覽方式">
+          <button type="button" role="tab" class="learn-view-tab active" data-catalog-tab="all" aria-selected="true">全部橋段</button>
+          <button type="button" role="tab" class="learn-view-tab" data-catalog-tab="curriculum" aria-selected="false">按教材單元</button>
+          <button type="button" role="tab" class="learn-view-tab" data-catalog-tab="situations" aria-selected="false">按情境</button>
+          <button type="button" role="tab" class="learn-view-tab" data-catalog-tab="topics" aria-selected="false">按單字／句型</button>
+        </div>
+      </section>
+
+      <p id="learnCatalogStatus" class="learn-status" role="status" aria-live="polite">正在載入日文學習教材…</p>
+      <section id="learnCatalogContent" class="learn-catalog-content" aria-live="polite"></section>
+    </div>
+
+    <section id="learnFlashcardView" class="learn-studio-pane" hidden aria-label="單字卡 SRS 複習"></section>
+    <section id="learnListeningView" class="learn-studio-pane" hidden aria-label="聽力實戰訓練"></section>
   </main>
 
   <section class="learn-lesson-screen" id="learnLessonView" hidden aria-label="日文學習播放頁">
@@ -129,7 +141,9 @@
   <script src="/assets/user-system.js?v=20270101a"></script>
   <script src="/assets/learn-core.js?v=7394d1cf"></script>
   <script src="/assets/youtube-embed-policy.js"></script>
-<script src="/assets/learn.js?v=addf6a7b"></script>
+  <script src="/assets/learn-srs-core.js?v=20270102a"></script>
+  <script src="/assets/learn-studio.js?v=20270102a"></script>
+<script src="/assets/learn.js?v=20270102a"></script>
   <script src="/assets/glossary-core.js?v=92de08d0" defer></script>
   <script src="/assets/learn-glossary-bridge.js?v=06554e7f" defer></script>
   <script src="/assets/feedback-fab.js" defer fetchpriority="low"></script>
