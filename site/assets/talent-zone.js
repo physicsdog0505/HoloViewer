@@ -100,6 +100,7 @@
     liveStreams: [],
     upcomingStreams: [],
     liveRecentStreams: null,
+    asrSubIds: new Set(),
     // Member visits ("串門子紀錄") tab
     visitsFeed: null,
     visitsChannelNames: {},
@@ -1081,8 +1082,11 @@
       tags.push(`<span class="tz-tag">${esc(isZh() ? "僅限外連 YouTube ↗" : isJa() ? "YouTube限定 ↗" : "YouTube Only ↗")}</span>`);
     }
 
+    const isAsrSub = !isExtYt && state.asrSubIds && state.asrSubIds.has(v.id);
     const subBadgeHtml = isExtYt
       ? `<span class="tz-badge-tl is-ext-yt">${esc(isZh() ? "僅限外連 YouTube ↗" : isJa() ? "YouTube限定 ↗" : "YouTube Only ↗")}</span>`
+      : isAsrSub
+      ? `<span class="tz-badge-tl is-asr-sub">${esc(isZh() ? "🎙️ ASR 精譯" : isJa() ? "🎙️ ASR精訳" : "🎙️ ASR Sub")}</span>`
       : v.has_zh_sub
       ? `<span class="tz-badge-tl is-zh-sub">${esc(isZh() ? "中文字幕" : t("chrZhSubPill"))}</span>`
       : "";
@@ -1596,8 +1600,9 @@
     const cid = state.data.talent.channel_id;
     const YT_BASE = "https://holoviewer-youtube-static-assets.singlebagel.workers.dev";
     const SUB_INDEX_URL = "https://subtitles.holodocchi.com/data/subtitles/index.json";
+    const ASR_IDS_URL = "https://subtitles.holodocchi.com/data/subtitles/asr-ids.json";
 
-    const [todayRes, manifestRes, subRes] = await Promise.allSettled([
+    const [todayRes, manifestRes, subRes, asrRes] = await Promise.allSettled([
       fetch("https://holoviewer-public-api.singlebagel.workers.dev/v1/catalog/today", {
         mode: "cors",
         credentials: "omit",
@@ -1613,7 +1618,19 @@
         credentials: "omit",
         headers: { Accept: "application/json" },
       }).then((r) => (r.ok ? r.json() : null)),
+      fetch(ASR_IDS_URL, {
+        mode: "cors",
+        credentials: "omit",
+        headers: { Accept: "application/json" },
+      }).then((r) => (r.ok ? r.json() : null)),
     ]);
+
+    if (asrRes.status === "fulfilled" && asrRes.value && Array.isArray(asrRes.value.video_ids)) {
+      state.asrSubIds = new Set(asrRes.value.video_ids);
+      if (state.tab && state.tab !== "overview") {
+        renderActiveTab();
+      }
+    }
 
     const subIds = new Set(
       subRes.status === "fulfilled" && subRes.value && Array.isArray(subRes.value.videos)
@@ -1752,9 +1769,12 @@
           .map((v) => {
             const dur = formatDuration(v.duration);
             const isExtYt = Boolean(v.embed_blocked || state.vodById.get(v.id)?.embed_blocked);
+            const isAsrSub = !isExtYt && state.asrSubIds && state.asrSubIds.has(v.id);
             const hasZhSub = !isExtYt && Boolean(v.has_zh_sub || state.vodById.get(v.id)?.has_zh_sub);
             const subBadgeHtml = isExtYt
               ? `<span class="tz-badge-tl is-ext-yt">${esc(isZh() ? "僅限外連 YouTube ↗" : isJa() ? "YouTube限定 ↗" : "YouTube Only ↗")}</span>`
+              : isAsrSub
+              ? `<span class="tz-badge-tl is-asr-sub">${esc(isZh() ? "🎙️ ASR 精譯" : isJa() ? "🎙️ ASR精訳" : "🎙️ ASR Sub")}</span>`
               : hasZhSub
               ? `<span class="tz-badge-tl is-zh-sub">${esc(isZh() ? "中文字幕" : t("chrZhSubPill"))}</span>`
               : "";
